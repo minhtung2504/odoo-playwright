@@ -19,6 +19,8 @@ ALLOWED_ENV_KEYS = {
 }
 
 DEFAULT_TEST = """\
+import pytest
+
 def test_feature_behavior(odoo_ui):
     \"\"\"Describe the user-visible behavior this test verifies.\"\"\"
     odoo_ui.go_to_app(\"{app}\")
@@ -30,7 +32,7 @@ def test_feature_behavior(odoo_ui):
     # odoo_ui.fill_field(\"name\", \"MCP smoke test\")
     # odoo_ui.click_save()
 
-    assert odoo_ui.page.locator(\".o_content\").count() > 0
+    pytest.fail(\"Implement the feature action and persisted assertions in this template\")
 """
 
 
@@ -123,16 +125,24 @@ def run_pytest(
 
 
 def project_test_config() -> dict[str, Any]:
-    """Return the Odoo test environment contract agents should use."""
+    """Return the Odoo test environment contract agents should use.
+
+    Settings live in `.env` (template: `.env.example`), shared test data in `common.env`, menus in `menus/*.json`, and each
+    flow's tests in `tests/<flow>/` with its results in `tests/<flow>/results/`.
+    """
     return {
         "required_env": ["ODOO_URL", "ODOO_USER", "ODOO_PASSWORD", "ODOO_DB"],
         "optional_env": ["ODOO_VERSION", "HEADLESS", "SLOW_MO"],
+        "env_file": ".env (copy .env.example)",
+        "common_env_file": "common.env (menus dir and test data; .env overrides it)",
+        "menus_dir": "menus/<name>.json with app, path, submenus",
+        "test_layout": "tests/<flow>/test_*.py, results in tests/<flow>/results/",
         "default_command": [sys.executable, "-m", "pytest", "tests"],
         "example_env": {
-            "ODOO_URL": "http://localhost:8069",
-            "ODOO_USER": "admin",
-            "ODOO_PASSWORD": "admin",
-            "ODOO_DB": "test",
+            "ODOO_URL": "<https://your-odoo.example>",
+            "ODOO_USER": "<login>",
+            "ODOO_PASSWORD": "<password>",
+            "ODOO_DB": "<database>",
             "ODOO_VERSION": "17",
             "HEADLESS": "true",
             "SLOW_MO": "0",

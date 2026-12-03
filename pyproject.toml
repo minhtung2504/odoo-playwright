@@ -26,6 +26,7 @@ keywords = ["odoo", "playwright", "testing", "ui", "e2e"]
 dependencies = [
     "playwright>=1.40.0",
     "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
 ]
 
 [project.optional-dependencies]
@@ -33,15 +34,25 @@ dev = [
     "pytest>=7.0.0",
     "pytest-playwright>=0.4.0",
     "pytest-asyncio>=0.21.0",
+    "pytest-timeout>=2.0.0",
+    "python-docx>=1.0.0",
+    "pdfplumber>=0.10.0",
     "ruff>=0.1.0",
     "mypy>=1.0.0",
+]
+testing = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-timeout>=2.0.0",
+    "python-docx>=1.0.0",
+    "pdfplumber>=0.10.0",
 ]
 mcp = [
     "mcp>=2.0.0",
 ]
-pdf = [
-    "pdfplumber>=0.10.0",
-]
+
+[project.entry-points.pytest11]
+odoo_playwright = "odoo_playwright.testing.plugin"
 
 [project.scripts]
 odoo-playwright-mcp = "odoo_playwright.mcp_server:main"
@@ -57,10 +68,22 @@ packages = ["src/odoo_playwright"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_scope = "function"
 testpaths = ["tests"]
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]
+addopts = "-v --strict-markers --tb=short --disable-warnings"
+markers = [
+    "async: marks tests as async (deselect with '-m \"not async\"')",
+    "integration: needs a live Odoo; runs only with --odoo-live",
+    "slow: marks tests as slow",
+    "smoke: quick validation tests",
+    "permissions: access-rights tests run with restricted users",
+    "fix_needed: functions with known Odoo 17 issues",
+    "case(code): test case code from the scenario, e.g. RFQ-01",
+    "assumption(code): result depends on an unconfirmed assumption (M1..M15)",
+]
 
 [tool.ruff]
 line-length = 100

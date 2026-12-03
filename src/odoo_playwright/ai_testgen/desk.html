@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bàn điều phối Ollama</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: top bar with the Ollama worker light, tab strip of five views, one working area; a detail drawer slides over on the right. */
+:root {
+  --bg: #f3f5f4; --panel: #ffffff; --ink: #14211e; --muted: #5b6b67; --line: #d8e0dd;
+  --accent: #0f6e5c; --accent-soft: #dff1ec; --amber: #a35f00; --amber-soft: #fbefdc;
+  --pass: #1d7a3e; --pass-soft: #e1f3e6; --fail: #b4232a; --fail-soft: #fbe4e4; --info: #2f5fa8; --info-soft: #e3ecf8;
+  --code-bg: #f7f9f8; --shadow: 0 10px 30px rgba(20, 33, 30, .18);
+  --f-ui: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1614; --panel: #16201d; --ink: #e4ece9; --muted: #93a6a0; --line: #2a3834;
+  --accent: #4cc3a6; --accent-soft: #173a32; --amber: #f0a948; --amber-soft: #3a2c16;
+  --pass: #5fd18a; --pass-soft: #163323; --fail: #f2777c; --fail-soft: #3d1c1e; --info: #7fa9ec; --info-soft: #1b2a40;
+  --code-bg: #111a17; --shadow: 0 10px 30px rgba(0, 0, 0, .5); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1614; --panel: #16201d; --ink: #e4ece9; --muted: #93a6a0; --line: #2a3834;
+  --accent: #4cc3a6; --accent-soft: #173a32; --amber: #f0a948; --amber-soft: #3a2c16;
+  --pass: #5fd18a; --pass-soft: #163323; --fail: #f2777c; --fail-soft: #3d1c1e; --info: #7fa9ec; --info-soft: #1b2a40;
+  --code-bg: #111a17; --shadow: 0 10px 30px rgba(0, 0, 0, .5); color-scheme: dark }
+
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14.5px/1.55 var(--f-ui);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 16px 56px }
+h1, h2, h3 { margin: 0; text-wrap: balance; font-weight: 650 }
+h1 { font-size: 1.45rem; letter-spacing: -0.01em } h2 { font-size: 1.12rem } h3 { font-size: .98rem }
+p { margin: 0 }
+button, input, select, textarea { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.mono, code { font-family: var(--f-mono); font-size: .8rem }
+.num { font-variant-numeric: tabular-nums }
+.wrap { max-width: 1200px; margin: 0 auto; display: grid; gap: 16px }
+
+header.top { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between }
+.worker { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px }
+.light { width: 10px; height: 10px; border-radius: 50%; background: var(--muted) }
+.light.busy { background: var(--pass); box-shadow: 0 0 0 4px var(--pass-soft); animation: pulse 1.4s infinite }
+@keyframes pulse { 50% { box-shadow: 0 0 0 7px var(--pass-soft) } }
+@media (prefers-reduced-motion: reduce) { .light.busy { animation: none } }
+nav.tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line) }
+nav.tabs a { text-decoration: none; color: var(--muted); padding: 9px 14px; border-bottom: 2px solid transparent; font-weight: 500; display: inline-flex; gap: 6px; align-items: center }
+nav.tabs a[aria-current="page"] { color: var(--ink); border-color: var(--accent) }
+.badge { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 99px; background: var(--amber-soft); color: var(--amber); font: 600 .72rem/20px var(--f-ui); text-align: center }
+.badge.zero { background: var(--code-bg); color: var(--muted) }
+
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; min-width: 0; align-content: start }
+.head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: end; justify-content: space-between }
+.head p { color: var(--muted); max-width: 72ch }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+.spacer { flex: 1 }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px }
+
+.btn { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 7px 13px; cursor: pointer; font-weight: 500 }
+.btn:hover { border-color: var(--accent) }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--panel); font-weight: 600 }
+.btn.danger { color: var(--fail) }
+.btn.small { padding: 3px 9px; font-size: .82rem }
+.btn:disabled { opacity: .45; cursor: not-allowed }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 2px }
+.kpi .lbl { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; font-weight: 600 }
+.kpi .val { font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums }
+.kpi .sub { color: var(--muted); font-size: .82rem }
+
+.pill { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 99px; white-space: nowrap }
+.s-running { background: var(--info-soft); color: var(--info) }
+.s-queued { background: var(--code-bg); color: var(--muted); border: 1px solid var(--line) }
+.s-review { background: var(--amber-soft); color: var(--amber) }
+.s-done { background: var(--pass-soft); color: var(--pass) }
+.s-failed { background: var(--fail-soft); color: var(--fail) }
+.s-cancel { background: var(--code-bg); color: var(--muted); text-decoration: line-through }
+.t-type { font-size: .72rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em }
+
+table { border-collapse: collapse; width: 100% }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle }
+th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600 }
+tbody tr { cursor: pointer } tbody tr:hover { background: var(--bg) }
+.tablewrap { overflow-x: auto }
+.bar { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; min-width: 80px }
+.bar i { display: block; height: 100%; background: var(--accent) }
+.stack { display: flex; height: 10px; border-radius: 99px; overflow: hidden; background: var(--line); min-width: 90px }
+.stack i { display: block; height: 100% }
+
+.lane { display: grid; gap: 8px }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; background: var(--panel); cursor: pointer }
+.card:hover { border-color: var(--accent) }
+.card.running { border-color: var(--info); box-shadow: inset 3px 0 0 var(--info) }
+.card .meta { color: var(--muted); font-size: .8rem; display: flex; flex-wrap: wrap; gap: 4px 12px }
+.empty { color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; padding: 14px; text-align: center; font-size: .9rem }
+
+.field { display: grid; gap: 4px }
+.field label { font-size: .78rem; color: var(--muted); font-weight: 500 }
+.field input, .field select, .field textarea { background: var(--bg); border: 1px solid var(--line); border-radius: 7px; padding: 7px 9px; width: 100% }
+.field textarea { min-height: 90px; resize: vertical; font-family: var(--f-mono); font-size: .8rem }
+.types { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px }
+.type { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; cursor: pointer; display: grid; gap: 2px; background: var(--panel); text-align: left }
+.type[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft) }
+.type small { color: var(--muted) }
+
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 }
+.timeline li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; position: relative; padding-bottom: 14px }
+.timeline li::before { content: ""; position: absolute; left: 10px; top: 20px; bottom: 0; width: 2px; background: var(--line) }
+.timeline li:last-child::before { display: none }
+.dot { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line); background: var(--panel); display: grid; place-items: center; font-size: .7rem; font-weight: 700; z-index: 1 }
+.dot.done { background: var(--pass); border-color: var(--pass); color: var(--panel) }
+.dot.run { border-color: var(--info); color: var(--info) }
+.dot.wait { border-color: var(--amber); color: var(--amber) }
+.dot.fail { background: var(--fail); border-color: var(--fail); color: var(--panel) }
+.log { background: var(--code-bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font: .76rem/1.5 var(--f-mono); white-space: pre-wrap; margin-top: 4px; color: var(--muted) }
+
+.drawer-back { position: fixed; inset: 0; background: rgba(10, 20, 18, .35); z-index: 20 }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100%); background: var(--panel); border-left: 1px solid var(--line); box-shadow: var(--shadow);
+  z-index: 21; overflow-y: auto; display: grid; align-content: start; gap: 14px;
+  padding: calc(16px + env(safe-area-inset-top, 0px)) max(18px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) 18px }
+.case { border: 1px solid var(--line); border-radius: 8px; padding: 10px; display: grid; gap: 6px }
+.case.ok { border-color: var(--pass); box-shadow: inset 3px 0 0 var(--pass) }
+.case.no { border-color: var(--fail); box-shadow: inset 3px 0 0 var(--fail); opacity: .8 }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden }
+.seg button { border: 0; background: transparent; padding: 3px 10px; cursor: pointer; font-size: .82rem }
+.seg button[aria-pressed="true"].a { background: var(--pass-soft); color: var(--pass); font-weight: 600 }
+.seg button[aria-pressed="true"].d { background: var(--amber-soft); color: var(--amber); font-weight: 600 }
+.seg button[aria-pressed="true"].r { background: var(--fail-soft); color: var(--fail); font-weight: 600 }
+.note { background: var(--amber-soft); border-radius: 8px; padding: 9px 11px; font-size: .88rem }
+.sim { font-size: .74rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 6px; padding: 2px 8px }
+svg text { fill: var(--muted); font: 11px var(--f-ui) }
+.lg { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; margin-right: 3px }
+.toast { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--ink); color: var(--panel);
+  padding: 10px 14px; border-radius: 8px; opacity: 0; transform: translateY(8px); transition: .2s; pointer-events: none; z-index: 30 }
+.toast.show { opacity: 1; transform: none }
+.fb textarea { width: 100%; min-height: 54px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div style="display:grid;gap:2px"><h1>Bàn điều phối Ollama</h1><p style="color:var(--muted)">Giao việc cho Ollama trên máy này, xếp hàng, theo dõi từng bước, duyệt kết quả, xem tổng thể viết test và chạy test.</p></div>
+    <div class="worker" aria-live="polite">
+      <span class="light" id="light"></span><span id="workerTxt">Đang kết nối…</span>
+      <span class="sim" id="modelTxt"></span>
+      <label class="row" style="gap:6px;font-size:.85rem" for="me">Tên bạn <input id="me" style="width:110px;padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg)"></label>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Các màn hình"></nav>
+  <div id="err" class="note" hidden style="background:var(--fail-soft)"></div>
+  <main id="view" class="wrap" style="gap:16px"></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const STATUS = { running: ["Đang chạy", "s-running"], queued: ["Đang chờ", "s-queued"], review: ["Chờ duyệt", "s-review"],
+  done: ["Xong", "s-done"], failed: ["Lỗi", "s-failed"], cancel: ["Đã huỷ", "s-cancel"] };
+const pill = s => `<span class="pill ${(STATUS[s] || ["", "s-queued"])[1]}">${(STATUS[s] || [s])[0]}</span>`;
+const VIEWS = [
+  { key: "tong-quan", label: "Tổng quan" }, { key: "dashboard", label: "Dashboard" }, { key: "giao-viec", label: "Giao việc" },
+  { key: "hang-doi", label: "Hàng đợi", badge: () => S.tasks.filter(t => t.status === "queued" || t.status === "running").length },
+  { key: "cho-duyet", label: "Chờ duyệt", badge: () => S.tasks.filter(t => t.status === "review").length },
+  { key: "chay-test", label: "Chạy test" },
+];
+const TYPES = {
+  draft: { label: "Viết nháp test case", hint: "Brief + XB-KNOWLEDGE → test case nháp, chờ tester duyệt" },
+  build: { label: "Sinh script và chạy-sửa", hint: "Case đã duyệt → script Playwright → chạy, tự sửa đến khi đạt" },
+  run: { label: "Chạy lại bộ test", hint: "Chạy bộ test đã có trong tests/, không dùng Ollama" },
+};
+let S = { tasks: [], suites: [], menus: [], models: [], current: null };
+let D = null, view = "tong-quan", drawer = null, detail = null, newType = "draft", area = "Tất cả", src = "Tất cả";
+let lastHtml = "";
+let me = ""; try { me = localStorage.getItem("desk-me") || ""; } catch (e) {}
+
+async function api(path, body) {
+  const res = await fetch(path, body === undefined ? {} : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({ error: "Máy chủ trả lời không đọc được" }));
+  if (!res.ok || data.error) throw new Error(data.error || res.statusText);
+  return data;
+}
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2600); }
+function fail(e) { toast("Lỗi: " + e.message); }
+const byId = id => S.tasks.find(t => t.id === id);
+
+async function refresh() {
+  try {
+    S = await api("/api/state");
+    $("#err").hidden = true;
+    if (view === "dashboard" || view === "tong-quan" || view === "chay-test") D = await api("/api/dashboard");
+    if (drawer) { const fresh = await api("/api/tasks/" + drawer); if (!detail || fresh.status !== detail.status || fresh.log !== detail.log || JSON.stringify(fresh.steps) !== JSON.stringify(detail.steps)) { detail = fresh; renderDrawer(); } }
+    render();
+  } catch (e) { $("#err").hidden = false; $("#err").textContent = "Không kết nối được máy chủ: " + e.message + ". Chạy lại lệnh serve."; }
+}
+
+function renderTabs() {
+  $("#tabs").innerHTML = VIEWS.map(v => { const b = v.badge ? v.badge() : null;
+    return `<a href="#${v.key}" ${view === v.key ? 'aria-current="page"' : ""}>${v.label}${b !== null ? `<span class="badge ${b ? "" : "zero"}">${b}</span>` : ""}</a>`; }).join("");
+  const r = S.tasks.find(t => t.status === "running");
+  $("#light").className = "light" + (r ? " busy" : "");
+  const step = r && (r.steps.find(s => s.state === "active") || {}).label;
+  $("#workerTxt").textContent = r ? `Đang chạy #${r.id}: ${step || r.title}` : "Ollama rảnh";
+  $("#modelTxt").textContent = (S.default_model || "") + " · 1 việc một lúc" + (S.models.length ? "" : " · không thấy Ollama");
+}
+
+function cardHtml(t) {
+  const n = t.steps.filter(s => s.state === "done").length, active = t.steps.find(s => ["active", "wait", "fail"].includes(s.state));
+  const res = t.result || {};
+  const score = res.final ? `${Object.values(res.final).filter(v => v === "passed").length}/${Object.keys(res.final).length}` : res.cases ? `${res.cases} case nháp` : "";
+  return `<div class="card ${t.status === "running" ? "running" : ""}" data-open="${t.id}" tabindex="0" role="button">
+    <div class="row"><span class="mono">#${t.id}</span><span class="t-type">${esc(t.type_label)}</span><span class="spacer"></span>${pill(t.status)}</div>
+    <b>${esc(t.title)}</b>
+    ${["running", "review", "failed"].includes(t.status) ? `<div class="row" style="gap:8px"><div class="bar" style="flex:1"><i style="width:${n / t.steps.length * 100}%"></i></div><span class="num" style="font-size:.8rem;color:var(--muted)">${n}/${t.steps.length}</span></div>
+      ${active ? `<div style="font-size:.82rem;color:var(--muted)">${t.status === "review" ? "Đang chờ: " : "Bước: "}${esc(active.label)}</div>` : ""}` : ""}
+    <div class="meta"><span>${esc(t.by_name)}</span><span>Ưu tiên ${esc(t.priority)}</span><span class="mono">${esc(t.suite)}</span>${t.waits_for ? `<span>Đợi #${t.waits_for}</span>` : ""}${score ? `<span>${score}</span>` : ""}<span>${esc((t.ended || t.started || t.created || "").slice(5, 16))}</span></div>
+  </div>`;
+}
+
+function sparkBars(values, max, w = 420, h = 90) {
+  const bw = w / values.length;
+  return `<svg viewBox="0 0 ${w} ${h + 16}" width="100%" height="${h + 16}" role="img" aria-label="Số case đạt 7 ngày">${values.map((v, i) => {
+    const bh = v == null ? 0 : max ? Math.max(2, v / max * h) : 2;
+    return `<rect x="${i * bw + 4}" y="${h - bh}" width="${bw - 8}" height="${bh}" rx="2" fill="var(${i === values.length - 1 ? "--accent" : "--line"})"></rect>${v == null ? `<text x="${i * bw + bw / 2}" y="${h - 4}" text-anchor="middle">–</text>` : ""}<text x="${i * bw + bw / 2}" y="${h + 13}" text-anchor="middle">${D.days[i]}</text>`; }).join("")}</svg>`;
+}
+function hbar(rows, max, color) {
+  return rows.map(([label, v, sub]) => `<div style="display:grid;grid-template-columns:minmax(120px,210px) 1fr auto;gap:10px;align-items:center">
+    <span style="font-size:.86rem">${esc(label)}</span><div class="bar" style="height:12px"><i style="width:${max ? v / max * 100 : 0}%;background:var(${color})"></i></div>
+    <span class="num" style="font-size:.86rem;min-width:70px;text-align:right">${v}${sub ? ` <span style="color:var(--muted)">${sub}</span>` : ""}</span></div>`).join("");
+}
+const pct = (a, b) => b ? Math.round(a / b * 100) + "%" : "–";
+
+function viewOverview() {
+  const c = s => S.tasks.filter(t => t.status === s).length;
+  const rv = S.tasks.filter(t => t.status === "review");
+  const recent = S.tasks.filter(t => ["done", "failed"].includes(t.status)).slice(0, 6);
+  const su = D ? D.suites : [];
+  const declared = su.reduce((a, s) => a + s.cases, 0), approved = su.reduce((a, s) => a + s.approved, 0);
+  const ran = su.filter(s => s.ran), passed = ran.reduce((a, s) => a + s.last.pass, 0), total = ran.reduce((a, s) => a + s.last.pass + s.last.fail + s.last.skip + s.last.notrun, 0);
+  return `<div class="kpis">
+    <div class="kpi"><span class="lbl">Hàng đợi</span><span class="val num">${c("queued")}</span><span class="sub">${c("running") ? "1 việc đang chạy" : "Ollama đang rảnh"}</span></div>
+    <div class="kpi"><span class="lbl">Chờ duyệt</span><span class="val num" style="color:var(--amber)">${rv.length}</span><span class="sub">việc cần tester xem</span></div>
+    <div class="kpi"><span class="lbl">Test case</span><span class="val num">${approved}/${declared}</span><span class="sub">đã duyệt / đã khai báo</span></div>
+    <div class="kpi"><span class="lbl">Đạt lần chạy gần nhất</span><span class="val num" style="color:${total && passed === total ? "var(--pass)" : "var(--fail)"}">${passed}/${total}</span><span class="sub">${pct(passed, total)} · chỉ tính “passed” thật</span></div>
+  </div>
+  <div class="grid2">
+    <section class="panel"><div class="head"><div><h2>Việc cần xem</h2><p>Nháp chờ duyệt và bản build chưa đạt.</p></div><a class="btn small" href="#cho-duyet">Mở danh sách</a></div>
+      ${rv.length ? `<div class="lane">${rv.map(cardHtml).join("")}</div>` : `<div class="empty">Không có việc nào chờ duyệt.</div>`}</section>
+    <section class="panel"><div class="head"><div><h2>Vừa xong</h2><p>Các việc kết thúc gần đây.</p></div><a class="btn small" href="#giao-viec">Giao việc mới</a></div>
+      ${recent.length ? `<div class="lane">${recent.map(cardHtml).join("")}</div>` : `<div class="empty">Chưa có việc nào xong. Bắt đầu ở tab Giao việc.</div>`}</section>
+  </div>`;
+}
+
+function viewDashboard() {
+  if (!D) return `<div class="empty">Đang tải…</div>`;
+  const areas = ["Tất cả", ...new Set(D.suites.map(s => s.area))];
+  const list = D.suites.filter(s => (area === "Tất cả" || s.area === area) && (src === "Tất cả" || (src === "Ollama" ? s.src === "ai" : s.src === "tay")));
+  const sum = f => list.reduce((a, s) => a + f(s), 0);
+  const declared = sum(s => s.cases), drafts = sum(s => s.draft), approved = sum(s => s.approved), scripted = sum(s => s.scripted);
+  const ran = list.filter(s => s.ran);
+  const passed = ran.reduce((a, s) => a + s.last.pass, 0), failed = ran.reduce((a, s) => a + s.last.fail, 0), skipped = ran.reduce((a, s) => a + s.last.skip, 0), notrun = ran.reduce((a, s) => a + s.last.notrun, 0);
+  const total = passed + failed + skipped + notrun;
+  const trend = D.days.map((_, i) => { const vals = list.map(s => s.runs[i]).filter(v => v != null); return vals.length ? vals.reduce((a, b) => a + b, 0) : null; });
+  const gateMax = D.gate.length ? D.gate[0][1] : 0;
+  const ai = list.filter(s => s.src === "ai");
+  return `<section class="panel"><div class="head"><div><h2>Dashboard viết test case và kết quả test</h2><p>Đọc từ testcases/*.md (khai báo, duyệt), tests/ (script) và lịch sử chạy của trang này. Chỉ “passed” thật mới tính là đạt. Cập nhật ${esc(D.generated_at.slice(11, 16))}.</p></div>
+    <div class="row"><div class="field" style="min-width:150px"><label for="dash-area">Phân hệ</label><select id="dash-area">${areas.map(a => `<option ${a === area ? "selected" : ""}>${esc(a)}</option>`).join("")}</select></div>
+    <div class="field" style="min-width:150px"><label for="dash-src">Nguồn test</label><select id="dash-src">${["Tất cả", "Ollama", "Viết tay"].map(a => `<option ${a === src ? "selected" : ""}>${a}</option>`).join("")}</select></div></div></div>
+    <div class="kpis">
+      <div class="kpi"><span class="lbl">Case khai báo</span><span class="val num">${declared}</span><span class="sub">${list.length} bộ test</span></div>
+      <div class="kpi"><span class="lbl">Đã duyệt</span><span class="val num">${approved}</span><span class="sub">${pct(approved, declared)} · còn ${drafts} nháp</span></div>
+      <div class="kpi"><span class="lbl">Có script</span><span class="val num">${scripted}</span><span class="sub">${pct(scripted, approved)} case đã duyệt</span></div>
+      <div class="kpi"><span class="lbl">Đạt lần chạy gần nhất</span><span class="val num" style="color:${total && passed === total ? "var(--pass)" : total ? "var(--fail)" : "var(--muted)"}">${passed}/${total}</span><span class="sub">${total ? `${pct(passed, total)} · ${failed} lỗi · ${skipped} bỏ qua · ${notrun} không chạy` : "chưa có lần chạy nào"}</span></div>
+    </div></section>
+  <div class="grid2">
+    <section class="panel"><div class="head"><div><h3>Phễu viết test case</h3><p>Từ khai báo đến case chạy đạt.</p></div></div>
+      ${hbar([["Khai báo", declared], ["Đã duyệt", approved, pct(approved, declared)], ["Có script", scripted, pct(scripted, declared)], ["Đạt khi chạy", passed, pct(passed, declared)]], declared, "--accent")}
+      ${drafts ? `<div class="note"><b>${drafts} case còn nháp.</b> <a href="#cho-duyet">Mở danh sách chờ duyệt</a></div>` : ""}</section>
+    <section class="panel"><div class="head"><div><h3>Kết quả test theo bộ</h3><p>Lần chạy gần nhất của từng bộ.</p></div>
+      <div class="row" style="font-size:.78rem;color:var(--muted);gap:10px"><span><i class="lg" style="background:var(--pass)"></i> Đạt</span><span><i class="lg" style="background:var(--fail)"></i> Lỗi</span><span><i class="lg" style="background:var(--amber)"></i> Bỏ qua</span><span><i class="lg" style="background:var(--line)"></i> Không chạy</span></div></div>
+      ${list.map(s => { const t = s.last.pass + s.last.fail + s.last.skip + s.last.notrun;
+        return `<div style="display:grid;gap:4px"><div class="row"><b style="font-size:.88rem">${esc(s.name)}</b><span class="mono" style="color:var(--muted)">${esc(s.key)}</span><span class="spacer"></span><span class="num" style="font-size:.85rem">${s.ran ? `${s.last.pass}/${t}` : "chưa chạy"}</span></div>
+        <div class="stack" style="height:12px">${s.ran && t ? [["pass", "--pass"], ["fail", "--fail"], ["skip", "--amber"], ["notrun", "--line"]].map(([k, c]) => `<i style="width:${s.last[k] / t * 100}%;background:var(${c})" title="${k}: ${s.last[k]}"></i>`).join("") : ""}</div></div>`; }).join("") || '<div class="empty">Chưa có bộ test.</div>'}
+    </section>
+  </div>
+  <div class="grid2">
+    <section class="panel"><div class="head"><div><h3>Số case đạt 7 ngày</h3><p>Lần chạy cuối mỗi ngày của các bộ đang lọc; “–” là ngày không chạy.</p></div></div>${sparkBars(trend, sum(s => s.approved) || 1)}</section>
+    <section class="panel"><div class="head"><div><h3>Chất lượng sinh code (Ollama)</h3><p>Vòng cần để đạt, và lý do code bị chặn trước khi chạy (đọc từ ai_runs/*/report.json).</p></div></div>
+      <div class="row" style="gap:18px">${ai.map(s => `<div><div class="num" style="font-size:1.2rem;font-weight:700">${s.rounds ? s.rounds + " vòng" : "chưa đạt"}</div><div style="font-size:.8rem;color:var(--muted)">${esc(s.name)}</div></div>`).join("") || '<span style="color:var(--muted)">Chưa có bộ sinh bằng Ollama.</span>'}</div>
+      ${D.gate.length ? `<div style="display:grid;gap:6px">${hbar(D.gate, gateMax, "--amber")}</div>` : '<div class="empty">Chưa có lần nào bị chặn.</div>'}</section>
+  </div>
+  <section class="panel"><div class="head"><div><h3>Cần xử lý</h3><p>Bộ có case lỗi, bị bỏ qua, còn nháp, hoặc chưa chạy.</p></div></div>
+    <div class="tablewrap"><table><thead><tr><th>Bộ test</th><th>Tình trạng</th><th></th></tr></thead><tbody>
+      ${list.filter(s => s.error || s.draft || !s.ran || s.last.fail || s.last.skip || s.last.notrun).map(s => `<tr><td><b>${esc(s.name)}</b><div class="mono" style="color:var(--muted)">${esc(s.key)}</div></td>
+        <td>${s.error ? `<span class="pill s-failed">Khai báo lỗi</span> <span style="font-size:.82rem">${esc(s.error)}</span>` : s.last.fail ? `<span class="pill s-failed">${s.last.fail} case lỗi</span>` : s.last.skip || s.last.notrun ? `<span class="pill s-review">${s.last.skip + s.last.notrun} case không chạy hết</span>` : s.draft ? `<span class="pill s-review">${s.draft} case nháp</span>` : '<span class="pill s-queued">Chưa chạy</span>'}</td>
+        <td>${s.scripted ? `<button class="btn small" data-rerun="${esc(s.key)}">Chạy lại</button>` : s.approved ? `<button class="btn small" data-build="${esc(s.key)}">Sinh script</button>` : ""}</td></tr>`).join("") || '<tr><td colspan="3">Không có gì cần xử lý.</td></tr>'}
+    </tbody></table></div></section>`;
+}
+
+function viewAssign() {
+  const suites = S.suites;
+  const models = S.models.length ? S.models : [S.default_model];
+  const t = newType;
+  return `<section class="panel"><div class="head"><div><h2>Giao việc mới</h2><p>Việc vào hàng đợi; Ollama làm lần lượt từng việc. Việc “chạy sau” chỉ bắt đầu khi việc kia xong.</p></div></div>
+    <div class="types">${Object.entries(TYPES).map(([k, v]) => `<button class="type" aria-pressed="${t === k}" data-type="${k}"><b>${v.label}</b><small>${v.hint}</small></button>`).join("")}</div>
+    <form id="newTask" class="wrap" style="gap:12px">
+    <div class="grid3">
+      <div class="field"><label for="f-suite">Bộ test${t === "draft" ? " (tên mới hoặc có sẵn)" : ""}</label>
+        ${t === "draft" ? `<input id="f-suite" list="suiteList" placeholder="vd: yeu_cau_vat_tu" required><datalist id="suiteList">${suites.map(s => `<option>${esc(s)}</option>`).join("")}</datalist>`
+          : `<select id="f-suite" required>${suites.map(s => `<option>${esc(s)}</option>`).join("")}</select>`}</div>
+      <div class="field"><label for="f-title">Tên việc (tuỳ chọn)</label><input id="f-title" placeholder="${esc(TYPES[t].label)}: …"></div>
+      <div class="field"><label for="f-prio">Ưu tiên</label><select id="f-prio"><option>Thường</option><option>Cao</option><option>Thấp</option></select></div>
+      ${t !== "run" ? `<div class="field"><label for="f-model">Model Ollama</label><select id="f-model">${models.map(m => `<option ${m === S.default_model ? "selected" : ""}>${esc(m)}</option>`).join("")}</select></div>` : ""}
+      ${t === "draft" ? `<div class="field"><label for="f-odoo">Model Odoo</label><input id="f-odoo" placeholder="vd: purchase.order"></div>
+        <div class="field"><label for="f-menu">Menu (menus/*.json)</label><select id="f-menu"><option value="">(không)</option>${S.menus.map(m => `<option>${esc(m)}</option>`).join("")}</select></div>` : ""}
+      ${t === "build" ? `<div class="field"><label for="f-rounds">Số vòng sửa tối đa</label><input id="f-rounds" type="number" min="1" max="10" value="5"></div>` : ""}
+      <div class="field"><label for="f-after">Chạy sau khi xong</label><select id="f-after"><option value="">(không chờ)</option>${S.tasks.filter(x => ["queued", "running", "review"].includes(x.status)).map(x => `<option value="${x.id}">#${x.id} · ${esc(x.title)}</option>`).join("")}</select></div>
+    </div>
+    ${t === "draft" ? `<div class="field"><label for="f-brief">Brief cho Ollama (yêu cầu, bảng test case có sẵn, gạch đầu dòng…)</label><textarea id="f-brief" required placeholder="Kiểm thử yêu cầu vật tư: tạo yêu cầu, duyệt, sinh RFQ; không cho duyệt khi thiếu dự án."></textarea></div>
+      <label class="row" style="gap:6px;font-size:.88rem"><input type="checkbox" id="f-force"> Ghi đè testcases/&lt;bộ&gt;.md nếu đã có</label>` : ""}
+    ${t === "build" ? `<div class="field"><label for="f-notes">Ghi chú cho Ollama (tuỳ chọn)</label><textarea id="f-notes" placeholder="Ví dụ: dùng open_record và rpc của po_completion."></textarea></div>
+      <div class="note">Chỉ case <b>đã duyệt</b> trong testcases/&lt;bộ&gt;.md mới được sinh script. Bộ chưa có case duyệt sẽ bị từ chối ngay.</div>` : ""}
+    ${t === "run" ? `<div class="note">Chạy cả thư mục tests/&lt;bộ&gt;/ với --odoo-live trên database trong .env. Bộ mua hàng để lại chứng từ thật: chỉ chạy trên DB test.</div>` : ""}
+    <div class="row"><span class="spacer"></span><button class="btn primary" type="submit">Đưa vào hàng đợi</button></div>
+    </form></section>`;
+}
+
+function viewQueue() {
+  const lanes = [["running", "Đang chạy"], ["queued", "Đang chờ"], ["review", "Chờ duyệt"], ["done", "Xong / lỗi / huỷ"]];
+  const q = S.tasks.filter(t => t.status === "queued").sort((a, b) => a.position - b.position);
+  return `<section class="panel"><div class="head"><div><h2>Hàng đợi Ollama</h2><p>Một việc chạy tại một thời điểm: ưu tiên Cao trước, rồi theo thứ tự. Bấm thẻ để xem từng bước và log.</p></div></div>
+    <div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+    ${lanes.map(([s, label]) => { const items = s === "queued" ? q : S.tasks.filter(t => t.status === s || (s === "done" && ["failed", "cancel"].includes(t.status))).slice(0, s === "done" ? 15 : 99);
+      return `<div class="lane"><div class="row"><h3>${label}</h3><span class="badge ${items.length ? "" : "zero"}">${items.length}</span></div>
+        ${items.length ? items.map(t => cardHtml(t) + (s === "queued" ? `<div class="row" style="margin:-4px 0 4px"><button class="btn small" data-act="up" data-id="${t.id}" ${q[0] === t ? "disabled" : ""}>Lên</button><button class="btn small" data-act="down" data-id="${t.id}" ${q[q.length - 1] === t ? "disabled" : ""}>Xuống</button><span class="spacer"></span><button class="btn small danger" data-act="cancel" data-id="${t.id}">Huỷ</button></div>` : "")).join("") : `<div class="empty">Trống</div>`}</div>`; }).join("")}
+    </div></section>`;
+}
+
+function viewReview() {
+  const list = S.tasks.filter(t => t.status === "review");
+  return `<section class="panel"><div class="head"><div><h2>Chờ tester duyệt</h2><p>Nháp test case: duyệt, bỏ hoặc góp ý từng case. Build chưa đạt: chạy lại kèm góp ý, hoặc đóng để sửa khai báo.</p></div></div>
+    ${list.length ? `<div class="tablewrap"><table><thead><tr><th>Việc</th><th>Loại</th><th>Cần làm</th><th>Từ lúc</th></tr></thead><tbody>
+      ${list.map(t => `<tr data-open="${t.id}"><td><span class="mono">#${t.id}</span> <b>${esc(t.title)}</b></td><td class="t-type">${esc(t.type_label)}</td>
+        <td>${t.type === "draft" ? `Duyệt ${t.result.cases || ""} case nháp` : `Build ${t.result.final ? Object.values(t.result.final).filter(v => v === "passed").length + "/" + Object.keys(t.result.final).length : ""}: ${esc(t.result.stopped || "quyết định bước tiếp")}`}</td><td class="num">${esc((t.ended || "").slice(5, 16))}</td></tr>`).join("")}
+    </tbody></table></div>` : `<div class="empty">Không có việc nào chờ duyệt.</div>`}</section>`;
+}
+
+function viewRuns() {
+  if (!D) return `<div class="empty">Đang tải…</div>`;
+  const runs = S.tasks.filter(t => t.type === "run" || (t.type === "build" && t.result && t.result.final)).slice(0, 20);
+  return `<section class="panel"><div class="head"><div><h2>Chạy test</h2><p>Kết quả 7 ngày của từng bộ (lần chạy cuối mỗi ngày). Chạy lại thì việc vào hàng đợi, không cần Ollama.</p></div></div>
+    <div class="tablewrap"><table><thead><tr><th>Bộ test</th>${D.days.map(d => `<th class="num">${d}</th>`).join("")}<th></th></tr></thead><tbody>
+    ${D.suites.filter(s => s.scripted).map(s => `<tr><td><b>${esc(s.name)}</b><div class="mono" style="color:var(--muted)">${esc(s.key)} · ${s.scripted} case</div></td>
+      ${s.runs.map(v => `<td class="num">${v == null ? '<span style="color:var(--muted)">–</span>' : `<span class="pill ${v >= s.scripted ? "s-done" : v === 0 ? "s-failed" : "s-review"}">${v}/${s.scripted}</span>`}</td>`).join("")}
+      <td><button class="btn small" data-rerun="${esc(s.key)}">Chạy lại</button></td></tr>`).join("") || '<tr><td colspan="9">Chưa có bộ nào có script.</td></tr>'}
+    </tbody></table></div></section>
+    <section class="panel"><div class="head"><div><h3>Các lần chạy gần đây</h3></div></div>
+    ${runs.length ? `<div class="lane">${runs.map(cardHtml).join("")}</div>` : '<div class="empty">Chưa có lần chạy nào.</div>'}</section>`;
+}
+
+/* ---------------- drawer ---------------- */
+function renderDrawer() {
+  let dr = $("#drawer");
+  if (!drawer || !detail) { if (dr) { dr.remove(); $("#drawerBack").remove(); } return; }
+  if (!dr) { document.body.insertAdjacentHTML("beforeend", '<div class="drawer-back" id="drawerBack"></div><aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Chi tiết việc"></aside>'); dr = $("#drawer"); $("#drawerBack").onclick = closeDrawer; }
+  const keepFb = $("#d-fb") ? $("#d-fb").value : null;
+  const keepSel = {}; document.querySelectorAll("[data-case]").forEach(b => { if (b.getAttribute("aria-pressed") === "true") keepSel[b.dataset.case] = b.dataset.v; });
+  const t = detail, cls = s => ({ done: "done", active: "run", wait: "wait", fail: "fail" }[s.state] || "");
+  let review = "";
+  if (t.status === "review" && t.type === "draft") {
+    review = `<h3>Duyệt case nháp <span class="sim">${esc(t.result.file || "")}</span></h3>
+      ${t.review_notes && t.review_notes.length ? `<div class="note"><b>Ollama chưa chắc:</b><ul style="margin:4px 0 0;padding-left:18px">${t.review_notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>` : ""}
+      ${t.cases_error ? `<div class="note" style="background:var(--fail-soft)">${esc(t.cases_error)}</div>` : ""}
+      ${(t.cases || []).map(c => { const v = keepSel[c.id] || c.status;
+        return `<div class="case ${v === "approved" ? "ok" : v === "removed" ? "no" : ""}">
+        <div class="row"><span class="mono">${esc(c.id)}</span><b>${esc(c.title)}</b><span class="spacer"></span><span class="t-type">${c.kind === "negative" ? "Âm" : "Dương"}</span></div>
+        ${c.description ? `<div style="font-size:.88rem">${esc(c.description)}</div>` : ""}
+        <ol style="margin:0;padding-left:18px;font-size:.85rem">${c.steps.map(s => `<li><b>${esc(s[0])}</b>${s[1] ? ` <span style="color:var(--muted)">· ${esc(s[1])}</span>` : ""}</li>`).join("")}</ol>
+        <div style="font-size:.85rem;color:var(--muted)">Mong đợi: ${c.expected.map(esc).join("; ") || "(chưa có)"}</div>
+        <div class="seg" role="group" aria-label="Trạng thái ${esc(c.id)}"><button class="d" data-case="${esc(c.id)}" data-v="draft" aria-pressed="${v === "draft"}">Nháp</button><button class="a" data-case="${esc(c.id)}" data-v="approved" aria-pressed="${v === "approved"}">Duyệt</button><button class="r" data-case="${esc(c.id)}" data-v="removed" aria-pressed="${v === "removed"}">Bỏ</button></div></div>`; }).join("")}
+      <details><summary style="cursor:pointer">Sửa trực tiếp file khai báo</summary><textarea id="d-decl" class="mono" style="width:100%;min-height:260px;margin-top:8px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px">${esc(t.declaration || "")}</textarea>
+        <div class="row" style="margin-top:6px"><span class="spacer"></span><button class="btn small" id="d-save">Lưu file</button></div></details>
+      <div class="field"><label for="d-fb">Góp ý (dùng khi giao Ollama viết lại, hoặc làm ghi chú cho bước build)</label><textarea id="d-fb" placeholder="Ví dụ: TC-03 thêm bước mở công ty cha; bỏ trạng thái Draft/Approved."></textarea></div>
+      <div class="row"><button class="btn" id="d-redraft">Gửi góp ý, Ollama viết lại</button><button class="btn" id="d-approve-only">Lưu trạng thái</button><span class="spacer"></span><button class="btn primary" id="d-approve">Chốt và giao build</button></div>`;
+  }
+  let plans = "";
+  if (t.type === "build" && t.result && t.result.plans) {
+    plans = `<h3>Kế hoạch và tiến độ từng case</h3>` + Object.entries(t.result.plans).map(([func, p]) => {
+      const out = (t.result.final || {})[func];
+      return `<details class="case ${out === "passed" ? "ok" : out ? "no" : ""}" ${out && out !== "passed" ? "open" : ""}><summary class="row" style="cursor:pointer"><span class="mono">${esc(func)}</span><span class="spacer"></span>${out ? (out === "passed" ? '<span class="pill s-done">Đạt</span>' : `<span class="pill s-failed">${esc(out)}</span>`) : '<span class="pill s-queued">Đang làm</span>'}</summary>
+        <div class="log">${esc(p.text || "(chưa có kế hoạch)")}</div>
+        ${p.issues && p.issues.length ? `<div class="note">Chưa kiểm chứng được trên màn hình/Knowledge:<ul style="margin:4px 0 0;padding-left:18px">${p.issues.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>` : ""}</details>`; }).join("");
+  }
+  if (t.status === "review" && t.type === "build") {
+    review = `<h3>Quyết định</h3><div class="note">${esc(t.result.stopped || "")}</div>
+      ${t.result.final ? `<div class="tablewrap"><table><tbody>${Object.entries(t.result.final).map(([f, o]) => `<tr><td class="mono">${esc(f)}</td><td>${o === "passed" ? '<span class="pill s-done">Đạt</span>' : `<span class="pill s-failed">${esc(o)}</span>`}</td></tr>`).join("")}</tbody></table></div>` : ""}
+      <div class="field"><label for="d-fb">Góp ý cho lần chạy lại (Ollama đọc ghi chú này)</label><textarea id="d-fb" placeholder="Ví dụ: dùng open_record và rpc của po_completion; chuỗi f-string dùng nháy đơn."></textarea></div>
+      <div class="row"><button class="btn" id="d-close">Đóng, sửa khai báo sau</button><span class="spacer"></span><button class="btn primary" id="d-rebuild">Chạy lại với góp ý (3 vòng)</button></div>`;
+  }
+  dr.innerHTML = `<div class="row"><span class="mono">#${t.id}</span><span class="t-type">${esc(t.type_label)}</span><span class="spacer"></span>${pill(t.status)}<button class="btn small" id="d-x">Đóng</button></div>
+    <h2>${esc(t.title)}</h2>
+    <div class="row" style="font-size:.85rem;color:var(--muted);gap:4px 14px"><span>${esc(t.by_name)} · ${esc(t.created)}</span><span>Ưu tiên ${esc(t.priority)}</span><span class="mono">${esc(t.suite)}</span>${t.result.run_dir ? `<span class="mono">${esc(t.result.run_dir.split("/ai_runs/").pop())}</span>` : ""}</div>
+    <ol class="timeline">${t.steps.map((s, i) => `<li><span class="dot ${cls(s)}">${s.state === "done" ? "✓" : s.state === "fail" ? "!" : i + 1}</span><div><b>${esc(s.label)}</b>${s.visits > 1 ? ` <span class="sim">${s.visits} lần</span>` : ""}${s.text ? `<div class="log">${esc(s.text)}</div>` : ""}</div></li>`).join("")}</ol>
+    ${plans}
+    ${review}
+    ${t.status === "queued" ? `<div class="row"><button class="btn danger" id="d-cancel">Huỷ việc</button></div>` : ""}
+    <details ${t.status === "failed" ? "open" : ""}><summary style="cursor:pointer">Log đầy đủ</summary><div class="log" style="max-height:320px;overflow:auto">${esc(t.log || "(trống)")}</div></details>`;
+  if (keepFb !== null && $("#d-fb")) $("#d-fb").value = keepFb;
+}
+async function openDrawer(id) { drawer = id; try { detail = await api("/api/tasks/" + id); } catch (e) { fail(e); drawer = null; } renderDrawer(); }
+function closeDrawer() { drawer = null; detail = null; renderDrawer(); }
+
+/* ---------------- render + events ---------------- */
+function render() {
+  renderTabs();
+  const v = { "tong-quan": viewOverview, "dashboard": viewDashboard, "giao-viec": viewAssign, "hang-doi": viewQueue, "cho-duyet": viewReview, "chay-test": viewRuns }[view];
+  const a = document.activeElement;
+  if (view === "giao-viec" && $("#newTask")) return; // never wipe a form being filled
+  if (a && a.id && /^dash-/.test(a.id)) return;
+  // Re-draw only when something changed, so a click never lands on a node being replaced.
+  const html = v();
+  if (html !== lastHtml) { $("#view").innerHTML = html; lastHtml = html; }
+}
+function go() { const k = location.hash.slice(1); view = VIEWS.some(v => v.key === k) ? k : "tong-quan"; $("#view").innerHTML = ""; lastHtml = ""; refresh(); }
+window.addEventListener("hashchange", go);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && drawer) closeDrawer(); if (e.key === "Enter" && e.target.dataset && e.target.dataset.open) openDrawer(+e.target.dataset.open); });
+document.addEventListener("change", e => {
+  if (e.target.id === "dash-area") { area = e.target.value; e.target.blur(); render(); }
+  if (e.target.id === "dash-src") { src = e.target.value; e.target.blur(); render(); }
+  if (e.target.id === "me") { me = e.target.value.trim(); try { localStorage.setItem("desk-me", me); } catch (err) {} }
+});
+document.addEventListener("submit", async e => {
+  if (e.target.id !== "newTask") return;
+  e.preventDefault();
+  const val = id => ($("#" + id) ? $("#" + id).value : undefined);
+  const body = { type: newType, suite: val("f-suite"), title: val("f-title"), priority: val("f-prio"), ollama_model: val("f-model"),
+    waits_for: val("f-after"), by: me, brief: val("f-brief"), odoo_model: val("f-odoo"), menu: val("f-menu"),
+    max_attempts: val("f-rounds") ? +val("f-rounds") : undefined, notes: val("f-notes"), force: $("#f-force") ? $("#f-force").checked : undefined };
+  try { const r = await api("/api/tasks", body); toast(`#${r.id} đã vào hàng đợi`); $("#view").innerHTML = ""; location.hash = "#hang-doi"; }
+  catch (err) { fail(err); }
+});
+document.addEventListener("click", async e => {
+  const el = e.target.closest("[data-open],[data-type],[data-act],[data-rerun],[data-build],[data-case],button");
+  if (!el) return;
+  const d = el.dataset;
+  try {
+    if (d.case) { el.parentElement.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === el)); const box = el.closest(".case"); box.classList.toggle("ok", d.v === "approved"); box.classList.toggle("no", d.v === "removed"); return; }
+    if (d.open && !e.target.closest("button")) { openDrawer(+d.open); return; }
+    if (d.type) { newType = d.type; $("#view").innerHTML = lastHtml = viewAssign(); return; }
+    if (d.act) { await api(`/api/tasks/${d.id}/${d.act}`, {}); await refresh(); return; }
+    if (d.rerun) { const r = await api("/api/tasks", { type: "run", suite: d.rerun, by: me, title: "Chạy lại: " + d.rerun }); toast(`#${r.id} đã vào hàng đợi`); await refresh(); return; }
+    if (d.build) { const r = await api("/api/tasks", { type: "build", suite: d.build, by: me }); toast(`#${r.id} đã vào hàng đợi`); await refresh(); return; }
+    const statuses = () => { const m = {}; document.querySelectorAll("[data-case][aria-pressed=true]").forEach(b => { m[b.dataset.case] = b.dataset.v; }); return m; };
+    const fb = () => ($("#d-fb") ? $("#d-fb").value : "");
+    switch (el.id) {
+      case "d-x": closeDrawer(); break;
+      case "d-cancel": await api(`/api/tasks/${drawer}/cancel`, {}); closeDrawer(); break;
+      case "d-save": await api(`/api/declarations/${detail.suite}`, { text: $("#d-decl").value }); toast("Đã lưu file khai báo"); detail = await api("/api/tasks/" + drawer); renderDrawer(); break;
+      case "d-approve-only": await api(`/api/tasks/${drawer}/approve`, { statuses: statuses(), build: false, by: me }); toast("Đã lưu trạng thái, việc đóng lại"); closeDrawer(); break;
+      case "d-approve": { const st = statuses(); if (!Object.values(st).includes("approved")) { toast("Chưa có case nào được duyệt"); break; }
+        const r = await api(`/api/tasks/${drawer}/approve`, { statuses: st, build: true, notes: fb(), by: me }); toast(r.created ? `Đã chốt, giao build #${r.created}` : "Đã chốt"); closeDrawer(); break; }
+      case "d-redraft": { if (!fb().trim()) { toast("Ghi góp ý trước khi giao viết lại"); break; } const r = await api(`/api/tasks/${drawer}/redraft`, { feedback: fb(), by: me }); toast(`Đã giao viết lại #${r.created}`); closeDrawer(); break; }
+      case "d-close": await api(`/api/tasks/${drawer}/close`, {}); toast("Đã đóng việc"); closeDrawer(); break;
+      case "d-rebuild": { const r = await api(`/api/tasks/${drawer}/rebuild`, { notes: fb(), by: me, max_attempts: 3 }); toast(`Đã giao build lại #${r.created}`); closeDrawer(); break; }
+    }
+    await refresh();
+  } catch (err) { fail(err); }
+});
+$("#me").value = me;
+go();
+setInterval(refresh, 2500);
+</script>
+</body>
+</html>

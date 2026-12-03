@@ -1,0 +1,8 @@
+{
+  "app": "Purchase",
+  "path": "",
+  "submenus": {
+    "rfqs": "Orders/Requests for Quotation",
+    "orders": "Orders/Purchase Orders"
+  }
+}

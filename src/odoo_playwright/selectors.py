@@ -1,5 +1,6 @@
 """Version-specific selectors for Odoo 16, 17, 18, 19."""
 
+import re
 from dataclasses import dataclass
 
 
@@ -48,9 +49,9 @@ SELECTORS_V16: dict[str, str] = {
     OdooSelectors.SUBMENU_ITEM: ".o_menu_entry_lvl_2, .o_menu_entry_lvl_3",
     OdooSelectors.VIEW_SWITCHER: ".o_cp_switch_buttons button",
     OdooSelectors.BUTTON_CREATE: "button.o_form_button_create, button.o_list_button_add",
-    OdooSelectors.BUTTON_SAVE: "button.o_form_button_save",
-    OdooSelectors.BUTTON_EDIT: "button.o_form_button_edit",
-    OdooSelectors.BUTTON_DISCARD: "button.o_form_button_cancel",
+    OdooSelectors.BUTTON_SAVE: ".o_form_button_save",
+    OdooSelectors.BUTTON_EDIT: ".o_form_button_edit",
+    OdooSelectors.BUTTON_DISCARD: ".o_form_button_cancel",
     OdooSelectors.BUTTON_DELETE: "button.o_form_button_delete",
     OdooSelectors.BUTTON_ACTION: ".o_cp_action_menus button",
     OdooSelectors.SEARCH_INPUT: ".o_searchview_input",
@@ -81,9 +82,9 @@ SELECTORS_V17: dict[str, str] = {
     OdooSelectors.SUBMENU_ITEM: ".o_menu_entry_lvl_2, .o_menu_entry_lvl_3",
     OdooSelectors.VIEW_SWITCHER: ".o_cp_switch_buttons button",
     OdooSelectors.BUTTON_CREATE: "button.o_form_button_create, button.o_list_button_add, button.o_kanban_button_new",
-    OdooSelectors.BUTTON_SAVE: "button.o_form_button_save",
-    OdooSelectors.BUTTON_EDIT: "button.o_form_button_edit",
-    OdooSelectors.BUTTON_DISCARD: "button.o_form_button_cancel",
+    OdooSelectors.BUTTON_SAVE: ".o_form_button_save",
+    OdooSelectors.BUTTON_EDIT: ".o_form_button_edit",
+    OdooSelectors.BUTTON_DISCARD: ".o_form_button_cancel",
     # Odoo 17 thường đưa nút Delete vào menu Action (ícon bánh răng). Cần lọc theo text "Delete"/"Xóa".
     OdooSelectors.BUTTON_DELETE: ".o_cp_action_menus .dropdown-item",
     OdooSelectors.BUTTON_ACTION: ".o_cp_action_menus button",
@@ -188,3 +189,56 @@ SELECTORS_BY_VERSION: dict[int, dict[str, str]] = {
 
 def get_selectors(version: int) -> OdooSelectors:
     return OdooSelectors(version=version)
+
+
+# Odoo flags the non-record entries of a many2one autocomplete ("Create ...",
+# "Create and Edit...", "Search More...") with o_m2o_dropdown_option classes, so
+# records can be told apart from them without relying on translated labels.
+RECORD_OPTIONS = (
+    "li.o-autocomplete--dropdown-item:not(.o_m2o_dropdown_option), "
+    "li.ui-menu-item:not(.o_m2o_dropdown_option)"
+)
+CREATE_EDIT_OPTION = ".o_m2o_dropdown_option_create_edit, li:has(.o_m2o_dropdown_option_create_edit)"
+SEARCH_MORE_OPTION = ".o_m2o_dropdown_option_search_more, li:has(.o_m2o_dropdown_option_search_more)"
+
+# Odoo's analytic distribution field opens a popup of plan columns plus a percentage.
+ANALYTIC_POPUP = ".analytic_distribution_popup"
+AUTOCOMPLETE_MENU = (
+    ".o-autocomplete--dropdown-menu:visible, .o_dropdown_menu:visible, .ui-autocomplete:visible"
+)
+
+FORM_DISCARD_BUTTON = (
+    ".o_form_button_cancel:visible, "
+    ".o_form_status_indicator_buttons:not(.invisible) .o_form_button_cancel"
+)
+
+ACTION_MENU = ".dropdown-menu:visible, .o-dropdown--menu:visible, .o_dropdown_menu:visible"
+
+# Vietnamese Odoo writes the delete action as "Xoá"; other screens use "Xóa".
+DELETE_LABEL = re.compile(r"^(Delete|Xóa|Xoá)$")
+CONFIRM_DELETE_LABEL = re.compile(
+    r"^(Delete|Ok|OK|Confirm|Xóa|Xoá|Đồng ý|Xác nhận)$"
+)
+
+
+def match_record_option(labels: list[str], field_name: str, value: str):
+    """Index of the single autocomplete record matching value, or None while none does."""
+    folded = value.casefold()
+    passes = (
+        lambda text: text == value,
+        lambda text: text.casefold() == folded,
+        # Odoo labels records with their display name, e.g. "[SKU] PRODUCT NAME".
+        lambda text: value in text,
+        lambda text: folded in text.casefold(),
+    )
+    matches = []
+    for accepts in passes:
+        matches = [i for i, text in enumerate(labels) if accepts(text)]
+        if matches:
+            break
+    if not matches:
+        return None
+    if len(matches) > 1:
+        raise ValueError("Ambiguous " + field_name + " value " + repr(value)
+                         + "; options: " + repr([labels[i] for i in matches]))
+    return matches[0]

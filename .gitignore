@@ -82,3 +82,6 @@ dmypy.json
 *.log
 *.tmp
 .env.local
+tests/**/results/
+.auth/
+.DS_Store

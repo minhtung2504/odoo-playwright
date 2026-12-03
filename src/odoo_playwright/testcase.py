@@ -1,10 +1,28 @@
 """Test case base class for Odoo UI testing."""
+from __future__ import annotations
 
-import os
-from typing import Optional
+from pathlib import Path
 
 import pytest
 from playwright.sync_api import Browser, BrowserContext, Playwright
+
+# Re-exported for backward compatibility: OdooConfig used to live in this module.
+from odoo_playwright.configuration import OdooConfig, Settings  # noqa: F401
+
+
+def _apply_settings(case) -> None:
+    """Fill the attributes a subclass left unset from .env."""
+    settings = Settings.load()
+    defaults = {
+        "base_url": settings.odoo_url, "username": settings.odoo_user,
+        "password": settings.odoo_password, "database": settings.odoo_db,
+        "version": settings.odoo_version, "locale": settings.locale,
+        "timezone": settings.timezone,
+        "viewport": settings.browser_viewport() or {"width": 1440, "height": 1000},
+    }
+    for name, value in defaults.items():
+        if getattr(case, name) is None:
+            setattr(case, name, value)
 
 
 class OdooTestCase:
@@ -19,21 +37,21 @@ class OdooTestCase:
                 # ...
     """
 
-    base_url: str = "http://localhost:8069"
-    username: str = "admin"
-    password: str = "admin"
-    database: str = "test"
-    version: int = 17
-    headless: bool = True
-    slow_mo: int = 0
-    browser_type: str = "chromium"
-    viewport: dict[str, int] = {"width": 1280, "height": 720}
-    locale: str = "en-US"
-    timezone: str = "UTC"
+    # Unset (None) values come from .env through Settings when the test starts;
+    # a subclass may still pin any of them.
+    base_url: str | None = None
+    username: str | None = None
+    password: str | None = None
+    database: str | None = None
+    version: int | None = None
+    viewport: dict | None = None
+    locale: str | None = None
+    timezone: str | None = None
 
     @pytest.fixture(autouse=True)
     def setup_playwright(self, playwright: Playwright, browser: Browser):
         """Setup playwright browser and page."""
+        _apply_settings(self)
         self.playwright = playwright
         self.browser = browser
         self.context = self._create_context()
@@ -70,7 +88,9 @@ class OdooTestCase:
 
     def take_screenshot(self, name: str) -> None:
         """Take a screenshot with given name."""
-        self.page.screenshot(path=f"screenshots/{name}.png")
+        folder = Path("screenshots")
+        folder.mkdir(exist_ok=True)
+        self.page.screenshot(path=str(folder / f"{name}.png"))
 
 
 class AsyncOdooTestCase:
@@ -83,23 +103,23 @@ class AsyncOdooTestCase:
                 # ...
     """
 
-    base_url: str = "http://localhost:8069"
-    username: str = "admin"
-    password: str = "admin"
-    database: str = "test"
-    version: int = 17
-    headless: bool = True
-    slow_mo: int = 0
-    browser_type: str = "chromium"
-    viewport: dict[str, int] = {"width": 1280, "height": 720}
-    locale: str = "en-US"
-    timezone: str = "UTC"
+    # Unset (None) values come from .env through Settings when the test starts;
+    # a subclass may still pin any of them.
+    base_url: str | None = None
+    username: str | None = None
+    password: str | None = None
+    database: str | None = None
+    version: int | None = None
+    viewport: dict | None = None
+    locale: str | None = None
+    timezone: str | None = None
 
     @pytest.fixture(autouse=True)
-    async def setup_playwright(self, playwright, browser):
+    async def setup_playwright(self, async_playwright_instance, async_browser):
         """Setup playwright browser and page."""
-        self.playwright = playwright
-        self.browser = browser
+        _apply_settings(self)
+        self.playwright = async_playwright_instance
+        self.browser = async_browser
         self.context = await self._create_context()
         self.page = await self.context.new_page()
         self.ui = await self._create_ui()
@@ -134,27 +154,6 @@ class AsyncOdooTestCase:
 
     async def take_screenshot(self, name: str) -> None:
         """Take a screenshot with given name."""
-        await self.page.screenshot(path=f"screenshots/{name}.png")
-
-
-class OdooConfig:
-    """Configuration for Odoo test environment."""
-
-    def __init__(
-        self,
-        base_url: Optional[str] = None,
-        username: Optional[str] = None,
-        password: Optional[str] = None,
-        database: Optional[str] = None,
-        version: Optional[int] = None,
-    ):
-        self.base_url = base_url or os.getenv("ODOO_URL", "http://localhost:8069")
-        self.username = username or os.getenv("ODOO_USER", "admin")
-        self.password = password or os.getenv("ODOO_PASSWORD", "admin")
-        self.database = database or os.getenv("ODOO_DB", "test")
-        self.version = version or int(os.getenv("ODOO_VERSION", "17"))
-
-    @classmethod
-    def from_env(cls) -> "OdooConfig":
-        """Create config from environment variables."""
-        return cls()
+        folder = Path("screenshots")
+        folder.mkdir(exist_ok=True)
+        await self.page.screenshot(path=str(folder / f"{name}.png"))

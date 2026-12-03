@@ -4,11 +4,25 @@ import re
 import urllib.parse
 from collections.abc import Generator
 from contextlib import contextmanager
+from time import monotonic
 from typing import Any, Optional
 
 from playwright.sync_api import Locator, Page
+from playwright.sync_api import TimeoutError as PlaywrightTimeout
 
-from odoo_playwright.selectors import get_selectors
+from odoo_playwright.selectors import (
+    ACTION_MENU,
+    ANALYTIC_POPUP,
+    AUTOCOMPLETE_MENU,
+    CONFIRM_DELETE_LABEL,
+    CREATE_EDIT_OPTION,
+    DELETE_LABEL,
+    FORM_DISCARD_BUTTON,
+    RECORD_OPTIONS,
+    SEARCH_MORE_OPTION,
+    get_selectors,
+    match_record_option,
+)
 from odoo_playwright.wait import WaitHelper
 
 
@@ -18,12 +32,18 @@ class OdooUI:
     def __init__(
         self,
         page: Page,
-        base_url: str = "http://localhost:8069",
-        version: int = 17,
+        base_url: Optional[str] = None,
+        version: Optional[int] = None,
     ):
+        if base_url is None or version is None:
+            from odoo_playwright.configuration import Settings
+
+            settings = Settings.load()
+            base_url = base_url or settings.odoo_url
+            version = version or settings.odoo_version
         self.page = page
         self.base_url = base_url.rstrip("/")
-        self.version = version
+        self.version = int(version)
         self.selectors = get_selectors(version)
         self.wait = WaitHelper(page)
         self._current_model: Optional[str] = None
@@ -37,35 +57,34 @@ class OdooUI:
         self.page.goto(self.url(path))
         self.wait.for_all()
 
-    def login(
-        self,
-        username: str,
-        password: str,
-        database: Optional[str] = None,
-    ) -> None:
-        """Login to Odoo."""
-        self.page.goto(self.url("/web"))
-
-        db_selector = self.page.locator("#db, select[name='db']")
-        if db_selector.count() > 0 and database:
-            db_selector.select_option(database)
-        elif db_selector.count() > 0:
-            db_selector.first.click()
-            self.page.keyboard.press("ArrowDown")
-            self.page.keyboard.press("Tab")
-
-        self.page.locator("#login").fill(username)
-        self.page.locator("#password").fill(password)
-        self.page.locator("button[type='submit'], .btn-primary").click()
-
+    def login(self, username: str, password: str, database=None) -> None:
+        query = '?' + urllib.parse.urlencode({'db': database}) if database else ''
+        self.page.goto(self.url('/web/login') + query)
+        self.page.locator('.o_web_client, #login').first.wait_for(state='visible')
+        if self.page.locator('.o_web_client').is_visible():
+            return
+        self.page.locator('#login').fill(username)
+        self.page.locator('#password').fill(password)
+        self.page.locator('form.oe_login_form button[type=submit]').click()
+        self.page.wait_for_function(
+            "() => !!document.querySelector('.o_web_client')"
+            " || location.pathname.includes('/totp')"
+            " || !!document.querySelector('.oe_login_form .alert-danger')"
+            " || !document.querySelector('.oe_login_form')")
+        if '/totp' in self.page.url:
+            raise RuntimeError('Odoo requires OTP. Run scripts/auth_setup.py to save an authenticated session.')
+        if self.page.locator('.oe_login_form .alert-danger').count():
+            raise ValueError('Odoo rejected these credentials')
+        if not self.page.locator('.o_web_client').count():
+            # Some deployments send a freshly signed-in user to a portal page.
+            self.page.goto(self.url('/web'))
+        self.page.locator('.o_web_client').wait_for(state='visible')
         self.wait.for_all()
-        self.page.wait_for_url("**/web**")
 
     def logout(self) -> None:
-        """Logout from Odoo."""
-        self.page.locator(".o_user_menu, .oe_topbar_name").click()
-        self.page.get_by_text("Log out", exact=True).click()
-        self.wait.for_all()
+        self.page.locator(".o_user_menu, .oe_topbar_name").first.click()
+        self.page.get_by_text(re.compile(r"^(Log out|Logout|Đăng xuất)$")).click()
+        self.page.locator("#login").wait_for(state="visible")
 
     def get_url_fragments(self) -> dict[str, str]:
         """Parse URL hash/fragment into dictionary."""
@@ -93,15 +112,39 @@ class OdooUI:
 
         return self._current_model
 
+    def open_action(self, action_xmlid: str, expected_model=None) -> None:
+        """Resolve a stable Odoo action instead of fuzzy menu text."""
+        response = self.page.request.post(self.url("/web/action/load"),
+            data={"jsonrpc": "2.0", "method": "call", "params": {"action_id": action_xmlid}})
+        if not response.ok:
+            raise RuntimeError("Unable to load Odoo action: HTTP " + str(response.status))
+        payload = response.json()
+        if payload.get("error"):
+            raise RuntimeError("Unable to load Odoo action " + action_xmlid)
+        action = payload.get("result", {})
+        model = action.get("res_model")
+        if not action.get("id") or not model or (expected_model and model != expected_model):
+            raise ValueError("Odoo action does not target the expected model: " + action_xmlid)
+        view_type = action.get("view_mode", "list").split(",")[0].replace("tree", "list")
+        fragment = urllib.parse.urlencode({"action": action["id"], "model": model, "view_type": view_type})
+        self.navigate("/web#" + fragment)
+
     def go_to_app(self, app_name: str, timeout: int = 10000) -> None:
-        """Navigate to an app by clicking on its menu item."""
+        known = {"Contacts": ("contacts.action_contacts", "res.partner"),
+                 "Liên hệ": ("contacts.action_contacts", "res.partner"),
+                 "Sales": ("sale.action_quotations_with_onboarding", "sale.order"),
+                 "Bán hàng": ("sale.action_quotations_with_onboarding", "sale.order")}
+        if app_name in known:
+            self.open_action(*known[app_name])
+            return
         self.wait.for_all()
-
-        app_menu = self.page.get_by_text(app_name, exact=True).first
-        app_menu.click()
-
+        self.page.keyboard.press("ControlOrMeta+k")
+        control = self.page.locator(".o_command_palette input")
+        control.wait_for(state="visible", timeout=timeout)
+        control.fill("/" + app_name)
+        control.press("Enter")
         self.wait.for_all()
-        self.page.wait_for_selector(".o_content, .o_view_controller", timeout=timeout)
+        self.page.locator(".o_content, .o_action_manager").first.wait_for(state="visible", timeout=timeout)
 
     def go_to_menu(self, *menu_path: str, timeout: int = 10000) -> None:
         """Navigate through menu hierarchy.
@@ -129,29 +172,44 @@ class OdooUI:
         self.page.wait_for_selector(".o_content, .o_view_controller", timeout=timeout)
 
     def switch_view(self, view_type: str) -> None:
-        """Switch to list, form, kanban, calendar, graph, etc."""
-        view_button = self.page.locator(
-            f"[data-view-type='{view_type}'], button[title*='{view_type}'], .o_cp_switch_buttons button[data-view-type='{view_type}']"
-        )
-        view_button.click()
+        target = "list" if view_type == "tree" else view_type
+        if not re.fullmatch(r"[a-z_]+", target):
+            raise ValueError("Invalid Odoo view type")
+        button = self.page.locator(
+            f"button.o_switch_view.o_{target}, [data-view-type='{target}']"
+        ).first
+        button.click()
+        self.page.locator(f".o_{target}_view").first.wait_for(state="visible")
         self.wait.for_all()
 
-    def get_current_view_type(self) -> Optional[str]:
-        """Get the current view type (form, list, kanban, etc.)."""
+    def get_current_view_type(self):
         fragments = self.get_url_fragments()
-        return fragments.get("view_type")
+        if fragments.get("view_type"):
+            return fragments["view_type"]
+        return self.page.evaluate("""() => {
+            for (const [selector, kind] of [['.o_form_view','form'],['.o_list_view','list'],['.o_kanban_view','kanban']]) {
+                if ([...document.querySelectorAll(selector)].some(el => el.getClientRects().length)) return kind;
+            }
+            return null;
+        }""")
 
     def click_create(self, timeout: int = 10000) -> None:
-        """Click the Create button."""
-        create_btn = self.page.locator(self.selectors.get("button_create"))
-        create_btn.click()
+        button = self.page.locator(".o_control_panel").get_by_role(
+            "button", name=re.compile(r"^(New|Create|Mới|Tạo)$"), exact=True
+        ).first
+        button.click(timeout=timeout)
+        self.page.locator(".o_form_view").first.wait_for(state="visible", timeout=timeout)
         self.wait.for_all()
 
     def click_save(self, timeout: int = 10000) -> None:
-        """Click the Save button."""
-        save_btn = self.page.locator(self.selectors.get("button_save"))
-        save_btn.click()
+        self.page.locator(".o_control_panel").get_by_role("button", name=re.compile(r"^(Save|Lưu)$"), exact=True).or_(self.page.locator(self.selectors.get("button_save"))).first.click(timeout=timeout)
         self.wait.for_all()
+        invalid = self.page.locator(".o_field_invalid:visible")
+        if invalid.count():
+            raise ValueError("Odoo rejected the form: invalid or missing required fields")
+        errors = self.page.locator(".o_notification.bg-danger:visible, .o_notification.border-danger:visible, .o_error_dialog:visible")
+        if errors.count():
+            raise RuntimeError(errors.first.inner_text())
 
     def click_edit(self, timeout: int = 10000) -> None:
         """Click the Edit button."""
@@ -161,23 +219,41 @@ class OdooUI:
 
     def click_discard(self, timeout: int = 10000) -> None:
         """Click the Discard button."""
-        discard_btn = self.page.locator(self.selectors.get("button_discard"))
+        discard_btn = self.page.locator(".o_control_panel").get_by_role("button", name=re.compile(r"^(Discard|Cancel|Hủy bỏ|Huỷ bỏ)$"), exact=True).or_(self.page.locator(self.selectors.get("button_discard"))).first
         discard_btn.click()
         self.wait.for_all()
 
-    def click_delete(self, confirm: bool = True, timeout: int = 10000) -> None:
-        """Click Delete and optionally confirm."""
-        delete_btn = self.page.locator(self.selectors.get("button_delete"))
-        delete_btn.click()
+    def open_action_menu(self, timeout: int = 10000) -> Locator:
+        """Open the cog menu; an Odoo re-render can swallow the first click."""
+        self.wait.for_all()
+        button = self.page.locator(self.selectors.get("button_action")).first
+        menu = self.page.locator(ACTION_MENU)
+        for attempt in range(3):
+            if not menu.count():
+                button.click(timeout=timeout)
+            try:
+                menu.first.wait_for(state="visible", timeout=3000)
+                return menu
+            except PlaywrightTimeout:
+                if attempt == 2:
+                    raise RuntimeError("The Odoo action menu did not open") from None
+        raise RuntimeError("The Odoo action menu did not open")
 
+    def click_delete(self, confirm: bool = True, timeout: int = 10000) -> None:
+        menu = self.open_action_menu(timeout)
+        item = menu.get_by_text(DELETE_LABEL, exact=True)
+        item.first.click(timeout=timeout)
+        modal = self.page.locator(".modal-dialog:visible").last
+        modal.wait_for(state="visible", timeout=timeout)
         if confirm:
-            self.page.on("dialog", lambda dialog: dialog.accept())
+            modal.get_by_role("button", name=CONFIRM_DELETE_LABEL).click(timeout=timeout)
+            modal.wait_for(state="hidden", timeout=timeout)
             self.wait.for_all()
 
     def click_action(self, action_name: str) -> None:
         """Click an action button by name."""
-        self.page.locator(self.selectors.get("button_action")).click()
-        self.page.get_by_text(action_name, exact=True).click()
+        menu = self.open_action_menu()
+        menu.get_by_text(action_name, exact=True).first.click()
         self.wait.for_all()
 
     def click_button(self, button_name: str, by_aria_label: bool = False) -> None:
@@ -188,124 +264,146 @@ class OdooUI:
             self.page.get_by_role("button", name=button_name, exact=True).click()
         self.wait.for_all()
 
-    def get_field(self, field_name: str) -> Locator:
-        """Get a field locator by name."""
-        return self.page.locator(
+    def get_field(self, field_name: str, within: Optional[Locator] = None) -> Locator:
+        """Return the widget (or a bare control), including readonly fields."""
+        return (within or self.page).locator(
             f"[name='{field_name}'], [data-field='{field_name}'], [data-field-name='{field_name}']"
         ).first
 
     def get_field_value(self, field_name: str) -> str:
-        """Get the value of a field."""
         field = self.get_field(field_name)
-
-        tag = field.evaluate("el => el.tagName.toLowerCase()")
-        input_type = field.get_attribute("type") or ""
-
-        if tag == "select":
-            return field.locator("option:checked").inner_text()
-        elif input_type == "checkbox":
-            return str(field.is_checked())
-        elif tag == "input" or tag == "textarea":
-            return field.input_value()
-        else:
-            return field.inner_text()
-
-    def fill_field(self, field_name: str, value: Any) -> None:
-        """Fill a field with a value."""
-        field = self.get_field(field_name)
-
         field.wait_for(state="visible")
-        field.scroll_into_view_if_needed()
+        return field.evaluate("""el => {
+            const input = el.matches('input,textarea,select') ? el : el.querySelector('input,textarea,select');
+            if (!input) return (el.innerText || '').trim();
+            if (input.type === 'checkbox') return input.checked ? 'True' : 'False';
+            if (input.tagName === 'SELECT') return input.selectedOptions[0]?.textContent || '';
+            return input.value;
+        }""")
 
-        tag = field.evaluate("el => el.tagName.toLowerCase()")
-        input_type = field.get_attribute("type") or ""
-        field_class = field.get_attribute("class") or ""
-
+    def fill_field(self, field_name: str, value: Any, timeout: int = 30000,
+                   within: Optional[Locator] = None) -> None:
+        field = self.get_field(field_name, within)
+        field.wait_for(state="visible", timeout=timeout)
+        many2one = field.evaluate("el => !!el.closest('.o_field_many2one') || !!el.querySelector('.o_field_many2one')")
+        if many2one:
+            self.fill_many2one(field_name, str(value), within=within)
+            return
+        control = field.locator("xpath=self::input | self::textarea | self::select | .//input | .//textarea | .//select").first
+        tag = control.evaluate("el => el.tagName.toLowerCase()")
+        kind = control.get_attribute("type")
         if tag == "select":
-            field.select_option(label=str(value))
-        elif input_type == "checkbox":
-            current = field.is_checked()
-            if current != bool(value):
-                field.click()
-        elif "datepicker" in field_class.lower() or input_type == "date":
-            field.fill(str(value))
-            self.page.keyboard.press("Enter")
-        elif "many2one" in field_class.lower():
-            self.fill_many2one(field_name, str(value))
+            control.select_option(label=str(value))
+        elif kind == "checkbox":
+            if not isinstance(value, bool):
+                raise ValueError("Checkbox values must be bool")
+            control.set_checked(value)
         else:
-            field.click()
-            field.fill("")
-            field.fill(str(value))
-
+            control.fill(str(value))
+            control.press("Tab")
         self.wait.for_ajax()
 
-    def fill_many2one(
-        self,
-        field_name: str,
-        value: str,
-        create_if_not_found: bool = False,
-        search_more: bool = False,
-    ) -> None:
-        """Fill a many2one field."""
-        field = self.get_field(field_name)
-        field.click()
-
-        input_elem = field.locator("input").first
-        input_elem.fill(value)
-
-        self.page.wait_for_selector(".ui-autocomplete, .o_dropdown_menu", timeout=5000)
-
+    def fill_many2one(self, field_name: str, value: str,
+                      create_if_not_found: bool = False, search_more: bool = False,
+                      within: Optional[Locator] = None) -> None:
+        field = self.get_field(field_name, within)
+        control = field.locator("xpath=self::input | .//input").first
+        control.fill(value)
+        dropdown = self.page.locator(
+            ".o-autocomplete--dropdown-menu:visible, .o_dropdown_menu:visible, .ui-autocomplete:visible"
+        ).last
+        dropdown.wait_for(state="visible", timeout=10000)
         if search_more:
-            self.page.get_by_text("Search More...").click()
-            self.wait.for_all()
-            self.page.locator(".o_list_view").get_by_text(value, exact=True).first.click()
+            dropdown.locator(SEARCH_MORE_OPTION).first.click(timeout=10000)
+            modal = self.page.locator(".modal-dialog:visible").last
+            modal.get_by_text(value, exact=True).first.click()
         elif create_if_not_found:
-            self.page.get_by_text("Create and Edit...").click()
-            self.wait.for_all()
+            dropdown.locator(CREATE_EDIT_OPTION).first.click(timeout=10000)
         else:
-            dropdown_item = self.page.locator(".ui-autocomplete, .o_dropdown_menu").get_by_text(value, exact=True).first
-            if dropdown_item.count() > 0:
-                dropdown_item.click()
-            else:
-                self.page.keyboard.press("Enter")
+            # Never press Enter on a missing match: it can create the wrong record.
+            self._pick_record_option(dropdown, field_name, value)
+        self.wait.for_all()
 
+    def _pick_record_option(self, dropdown: Locator, field_name: str, value: str,
+                            timeout: int = 10000) -> None:
+        """Click the matching existing record, never a "Create ..." entry."""
+        records = dropdown.locator(RECORD_OPTIONS)
+        records.first.wait_for(state="visible", timeout=timeout)
+        deadline = monotonic() + timeout / 1000
+        while True:
+            # The menu opens on a "Loading..." row, so keep reading until the search lands.
+            labels = [(text or "").strip() for text in records.all_inner_texts()]
+            index = match_record_option(labels, field_name, value)
+            if index is not None:
+                break
+            if monotonic() >= deadline:
+                raise ValueError("No existing " + field_name + " matches " + repr(value)
+                                 + "; options: " + repr(labels))
+            self.page.wait_for_timeout(200)
+        records.nth(index).click(timeout=timeout)
+
+    def discard_changes(self) -> None:
+        """Drop a half-filled form so the next test starts from a known state."""
+        button = self.page.locator(FORM_DISCARD_BUTTON)
+        if button.count():
+            button.first.click()
+            self.wait.for_all()
+
+    def fill_analytic_distribution(self, field_name: str, accounts, percentage: int = 100,
+                                     within: Optional[Locator] = None, timeout: int = 10000) -> None:
+        """Fill the analytic distribution popup for one row.
+
+        `accounts` is a single account name, or a mapping of plan column name
+        ("x_plan4_id") to account name when several plans are mandatory.
+        """
+        entries = [(None, accounts)] if isinstance(accounts, str) else list(dict(accounts).items())
+        self.get_field(field_name, within).click(timeout=timeout)
+        popup = self.page.locator(ANALYTIC_POPUP).last
+        popup.wait_for(state="visible", timeout=timeout)
+        row = popup.locator("tbody tr").first
+        for column, account in entries:
+            cell = row.locator("[name='" + column + "']") if column else None
+            if cell is None or not cell.count():
+                cell = row.locator(".o_field_many2one").first
+            cell.locator("input").first.fill(account)
+            dropdown = self.page.locator(AUTOCOMPLETE_MENU).last
+            dropdown.wait_for(state="visible", timeout=timeout)
+            self._pick_record_option(dropdown, column or field_name, account, timeout)
+        share = row.locator("[name=percentage] input").first
+        if (share.input_value()).strip() not in (str(percentage), str(percentage) + ".00"):
+            share.fill(str(percentage))
+            share.press("Tab")
+        close = popup.locator(".popupButtons .o_button")
+        if close.count():
+            close.first.click(timeout=timeout)
+        popup.wait_for(state="hidden", timeout=timeout)
         self.wait.for_all()
 
     def clear_field(self, field_name: str) -> None:
-        """Clear a field."""
         field = self.get_field(field_name)
-
-        clear_btn = field.locator(".o_field_widget_clear, .o_clear_button, [title='Clear']")
-        if clear_btn.count() > 0:
-            clear_btn.click()
-        else:
-            field.fill("")
-
+        control = field.locator("xpath=self::input | self::textarea | .//input | .//textarea").first
+        control.fill("")
+        control.press("Tab")
         self.wait.for_ajax()
 
     def go_to_tab(self, tab_name: str) -> None:
-        """Click on a tab in a form view."""
-        tab = self.page.locator(".o_notebook_tabs, .nav-tabs").get_by_role("tab", name=tab_name)
+        tab = self.page.locator(".o_notebook, .o_notebook_tabs").get_by_role("tab", name=tab_name, exact=True)
         tab.click()
         self.wait.for_ajax()
 
     def search(self, query: str, clear_previous: bool = True) -> None:
-        """Search in the current view."""
         if clear_previous:
             self.clear_search()
-
-        search_input = self.page.locator(self.selectors.get("search_input"))
-        search_input.click()
-        search_input.fill(query)
-        self.page.keyboard.press("Enter")
+        control = self.page.locator(self.selectors.get("search_input")).first
+        control.fill(query)
+        control.press("Enter")
         self.wait.for_all()
 
     def clear_search(self) -> None:
-        """Clear all search facets."""
-        clear_btn = self.page.locator(self.selectors.get("search_clear"))
-        if clear_btn.count() > 0:
-            clear_btn.click()
-            self.wait.for_ajax()
+        facets = self.page.locator(self.selectors.get("search_clear"))
+        while facets.count():
+            facets.first.click()
+        self.wait.for_ajax()
 
     def filter_by(self, filter_name: str) -> None:
         """Apply a filter from the filter dropdown."""
@@ -333,20 +431,16 @@ class OdooUI:
         self.wait.for_all()
 
     def click_list_row_by_value(self, column: str, value: str) -> None:
-        """Click a row where a column has a specific value."""
-        cell = self.page.locator(
-            f".o_data_row:has(td[data-field='{column}']:has-text('{value}'))"
-        ).first
-        cell.click()
+        cell = self.page.locator(f"td:is([name='{column}'], [data-field='{column}'])").get_by_text(value, exact=True)
+        row = self.get_list_rows().filter(has=cell).first
+        row.click()
         self.wait.for_all()
 
     def select_list_rows(self, column: str, value: str) -> None:
-        """Select rows where a column has a specific value."""
-        checkboxes = self.page.locator(
-            f".o_data_row:has(td[data-field='{column}']:has-text('{value}')) "
-            f".o_list_record_selector input, input[type='checkbox']"
-        )
-        checkboxes.click()
+        cell = self.page.locator(f"td:is([name='{column}'], [data-field='{column}'])").get_by_text(value, exact=True)
+        rows = self.get_list_rows().filter(has=cell)
+        for i in range(rows.count()):
+            rows.nth(i).locator(".o_list_record_selector input").set_checked(True)
         self.wait.for_ajax()
 
     def select_all_rows(self) -> None:
@@ -368,13 +462,13 @@ class OdooUI:
 
             if columns:
                 for col in columns:
-                    cell = row.locator(f"td[data-field='{col}']")
+                    cell = row.locator(f"td[name='{col}'], td[data-field='{col}']")
                     row_data[col] = cell.inner_text() if cell.count() > 0 else ""
             else:
                 cells = row.locator("td.o_data_cell")
                 for j in range(cells.count()):
                     cell = cells.nth(j)
-                    field_name = cell.get_attribute("data-field") or f"col_{j}"
+                    field_name = cell.get_attribute("name") or cell.get_attribute("data-field") or f"col_{j}"
                     row_data[field_name] = cell.inner_text()
 
             result.append(row_data)
@@ -441,14 +535,10 @@ class OdooUI:
         return self.page.locator(self.selectors.get("modal")).count() > 0
 
     def close_modal(self, save: bool = False) -> None:
-        """Close the current modal dialog."""
-        modal = self.page.locator(self.selectors.get("modal"))
-
-        if save:
-            modal.locator("button[name='save'], button:has-text('Save'), .btn-primary").click()
-        else:
-            modal.locator("button[name='cancel'], button:has-text('Cancel'), .btn-secondary, .close").first.click()
-
+        modal = self.page.locator(self.selectors.get("modal") + ":visible").last
+        pattern = r"^(Save|Lưu)$" if save else r"^(Cancel|Discard|Close|Hủy|Đóng)$"
+        modal.get_by_role("button", name=re.compile(pattern)).first.click()
+        modal.wait_for(state="hidden")
         self.wait.for_all()
 
     def confirm_dialog(self) -> None:
