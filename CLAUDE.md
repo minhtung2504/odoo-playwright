@@ -90,6 +90,7 @@ python -m odoo_playwright.ai_testgen serve                                    # 
 - `sources/docs/quy_trinh/` has end-to-end processes; `sources/docs/_tech/` has field names and constraints. If `sources/` is missing, the copy is incomplete: extract it again from the export ZIP.
 - Most files are unapproved drafts. Cite the source path and section for each expected result. Keep contradictions marked; do not pick a side.
 - What the app does today is an observation, not the expected result. Record the two separately.
+- Supply chain for sales (BO → SO → PAKD → YCMH → PO → receipt → delivery → draft invoice): read `XBOSS_SCM_E2E_KNOWLEDGE.md` first. The test plan and verified evidence are in `docs/scm/ke-hoach-automation-scm-e2e.md`.
 
 ## Gotchas
 

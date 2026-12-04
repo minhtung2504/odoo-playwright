@@ -1,0 +1,202 @@
+# Kế hoạch automation test SCM end-to-end
+
+Luồng: **BO → SO → PAKD → YCMH → PO → Hóa đơn đầu vào → Nhập kho → Xuất kho → Hóa đơn nháp đầu ra**
+
+Trạng thái: **kế hoạch, chưa viết code, chưa chạy test.** Ngày lập: 04/12/2026.
+
+## 1. Nguồn và cách đọc nhãn
+
+Kiến thức nghiệp vụ: `docs/xb-knowledge/XBOSS_SCM_E2E_KNOWLEDGE.md` (gọi tắt là "file SCM"). Nhãn [AS-IS], [DOC], [VERIFY]... giữ nguyên nghĩa như trong file đó.
+
+Kế hoạch này thêm ba loại bằng chứng mới. Không loại nào là kết quả chạy giao diện:
+
+| Nhãn | Nghĩa | Lấy từ đâu |
+|---|---|---|
+| [CODE] | Mã nguồn XBOSS viết như vậy | `Downloads/xboss-odoo`, commit `3479b21b`, ngày 18/11/2026 |
+| [META] | Môi trường test đang khai báo như vậy (view, field, menu, số bản ghi) | Đọc qua RPC, chỉ đọc, trên `integration.cc1.vn`, DB `integration_260803`, ngày 04/12/2026 |
+| [ĐÃ CHẠY] | Test Playwright đã chạy đạt trên môi trường test | Kết quả trong `tests/<luồng>/results/` |
+
+Một nút có trong view chưa có nghĩa là bấm được: quyền, công ty và dữ liệu vẫn có thể chặn. Vì vậy [CODE] và [META] chưa đủ để coi là business rule đã chốt.
+
+## 2. Các điểm cần xác minh (V01–V16) sau khi đối chiếu
+
+| ID | Câu hỏi | Đã biết thêm | Còn phải làm |
+|---|---|---|---|
+| V01 | BO nằm ở đâu, xác nhận thế nào, tạo SO ra sao | [META] Model `sale.blanket.order`; menu `Sales/Orders/Blanket Orders`; nút **Confirm** chỉ hiện khi `draft`; trạng thái `draft → open → done / expired`; có 41 BO. [META] Dòng SO có field `blanket_order_line`, đã có SO thật nối với BO. [CODE] Có wizard `create_sale_orders` trong module `sale_blanket_order` | Chạy thử trên UI: tạo SO bằng wizard hay chọn dòng BO trên SO |
+| V02 | Confirm SO trước hay sau PAKD, YCMH | [META] Nút **Create Job Cost Sheet** chỉ ẩn khi SO đã có PAKD, không phụ thuộc trạng thái SO | Hỏi người vận hành thứ tự thực tế; thử cả hai trên UI |
+| V03 | Create PR khi PAKD ở Draft hay Approved | [CODE] View ghi `invisible="state != 'draft'"`, tức chỉ hiện ở Draft. [META] Phép quét view chưa tìm ra nút này theo tên, nên chưa khẳng định nó có trên môi trường test | Mở PAKD trên UI ở từng trạng thái, xem nút có hiện không |
+| V04 | Ai được Confirm, Approve PAKD | [META] **Confirm** hiện ở `draft`, **Approve** hiện ở `confirm`; trạng thái `draft → confirm → approve → done / cancel` | Tìm nhóm quyền của hai nút |
+| V05 | PO sinh từ YCMH hay nhập tay | [META] PO có field `custom_requisition_id`; YCMH có `purchase_order_ids` và `job_cost_sheet`. ⚠ YCMH có **hai cách duyệt**: theo trạng thái chuẩn (`draft → dept_confirm → ir_approve → approve → stock → receive`) và theo quy trình duyệt "WorkFollow" (nút Trình Duyệt, Duyệt, Hoàn Thành Cung Ứng, Tạo PO, tùy vai trò). [META] 5 YCMH mới nhất có PAKD đều không dùng WorkFollow | Chốt cách duyệt nào áp dụng cho luồng bán hàng thương mại |
+| V06 | Hóa đơn đầu vào trước hay sau nhập kho | [CODE] PO có nút **Create Bill from Receipts**, lập hóa đơn từ phiếu nhập đã xong. [ĐÃ CHẠY] Với hàng lưu kho, nút "Create Bill" thường bị chặn (luồng mua cũ) | Hỏi người vận hành "nhập hóa đơn đầu vào để nhập kho" nghĩa là gì |
+| V07 | Hóa đơn nào làm căn cứ giao dịch từng ngày | Chưa có | Người vận hành |
+| V08 | YCMH "Received" do ai bấm | [META] Nút **Received** có trên form | Chạy thử |
+| V09 | Nhập thiếu, nhập thừa, backorder | [ĐÃ CHẠY] Nhập thiếu sinh backorder (luồng mua cũ, nhận 60/100) | Nhập thừa, xuất thiếu |
+| V10 | Hủy, sửa chứng từ giữa chuỗi | Chưa có | Test riêng, sau happy path |
+| V11 | Create Invoice trên PAKD hay từ phiếu xuất | [META] SO có nút **"Tạo hóa đơn (Phiếu xuất)"** (`action_open_picking_invoice_wizard`), chỉ hiện khi SO ở `sale`. [CODE] Nút "Create Invoice" chuẩn báo lỗi bảo dùng "Create Invoice from Deliveries" (BR14) | Chạy thử; kiểm tra chống lập trùng |
+| V12 | Giá vốn, bút toán | Chưa có | Ngoài phạm vi happy path |
+| V13 | Quyền Kinh doanh, Cung ứng | Chưa có. Tài khoản test hiện có quyền rất rộng | Cần tài khoản riêng từng vai trò |
+| V14 | Thu chi, hóa đơn điện tử | Ngoài phạm vi | – |
+| V15 | Barem, Manufacturer với thép | [CODE] Module `cc1_sale_order_type_trading` kiểm tra trước khi tạo PAKD | Chọn hàng thép hay hàng thường cho test (xem mục 7) |
+| V16 | Menu, nhãn tiếng Việt, selector | [ĐÃ CHẠY] Đã có selector cho RFQ, PO, phiếu nhập trên môi trường này. [META] Nhiều nhãn là tiếng Việt, nên chọn nút theo `name=` | Khám phá BO, PAKD, YCMH, phiếu xuất |
+
+## 3. Tái sử dụng code trong repo
+
+Repo không có Page Object riêng cho từng chứng từ. Repo dùng các hàm dùng chung và một khuôn file test (xem `CLAUDE.md`). Nên viết tiếp theo khuôn này, không dựng lại cấu trúc `pages/*.page.ts` mà file SCM gợi ý.
+
+| Phần | Có sẵn | Dùng lại được không |
+|---|---|---|
+| Đăng nhập một lần cho cả chuỗi | Fixture `session_ui` trong `tests/mua_hang_rfq_den_thanh_toan/` | **Có.** Chuỗi 9 bước cần một phiên, không đăng nhập lại mỗi bước |
+| Chuỗi test nối nhau, bước sau bỏ qua có lý do khi bước trước hỏng | Biến `FLOW` và hàm `need()` trong cùng file | **Có**, chép theo mẫu |
+| Ghi giả định chưa chốt | Marker `@pytest.mark.assumption("Mx")` | **Có**, dùng cho mã V01–V16 |
+| Mã tham chiếu riêng cho lần chạy | `run_ref` trong `tests/mua_hang_kho/`, ghi vào Vendor Reference | **Có** cho PO. SO, BO cần chọn field ghi mã (chưa xác minh) |
+| Đọc và gọi Odoo | `rpc`, `_wait_state`, `open_record` (`testing/po_completion.py`); `OdooData` (`testing/support.py`) | **Có** |
+| Bấm nút theo `name=`, xử lý hộp thoại | `_click_status_button`, `_accept_dialogs` | **Có** |
+| Chọn nhà cung cấp, sản phẩm đúng tên | `pick_vendor`, `_pick_autocomplete` (đã sửa lỗi chọn sai dòng) | **Có** |
+| Thêm dòng, phân bổ phân tích, ô bắt buộc | `_add_line`, `_fill_required_defaults` | **Có** cho PO. SO dùng `add_order_line` |
+| Xác nhận PO, nhận hàng (kể cả nhận thiếu) | `receive_part`, `receive` | **Có** |
+| Điền "Actual Movement Date" | `_backdate_receipt` | **Có**, dùng cả cho phiếu xuất (cần chạy thử) |
+| Lập hóa đơn mua từ phiếu nhập | `_create_bill_from_receipts`, `bill` | **Có**, nhưng `bill` sẽ ghi sổ. Happy path chỉ cần bản nháp, nên phải tách bước |
+| Báo giá bán, Create Job Cost Sheet | `tests/sale_order/test_bao_gia_vlxd_job_cost_sheet.py` | **Một phần.** File tự ghi là chưa kiểm chứng; phép kiểm tra PAKD còn lỏng (chấp nhận PAKD bất kỳ). Lấy làm tham khảo, viết lại phép kiểm tra |
+| Tài liệu Word, ảnh từng bước | `GuideBook`, `GuideSpec` | **Có** |
+| Dữ liệu có sẵn | `testing/master_data.py`: nhà cung cấp, sản phẩm mua | **Một phần.** Cần thêm khách hàng, sản phẩm bán được và mua được |
+| BO, YCMH, phiếu xuất, hóa đơn bán | Chưa có | **Viết mới** |
+
+## 4. Thiết kế test
+
+**Vị trí:** `tests/scm_e2e/test_scm_e2e.py`, cùng khuôn với file test mua hàng. Thêm `menus/blanket_orders.json` và `menus/requisitions.json` khi đã xác minh đường dẫn menu trên UI.
+
+**Một file, nhiều test nối nhau.** Mỗi bước là một test, chạy theo thứ tự và chia sẻ `FLOW`. Lỗi ở bước nào thì báo cáo chỉ đúng bước đó; các bước sau bỏ qua kèm lý do.
+
+| Bước | Test | Ai làm (AS-IS) | Kiểm tra (assert) |
+|---|---|---|---|
+| 0 | `test_00_moi_truong_va_du_lieu` | – | Đúng DB test; đủ module; khách hàng, nhà cung cấp, sản phẩm có thật và chọn được; tồn đầu của sản phẩm ở kho test |
+| 1 | `test_01_tao_bo` | Kinh doanh | BO đúng khách, đúng dòng; trạng thái `open` sau Confirm |
+| 2 | `test_02_tao_so_tu_bo` | Kinh doanh | SO có dòng nối đúng dòng BO (`blanket_order_line`); số lượng, đơn giá, tiền trước thuế |
+| 3 | `test_03_tao_pakd` | Kinh doanh | Đúng 1 PAKD có `sale_order_id` = SO này; có dòng vật tư |
+| 4 | `test_04_xac_nhan_pakd` | Người duyệt | Trạng thái theo thứ tự đã chốt ở V03, V04 |
+| 5 | `test_05_tao_ycmh` | Kinh doanh | YCMH có `job_cost_sheet` = PAKD; đúng sản phẩm, số lượng; dòng loại purchase có nhà cung cấp |
+| 6 | `test_06_duyet_ycmh` | Quản lý, người duyệt | Đi hết các bước duyệt theo cách đã chốt ở V05 |
+| 7 | `test_07_tao_po_tu_ycmh` | Cung ứng | PO có `custom_requisition_id` = YCMH; đúng nhà cung cấp, số lượng; xác nhận xong ở `purchase` hoặc `done` |
+| 8 | `test_08_nhap_kho` | Cung ứng | Đúng 1 phiếu nhập của PO; Done; số thực nhận đúng; tồn tăng đúng số đó |
+| 9 | `test_09_hoa_don_dau_vao` | Cung ứng | Hóa đơn mua nháp: đúng nhà cung cấp, số lượng, đơn giá; nối với phiếu nhập. Thứ tự với bước 8 theo V06 |
+| 10 | `test_10_xuat_kho` | Kinh doanh | Phiếu xuất của SO Done; số giao đúng; tồn giảm đúng; SO "đã giao" đúng số |
+| 11 | `test_11_hoa_don_nhap_dau_ra` | Kinh doanh | Hóa đơn bán ở **Draft**; đúng khách, số đã giao, đơn giá; nối với phiếu xuất. **Không ghi sổ** |
+| 12 | `test_12_doi_soat` | – | Tồn cuối = tồn đầu + nhập − xuất; ghi mã mọi chứng từ ra `results/ma_chung_tu.json` |
+
+**Số liệu.** Ví dụ trong file SCM là 60 tấn thép, mua 14 triệu/tấn, bán 15 triệu/tấn. Test nên dùng số nhỏ hơn, ví dụ 2 đơn vị, và cùng tỷ lệ giá (mua 14.000 đ, bán 15.000 đ). Kết quả mong đợi tính tay: PO 28.000 đ; hóa đơn bán nháp 30.000 đ; tồn cuối bằng tồn đầu.
+
+**Nguyên tắc khi viết.**
+- Chọn nút theo `name=`, không theo nhãn (giao diện có nhãn tiếng Việt).
+- Chờ trạng thái qua RPC, không chờ cố định.
+- Mỗi kết quả mong đợi ghi nguồn: mục trong file SCM, hoặc [CODE]/[META].
+- Bước nào chưa chốt V-xx thì gắn `assumption`. Nếu sai thì test phải đỏ hoặc bỏ qua có lý do, không im lặng đạt.
+
+## 5. Thứ tự triển khai
+
+| Giai đoạn | Việc | Ghi dữ liệu? | Xong khi |
+|---|---|---|---|
+| 1. Khám phá | Mở từng chứng từ trên UI (Claude in Chrome hoặc trình duyệt có người xem), chỉ xem và bấm Discard. Ghi menu, nút, ô bắt buộc cho BO, PAKD, YCMH, phiếu xuất, hóa đơn bán | Không | V01, V03, V11, V16 có ảnh và đường dẫn |
+| 2. Chốt quy tắc | Người vận hành, BA trả lời V02, V05, V06, V07 | Không | Có câu trả lời bằng văn bản |
+| 3. Viết bước 0–3 | BO, SO, PAKD | Có (BO, SO, PAKD) | Chạy đạt 3 lần liên tiếp |
+| 4. Viết bước 4–7 | PAKD duyệt, YCMH, PO | Có | Như trên |
+| 5. Viết bước 8–12 | Kho, hóa đơn, đối soát | Có | Như trên; báo PASS cả chuỗi |
+| 6. Ngoại lệ | SCM-002 đến SCM-018 trong file SCM, mỗi case một test | Có | Theo từng case |
+| 7. Phân quyền | SCM-022, SCM-023 với tài khoản từng vai trò | Có | Cần tài khoản (V13) |
+
+## 6. Dọn dữ liệu
+
+| Chứng từ | Dọn được? | Cách |
+|---|---|---|
+| Hóa đơn bán nháp, hóa đơn mua nháp | Có | Hủy (Cancel) |
+| Phiếu xuất, phiếu nhập đã Done | Không xóa được | Làm phiếu trả hàng để tồn về như cũ (đã làm được cho phiếu nhập) |
+| PO đã nhận hàng | Không hủy được | Để lại; nhận biết qua mã 8888 ở Vendor Reference |
+| YCMH, PAKD, SO, BO | Chưa biết | Xác minh ở giai đoạn 1; ưu tiên Cancel; không xóa chứng từ đã Done |
+
+Mỗi lần chạy đủ chuỗi sẽ để lại khoảng 6–8 chứng từ không xóa được. Chỉ chạy trên DB test.
+
+## 7. Cần người dùng quyết định trước khi viết code
+
+1. **Môi trường:** dùng tiếp `integration_260803`? Chuỗi này để lại nhiều chứng từ hơn luồng mua đơn giản.
+2. **Hàng thép hay hàng thường:** thép đúng với nghiệp vụ AS-IS, nhưng cần Barem và Manufacturer (V15). Hàng thường dễ chạy hơn, nhưng không thử được luật riêng cho thép.
+3. **Cách duyệt YCMH:** theo trạng thái chuẩn hay theo quy trình WorkFollow (V05).
+4. **Tài khoản:** chạy happy path bằng một tài khoản trước, test phân quyền sau? File SCM cảnh báo không lấy kết quả của admin để kết luận về phân quyền.
+5. **Thứ tự hóa đơn đầu vào và nhập kho (V06):** cần người vận hành trả lời trước bước 9.
+
+## 8. Lệnh chạy (khi đã có code)
+
+```powershell
+$env:ODOO_DB='integration_260803'; $env:PYTHONIOENCODING='utf-8'
+.\.venv\Scripts\python.exe scripts\check_test.py tests\scm_e2e\test_scm_e2e.py
+.\.venv\Scripts\python.exe -m pytest -p no:playwright tests\scm_e2e --odoo-live -vs
+```
+
+## 9. Kết quả giai đoạn 1: khám phá giao diện (04/12/2026)
+
+Cách làm: script Playwright đăng nhập bằng tài khoản test, mở bản ghi có sẵn trong **công ty 7 (CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ CC1, giao diện ghi "TRADING")**, ghi lại nút đang hiện và ô bắt buộc, rồi bấm Discard. Script không gõ, không bấm nút nghiệp vụ, không lưu. Ảnh chụp có dữ liệu khách hàng thật nên không đưa vào repo. Đây là [UI]: nút *hiện* với tài khoản test, chưa bấm thử.
+
+### 9.1. Luồng thương mại chạy trong công ty 7, theo quy trình duyệt "[Trading]"
+
+[META] Quy trình duyệt WorkFollow gắn theo công ty. Công ty 7 có quy trình riêng cho từng chứng từ:
+
+| Chứng từ | Quy trình [Trading] | Các bước (nút chuyển → vai trò được bấm) |
+|---|---|---|
+| SO | WF 53 "Quy trình SO" | Mới → Lập YCBG → (Trình Duyệt, vai trò *CV kinh doanh*) → TP Kinh Doanh → (Duyệt, *TP Kinh Doanh*) → Đã Duyệt → (Hoàn Thành) → Hoàn thành |
+| PAKD | WF 32 đang **tắt** | Dùng trạng thái chuẩn: Draft → Confirm → Approve |
+| YCMH | WF 31 | Draft → (Confirm, *Phòng kinh doanh*) → Confirmed → (Create PO, *CV Cung Ứng* hoặc *XB*) → Transfered/PO → (Done, *XB*) → Complete |
+| PO | WF 52 "Quy trình PO" | Tạo Yêu Cầu → (Trình duyệt, *CV cung ứng*) → Chờ TP Duyệt → (Duyệt, *TP cung ứng*) → Đã Duyệt → Hoàn Thành |
+| Phiếu nhập, phiếu xuất | WF 65 | Sẵn sàng → (Hoàn thành, vai trò id 449) → Hoàn thành. [UI] Phiếu xuất đang Sẵn sàng chỉ hiện "Ghi nhận ngày thực tế" và "[Hỗ Trợ] Hoàn Thành"; **không thấy nút Validate chuẩn** |
+| Hóa đơn mua | WF 57 | Ghi nhận hóa đơn nháp → (Trình duyệt) → CVKT → (Ghi sổ) → Đã ghi sổ |
+| Hóa đơn bán | WF 54 | Ghi nhận hóa đơn nháp → (Trình duyệt) → CVKT → (Ghi sổ) → Đã ghi sổ. Điểm dừng AS-IS là "Ghi nhận hóa đơn nháp" |
+
+Công ty 1 (công ty mặc định của tài khoản test, nơi đã chạy `tests/mua_hang_kho`) dùng quy trình khác: PAKD theo WF 40 (nút "Tạo YCMH" thay cho "Create PR"), PO và YCMH không bật WorkFollow. **Test SCM phải chạy trong công ty 7.**
+
+### 9.2. Cập nhật các điểm V
+
+| ID | Kết quả mới |
+|---|---|
+| V01 | [UI] BO nháp: nút **Confirm** và **Create Job Costing**; ô bắt buộc `partner_id`, `number`, `validity_date`, `start_date`, `signed_date`. BO Open: nút **Create Sale Order** (wizard), To Draft, Cancel. [UI] Trên SO, cột "Blanket Order line" hiện số còn lại theo đơn vị của BO (ví dụ "BO041 (remaining: 500.0 Kg)"). ⚠ Nút "Create Job Costing" trên BO chưa có trong file SCM |
+| V02 | [META] SO đi theo WF 53; chuỗi mẫu có SO ở "Đã Duyệt" khi PAKD đang Confirm. Thứ tự vẫn cần người vận hành chốt |
+| V03 | [UI] Công ty 7: **Create PR** (`action_create_material_requisition`) hiện khi PAKD ở **Draft**, không hiện ở Confirm. Khớp [CODE]. Chuỗi mẫu cũng cho thấy YCMH được tạo khi PAKD chưa Approve |
+| V04 | [UI] PAKD Draft: Confirm; PAKD Confirm: Approve, Create Invoice, Create Revision |
+| V05 | [META] Luồng thương mại dùng WF 31 (Confirm → Create PO). PO có `custom_requisition_id` trỏ về YCMH (chuỗi mẫu 203EPR26090029 → 203PO26090058) |
+| V06 | [META] Chuỗi mẫu: PO có 2 phiếu nhập Done và 1 hóa đơn mua đã ghi sổ; chưa biết cái nào làm trước |
+| V11 | [UI] SO có nút **"Tạo Hóa Đơn (Phiếu Xuất)"** và nút "Create Invoice" (action 2155) |
+| V13 | [META] **Tài khoản test không có vai trò WorkFollow nào** trong 15 vai trò của các quy trình trên. Vì vậy các nút duyệt không hiện với tài khoản này |
+| V16 | [UI] Nút quy trình có `name="workflow_buttons_action"`, giống nhau cho mọi nút: phải chọn theo nhãn, kèm phạm vi form |
+
+### 9.3. Chuỗi mẫu có thật trong công ty 7 (dùng để đối chiếu, không sửa)
+
+SO `203SO26090083` → PAKD `203JCS26090028` (Confirm) → YCMH `203EPR26090029` (Transfered/PO) → PO `203PO26090058` (Đã Duyệt) → phiếu nhập `203/IN/26090100`, `203/IN/26090099` (Done) → hóa đơn mua `203BILL26090040` (đã ghi sổ); phiếu xuất `203/OUT/26090069`, `203/OUT/26090068` (Done); chưa có hóa đơn bán; không nối với BO. SO nối BO: `203SO26120003` (dòng nối BO041).
+
+### 9.4. Chặn hiện tại
+
+**BLOCKED** cho happy path: tài khoản test không bấm được các bước duyệt WorkFollow của công ty 7 (SO Trình Duyệt/Duyệt, YCMH Confirm/Create PO, PO Trình duyệt/Duyệt, phiếu kho Hoàn thành, hóa đơn Trình duyệt). Cần một trong hai: gán vai trò cho tài khoản test, hoặc cấp tài khoản test theo từng vai trò.
+
+### 9.5. Đã gán vai trò WorkFollow cho tài khoản test (04/12/2026)
+
+Theo lựa chọn của người dùng, tài khoản test (tài khoản `ODOO_USER` trong `.env`) đã được **thêm** vào 7 vai trò; không bỏ ai khỏi vai trò:
+
+| id | Vai trò | Dùng cho | Số người trước → sau |
+|---|---|---|---|
+| 335 | CV kinh doanh | SO: Trình Duyệt, Hoàn Thành | 7 → 8 |
+| 336 | TP Kinh Doanh | SO: Duyệt | 7 → 8 |
+| 181 | Phòng kinh doanh | YCMH: Confirm | 7 → 8 |
+| 182 | CV Cung Ứng | YCMH: Create PO | 7 → 8 |
+| 332 | CV cung ứng | PO: Trình duyệt, Hoàn Thành | 9 → 10 |
+| 333 | TP cung ứng | PO: Duyệt | 9 → 10 |
+| 449 | (không tên) | Phiếu kho: Hoàn thành | 2 → 3 |
+
+Gỡ lại: `workflow.role.write([335,336,181,182,332,333,449], {"user_ids": [(3, <uid tài khoản test>)]})`.
+Hệ quả: tài khoản test sẽ nhận các hoạt động "Việc cần xử lý" mà WorkFollow giao cho các vai trò này trên chứng từ của người khác. Tài khoản này không còn dùng để kiểm tra phân quyền theo vai trò.
+
+[UI] Sau khi gán, nút hiện với tài khoản test (chưa bấm):
+
+| Chứng từ (công ty 7) | Trạng thái | Nút hiện |
+|---|---|---|
+| SO | Lập YCBG | **Trình Duyệt**, **Tạo PAKD**, Hủy |
+| YCMH | Draft | **Xác Nhận**, Cancel |
+| YCMH | Confirmed | Trả về, **Tạo PO**, Hủy |
+| PO | Tạo Yêu Cầu | **Trình Duyệt**, Hủy |
+| Phiếu nhập, phiếu xuất | Sẵn sàng | **Ghi nhận ngày thực tế**, [Hỗ Trợ] Hoàn Thành |
+
+Lưu ý: nút chuyển bước có `name="workflow_button_action"`, nút phụ có `name="workflow_buttons_action"`; phải chọn theo nhãn. ⚠ SO có nút **"Tạo PAKD"** của quy trình, khác nút "Create Job Cost Sheet" trong file SCM: cần xác định nút nào là đúng. Phiếu kho vẫn chưa thấy nút "Hoàn thành" của vai trò 449 (chỉ có nút "[Hỗ Trợ]"); có thể nút chỉ hiện sau "Ghi nhận ngày thực tế": cần bấm thử ở giai đoạn 3.
