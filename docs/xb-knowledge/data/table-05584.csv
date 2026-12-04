@@ -1,0 +1,6 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 166]
+`hr_timesheet.group_hr_timesheet_user`,User: own timesheets only,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 167]
+`hr_timesheet.group_hr_timesheet_approver`,User: all timesheets,hr_timesheet.group_hr_timesheet_user,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 168]
+`hr_timesheet.group_timesheet_manager`,Administrator,"hr_timesheet.group_hr_timesheet_approver, hr.group_hr_user",[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 169]
+`hr_timesheet.project.group_project_manager`,-,hr_timesheet.group_hr_timesheet_approver,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 170]

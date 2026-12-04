@@ -1,0 +1,8 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`complete_name`,`_compute_complete_name`,Có,"name, location_id.complete_name, usage",stock/models/stock_location.py:114,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 106]
+`child_internal_location_ids`,`_compute_child_internal_location_ids`,Không,"child_ids.usage, child_ids.child_internal_location_ids",stock/models/stock_location.py:155,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 107]
+`replenish_location`,`_compute_replenish_location`,Có,usage,stock/models/stock_location.py:166,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 108]
+`next_inventory_date`,`_compute_next_inventory_date`,Có,"cyclic_inventory_frequency, last_inventory_date, usage, company_id",stock/models/stock_location.py:122,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 109]
+`warehouse_id`,`_compute_warehouse_id`,Có,"warehouse_view_ids, location_id",stock/models/stock_location.py:140,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 110]
+`net_weight`,`_compute_weight`,Không,"outgoing_move_line_ids.quantity_product_uom, incoming_move_line_ids.quantity_product_uom, outgoing_move_line_ids.state, incoming_move_line_ids.state, outgoing_move_line_ids.product_id.weight, outgoing",stock/models/stock_location.py:107,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 111]
+`forecast_weight`,`_compute_weight`,Không,"outgoing_move_line_ids.quantity_product_uom, incoming_move_line_ids.quantity_product_uom, outgoing_move_line_ids.state, incoming_move_line_ids.state, outgoing_move_line_ids.product_id.weight, outgoing",stock/models/stock_location.py:107,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 112]

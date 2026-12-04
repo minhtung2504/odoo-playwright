@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/res_company.py:56,Không,-,internal_project_id,tạo project.project,-,-,-,ref hr_timesheet.internal_project_default_stage,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 930]
+2,project_timesheet_holidays,Chuẩn Odoo,models/res_company.py:14,Có,0/2,leave_timesheet_task_id,tạo project.task,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 931]

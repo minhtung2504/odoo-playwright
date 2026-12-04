@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:312,Không,-,"domain, res_id, view_mode",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 890]
+2,xb_account_accountant,Tùy chỉnh Xboss,models/res_company.py:70,Có,0/2,-,-,-,-,-,"ghi đè chuẩn; ref account.view_account_move_filter,account.view_move_tree,account.view_move_form; mở account.move",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 891]
+3,xb_account_reconciliation,Tùy chỉnh Xboss,models/res_company.py:7,Có,0/2,-,-,-,-,-,"ghi đè chuẩn; ref xb_account_reconciliation.bank_statement_line_reconcile_view_kanban,xb_account_reconciliation.account_bank_statement_line_view_tree,xb_account_reconciliation.account_bank_statement_l",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 892]

@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-071,Trường Miễn thuế không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_tax.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho các logic xử lý nội bộ.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 433]
+HT-KT-072,Trường Không thể tính thuế không xuất hiện trên giao diện người dùng.,-,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_tax.md#trường),Giữ nguyên vì trường này chỉ dùng cho mục đích nội bộ hoặc tính toán ngầm.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 434]

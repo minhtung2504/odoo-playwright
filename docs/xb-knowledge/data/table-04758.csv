@@ -1,0 +1,3 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`matched_hours`,compute,"['date_start', 'date_end']",xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/abstract_overtime_plan_line_match.md – dòng 35]
+`unmatched_hours`,compute,-,xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/abstract_overtime_plan_line_match.md – dòng 36]

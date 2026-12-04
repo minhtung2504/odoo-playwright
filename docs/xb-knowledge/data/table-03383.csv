@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_document_storage,Tùy chỉnh Xboss,models/document_transfer.py:572,Không,-,-,-,-,-,-,gọi _get_action_open_form_view_transfer,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 437]

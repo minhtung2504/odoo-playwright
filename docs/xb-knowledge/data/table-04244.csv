@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_contest,Tùy chỉnh Xboss,models/contest.py:152,Không,-,"allow_entry_discussion, department_ids, has_voting, mail_template_id, maximum_entries, maximum_photo, maximum_photo_size, minimum_photo, private_vote_ids, vote_method, vote_type, vote_with_comments",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 214]

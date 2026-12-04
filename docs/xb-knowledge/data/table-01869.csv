@@ -1,0 +1,9 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_portal`,R---,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2546]
+`account.group_account_readonly`,R---,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2547]
+`account.group_account_invoice`,RW--,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2548]
+`account.group_account_user`,RW--,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2549]
+`sales_team.group_sale_salesman`,RWC-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2550]
+`sales_team.group_sale_manager`,RWCD,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2551]
+`stock.group_stock_user`,RW--,sale_stock,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2552]
+`project.group_project_manager`,R---,sale_project,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2553]

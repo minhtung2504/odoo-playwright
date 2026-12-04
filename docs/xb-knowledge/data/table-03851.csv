@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock_account,Chuẩn Odoo,models/stock_location.py:25,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 138]
+2,xb_stock_costprice,Tùy chỉnh Xboss,models/stock_location.py:10,Không,-,-,-,-,-,-,**ghi đè không super**; ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 139]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project_role,Tùy chỉnh Xboss,models/project_project.py:37,Không,-,"inherit_assignments, limit_role_to_assignments",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1514]

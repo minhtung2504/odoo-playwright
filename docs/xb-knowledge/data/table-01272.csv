@@ -1,0 +1,8 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Đang hoạt động,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 126]
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 127]
+Màu sắc,Người dùng nhập,mặc định _get_default_color,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 128]
+Nhân viên,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 129]
+Trình tự,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 130]
+Lập kế hoạch thuộc tính ca làm,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 131]
+Công ty,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 132]

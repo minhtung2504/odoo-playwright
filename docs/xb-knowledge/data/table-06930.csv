@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_cons_kpi_data,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 50]
+`currency_id`,related,company_id.currency_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 51]
+`project_manager_id`,related,project_id.user_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 52]
+`responsible_management_id`,related,project_id.responsible_management_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 53]
+`state`,field_default,draft,xb_cons_kpi_data,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 54]

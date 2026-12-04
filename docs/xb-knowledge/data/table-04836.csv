@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_planning/models/resource_resource.py:64 create,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 277]
+env_ref,Trung bình,xb_planning/models/resource_resource.py:58 get_formview_id,Tham chiếu cứng: xb_planning.resource_resource_with_employee_form_view_inherit,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 278]
+sudo,Trung bình,xb_planning/models/resource_resource.py:84 action_archive,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 279]
+field_not_on_view,Thấp,xb_planning/models/resource_resource.py:15,Trường avatar_128 không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 280]
+overrides_core,Thông tin,xb_planning/models/resource_resource.py:64 create,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 281]

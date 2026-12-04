@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,xb_attendance_device/models/attendance_state.py:39 name_search,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/attendance_state.md – dòng 122]

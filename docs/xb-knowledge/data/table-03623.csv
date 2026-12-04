@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+report_template_config_rule_multi_company,Report Template Config multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_report,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 156]

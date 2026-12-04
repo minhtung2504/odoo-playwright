@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,cc1_hcm/models/hr_resume_line.py:8,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 180]

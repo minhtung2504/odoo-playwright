@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`key`,onchange,['name'],xb_report auto_generate_key,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 51]
+`name`,onchange,['file'],xb_report auto_generate_name,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 52]
+`output_type`,field_default,docx,xb_report,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 53]
+`use_python_docx`,field_default,-,xb_report,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 54]

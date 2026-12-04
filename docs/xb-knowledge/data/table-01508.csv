@@ -1,0 +1,9 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Tên nhân viên,Name,`name`,Tên của nhân viên được đánh giá.,Lấy từ trường employee_id.,Tên nhân viên (employee_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 82]
+Tạo ngày,Create Date,`create_date`,Ngày tạo bản ghi đánh giá.,Lấy từ trường create_date.,Ngày tạo (create_date),[Code],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 83]
+Bộ phận,Department,`department_id`,Bộ phận của nhân viên.,Lấy từ trường department_id.,Bộ phận (department_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 84]
+Hạn chót,Deadline,`deadline`,Ngày hết hạn của bản ghi đánh giá.,Lấy từ trường date_close.,Hạn chót (date_close),[Code],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 85]
+Phỏng vấn,Interview,`final_interview`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 86]
+Nhân viên,Employee,`employee_id`,Người thực hiện đánh giá,Lấy từ trường Nhân viên,Nhân viên (employee_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 87]
+Trạng thái,Status,`state`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 88]
+Màu sắc,Color,`color`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 89]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R-CD,xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 159]
+`base.group_system`,R-CD,xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 160]

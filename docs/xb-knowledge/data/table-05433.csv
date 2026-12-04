@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Date To,`date_to`,Date,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 24]
+Date From,`date_from`,Date,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 25]
+Payroll Contribution Register,`payroll_contribution_reg_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.payroll.contribution.register,xb_hr_payroll:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 26]
+Payroll Contribution Register Type,`payroll_contribution_type_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.payroll.contribution.type,xb_hr_payroll:18,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 27]
+Employee Contribution,`employee_contrib_reg_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.contribution.register,xb_hr_payroll:19,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 28]
+Company Contribution,`company_contrib_reg_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.contribution.register,xb_hr_payroll:20,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 29]
+Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,-,True,-,-,hr.employee,xb_hr_payroll:21,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 30]
+-,`state`,Selection,Tùy chỉnh Xboss,-,-,-,-,`confirmed` = Confirmed; `suspended` = Suspended; `resumed` = Resumed; `done` = Closed,xb_hr_payroll:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contribution_analysis.md – dòng 31]

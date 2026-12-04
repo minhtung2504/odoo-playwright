@@ -1,0 +1,7 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`appraisal_ids`,compute,-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 34]
+`date_end`,field_default,lambda self: self._default_date_end(),cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 35]
+`date_start`,field_default,lambda self: self._default_date_start(),cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 36]
+`report_id`,action_context,ref('cc1_pa.action_report_print_pa_progress_report'),cc1_pa action_print_pa_progress_report,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 37]
+`report_id`,action_context,ref('cc1_pa.action_report_print_pa_result_summary'),cc1_pa action_print_pa_result_summary,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 38]
+`sort_by`,field_default,department_id,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 39]

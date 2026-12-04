@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Submit,ẩn khi Trạng thái khác Bản nháp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 322]
+Confirm,ẩn khi Trạng thái khác Đã trình,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 323]
+Approve,ẩn khi Trạng thái khác Đã xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 324]
+Reject,"ẩn khi Trạng thái không thuộc (Đã xác nhận, Đã trình)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 325]
+Send Email,"ẩn khi Trạng thái thuộc (Bản nháp, cancel)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 326]
+Reset To Draft,"ẩn khi Trạng thái không thuộc (Đã từ chối, Đã trình, Đã hủy)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 327]

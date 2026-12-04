@@ -1,0 +1,5 @@
+id,name,state,binding,module,source
+action_server_payroll_print_employee_payroll_report,Print Payroll,code,xb_hr_payroll.model_hr_payslip_run,cc1_hcm_payslip_report,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 558]
+action_print_report_payslips,Payslips,code,xb_hr_payroll.model_hr_payslip_run,cc1_hcm_payslip_report,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 559]
+action_print_report_payslips_final_settlement,Final Payslips Settlement,code,xb_hr_payroll.model_hr_payslip_run,cc1_hcm_payslip_report,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 560]
+gui_email_bang_quyet_toan_thoi_viec,Gửi email bảng quyết toán thôi việc,code,xb_hr_payroll.model_hr_payslip_run,cc1_hcm_payslip_report,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 561]

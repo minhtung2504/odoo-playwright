@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/document_user_access_request.py:124,Không,-,"line_ids, sender_id",tạo document.transfer; tạo document.transfer,-,2,-,"activity_schedule; gọi _get_default_transfer_lend_lines,_get_generated_transfer_lend_vals",[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 152]

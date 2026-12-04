@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+appointment_appointment_action,Appointments,"calendar,tree,form,kanban,activity",-,"{'search_default_ftr_state_draft': 1, 'search_default_ftr_state_confirm': 1}",xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 341]

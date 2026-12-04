@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_welfare_insurance_rule_company,HR Welfare Insurance: Multi Company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_welfare_insurance,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 123]

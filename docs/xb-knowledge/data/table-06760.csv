@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_job_cost_group,Job Cost Groups,account.menu_analytic_accounting,-,xb_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 49]

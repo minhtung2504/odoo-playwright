@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:126,Không,-,-,-,-,-,-,"gọi _step_is_done_for_rework_filter,_step_is_extra_for_rework_filter,_step_is_skip_for_rework_filter,_step_is_timeout_closed",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2081]

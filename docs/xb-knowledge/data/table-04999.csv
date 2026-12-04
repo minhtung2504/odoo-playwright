@@ -1,0 +1,10 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_discipline:18,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 24]
+Description,`description`,Text,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_discipline:19,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 25]
+Active,`active`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_hr_discipline:20,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 26]
+Salary Adjustment,`salary_adjustment`,Selection,Tùy chỉnh Xboss,True,-,none,-,`ADJIUST_OPTION`,xb_hr_discipline:21,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 27]
+Option,`salary_adjustment_option`,Selection,Tùy chỉnh Xboss,True,-,fix_amount,-,`DEDUCTION_OPTION`,xb_hr_discipline:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 28]
+Days,`salary_adjustment_days`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_discipline:23,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 29]
+Amount,`salary_adjustment_amount`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_discipline:24,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 30]
+Based On,`salary_adjustment_based_on`,Selection,Tùy chỉnh Xboss,-,-,-,-,`basic` = Basic ; `gross` = Gross,xb_hr_discipline:25,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 31]
+Action,`server_action_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,ir.actions.server,xb_hr_discipline:26,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 32]

@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 133]
+Trình tự,Người dùng nhập,mặc định 10,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 134]
+Model,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 135]
+Nhóm,Người dùng nhập,mặc định Khác,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 136]

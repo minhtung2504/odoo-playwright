@@ -1,0 +1,6 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_company_id`,company_id,stage_id,project/models/project_project.py:222,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 368]
+`_onchange_planned_date`,"date_start, date",-,project/models/project_project.py:416,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 369]
+`_onchange_is_manage_with_gantt`,is_manage_with_gantt,bryntum_auto_scheduling,cc1_project_operation/models/project_project.py:17,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 370]
+`onchange_partner_id`,partner_id,"rfi_price_rate, rfi_product_id",project_request_for_information/models/project.py:19,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 371]
+`onchange_project_team`,project_team_id,"project_engineer_id, security_guard_ids, store_officer_ids, team_member_ids, user_id",odoo_project_team/models/project.py:9,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 372]

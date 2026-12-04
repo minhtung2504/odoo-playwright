@@ -1,0 +1,13 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 56]
+`date_created`,field_default,fields.date.today(),job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 57]
+`department_type`,related,department_id.type,-,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 58]
+`from_date`,onchange,['year'],job_staffing_plan_manpower onchange_year,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 59]
+`job_ids`,onchange,['staffing_planline_ids'],job_staffing_plan_manpower onchange_job_id,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 60]
+`job_ids`,compute,"['staffing_planline_ids', 'staffing_planline_ids.job_id']",job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 61]
+`name_custom`,field_default,lambda self: _('New'),job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 62]
+`period_type`,field_default,month,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 63]
+`staffing_planline_ids`,onchange,['department_id'],job_staffing_plan_manpower onchange_department_id,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 64]
+`state`,field_default,draft,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 65]
+`to_date`,onchange,['year'],job_staffing_plan_manpower onchange_year,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 66]
+`year`,default_get,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 67]

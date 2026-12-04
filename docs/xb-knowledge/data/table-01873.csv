@@ -1,0 +1,13 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`wizard_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,sale.blanket.order.wizard,sale_blanket_order:211,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 25]
+-,`blanket_line_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,sale.blanket.order.line,sale_blanket_order:212,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 26]
+-,`analytic_distribution`,Json,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.analytic_distribution`,-,sale_blanket_order:213,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 27]
+Product,`product_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.product_id`,product.product,sale_blanket_order:214,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 28]
+Unit of Measure,`product_uom`,Many2one,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.product_uom`,uom.uom,sale_blanket_order:217,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 29]
+Scheduled Date,`date_schedule`,Date,Tùy chỉnh Xboss,-,-,-,-,-,sale_blanket_order:220,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 30]
+-,`remaining_uom_qty`,Float,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.remaining_uom_qty`,-,sale_blanket_order:221,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 31]
+Quantity to Order,`qty`,Float,Tùy chỉnh Xboss,True,-,-,-,-,sale_blanket_order:222,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 32]
+-,`price_unit`,Float,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.price_unit`,-,sale_blanket_order:223,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 33]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.currency_id`,res.currency,sale_blanket_order:224,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 34]
+Vendor,`partner_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.partner_id`,res.partner,sale_blanket_order:225,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 35]
+-,`taxes_id`,Many2many,Tùy chỉnh Xboss,-,-,-,related `blanket_line_id.taxes_id`,account.tax,sale_blanket_order:228,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 36]

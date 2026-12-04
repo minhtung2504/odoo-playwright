@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:814,Có,1/0,name,tạo ?,-,-,-,số CT sale.order,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 685]
+2,sale_customer_contract_odoo,Tùy chỉnh Xboss,models/customer_contract.py:83,Có,1/0,name,tạo ?,-,-,-,ghi đè chuẩn; số CT customer.contract,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 686]
+3,sale_project,Chuẩn Odoo,models/sale_order.py:249,Có,0/3,-,tạo ?,-,-,"This Sales Order must contain at least one product of type ""Service"".",-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 687]

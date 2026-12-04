@@ -1,0 +1,5 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Cần phê duyệt,Đã phê duyệt,Xác nhận,-,-,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 105]
+Cần phê duyệt,Bị từ chối,Từ chối,-,"Trạng thái không thuộc (Cần phê duyệt, Đã phê duyệt)",[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 106]
+-,-,Xác nhận,-,luôn,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 107]
+-,-,Từ chối,-,luôn,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 108]

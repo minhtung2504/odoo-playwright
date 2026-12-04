@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_request_is_access_or_transfer`,"need_access, need_transfer",The request must choose at least one option (either access or lend),cc1_document/models/document_user_access_request.py:59,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 82]

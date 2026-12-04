@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:915,Không,-,-,-,-,1,-,ref sale.mail_template_sale_confirmation,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 809]
+2,sale_management,Chuẩn Odoo,models/sale_order.py:164,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 810]

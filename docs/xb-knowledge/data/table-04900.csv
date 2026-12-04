@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_employee_resign,Tùy chỉnh Xboss,models/hr_employee_resignation.py:93,Không,-,"active, state",-,-,-,You can only set done the resignations that are Approved state!,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 102]

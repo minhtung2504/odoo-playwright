@@ -1,0 +1,8 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 137]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 138]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 139]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 140]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 141]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 142]
+`sale_management.base.group_user`,-,sale_management.group_sale_order_template,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 143]

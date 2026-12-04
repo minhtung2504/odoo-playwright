@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Delete Overtime Plan,`action_cancel_overtime_plan`,object,-,-,-,xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_plan_cancel.md – dòng 31]

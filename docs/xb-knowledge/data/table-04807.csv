@@ -1,0 +1,6 @@
+Module,Nguồn,Kiểu,File:dòng,source
+resource,Chuẩn Odoo,define,models/resource_resource.py:14,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 18]
+hr,Chuẩn Odoo,extend,models/resource.py:7,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 19]
+hr_contract,Chuẩn Odoo,extend,models/resource_resource.py:10,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 20]
+xb_planning,Tùy chỉnh Xboss,extend,models/resource_resource.py:8,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 21]
+xb_hr_work_entry_contract_planning,Tùy chỉnh Xboss,extend,models/resource_resource.py:7,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 22]

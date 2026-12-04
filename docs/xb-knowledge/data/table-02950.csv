@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,fleet,Chuẩn Odoo,models/fleet_vehicle.py:405,Không,-,-,-,-,-,-,mở fleet.vehicle.assignation.log,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 231]
+2,hr_fleet,Chuẩn Odoo,models/fleet_vehicle.py:128,Có,0/2,-,-,-,-,-,ref hr_fleet.fleet_vehicle_assignation_log_view_list,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 232]

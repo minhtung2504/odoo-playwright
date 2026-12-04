@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tiêu đề,Title,Tiêu đề,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 107]
+Loại Kỹ năng,Skill Type,Chọn loại kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 108]
+Kỹ năng,Skill,Chọn kỹ năng cụ thể.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 109]
+Cấp độ Kỹ năng,Skill Level,Chọn cấp độ kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 110]
+Cấp độ,Level Progress,Ghi nhận cấp độ hiện tại.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 111]
+Mô Tả,Descriptions,Mô tả chi tiết nội dung.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 112]

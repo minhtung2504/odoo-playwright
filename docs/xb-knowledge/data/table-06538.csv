@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_advance_percentage`,"payment_type, advance_percentage",Advance percentage is required.; The advance percentage must be between 0 and 100.,xb_account_ipc/models/construction_ipc.py:155,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 356]

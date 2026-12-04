@@ -1,0 +1,5 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_office,Tùy chỉnh Xboss,define,models/office_documentary.py:10,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 19]
+cc1_document,Tùy chỉnh Xboss,extend,models/office_documentary.py:8,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 20]
+hotfix_golive_ce,Tùy chỉnh Xboss,extend,models/office_documentary.py:28,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 21]
+hrr4_documentary,Tùy chỉnh Xboss,extend,models/office_documentary.py:7,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 22]

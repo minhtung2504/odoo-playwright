@@ -1,0 +1,5 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Chức danh, Skill type id, Skill id, Mong đợi","""Preferred skills should be at higher skill level than required skills""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 207]
+"Lưu thay đổi Chức danh, Skill type id, Skill id, Mong đợi","""Required skills should be at lower skill level than preferred skills""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 208]
+Lưu (ràng buộc cơ sở dữ liệu),"""Overlapped skills of the same level is not allowed!""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 209]
+Lưu (ràng buộc cơ sở dữ liệu),"""Overlapped skills of the same expectation is not allowed!""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 210]

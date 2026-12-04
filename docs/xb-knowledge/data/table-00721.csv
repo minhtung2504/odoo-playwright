@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Switch to 2 weeks calendar,ẩn khi Lịch ở chế độ 2 tuần,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 232]
+Switch to 1 week calendar,ẩn khi không Lịch ở chế độ 2 tuần,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 233]
+%(resource_calendar_leaves_action_from_calendar)d,luôn hiện,no one,-,có,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 234]
+%(resource_resource_action_from_calendar)d,luôn hiện,user,-,có,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 235]
+action_open_contracts,luôn hiện,hr contract manager,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 236]
+%(resource_calendar_global_leaves_action_from_calendar)d,luôn hiện,-,-,có,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 237]

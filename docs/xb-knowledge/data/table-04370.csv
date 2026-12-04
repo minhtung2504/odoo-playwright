@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 138]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 139]
+`xb_hr_payroll.group_hr_payroll_manager`,Administrator,"xb_hr_payroll.group_hr_payroll_user, hr_contract.group_hr_contract_manager",[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 140]
+`xb_hr_payroll_administrative_region.xb_hr_payroll.group_hr_payroll_manager`,-,xb_administrative_region.group_administrative_region_manager,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 141]

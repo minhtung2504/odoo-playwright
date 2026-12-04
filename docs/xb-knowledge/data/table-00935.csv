@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 132]
+Quốc gia,Country Id,Quốc gia,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 133]
+Tỉnh,State Id,Tỉnh,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 134]
+Quận/Huyện,District Id,Quận/Huyện,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 135]
+Phường/Xã,Ward Id,Phường/Xã,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 136]
+Đường,Street,Đường,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 137]

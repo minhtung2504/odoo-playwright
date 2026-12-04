@@ -1,0 +1,12 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Tên sản phẩm - diễn giải,-,`line.product_template_id.name or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 72]
+Tên sản phẩm - diễn giải,-,`line.name or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 73]
+Số cây/cuộn,-,`line.secondary_qty if line.use_secondary_unit else ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 74]
+Chiều dài (m),-,`line.product_template_id.length if line.product_template_id.length > 0 else ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 75]
+Barem(Kg/cây),-,`(line.product_uom_qty / line.secondary_qty) if line.secondary_qty > 0 and line.use_secondary_unit else '-'`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 76]
+Khối lượng tạm tính (Kg),-,`line.product_uom_qty or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 77]
+Đơn giá (đ/kg),-,`line.price_unit or '-'`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 78]
+Thành tiền,-,`line.price_subtotal or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 79]
+Ghi chú,-,`line.note or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 80]
+(cột 2),-,`line.note_type_id.name or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 81]
+(cột 4),-,`line.content or ''`,[?],[?],[?],[?],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md – dòng 82]

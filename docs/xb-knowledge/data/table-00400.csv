@@ -1,0 +1,12 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Tác vụ công việc,-,Người dùng; Văn thư,70,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 171]
+Công văn,Công văn,-,không,50,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 172]
+Công văn → Công văn nội bộ,Công văn nội bộ,Công văn nội bộ,không,40,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 173]
+Công văn → Công văn đi,Công văn đi,Công văn đi,không,100,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 174]
+Công văn → Công văn đến,Công văn đến,Công văn đến,không,70,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 175]
+Công văn → Quyết Định CC1,Quyết Định CC1,Quyết Định CC1,không,120,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 176]
+Công văn → Quyết Định HĐQT,Quyết Định HĐQT,Quyết Định HĐQT,không,140,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 177]
+Cấu hình,Cấu hình,-,không,80,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 178]
+Cấu hình → Loại công văn,Loại công văn,Loại công văn,Cán bộ,50,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 179]
+Cấu hình → Thẻ phân loại tài liệu,Thẻ phân loại tài liệu,Thẻ,Cán bộ,100,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 180]
+Tất cả công việc,Tất cả công việc,Tất cả công việc,Người dùng,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 181]

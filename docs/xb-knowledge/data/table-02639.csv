@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2788]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2789]
+`xb_approval_document.group_xb_approval_user`,Approval Document User,-,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2790]
+`xb_approval_document.group_xb_approval_admin`,Approval Document Admin,xb_approval_document.group_xb_approval_user,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2791]

@@ -1,0 +1,9 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`team_id`,`_compute_team_id`,Có,appointment_type_id,xb_appointment/models/appointment_appointment.py:90,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 80]
+`end_time`,`_compute_end_time`,Có,"start_time, duration",xb_appointment/models/appointment_appointment.py:103,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 81]
+`duration`,`_compute_duration`,Có,"start_time, end_time",xb_appointment/models/appointment_appointment.py:95,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 82]
+`duration_display`,`_compute_duration_display`,Không,duration,xb_appointment/models/appointment_appointment.py:112,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 83]
+`alarm_ids`,`_compute_alarm_ids`,Có,appointment_type_id,xb_appointment/models/appointment_appointment.py:117,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 84]
+`overlap_warning_msg`,`_compute_overlap_warning_msg`,Có,"start_time, end_time, user_id",xb_appointment/models/appointment_appointment.py:71,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 85]
+`is_hatched`,`_compute_is_hatched`,Không,state,xb_appointment/models/appointment_appointment.py:84,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 86]
+`is_striked`,`_compute_is_hatched`,Không,state,xb_appointment/models/appointment_appointment.py:84,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 87]

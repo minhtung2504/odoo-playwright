@@ -1,0 +1,9 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+Portal,có,-,-,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1307]
+Show Accounting Features - Readonly,có,-,-,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1308]
+Billing,có,có,-,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1309]
+Show Full Accounting Features,có,có,-,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1310]
+User: Own Documents Only,có,có,có,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1311]
+Administrator,có,có,có,có,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1312]
+User,có,có,-,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1313]
+Administrator,có,-,-,-,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 1314]

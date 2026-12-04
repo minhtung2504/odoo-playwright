@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_system`,Settings,"group_erp_manager, group_sanitize_override",[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 164]
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 165]
+`mail.base.group_system`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 166]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 167]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4249,Không,-,"share_expire_at, share_token",-,-,-,Only requester or approval users can manage share link.,"gọi _can_manage_share_link,_message_post_share_link_disabled,write",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2473]

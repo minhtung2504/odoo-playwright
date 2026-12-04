@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/res_company.py:186,Không,-,-,-,1,-,-,gọi _xb_ensure_date_range_postgres_sequences,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2346]

@@ -1,0 +1,6 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+Báo cáo → Chi tiết nghỉ,Chi tiết nghỉ,Chi tiết nghỉ,không,20,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 252]
+Báo cáo → Tổng hợp Nghỉ,Tổng hợp Nghỉ,Tóm tắt ngày nghỉ,không,50,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 253]
+Cấu hình → Gói nghỉ phép,Gói nghỉ phép,Gói nghỉ phép,không,4,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 254]
+Cấu hình → Ngày lễ,Ngày lễ,Ngày lễ,Master Data Config,5,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 255]
+Cấu hình → Nhóm ngày nghỉ,Nhóm ngày nghỉ,Từ khóa nhân sự,Master Data Config,2,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 256]

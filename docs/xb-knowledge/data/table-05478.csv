@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_contrib_rate`,onchange,['payroll_contribution_reg_ids'],xb_hr_payroll _onchange_payroll_contribution_reg_ids,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 35]
+`contribution_base`,onchange,['payroll_contribution_reg_ids'],xb_hr_payroll _onchange_payroll_contribution_reg_ids,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 36]
+`currency_id`,related,payroll_contribution_reg_ids.currency_id,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 37]
+`employee_contrib_rate`,onchange,['payroll_contribution_reg_ids'],xb_hr_payroll _onchange_payroll_contribution_reg_ids,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 38]
+`payroll_contribution_reg_ids`,action_context,active_ids,xb_hr_payroll hr_payroll_contrib_action_resume_action,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 39]

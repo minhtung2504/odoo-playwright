@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,material_purchase_requisitions,Tùy chỉnh Xboss,models/purchase_requisition.py:17,Có,1/0,-,-,-,-,You can not delete Purchase Requisition which is not in draft or cancelled or rejected state.,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 640]

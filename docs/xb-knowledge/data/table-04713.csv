@@ -1,0 +1,2 @@
+id,name,subject,email_to,partner_to,module,source
+email_template_payslipbatch,Payslip Batch - Send by Email,(Ref {{object.name or 'n/a' }}) // {{user.company_id.name}},-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 567]

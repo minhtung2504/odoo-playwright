@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_xb_approval_summary,Approval Summary,qweb-html,xb_approval_document_report.report_xb_approval_summary,paperformat_xb_approval_summary,xb_approval_document_report,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2738]

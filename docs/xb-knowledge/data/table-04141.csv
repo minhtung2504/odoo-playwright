@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+action_print_pa_progress_report,PA Progress Report,form,-,"{'not_selected_report': True, 'default_report_id': ref('cc1_pa.action_report_print_pa_progress_report')}",cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 86]
+action_print_pa_result_summary,PA Result Summary,form,-,"{'not_selected_report': True, 'default_report_id': ref('cc1_pa.action_report_print_pa_result_summary')}",cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 87]

@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+hr_skill_rule_employee,Employee skill: employee: read all,"[(1, '=', 1)]",['base.group_user'],"{'write': 'False', 'create': 'False', 'unlink': 'False'}",hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 166]
+hr_skill_rule_hr_user,Employee skill: HR user: read all,"[(1, '=', 1)]",['hr.group_hr_user'],-,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 167]
+hr_skill_rule_employee_update,Employee skill: employee: create/write/unlink own,"[('employee_id.user_id','=',user.id)]",['base.group_user'],{'read': 'False'},hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 168]
+hr_employee_skill_comp_rule,Employee Skill - Multi Company Rule,"[('company_id', 'in', company_ids + [False])]",-,-,cc1_hcm,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 169]

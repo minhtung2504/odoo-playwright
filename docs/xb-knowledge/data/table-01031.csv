@@ -1,0 +1,11 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Tự tính,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 149]
+Chức danh,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 150]
+Mong đợi,Người dùng nhập,mặc định Bắt buộc,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 151]
+Mô tả Kỹ năng,Tự tính,"tự tính từ Skill type id, Skill id, Cấp độ kỹ năng (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 152]
+Mô Tả,Tự lấy,lấy từ Mô tả Kỹ năng,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 153]
+Cấp độ kỹ năng,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 154]
+Chức danh,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 155]
+Cấp bậc,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 156]
+Từ ngày,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 157]
+Đến ngày,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 158]

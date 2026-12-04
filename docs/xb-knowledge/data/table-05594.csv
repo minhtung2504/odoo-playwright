@@ -1,0 +1,7 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,related,employee_id.company_id,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 70]
+`display_type`,field_default,classic,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 71]
+`line_type_group`,related,line_type_id.line_type_group,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 72]
+`name`,compute,"['line_type_id', 'university_id', 'partner_id']",cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 73]
+`partner_vat`,compute,"['partner_id', 'partner_id.vat']",cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 74]
+`res_model`,compute,['line_type_id'],xb_hr_employee_history,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 75]

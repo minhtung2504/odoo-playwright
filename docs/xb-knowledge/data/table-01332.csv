@@ -1,0 +1,6 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+-,-,**Submit**,-,Các tiểu bang không thuộc [draft],[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 118]
+-,-,**Confirm**,-,Các tiểu bang không thuộc [to_confirm],[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 119]
+-,-,**Approve**,-,Các tiểu bang không thuộc [to_approve],[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 120]
+-,-,**Cancel**,-,"Các tiểu bang không thuộc [to_confirm, to_approve, validate]",[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 121]
+-,-,**Set to Draft**,-,"Các tiểu bang không thuộc [to_confirm, cancel]",[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 122]

@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên của phúc lợi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 144]
+Số tiền hàng tháng,Amount,Số tiền hàng tháng cho phúc lợi này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 145]
+Giới hạn Thấp,Lower Bound,Giới hạn thấp được chủ sử dụng cho phép.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 146]
+Giới hạn Trên,Upper Bound,Giới hạn trên được chủ sử dụng cho phép.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 147]
+Công ty,Company,Công ty áp dụng phúc lợi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 148]
+Tiền tệ,Currency Id,Tiền tệ sử dụng cho phúc lị.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 149]
+Chức vụ,Job Positions,"The job positions that are applied with this advantage template. when selecting this allowance template and related job position on employee contract, this allowance amount will be set as default value on contract.",Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 150]
+Nhân tố Tăng ca,Overtime Base Factor,"If enabled, advantages of this template will be added into the contract's Overtime Base Amount for overtime calculation.",Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_advantage_template.md – dòng 151]

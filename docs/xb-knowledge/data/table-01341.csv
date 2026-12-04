@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Phiếu lương,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 141]
+Quy tắc Thuế TNCN,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 142]
+Chính sách thuế,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 143]
+Thuế Luỹ tiến,Hệ thống điền,-,-,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 144]
+Tiền tệ,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 145]
+Cơ sở tính thuế,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 146]
+Thu nhập bị tính thuế,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 147]
+Thuế suất,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 148]
+Giá trị Thuế,Tự tính,"tự tính từ Cơ sở tính thuế, Thuế suất (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 149]

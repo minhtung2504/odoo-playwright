@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,bryntum_gantt,Tùy chỉnh Xboss,models/project_task.py:136,Không,-,gantt_calendar_flex,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 933]
+2,hotfix_bryntum_gantt_2,Tùy chỉnh Xboss,models/project_task.py:8,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 934]

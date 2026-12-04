@@ -1,0 +1,4 @@
+Đội hỗ trợ,Yêu cầu Hỗ trợ,Chính sách SLA,Đạt được SLA,Đang diễn ra SLA,Thất bại SLA,Ngày tạo,Công ty,source
+Đội A,TK-001,SLA-01,1,0,0,2023-10-01,Co.A,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 98]
+Đội A,TK-002,SLA-01,0,1,0,2023-10-02,Co.A,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 99]
+Đội B,TK-003,SLA-02,0,0,1,2023-10-03,Co.B,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 100]

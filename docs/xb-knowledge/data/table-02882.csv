@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+approval_request_menu_my,My Requests,-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 979]
+approval_request_to_review_menu,Approvals to Review,-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 980]
+approval_request_menu,All Approvals,-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 981]

@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Nhập tên của loại tài liệu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 144]
+Kiểu,Type,Chọn loại tài liệu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 145]
+Mô tả,Description,Nhập mô tả chi tiết về loại tài liệu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 146]
+Số ngày báo trước,Days to Notify,Số ngày hệ thống tự động gửi thông báo trước khi tài liệu hết hạn.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 147]
+Được giữ bởi,Being kept by,Chọn người chịu trách nhiệm giữ tài liệu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 148]
+Trả lại sau khi chấm dứt,Return Upon Termination,The default value for the documents of this type to indicate if the origin of the document should be returned to its owner upon termination,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 149]

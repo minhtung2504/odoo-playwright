@@ -1,0 +1,9 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`(mọi người)`,----,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 809]
+`base.group_user`,----,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 810]
+`group_survey_user`,RWCD,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 811]
+`group_survey_manager`,RWCD,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 812]
+`base.group_user`,R---,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 813]
+`xb_hr_appraisal.group_hr_appraisal_manager`,RWCD,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 814]
+`group_survey_sop_manager`,RWCD,cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 815]
+`hr_recruitment.group_hr_recruitment_manager`,RWCD,xb_hr_recruitment_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 816]

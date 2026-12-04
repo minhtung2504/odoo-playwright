@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_res_company_form,Companies,"tree,kanban,form","[('parent_id', '=', False)]",-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2703]

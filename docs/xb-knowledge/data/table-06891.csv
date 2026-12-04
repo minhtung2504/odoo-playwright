@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_sub_job_costing,Job Cost Sheets,menu_job_cost_managmt,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 763]

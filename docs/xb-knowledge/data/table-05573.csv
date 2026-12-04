@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,report/timesheets_analysis_report.py:32,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 63]
+2,xb_hr_timesheet_timer,Tùy chỉnh Xboss,report/timesheets_analysis_report.py:12,Có,0/0,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 64]
+3,xb_hr_timesheet_approval,Tùy chỉnh Xboss,report/timesheets_analysis_report.py:12,Có,0/0,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 65]
+4,xb_project_timesheet_leave,Tùy chỉnh Xboss,report/timesheets_analysis_report.py:10,Có,0/2,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 66]
+5,xb_hr_payroll_timesheet_wfh,Tùy chỉnh Xboss,report/timesheets_analysis_report.py:10,Có,0/2,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 67]

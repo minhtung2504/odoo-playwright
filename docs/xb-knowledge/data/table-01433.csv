@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Mức tin cậy,source
+HT-NS-129,Mẫu in đọc thẳng giá trị trên danh sách có thể gồm nhiều bản ghi (9 ô),"Chứng từ có từ 2 bản ghi con trở lên (ví dụ nhiều nhân viên, nhiều dòng) thì in bị lỗi; không có bản ghi con thì ô để trống",Cao,[Code],[NGUỒN: docs/nhan_su_luong/reports/ds_hop_dong_hien_hanh.md – dòng 157]

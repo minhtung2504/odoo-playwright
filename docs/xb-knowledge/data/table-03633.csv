@@ -1,0 +1,10 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`action_get_dropbox_auth_code`,object,-,-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 120]
+-,`action_get_dropbox_auth_code`,object,-,-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 121]
+-,`action_get_gdrive_auth_code`,object,-,-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 122]
+-,`action_get_gdrive_auth_code`,object,-,-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 123]
+-,`action_get_onedrive_auth_code`,object,-,-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 124]
+-,`action_get_onedrive_auth_code`,object,-,-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 125]
+Test Connection,`action_sftp_connection`,object,"backup_destination not in ('ftp', 'sftp')",-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 126]
+Test Connection,`action_nextcloud`,object,backup_destination != 'next_cloud',-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 127]
+Test Connection,`action_s3cloud`,object,backup_destination != 'amazon_s3',-,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 128]

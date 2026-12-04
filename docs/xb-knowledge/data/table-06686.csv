@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`project.group_project_user`,User,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 108]
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 109]

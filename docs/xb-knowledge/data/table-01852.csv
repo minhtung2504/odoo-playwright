@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_sale_report,Tùy chỉnh Xboss,models/sale_order.py:6,Có,0/11,"contact, index_map, salesperson_contact_display, salesperson_contact_display_static_dept, salesperson_department_name",-,-,1,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2400]

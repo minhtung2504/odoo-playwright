@@ -1,0 +1,5 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Chuẩn bị ghi đè,True,-,-,-,-,hr_skills:12,cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 26]
+Sequence,`sequence`,Integer,Chuẩn Odoo,-,-,10,-,-,hr_skills:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 27]
+Model,`model_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,ir.model,xb_hr_employee_history:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 28]
+Group,`line_type_group`,Selection,Tùy chỉnh Xboss,True,-,other,-,`project` = Project; `experience` = Experience; `education` = Education; `certificate` = Certificate; `other` = Other,cc1_hcm_recruitment:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 29]

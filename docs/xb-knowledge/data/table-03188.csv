@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,maintenance,Chuẩn Odoo,models/maintenance.py:176,Có,0/2,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 141]
+2,hr_maintenance,Chuẩn Odoo,models/equipment.py:45,Có,0/2,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 142]
+3,xb_hr_maintenance,Tùy chỉnh Xboss,models/equipment.py:54,Có,1/0,code,tạo ?,-,-,-,ghi đè chuẩn; gọi _get_random_code_strings,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 143]

@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state not in ['draft'],-,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 112]
+Approve,`action_approve`,object,state not in ['submitted'],oi_risk_management.group_risk_manager,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 113]
+Reject,`action_reject`,object,state not in ['submitted'],oi_risk_management.group_risk_manager,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 114]
+Reset to draft,`action_draft`,object,"state not in ['approved', 'rejected', 'submitted']",oi_risk_management.group_risk_manager,Reset to draft ?,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 115]
+-,`action_open_versions`,object,original_risk_id != False,-,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 116]
+Change Status,`action_change_status`,object,-,-,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 117]

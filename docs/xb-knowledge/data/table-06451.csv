@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_issue_next_stage,Tùy chỉnh Xboss,models/project_issue.py:27,Không,-,-,-,-,-,-,ref xb_project_issue_next_stage.issue_assign_to_next_stage_view; mở issue.next.stage; gọi get_next_stage_id,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 689]

@@ -1,0 +1,4 @@
+Thành phần,Quan hệ,Ghi chú,source
+Thời gian làm việc,Danh sách dòng con của chứng từ,Chi tiết Công việc,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 345]
+Ngày nghỉ,Danh sách dòng con của chứng từ,Chi tiết ngày nghỉ của tài nguyên,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 346]
+Thời gian nghỉ chung,Danh sách dòng con của chứng từ,Chi tiết ngày nghỉ của tài nguyên,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 347]

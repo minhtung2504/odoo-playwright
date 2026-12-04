@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_web_approval/models/web_approval.py:699 init,"2 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 173]
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:690,Trường method không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 174]
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:691,Trường action_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 175]
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:694,Trường approved không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 176]
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:695,Trường group_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 177]

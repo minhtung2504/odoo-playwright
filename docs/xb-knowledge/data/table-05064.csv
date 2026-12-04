@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`skill_level_ids`,`_compute_skill_level_ids`,Có,skill_type_id.skill_level_ids,xb_hr_skill_framework/models/hr_skill.py:24,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 50]

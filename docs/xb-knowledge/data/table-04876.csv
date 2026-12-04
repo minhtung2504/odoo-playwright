@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_payroll/wizard/hr_payroll_payslips_edit_inputs_salary.py:49,Trường wizard_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 87]
+field_not_on_view,Thấp,xb_hr_payroll/wizard/hr_payroll_payslips_edit_inputs_salary.py:50,Trường struct_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 88]
+field_not_on_view,Thấp,xb_hr_payroll/wizard/hr_payroll_payslips_edit_inputs_salary.py:51,Trường salary_rule_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 89]
+field_not_on_view,Thấp,xb_hr_payroll/wizard/hr_payroll_payslips_edit_inputs_salary.py:52,Trường amount không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 90]
+field_not_on_view,Thấp,xb_hr_payroll/wizard/hr_payroll_payslips_edit_inputs_salary.py:53,Trường description không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 91]

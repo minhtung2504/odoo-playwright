@@ -1,0 +1,7 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_employee_documents:10,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 25]
+Type,`type`,Selection,Tùy chỉnh Xboss,True,-,national_id,-,`national_id` = National ID; `passport` = Passport; `hr_contract` = Labor Contract; `social` = Social Related Docs; `others` = Others,xb_employee_documents:11,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 26]
+Description,`description`,Text,Tùy chỉnh Xboss,-,-,-,-,-,xb_employee_documents:19,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 27]
+Days to Notify,`days_to_notify`,Integer,Tùy chỉnh Xboss,True,-,7,-,-,xb_employee_documents:20,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 28]
+Being kept by,`kept_by`,Selection,Tùy chỉnh Xboss,True,-,employee,-,`employee` = Employee; `company` = The Company,xb_employee_documents:23,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 29]
+Return Upon Termination,`return_upon_termination`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,xb_employee_documents:29,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 30]

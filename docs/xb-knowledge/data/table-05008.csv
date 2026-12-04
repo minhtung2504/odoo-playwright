@@ -1,0 +1,3 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `check_level_progress`,CHECK(level_progress BETWEEN 0 AND 100),Progress should be a number between 0 and 100.,hr_skills/models/hr_skill_level.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 43]
+SQL `name_skill_type_id_unique`,"UNIQUE(skill_type_id, name)",The level name must be unique for each skill type.,xb_hr_skill_framework/models/hr_skill_level.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 44]

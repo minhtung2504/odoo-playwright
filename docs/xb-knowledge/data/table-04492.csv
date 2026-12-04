@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`appraisal_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.appraisal,xb_hr_appraisal:60,-,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 25]
+User Contents,`user_body`,Html,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_appraisal:61,-,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 26]
+Author,`author_id`,Many2one,Tùy chỉnh Xboss,True,-,lambda self: self.env.user.partner_id.id,-,res.partner,xb_hr_appraisal:62,-,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 27]
+Appraisal Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.employee,xb_hr_appraisal:66,-,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 28]
+Recipients,`recipient_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,res.partner,xb_hr_appraisal:67,-,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 29]

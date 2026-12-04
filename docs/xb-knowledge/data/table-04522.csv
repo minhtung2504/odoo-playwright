@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 123]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 124]
+`hr.group_hr_user`,Officer: Manage all employees,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 125]
+`hr.group_hr_manager`,Administrator,group_hr_user,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 126]

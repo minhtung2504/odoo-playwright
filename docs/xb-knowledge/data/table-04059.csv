@@ -1,0 +1,9 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,xb_hr_skill_framework/report/hr_employee_skill_report.py:239 init,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 137]
+raw_sql,Cao,xb_hr_skill_framework/report/hr_employee_skill_report.py:239 init,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 138]
+field_not_on_view,Thấp,xb_hr_skill_framework/report/hr_employee_skill_report.py:24,Trường grade_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 139]
+field_not_on_view,Thấp,xb_hr_skill_framework/report/hr_employee_skill_report.py:26,Trường role_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 140]
+field_not_on_view,Thấp,xb_hr_skill_framework/report/hr_employee_skill_report.py:28,Trường expectation không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 141]
+field_not_on_view,Thấp,xb_hr_skill_framework/report/hr_employee_skill_report.py:49,Trường required_skill_progress không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 142]
+field_not_on_view,Thấp,xb_hr_skill_framework/report/hr_employee_skill_report.py:63,Trường next_skill_progress không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 143]
+overrides_core,Thông tin,xb_hr_skill_framework/report/hr_employee_skill_report.py:239 init,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 144]

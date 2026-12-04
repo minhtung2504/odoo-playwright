@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+hr_discipline_menu_view,Disciplines,hr.menu_hr_root,xb_hr_discipline.group_hr_discipline_user,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 222]

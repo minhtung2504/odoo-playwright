@@ -1,0 +1,2 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Payroll Contribution Register,`payroll_contribution_reg_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,hr.payroll.contribution.register,xb_hr_payroll:9,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_suspend.md – dòng 25]

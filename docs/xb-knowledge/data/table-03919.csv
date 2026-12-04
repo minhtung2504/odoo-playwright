@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:387,Không,-,-,-,-,2,Can't find any generic route %s.,ref xml_id,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 338]

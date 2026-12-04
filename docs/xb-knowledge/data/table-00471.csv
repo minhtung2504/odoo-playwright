@@ -1,0 +1,2 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+(trường),-,`o.name`,Cột cho biết tên của tài liệu.,Lấy từ trường tên tài liệu (o.name).,Tên tài liệu (o.name),[Code],[NGUỒN: docs/he_thong_cntt/reports/ma_qr_bao_cao_tai_lieu.md – dòng 70]

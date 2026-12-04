@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`xb_sign.group_sign_user`,User: Own Templates,base.group_user,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 603]
+`xb_sign.group_sign_manager`,Administrator,xb_sign.group_sign_user,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 604]

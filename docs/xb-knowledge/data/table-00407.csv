@@ -1,0 +1,7 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Xuất nhập khẩu,-,Người dùng,30,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 261]
+Cấu hình,Cấu hình,-,Người dùng,100,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 262]
+Cấu hình → Thiết lập,Thiết lập,Cấu hình xuất/nhập khẩu,không,0,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 263]
+Cấu hình → Thuế,Thuế,Thuế,Người dùng,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 264]
+Hồ sơ thông quan,Hồ sơ thông quan,-,Người dùng,2,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 265]
+Hồ sơ thông quan → Yêu cầu thông quan nhập khẩu,Yêu cầu thông quan nhập khẩu,Yêu cầu thông quan nhập khẩu,Người dùng,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 266]

@@ -1,0 +1,8 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_pa_kpi,Tùy chỉnh Xboss,models/hr_appraisal.py:7,Không,-,-,-,-,-,No KPI Assessment found,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 292]
+2,cc1_pa_kpi_toppion,Tùy chỉnh Xboss,models/hr_appraisal.py:9,Có,0/4,is_synced_from_toppion,-,-,-,-,gọi _get_data_kpi_toppion,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 293]
+3,hotfix_cc1_pa_kpi_toppion_7,Tùy chỉnh Xboss,models/hr_appraisal.py:8,Có,0/2,-,-,-,-,-,gọi _get_data_kpi_toppion,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 294]
+4,hotfix_cc1_pa_kpi_toppion_8,Tùy chỉnh Xboss,models/hr_appraisal.py:8,Có,0/2,-,-,-,-,-,gọi _get_data_kpi_toppion,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 295]
+5,hotfix_cc1_pa_kpi_toppion_4,Tùy chỉnh Xboss,models/hr_appraisal.py:8,Có,0/2,-,-,-,-,-,gọi _get_data_kpi_toppion,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 296]
+6,hotfix_cc1_pa_kpi_toppion_5,Tùy chỉnh Xboss,models/hr_appraisal.py:8,Có,0/2,-,-,-,-,-,gọi _get_data_kpi_toppion,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 297]
+7,hotfix_cc1_pa_kpi_toppion_6,Tùy chỉnh Xboss,models/hr_appraisal.py:8,Có,0/2,-,-,-,-,-,gọi _get_data_kpi_toppion,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 298]

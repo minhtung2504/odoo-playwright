@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-DA-019,Trường Đường dẫn cấp trên không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/project_role.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 91]
+HT-DA-020,Trường Vai trò con không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/project_role.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 92]

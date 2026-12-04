@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/document_document.py:17,Không,-,-,-,-,-,-,"gọi _get_convertible_pdf_quick_preview_link,_get_image_quick_preview_link,_get_pdf_quick_preview_link,_get_text_quick_preview_link,_is_convertible_pdf_previewable_file,_is_image_previewable_file",[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 445]

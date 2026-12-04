@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Root Sale Order,Người dùng nhập,-,Luôn bắt buộc,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 168]
+Change Lines,Người dùng nhập,-,-,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 169]
+Related stock transfers,Hệ thống điền,-,-,Không sửa tay,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 170]
+Currency,Tự lấy,lấy từ Root Sale Order,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 171]
+Root Contract,Tự lấy,lấy từ Root Sale Order,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 172]

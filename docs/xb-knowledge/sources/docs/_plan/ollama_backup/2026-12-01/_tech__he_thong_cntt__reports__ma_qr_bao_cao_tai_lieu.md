@@ -1,0 +1,21 @@
+# Hồ sơ kỹ thuật: Mã QR báo cáo tài liệu
+
+Sinh tự động bởi `xb_report.py` ngày 2026-11-30 từ `docs/_registry/reports.json` (md5 nguồn `d832df66c753aaf8d1520d1341ff54a6`). Không chép code.
+
+- report_id: `xb_document_base:action_report_document_document_qr_code`; loại: In chứng từ; model/xmlid: `xb_document_base.action_report_document_document_qr_code`
+- Tài liệu người dùng: `he_thong_cntt/reports/ma_qr_bao_cao_tai_lieu.md`
+
+## 1. Các lớp ghi đè
+
+| Module | Đã cài | Đã đăng ký | Vị trí |
+|---|---|---|---|
+| `xb_document_base` | có | có | xboss/core/xb_document_base/report/document_document_qr_code_report.xml record xb_document_base.action_report_document_document_qr_code |
+| `cc1_document` | có | có | xboss/core/cc1_document/report/document_document.xml template cc1_document.report_document_document_qr_code_explorer |
+
+## 2. Điểm vào
+
+
+## 6. File nguồn
+
+- `xboss/core/cc1_document/report/document_document.xml`
+- `xboss/core/xb_document_base/report/document_document_qr_code_report.xml`

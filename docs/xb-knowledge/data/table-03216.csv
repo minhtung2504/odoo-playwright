@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,xb_equipment_allocation/models/maintenance_equipment.py:42 action_return,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 355]
+field_not_on_view,Thấp,xb_equipment_allocation/models/maintenance_equipment.py:18,Trường last_allocate_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 356]
+field_not_on_view,Thấp,xb_equipment_allocation/models/maintenance_equipment.py:20,Trường allocation_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 357]
+field_not_on_view,Thấp,xb_stock_equipment/models/maintenance_equipment.py:28,Trường stock_move_lines không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 358]
+overrides_core,Thông tin,xb_hr_maintenance/models/equipment.py:54 create,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 359]

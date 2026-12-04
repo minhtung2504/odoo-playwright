@@ -1,0 +1,13 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Reason,`name`,Char,Chuẩn Odoo,-,-,-,-,-,resource:35,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 35]
+Company,`company_id`,Many2one,Chuẩn Odoo,-,True,lambda self: self.env.company,compute `_compute_company_id` (lưu),res.company,resource:36,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 36]
+Working Hours,`calendar_id`,Many2one,Chuẩn Odoo,-,False,-,compute `_compute_calendar_id` (lưu),resource.calendar,resource:39,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 37]
+Start Date,`date_from`,Datetime,Chuẩn Odoo,True,-,-,-,-,resource:45,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 38]
+End Date,`date_to`,Datetime,Chuẩn Odoo,True,False,-,compute `_compute_date_to` (lưu),-,resource:46,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 39]
+Resource,`resource_id`,Many2one,Chuẩn Odoo,-,-,-,-,resource.resource,resource:47,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 40]
+-,`time_type`,Selection,Chuẩn Odoo,-,-,leave,-,`leave` = Time Off; `other` = Other,resource:50,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 41]
+Holiday,`holiday`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,xb_resource:7,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 42]
+Working Period?,`is_working_day`,Boolean,Tùy chỉnh Xboss,-,-,False,-,-,xb_resource:8,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 43]
+Time Off Request,`holiday_id`,Many2one,Chuẩn Odoo,-,-,-,-,hr.leave,hr_holidays:12,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 44]
+Work Entry Type,`work_entry_type_id`,Many2one,Chuẩn Odoo,-,-,-,-,hr.work.entry.type,hr_work_entry:26,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 45]
+Public Holiday,`public_holiday_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.public.holiday,xb_hr_public_holiday:10,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 46]

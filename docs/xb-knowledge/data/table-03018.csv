@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:392,Không,-,user_permission,-,-,-,-,"gọi _get_internal_permission,_get_partner_member_permissions",[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 391]

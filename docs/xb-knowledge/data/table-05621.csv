@@ -1,0 +1,4 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Publish & Send,`action_check_emails`,object,-,-,-,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 54]
+Discard,`discard`,-,-,-,-,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 55]
+Save & Send Schedule,`action_send`,object,-,-,-,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 56]

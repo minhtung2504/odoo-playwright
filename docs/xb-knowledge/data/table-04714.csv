@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_payslip_run_comp_rule,HR Payslip Batch multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 573]

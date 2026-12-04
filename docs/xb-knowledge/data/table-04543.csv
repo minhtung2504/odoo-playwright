@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_payslip_contribution_line.py:153,Không,-,-,-,-,-,-,"gọi _get_days_in_month,_get_duration",[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 109]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_project,Chuẩn Odoo,models/project.py:172,Không,-,"domain, views",-,-,-,-,"ref sale_project.sale_order_line_view_form_editable,sale_project.view_order_line_tree_with_create,sale_project.sale_order_line_view_form_editable; gọi _fetch_sale_order_items",[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1797]

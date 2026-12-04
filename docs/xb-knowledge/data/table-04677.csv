@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_payslip_run.py:65,Không,-,"warning_we_conflict_text, warning_we_no_exists_text, warning_we_no_validate_text",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 337]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/stock_warehouse.py:216,Có,2/1,-,-,-,1,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 444]

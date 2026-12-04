@@ -1,0 +1,13 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 461]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 462]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 463]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 464]
+`project.group_project_user`,User,base.group_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 465]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 466]
+`stock.group_stock_user`,User,base.group_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 467]
+`stock.group_stock_manager`,Administrator,group_stock_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 468]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 469]
+`xb_product_return_reason_stock.stock.group_stock_user`,-,xb_product_return_reason.group_return_reason_manager,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 470]
+`sale_management.base.group_user`,-,sale_management.group_sale_order_template,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 471]
+`sale_timesheet.base.group_user`,-,uom.group_uom,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 472]

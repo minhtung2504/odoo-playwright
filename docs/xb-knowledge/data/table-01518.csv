@@ -1,0 +1,4 @@
+Nhân viên,Công ty,Phòng ban,Kỹ năng,Loại kỹ năng,Cấp độ kỹ năng trước đó,Tiến độ kỹ năng trước đó,Cấp độ kỹ năng hiện tại,Tiến độ kỹ năng hiện tại,Xác minh,Trình tự tiến triển,Tiến triển,source
+NV01,Công ty A,Phòng IT,Lập trình,Kỹ thuật,2,0.5,3,0.8,Đã hoàn thành,1,improvement,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_ky_nang_danh_gia.md – dòng 91]
+NV02,Công ty A,Phòng HR,Giao tiếp,Kỹ năng mềm,1,0.3,1,0.3,Giữ nguyên,4,same,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_ky_nang_danh_gia.md – dòng 92]
+NV03,Công ty A,Phòng Sale,Đàm phán,Kỹ năng mềm,-,-,2,0.6,Mới thêm,2,just_added,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_ky_nang_danh_gia.md – dòng 93]

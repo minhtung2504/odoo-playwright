@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_hr_payroll,Tùy chỉnh Xboss,define,models/hr_advantage_template.py:6,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 19]
+xb_hr_overtime_payroll,Tùy chỉnh Xboss,extend,models/hr_advantage_template.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 20]

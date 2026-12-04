@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+attendance_device_qrcode_issue_log_menu,Attendance Device Qrcode Issue Logs,xb_attendance_device.attendace_device_menu,xb_attendance_device.group_attendance_devices_manager,xb_attendance_device_qrcode_log,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_qrcode_issue_log.md – dòng 44]

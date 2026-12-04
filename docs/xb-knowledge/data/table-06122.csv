@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:826,Không,-,-,-,-,-,-,"gọi _get_milestones,_get_profitability_labels,_get_profitability_sequence_per_invoice_type,_get_stat_buttons,_get_user_values,_show_profitability",[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 627]
+2,sale_project,Chuẩn Odoo,models/project.py:426,Có,0/1,-,-,-,-,-,gọi _get_sale_items,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 628]
+3,sale_timesheet,Chuẩn Odoo,models/project.py:331,Có,0/1,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 629]

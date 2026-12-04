@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock_picking_auto_create_lot,Tùy chỉnh Xboss,models/stock_picking_type.py:12,Không,-,"auto_create_lot, use_create_lots, use_existing_lots",-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 310]

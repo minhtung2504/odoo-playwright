@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4977,Không,-,-,-,-,-,-,"gọi _get_all_pipeline_participant_user_ids,_get_open_lifecycle_participant_user_ids",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 882]

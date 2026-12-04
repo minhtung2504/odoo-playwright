@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 87]
+`xb_hr_discipline.group_hr_discipline_user`,RWC-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 88]
+`xb_hr_discipline.group_hr_discipline_manager`,RWCD,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 89]

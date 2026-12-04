@@ -1,0 +1,7 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 38]
+`employee_id`,field_default,lambda self: self.env.user.employee_id,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 39]
+`name`,field_default,New,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 40]
+`name`,create_override,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 41]
+`plan_id`,compute,['employee_id'],xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 42]
+`state`,field_default,draft,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 43]

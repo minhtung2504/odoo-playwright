@@ -1,0 +1,4 @@
+Tên,Log đơn bán,Ngày đặt hàng,Ngày kết thúc,Khách hàng,Đơn bán,MRR,MRR thuê bao mới,MRR gia tăng,Kiểu,ARR,source
+Gói 100GB,LOG001,01/01/2024,01/01/2025,Khách A,SO001,1000,800,200,Cá nhân,12000,[NGUỒN: docs/ban_hang/reports/phan_tich_mrr_thue_bao.md – dòng 86]
+Gói 500GB,LOG002,02/01/2024,02/01/2025,Khách B,SO002,5000,3000,2000,Doanh nghiệp,60000,[NGUỒN: docs/ban_hang/reports/phan_tich_mrr_thue_bao.md – dòng 87]
+Gói 1TB,LOG003,03/01/2024,03/01/2025,Khách C,SO003,10000,7000,3000,Doanh nghiệp,120000,[NGUỒN: docs/ban_hang/reports/phan_tich_mrr_thue_bao.md – dòng 88]

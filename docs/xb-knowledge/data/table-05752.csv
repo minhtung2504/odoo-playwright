@@ -1,0 +1,2 @@
+Mã,Tên,Tiền tố,Số chữ số,Theo kỳ,Module,source
+purchase.requisition.seq,Purchase Requisition Sequence,EPR,5,-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 721]

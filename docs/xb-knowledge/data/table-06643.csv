@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_ipc,Tùy chỉnh Xboss,models/construction_ipc.py:437,Không,-,boq_line_ids,tạo construction.ipc; tạo ?,-,-,-,"gọi _prepare_boq_line_ids_interim_payment_recovery,_prepare_ipc_interim_payment_recovery",[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1097]

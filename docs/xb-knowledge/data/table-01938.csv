@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:89,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 972]
+2,account,Chuẩn Odoo,models/company.py:209,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 973]

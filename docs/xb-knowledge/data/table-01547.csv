@@ -1,0 +1,9 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,source
+Tên cuộc thi,Name,`name`,Tên của cuộc thi,Lấy từ trường Tên (`name`),Tên của cuộc thi (`name`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 46]
+Trạng thái,Status,`status`,Trạng thái hiện tại của cuộc thi,Lấy từ trường Trạng thái (`status`),Trạng thái (`status`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 47]
+Mô tả,Description,`description`,Nội dung mô tả cuộc thi,Lấy từ trường Mô tả (`description`),Mô tả (`description`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 48]
+Ngày bắt đầu,Start Date,`start_date`,Ngày bắt đầu cuộc thi,Lấy từ trường Ngày bắt đầu (`start_date`),Ngày bắt đầu (`start_date`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 49]
+Ngày kết thúc,End Date,`end_date`,Ngày kết thúc cuộc thi,Lấy từ trường Ngày kết thúc (`end_date`),Ngày kết thúc (`end_date`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 50]
+Mã đăng ký,Code,`code`,Mã định danh của bản đăng ký,Lấy từ trường Mã (`code`),Mã (`code`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 51]
+Tên đăng ký,Name,`name`,Tên của bản đăng ký,Lấy từ trường Tên (`name`),Tên (`name`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 52]
+Số phiếu bầu,Vote Count,`vote_count`,Tổng số phiếu bầu nhận được,Lấy từ trường Số phiếu bầu (`vote_count`),Số phiếu bầu (`vote_count`),[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 53]

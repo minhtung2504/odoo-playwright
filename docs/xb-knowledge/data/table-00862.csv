@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Dòng Kế hoạch Tăng ca,Overtime Plan Line,Chọn dòng kế hoạch tăng ca cụ thể.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_overtime_plan_line_match.md – dòng 119]
+Kế hoạch Tăng ca,Overtime Plan,Chọn kế hoạch tăng ca.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_overtime_plan_line_match.md – dòng 120]
+Ngày bắt đầu,Start Date,Chọn ngày bắt đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_overtime_plan_line_match.md – dòng 121]
+Ngày Kết thúc,End Date,Nhập ngày kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_overtime_plan_line_match.md – dòng 122]
+Giờ hợp lệ,Match Hours,Số giờ làm việc thực tế khớp với kế hoạch.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_overtime_plan_line_match.md – dòng 123]
+Số Giờ không hợp lệ,Unmatched Hours,Số giờ làm việc thực tế không khớp với kế hoạch.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_overtime_plan_line_match.md – dòng 124]

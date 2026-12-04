@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,resource,Chuẩn Odoo,models/resource_calendar_leaves.py:82,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 141]
+2,hr_work_entry,Chuẩn Odoo,models/resource.py:30,Có,0/2,work_entry_type_id,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 142]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:465,Không,-,"access_token, state",tạo sign.log,-,2,-,activity_unlink; gọi _default_access_token,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 474]

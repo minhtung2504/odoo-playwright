@@ -1,0 +1,13 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`share_link`,`_compute_share_link`,Không,request_item_ids.access_token,xb_sign/models/sign_request.py:191,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 115]
+`nb_wait`,`_compute_stats`,Có,request_item_ids.state,xb_sign/models/sign_request.py:162,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 116]
+`nb_closed`,`_compute_stats`,Có,request_item_ids.state,xb_sign/models/sign_request.py:162,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 117]
+`nb_total`,`_compute_stats`,Có,request_item_ids.state,xb_sign/models/sign_request.py:162,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 118]
+`progress`,`_compute_progress`,Không,request_item_ids.state,xb_sign/models/sign_request.py:169,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 119]
+`start_sign`,`_compute_progress`,Không,request_item_ids.state,xb_sign/models/sign_request.py:169,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 120]
+`integrity`,`_compute_hashes`,Không,-,xb_sign/models/sign_request.py:343,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 121]
+`request_item_infos`,`_compute_request_item_infos`,Không,"request_item_ids.state, request_item_ids.partner_id.name",xb_sign/models/sign_request.py:176,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 122]
+`completion_date`,`_compute_progress`,Không,request_item_ids.state,xb_sign/models/sign_request.py:169,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 123]
+`cc_partner_ids`,`_compute_cc_partners`,Không,message_follower_ids.partner_id,xb_sign/models/sign_request.py:186,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 124]
+`need_my_signature`,`_compute_need_my_signature`,Không,uid,xb_sign/models/sign_request.py:147,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 125]
+`reminder`,`_compute_reminder`,Có,"reminder_count, reminder_unit",xb_sign/models/sign_request.py:129,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 126]

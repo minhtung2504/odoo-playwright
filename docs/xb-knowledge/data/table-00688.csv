@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Theo nhân viên,Quản lý theo cá nhân,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 178]
+Theo Công ty,Quản lý theo pháp nhân,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 179]
+Theo phòng ban,Quần lý theo đơn vị hành chính,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 180]
+Theo thẻ nhân viên,Quản lý theo thẻ định danh,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 181]

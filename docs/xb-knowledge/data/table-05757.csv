@@ -1,0 +1,7 @@
+Hạng mục,Bằng chứng,source
+Module,"`xb_inter_company_base`, `xb_inter_company_invoice`, `xb_inter_company_sale_purchase(_stock, _contract)`, `xb_features_activate_inter_company`; không module trading/PAKD nào phụ thuộc",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 36]
+SO → PO,`create_if_not_exist_inter_company_purchase_order` / `inter_company_create_purchase_order` `xb_inter_company_sale_purchase/models/sale_order.py:26-89`; cũng chạy khi gửi email `:12-17`,[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 37]
+PO → SO,"`_generate_inter_comp_sale_order` `purchase_order.py:31-63`, `72-141`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 38]
+Hóa đơn,`xb_inter_company_sale_purchase/models/account_move.py:7-20`; chặn bill PO tự sinh `purchase_order.py:143-147`,[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 39]
+Hủy,"Chỉ nhắn chatter `sale_order.py:19-24`, `purchase_order.py:13-18`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 40]
+Lỗi,"`action_invoice_create` `sale_order.py:111-115` là tên hàm Odoo ≤12, Odoo 17 không gọi (đã kiểm lại 2026-11-29); `button_approve` không kiểm `company_id.inter_company_sale_purchase` `purchase_order.py:53`; điều kiện `button_confirm` bị comment `:42-45`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 41]

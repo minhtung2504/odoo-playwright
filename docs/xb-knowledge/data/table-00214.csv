@@ -1,0 +1,5 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-DA-060,Trường Phân loại không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/executed_value_after_vat.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 279]
+HT-DA-061,Trường IPC không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/executed_value_after_vat.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 280]
+HT-DA-062,Trường Giá trị thực hiện trước đó không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/executed_value_after_vat.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 281]
+HT-DA-063,Trường Giá trị thực hiện hiện tại không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/executed_value_after_vat.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 282]

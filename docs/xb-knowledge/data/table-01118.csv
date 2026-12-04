@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên của bản ghi.,Chuẩn bị ghi đè,[NGUỒN: docs/nhan_su_luong/models/hr_leave_mandatory_day.md – dòng 141]
+Công ty,Company Id,Công ty quản lý bản ghi.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_leave_mandatory_day.md – dòng 142]
+Ngày bắt đầu,Start Date,Ngày bắt đầu của bản ghi.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_leave_mandatory_day.md – dòng 143]
+Ngày kết thúc,End Date,Ngày kết thúc của bản ghi.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_leave_mandatory_day.md – dòng 144]
+Màu sắc,Color,-,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_leave_mandatory_day.md – dòng 145]
+Phòng ban,Departments,Các phòng ban liên quan.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_leave_mandatory_day.md – dòng 146]

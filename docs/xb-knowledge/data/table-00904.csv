@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 206]
+Hr Award User,có,có,có,-,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 207]
+Hr Award Manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 208]

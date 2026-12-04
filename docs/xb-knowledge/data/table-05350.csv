@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_question.py:349,Không,-,"validation_email, validation_length_max, validation_length_min, validation_max_date, validation_max_datetime, validation_max_float_value, validation_min_date, validation_min_datetime, validation_min_f",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 405]

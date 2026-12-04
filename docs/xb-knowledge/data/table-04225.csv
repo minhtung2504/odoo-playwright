@@ -1,0 +1,11 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+env_ref,Trung bình,hr_linkedin_recruitment/models/hr_job.py:52 share_linkedin,Tham chiếu cứng: hr_linkedin_recruitment.provider_linkedin,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 662]
+sudo,Trung bình,xb_hr_recruitment_request/models/hr_job.py:33 set_recruit,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 663]
+sensitive_button_no_group,Trung bình,hr_linkedin_recruitment/views/hr_job_linkedin_likes_comments_views.xml view_hr_job_form,Nút View Posts (view_shared_post) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 664]
+todo_debug,Thấp,hr_linkedin_recruitment/models/hr_job.py:47 _get_linkedin_post_redirect_uri,Có TODO/FIXME hoặc lệnh print,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 665]
+field_not_on_view,Thấp,xb_hr_rank/models/hr_job.py:12,Trường role_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 666]
+field_not_on_view,Thấp,xb_hr_rank/models/hr_job.py:14,Trường grade_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 667]
+field_not_on_view,Thấp,xb_hr_recruitment_request/models/hr_job.py:7,Trường recuitment_request_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 668]
+field_not_on_view,Thấp,xb_hr_recruitment_request/models/hr_job.py:12,Trường recuitment_requests_count không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 669]
+field_not_on_view,Thấp,xb_hr_recruitment_approval/models/hr_job.py:7,Trường recuitment_approval_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 670]
+field_not_on_view,Thấp,cc1_project_task_template/models/hr_job.py:6,Trường project_task_template_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 671]

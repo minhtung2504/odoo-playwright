@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_action_purchase_requisition,Purchase Requisitions,menu_item_purchase_requisition,-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 672]
+menu_job_cost_mat_req,Material Requisitions/ BOQ,menu_materials,-,odoo_job_costing_management,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 673]

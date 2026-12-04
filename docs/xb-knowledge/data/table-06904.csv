@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_ipc,Tùy chỉnh Xboss,models/retention_mixin.py:34,Không,-,-,-,-,-,You cannot delete this retention because it has been inherited by another record.,-,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 81]

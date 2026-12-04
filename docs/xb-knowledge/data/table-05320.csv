@@ -1,0 +1,2 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_validation_parameters`,"question_type, validation_required","validation_email, validation_length_max, validation_length_min, validation_max_date, validation_max_datetime, validation_max_float_value, validation_min_date, validation_min_datetime, validation_min_f",survey/models/survey_question.py:349,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 177]

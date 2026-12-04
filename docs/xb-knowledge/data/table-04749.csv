@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+employee_document_menu,Employee Documents,hr.menu_hr_employee_payroll,base.group_user,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 227]

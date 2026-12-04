@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_mail_activity_type,-,mail.mail_menu_technical,-,mail,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 194]
+project_menu_config_activity_type,Activity Types,-,-,project,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 195]

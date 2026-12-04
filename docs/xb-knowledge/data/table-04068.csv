@@ -1,0 +1,5 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Payroll Contribution Register,`payroll_contribution_reg_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,hr.payroll.contribution.register,xb_hr_payroll:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_base.md – dòng 25]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `payroll_contribution_reg_ids.currency_id`,-,xb_hr_payroll:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_base.md – dòng 26]
+Last Computation Base,`last_contribution_base`,Monetary,Tùy chỉnh Xboss,-,-,-,compute `_compute_last_contribution_base`,-,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_base.md – dòng 27]
+Computation Base,`contribution_base`,Monetary,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_payroll:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_base.md – dòng 28]

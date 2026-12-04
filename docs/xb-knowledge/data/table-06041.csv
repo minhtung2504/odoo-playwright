@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_timesheet_timer,Tùy chỉnh Xboss,models/project_task.py:212,Không,-,unit_amount,-,-,-,The start date and end date of the timesheet log must be on the same day for the timesheet recording to be stopped. You cannot stop the process now due to this reason.  Please input manually the missi,gọi _get_wip_timesheet_line_domain,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2651]

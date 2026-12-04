@@ -1,0 +1,7 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+(cột 1),-,`count`,Số thứ tự của tài liệu đính kèm.,Lấy từ biến count trong vòng lặp.,Số thứ tự (count),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 82]
+(cột 2),-,`line.filename or ''`,Tên của tài liệu đính kèm.,Lấy từ trường filename của dòng dữ liệu.,Tên tài liệu (line.filename),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 83]
+(cột 3),-,`line.dataformat or ''`,Định dạng của tài liệu đính kèm.,Lấy từ trường dataformat của dòng dữ liệu.,Định dạng tài liệu (line.dataformat),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 84]
+(cột 4),-,`line.create_uname or ''`,Người tạo tài liệu đính kèm.,Lấy từ trường create_uname của dòng dữ liệu.,Người tạo (line.create_uname),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 85]
+(cột 5),-,`line.create_date or ''`,[?],[?],[?],[?],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 86]
+(cột 6),-,`line.type or ''`,[?],[?],[?],[?],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 87]

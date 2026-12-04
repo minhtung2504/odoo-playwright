@@ -1,0 +1,4 @@
+Nhóm trường,Trạng thái,Khả năng chỉnh sửa,source
+Khảo sát,Khóa khi luôn khóa trên một số màn hình,Không,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 463]
+Cách tính điểm,Không sửa tay (tự tính hoặc tự lấy),Không,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 464]
+Lựa chọn câu hỏi,Không sửa tay (tự tính hoặc tự lấy),Không,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 465]

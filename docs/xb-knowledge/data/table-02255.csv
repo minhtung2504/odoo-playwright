@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_workflow_mode.py:268,Không,-,-,-,-,-,You may not return to the selected step.; No steps are available to supersede.,"gọi _activate_next_step,_clone_th2_reexecute_steps,_collect_th2_supersede_steps,_get_actor_step_return_targets,_log_action,_mark_steps_superseded",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 417]
+2,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request_workflow_notify.py:134,Có,1/1,-,-,-,-,-,gọi _notify_workflow_disagree_return_to_step_email,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 418]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,payment,Chuẩn Odoo,models/res_company.py:18,Không,-,-,-,-,1,-,ref payment.payment_provider_stripe; gọi _install_modules,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2134]

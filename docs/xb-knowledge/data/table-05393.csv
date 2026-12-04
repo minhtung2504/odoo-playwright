@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_contract,Chuẩn Odoo,define,models/hr_payroll_structure_type.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 19]
+xb_hr_contract_salary,Tùy chỉnh Xboss,extend,models/hr_salary_structure_type.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 20]
+xb_hr_payroll,Tùy chỉnh Xboss,extend,models/hr_payroll_structure_type.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 21]

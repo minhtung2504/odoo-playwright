@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,asset_mro_maintenance_management,Tùy chỉnh Xboss,models/maintenance_request.py:116,Không,-,"is_task, joborder_id, domain, maintenance_request_id",tạo project.task,-,-,Please set Project,-,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 273]

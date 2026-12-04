@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/res_company.py:81,Không,-,-,-,-,-,-,gọi _is_timesheet_hour_uom,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2165]

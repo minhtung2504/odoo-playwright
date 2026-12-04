@@ -1,0 +1,2 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu (ràng buộc cơ sở dữ liệu),"""There must not be more than one skill description record of the same Skill Type and Skill and Skill Level!""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 150]

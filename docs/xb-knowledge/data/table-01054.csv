@@ -1,0 +1,6 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Để Trình,Chưa được phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 338]
+Cần phê duyệt,Đang chờ duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 339]
+Bị từ chối,Đã bị từ chối,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 340]
+Phê duyệt lần hai,Đang chờ duyệt lần hai,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 341]
+Đã phê duyệt,Đã được phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 342]

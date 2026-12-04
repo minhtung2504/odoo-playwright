@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Máy chấm công,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 129]
+Tiêu đề xác nhận,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 130]
+Xác nhận,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 131]
+Trạng thái an toàn đã được xác nhận,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 132]
+Trạng thái an toàn đã được kiểm tra,Người dùng nhập,mặc định False,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 133]

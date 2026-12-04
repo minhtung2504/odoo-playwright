@@ -1,0 +1,3 @@
+id,name,interval,active,code,module,source
+ir_cron_scheduler_appraisal,Appraisal: Run employee appraisal,1 days,True,model.with_context(from_cron=True)._run_employee_appraisal_plans(),xb_hr_appraisal,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2727]
+ir_cron_generate_payslips,Generate HR Payslips,1 days,-,model._cron_generate_payslips(),xb_hr_payroll,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2728]

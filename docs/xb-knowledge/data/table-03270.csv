@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_office_documentary_list,Office Documentary List Report,qweb-html,cc1_document.report_office_documentary_list,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 532]

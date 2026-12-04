@@ -1,0 +1,11 @@
+Module,Nguồn,Kiểu,File:dòng,source
+survey,Chuẩn Odoo,define,models/survey_question.py:15,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 18]
+xb_survey,Tùy chỉnh Xboss,extend,models/survey_question.py:5,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 19]
+cc1_appraisal_survey_base,Tùy chỉnh Xboss,extend,models/survey_question.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 20]
+cc1_survey,Tùy chỉnh Xboss,extend,models/survey_question.py:3,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 21]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survey_extra_fields/models/survey.py:13,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 22]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survey_extra_fields_adv/models/survey.py:18,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 23]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survey_matrix_adv/models/survey.py:8,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 24]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survmate_theme/models/survey.py:7,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 25]
+cc1_hr_evaluation,Tùy chỉnh Xboss,extend,models/survey_question.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 26]
+cc1_pa_survey,Tùy chỉnh Xboss,extend,models/survey_question.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 27]

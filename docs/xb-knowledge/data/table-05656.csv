@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Send,`action_send`,object,-,-,-,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 67]
+Save as new template,`action_save_as_template`,object,-,-,-,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 68]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_maintenance,Tùy chỉnh Xboss,models/equipment.py:60,Không,-,-,-,-,-,-,gọi _get_equipment_detail_link,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 274]

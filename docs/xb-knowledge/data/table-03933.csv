@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:96,Không,-,-,-,-,-,-,"ref base.group_user,stock.group_stock_multi_warehouses,stock.group_stock_multi_locations",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 425]

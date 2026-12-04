@@ -1,0 +1,5 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_name`,name,"Role ""%s"" conflicts with another role due to same name.",project_role/models/project_role.py:64,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 51]
+`_check_active`,active,Please activate first parent role %s,project_role/models/project_role.py:90,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 52]
+SQL `name_company_uniq`,"UNIQUE (name, company_id)",Role with such name already exists in the company!,project_role/models/project_role.py:9,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 53]
+SQL `name_nocompany_uniq`,EXCLUDE (name WITH =) WHERE (    company_id IS NULL),Shared role with such name already exists!,project_role/models/project_role.py:9,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 54]

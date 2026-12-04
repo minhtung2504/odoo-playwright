@@ -1,0 +1,13 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:9,Trường name không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 112]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:10,Trường struct_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 113]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:11,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 114]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:13,Trường code không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 115]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:16,Trường sequence không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 116]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:18,Trường quantity không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 117]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:23,Trường category_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 118]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:25,Trường active không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 119]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:27,Trường appears_on_payslip không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 120]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:29,Trường register_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 121]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:31,Trường register_category_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 122]
+field_not_on_view,Thấp,xb_hr_payroll/models/abstract_hr_salary_rule.py:33,Trường note không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 123]

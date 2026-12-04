@@ -1,0 +1,3 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_planning/wizard/planning_send.py:13 default_get,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 168]
+env_ref,Trung bình,xb_planning/wizard/planning_send.py:68 action_check_emails,Tham chiếu cứng: xb_planning.employee_no_email_list_wizard,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 169]

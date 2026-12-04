@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_sign_request_print_logs,Activity Logs,qweb-pdf,xb_sign.sign_request_logs_user,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 565]

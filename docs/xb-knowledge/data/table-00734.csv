@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 116]
+Mã số,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 117]
+Kiểu hoạt động,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 118]
+Có hiệu lực,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 119]

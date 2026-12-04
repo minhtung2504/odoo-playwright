@@ -1,0 +1,3 @@
+Mã,Tên,Tiền tố,Số chữ số,Theo kỳ,Module,source
+construction.ipc.customer,Customer IPC,CUST/IPC/,5,-,odoo_customer_vendor_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1315]
+construction.ipc.vendor,Vendor IPC,VENDOR/IPC/,5,-,odoo_customer_vendor_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1316]

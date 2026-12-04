@@ -1,0 +1,4 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`name`,`_compute_name`,Có,"line_type_id, university_id, partner_id",cc1_hcm_recruitment/models/hr_resume_line.py:48,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 81]
+`res_model`,`_compute_res_model`,Có,line_type_id,xb_hr_employee_history/models/hr_resume_line.py:15,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 82]
+`partner_vat`,`_compute_partner_vat`,Có,"partner_id, partner_id.vat",cc1_hcm_recruitment/models/hr_resume_line.py:56,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 83]

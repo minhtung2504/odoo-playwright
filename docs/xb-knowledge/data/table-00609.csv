@@ -1,0 +1,5 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Chức danh Tối thiểu,"""You should select only one rank for the same role. A rank that requires less skills is preferred.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 479]
+Bấm nút Share on LinkedIn,"""LinkedIn Access Credentials are empty.! Please fill up in Auth Provider form.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 480]
+Lưu (ràng buộc cơ sở dữ liệu),"""The name of the job position must be unique per department in company!""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 481]
+Lưu (ràng buộc cơ sở dữ liệu),"""The expected number of new employees must be positive.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 482]

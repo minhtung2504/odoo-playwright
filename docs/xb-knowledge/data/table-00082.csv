@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-075,Trường Mã tham chiếu không xuất hiện trên bất kỳ giao diện người dùng nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/purchase_order_requisition_union.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 469]
+HT-KT-076,Trường Đối tác không xuất hiện trên bất kỳ giao diện nào đã quét.,Không ảnh hưởng đến nghiệp vụ vì trường này chỉ dùng để hiển thị thông tin.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/purchase_order_requisition_union.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 470]

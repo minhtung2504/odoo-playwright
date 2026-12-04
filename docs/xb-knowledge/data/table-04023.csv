@@ -1,0 +1,5 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+overrides_core,Thông tin,xb_stock_inter_transfer/models/stock_rule.py:9 _push_prepare_move_copy_values,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 274]
+overrides_core,Thông tin,stock_analytic/models/stock_rule.py:7 _get_custom_move_fields,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 275]
+overrides_core,Thông tin,xb_product_manufacturer/models/stock.py:61 _get_stock_move_values,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 276]
+overrides_core,Thông tin,gt_secondary_uom/models/stock.py:217 _get_stock_move_values,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 277]

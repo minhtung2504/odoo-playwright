@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:56 _compute_subject,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 204]
+sudo,Trung bình,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:98 _prepare_survey_anwers,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 205]
+sudo,Trung bình,cc1_hr_evaluation/models/appraisal_ask_feedback.py:12 _prepare_survey_anwers,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 206]
+sudo,Trung bình,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:136 _send_mail,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 207]
+sudo,Trung bình,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:172 action_send,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 208]
+sudo,Trung bình,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:196 action_save_as_template,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 209]

@@ -1,0 +1,13 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:125 validate_question,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 630]
+override_without_super,Cao,sh_survey_all_in_one/sh_survey_extra_fields_adv/models/survey.py:32 validate_question,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 631]
+override_without_super,Cao,sh_survey_all_in_one/sh_survey_extra_fields_adv/models/survey.py:124 _validate_matrix,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 632]
+override_without_super,Cao,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:28 _get_stats_data,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 633]
+override_without_super,Cao,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:17 _get_stats_summary_data,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 634]
+field_not_on_view,Thấp,xb_survey/models/survey_question.py:15,Trường matrix_row_and_section_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 635]
+field_not_on_view,Thấp,xb_survey/models/survey_question.py:19,Trường matrix_section_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 636]
+overrides_core,Thông tin,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:125 validate_question,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 637]
+overrides_core,Thông tin,sh_survey_all_in_one/sh_survey_extra_fields_adv/models/survey.py:32 validate_question,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 638]
+overrides_core,Thông tin,sh_survey_all_in_one/sh_survey_extra_fields_adv/models/survey.py:124 _validate_matrix,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 639]
+overrides_core,Thông tin,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:28 _get_stats_data,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 640]
+overrides_core,Thông tin,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:17 _get_stats_summary_data,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 641]

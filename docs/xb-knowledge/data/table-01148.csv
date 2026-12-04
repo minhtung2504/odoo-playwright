@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+Officer: Manage all employees,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 178]
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 179]
+Officer Settings Skill Framework,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 180]

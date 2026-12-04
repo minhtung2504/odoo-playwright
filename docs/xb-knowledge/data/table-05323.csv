@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`save_choices`,object,question_type != 'matrix' or scoring_type == 'no_scoring',-,-,xb_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 219]

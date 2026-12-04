@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_mpr_employee_advance,Tùy chỉnh Xboss,models/material_purchase_requisition.py:32,Không,-,-,-,-,-,Employee Advance does not exist in this requisition.,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 315]

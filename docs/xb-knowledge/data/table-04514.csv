@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`days_to_notify`,field_default,7,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 36]
+`kept_by`,field_default,employee,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 37]
+`return_upon_termination`,onchange,['kept_by'],xb_employee_documents _onchange_kept_by,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 38]
+`type`,field_default,national_id,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 39]

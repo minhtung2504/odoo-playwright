@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+odoo_customer_vendor_ipc,Tùy chỉnh Xboss,define,models/ipc_deductions.py:5,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 19]
+xb_account_ipc,Tùy chỉnh Xboss,extend,models/construction_ipc_deduction.py:6,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 20]
+hotfix_xb_account_ipc,Tùy chỉnh Xboss,extend,models/construction_ipc_deduction.py:6,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 21]

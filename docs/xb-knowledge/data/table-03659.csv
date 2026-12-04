@@ -1,0 +1,3 @@
+id,name,subject,email_to,partner_to,module,source
+mail_template_data_db_backup_successful,Database Backup: Notification Successful,Database Backup Successful: {{ object.db_name }},{{ object.user_id.email_formatted }},-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 308]
+mail_template_data_db_backup_failed,Database Backup: Notification Failed,Database Backup Failed: {{ object.db_name }},{{ object.user_id.email_formatted }},-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 309]

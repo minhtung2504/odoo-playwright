@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Trạng thái,Status,Hiển thị trạng thái của hợp đồng,Chuẩn Odoo,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 355]
+Draft,Draft,Trạng thái dự thảo,Chuẩn Odoo,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 356]
+Open,Open,Trạng thái đang mở,Chuẩn Odoo,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 357]
+Hoàn tất (tất toán),Done,Trạng thái đã hoàn tất,Chuẩn Odoo,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 358]
+Expired,Expired,Trạng thái hết hạn,Chuẩn Odoo,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 359]

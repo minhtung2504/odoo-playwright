@@ -1,0 +1,8 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`action_show_issue_solving_task`,object,-,xb_project_issue.group_issue_solving_tasks,-,xb_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 234]
+Next Stage,`open_next_stage`,object,-,-,-,xb_project_issue_next_stage,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 235]
+Transfer to task,`action_generate_multi_level_control_task`,object,task_id != False or can_transfer_to_task == False,-,-,cc1_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 236]
+Next Stage,`issue_move_next_stage`,object,is_done == True or move_stage_by_approver_only == True or allow_next_stage_user == False,-,-,cc1_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 237]
+Approve,`approve_to_next_stage`,object,move_stage_by_approver_only == False or allow_next_stage_user == False,-,-,cc1_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 238]
+Refuse,`refuse_to_previous_stage`,object,move_stage_by_approver_only == False or allow_next_stage_user == False,-,-,cc1_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 239]
+-,`open_tasks`,object,-,-,-,cc1_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 240]

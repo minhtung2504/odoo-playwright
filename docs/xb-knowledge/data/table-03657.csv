@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+db_backup_configure_menu,Backup Configuration,db_backup_menu_root,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 284]

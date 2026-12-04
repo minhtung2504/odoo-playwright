@@ -1,0 +1,11 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,-,-,-,compute `_compute_name`,-,xb_hr_skill_framework:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 26]
+Rank,`rank_id`,Many2one,Tùy chỉnh Xboss,False,-,-,-,hr.rank,xb_hr_skill_framework:11,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 27]
+Expectation,`expectation`,Selection,Tùy chỉnh Xboss,True,-,required,-,`required` = Required; `preferred` = Preferred,xb_hr_skill_framework:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 28]
+-,`skill_description_id`,Many2one,Tùy chỉnh Xboss,-,-,-,compute `_compute_skill_description_id` (lưu),hr.skill.description,xb_hr_skill_framework:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 29]
+-,`description`,Html,Tùy chỉnh Xboss,-,False,-,related `skill_description_id.description`,-,xb_hr_skill_framework:18,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 30]
+-,`skill_level_id`,Many2one,Tùy chỉnh Xboss,False,-,-,-,-,cc1_pa:8,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 31]
+-,`job_ids`,Many2many,Tùy chỉnh Xboss,False,-,-,-,hr.job,cc1_pa:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 32]
+-,`grade_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,hr.employee.grade,cc1_pa:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 33]
+-,`date_from`,Date,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 34]
+-,`date_to`,Date,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 35]

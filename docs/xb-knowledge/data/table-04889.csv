@@ -1,0 +1,5 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_jobtest/models/jobtest_package.py:19 get_jobtest_headers,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/jobtest_package.md – dòng 132]
+sudo,Trung bình,xb_jobtest/models/jobtest_package.py:33 get_jobtest_api_url,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/jobtest_package.md – dòng 133]
+sudo,Trung bình,xb_jobtest/models/jobtest_package.py:37 get_jobtest_base_url,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/jobtest_package.md – dòng 134]
+sudo,Trung bình,xb_jobtest/models/jobtest_package.py:41 get_jobtest_report_url,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/jobtest_package.md – dòng 135]

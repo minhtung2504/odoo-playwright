@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4833,Không,-,-,-,-,-,-,"gọi _attachment_preview_for_comment_dict,_can_comment,_comment_is_editable_in_context,_xb_company_label",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2003]

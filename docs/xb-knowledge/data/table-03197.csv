@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_equipment_allocation,Tùy chỉnh Xboss,models/maintenance_equipment.py:37,Không,-,last_allocate_id,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 206]

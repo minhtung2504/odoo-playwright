@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm,ẩn khi Trạng thái khác Nháp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 260]
+Import,ẩn khi Trạng thái khác Nháp hoặc không Nhập,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 261]
+Publish and Send,ẩn khi Trạng thái khác Đã xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 262]
+Cancel,"ẩn khi Trạng thái không thuộc (Đã xác nhận, Đã đăng)",Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 263]
+Draft,ẩn khi Trạng thái khác Đã hủy,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 264]
+action_open_shifts,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 265]

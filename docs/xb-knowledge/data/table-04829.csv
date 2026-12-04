@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_planning,Tùy chỉnh Xboss,models/resource_resource.py:58,Có,1/0,-,-,-,-,-,ref xb_planning.resource_resource_with_employee_form_view_inherit,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 205]

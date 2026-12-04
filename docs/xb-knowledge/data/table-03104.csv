@@ -1,0 +1,12 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_system`,Settings,"group_erp_manager, group_sanitize_override",[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 959]
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 960]
+`base.group_portal`,Portal,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 961]
+`base.group_public`,Public,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 962]
+`base.base.group_portal`,-,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 963]
+`mail.base.group_system`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 964]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 965]
+`website.base.group_system`,-,website.group_website_designer,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 966]
+`website.base.group_public`,-,website.website_page_controller_expose,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 967]
+`website.base.group_portal`,-,website.website_page_controller_expose,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 968]
+`xb_website_knowledge.group_iso`,ISO,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 969]

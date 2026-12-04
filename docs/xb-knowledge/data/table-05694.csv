@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_asset_mpr,Tùy chỉnh Xboss,models/material_purchase_requisition.py:21,Không,-,-,-,-,-,Product is required when the Procurement type is not Assets/Tools.,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 334]

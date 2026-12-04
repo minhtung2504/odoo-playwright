@@ -1,0 +1,8 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 361]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 362]
+`maintenance.group_equipment_manager`,Equipment Manager,base.group_user,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 363]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 364]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 365]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 366]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 367]

@@ -1,0 +1,7 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_project_issue,Tùy chỉnh Xboss,define,models/project_issue.py:9,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 19]
+xb_project_issue_next_stage,Tùy chỉnh Xboss,extend,models/project_issue.py:5,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 20]
+xb_project_issue_stage_state,Tùy chỉnh Xboss,extend,models/project_issue.py:4,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 21]
+cc1_project,Tùy chỉnh Xboss,extend,models/project_issue.py:5,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 22]
+cc1_project_issue,Tùy chỉnh Xboss,extend,models/_project_issue_checklist.py:29,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 23]
+cc1_project_issue,Tùy chỉnh Xboss,extend,models/project_issue.py:12,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 24]

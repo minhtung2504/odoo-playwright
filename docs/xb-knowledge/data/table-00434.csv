@@ -1,0 +1,4 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+-,-,Test Connection,-,"Backup Destination không thuộc (FTP, SFTP)",[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 119]
+-,-,Test Connection,-,Backup Destination khác Next Cloud,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 120]
+-,-,Test Connection,-,Backup Destination khác Amazon S3,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 121]

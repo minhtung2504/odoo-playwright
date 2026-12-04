@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:542,Không,-,-,-,-,-,You can not confirm a upsell subscription when the original subscription in state 'Locked'.; You can not confirm a upsell subscription when the original subscription has been expired.,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2147]

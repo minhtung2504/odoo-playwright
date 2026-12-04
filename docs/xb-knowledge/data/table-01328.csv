@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu,"""Could not remove the resource leave related to the time off '%s' while it is still referred by the payslip '%s'. Please cancel the payslip first.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 214]
+"Lưu thay đổi Ngày bắt đầu, Ngày kết thúc","""The start date of the time off must be earlier than the end date.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 215]
+"Lưu thay đổi Ngày bắt đầu, Ngày kết thúc, Giờ làm việc","""Two public holidays cannot overlap each other for the same working hours.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 216]

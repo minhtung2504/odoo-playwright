@@ -1,0 +1,7 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu,"""You may not be able to delete the employee resignation '%s' which is not in Draft state. You may need to set it to Draft first""",[?],[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 354]
+Bấm nút Submit,"""You can submit draft resignations only!""",[?],[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 355]
+Bấm nút Approve,"""You can only approve the resignations that are in either Refused state or Submitted state!""",[?],[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 356]
+Bấm nút Set to Draft,"""You can only set draft the resignations that are in Cancelled or Refused state!""",[?],[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 357]
+Bấm nút Cancel,"""You can only cancel the resignations that are in either Approved state or Submitted state!""",[?],[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 358]
+Bấm nút Done,"""You can only set done the resignations that are Approved state!""",[?],[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 359]

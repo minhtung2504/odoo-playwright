@@ -1,0 +1,8 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`is_review_open`,`_compute_is_review_open`,Không,-,xb_hr_contest/models/contest.py:179,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 107]
+`user_status`,`_compute_user_status`,Không,"uid, entry_ids, entry_ids.vote_ids, vote_start, vote_end",xb_hr_contest/models/contest.py:233,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 108]
+`date_tz`,`_compute_date_tz`,Có,category_id,xb_hr_contest/models/contest.py:167,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 109]
+`can_edit`,`_compute_can_edit`,Không,-,xb_hr_contest/models/contest.py:174,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 110]
+`can_vote`,`_compute_can_vote`,Không,-,xb_hr_contest/models/contest.py:204,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 111]
+`entry_count`,`_compute_entry_count`,Không,all_entry_ids,xb_hr_contest/models/contest.py:243,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 112]
+`winner_count`,`_compute_winner_count`,Không,winner_ids,xb_hr_contest/models/contest.py:248,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 113]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:756,Có,10/4,"body, internal_permission, last_edition_date, last_edition_uid, parent_id, sequence",tạo ?; tạo ?,-,1,You are not allowed to create a new template.; Only internal users are allowed to create workspace root articles.; You cannot create an article under articles on which you cannot write,gọi _get_max_sequence_inside_parents,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 796]

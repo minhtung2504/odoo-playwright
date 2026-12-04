@@ -1,0 +1,2 @@
+id,name,subject,email_to,partner_to,module,source
+project_done_email_template,Project: Project Completed,Project status - {{ object.name }},-,{{ object.partner_id.id }},project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2046]

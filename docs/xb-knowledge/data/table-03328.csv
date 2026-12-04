@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_portal`,R---,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 393]
+`appointment_group_user_own`,RWCD,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 394]

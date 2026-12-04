@@ -1,0 +1,6 @@
+Mã menu,Tệp khai báo,source
+`menu_report_dashboard`,`report/sale_report_views.xml`,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 54]
+`menu_sale_blanket_order_line`,`views/sale_blanket_order_line_views.xml`,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 55]
+`menu_blanket_order_config`,`views/sale_blanket_order_views.xml`,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 56]
+`menu_customer_contract`,`views/customer_contract_view.xml`,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 57]
+`crm_menu_conversion_analysis`,`views/crm_menu_views.xml`,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 58]

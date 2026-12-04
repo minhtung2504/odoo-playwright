@@ -1,0 +1,9 @@
+id,name,view_mode,domain,context,module,source
+knowledge_article_action_trashed,Trash,"tree,form,kanban","[('is_template', '=', False)]",{'search_default_filter_trashed':1},xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 896]
+knowledge_article_action,Articles,"tree,kanban,form","[('is_template', '=', False)]",{'search_default_filter_not_is_article_item': 1},xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 897]
+knowledge_article_action_form,Articles,form,"[('is_template', '=', False)]",-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 898]
+knowledge_article_action_form_show_resolved,Articles,form,-,{'show_resolved_threads': True},xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 899]
+knowledge_article_item_action,Article Items,"tree,kanban,form","[('parent_id', '=', active_id), ('is_article_item', '=', True)]",-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 900]
+knowledge_article_action_item_calendar,Article Items,calendar,"[('parent_id', '=', active_id), ('is_article_item', '=', True)]",-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 901]
+knowledge_article_item_action_stages,Article Items,"kanban,tree,form","[('parent_id', '=', active_id), ('is_article_item', '=', True)]",-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 902]
+knowledge_article_template_action,Article Templates,"tree,form","[('is_template', '=', True)]","{             'search_default_filter_not_is_article_item': 1,             'default_is_template': True         }",xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 903]

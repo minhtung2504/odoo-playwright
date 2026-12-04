@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+sign_request_action,Documents,"kanban,tree,form,activity",-,"{'search_default_my_docs': 1, 'search_default_my_sign_request': 1}",xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 549]
+sign_request_waiting_for_me_action,Waiting for me,"kanban,tree,form,activity","[('request_item_ids.partner_id.user_ids', 'in', uid)]",{'search_default_waiting_for_me': 1},xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 550]
+sign_request_my_requests_action,My requests,"kanban,tree,form,activity","['|', ('create_uid', '=', uid), ('request_item_ids.partner_id.user_ids', 'in', uid)]",-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 551]

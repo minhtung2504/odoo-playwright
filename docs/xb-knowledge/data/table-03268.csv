@@ -1,0 +1,8 @@
+id,name,view_mode,domain,context,module,source
+office_documentary_all_action,All Documentary,form,-,"{'create': 0, 'write': 0, 'unlink': 0}",xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 509]
+office_documentary_internal_action,Internal Documentary,form,"[('type', '=', 'internal')]",{'default_type': 'internal'},xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 510]
+office_documentary_imcoming_action,Incoming Documentary,form,"[('type', '=', 'incoming')]",{'default_type': 'incoming'},xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 511]
+office_documentary_outgoing_action,Outgoing Documentary,form,"[('type', '=', 'outgoing')]",{'default_type': 'outgoing'},xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 512]
+office_documentary_imcoming_detail_action,Incoming Documentary Details,"tree,kanban,form","[('type', '=', 'incoming')]",{'default_type': 'incoming'},cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 513]
+office_documentary_company_outgoing_action,Company Outgoing Documentary,form,"[('type', '=', 'company_outgoing')]",{'default_type': 'company_outgoing'},cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 514]
+office_documentary_chairman_outgoing_action,Chairman Outgoing Documentary,form,"[('type', '=', 'chairman_outgoing')]",{'default_type': 'chairman_outgoing'},cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 515]

@@ -1,0 +1,11 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,-,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 82]
+`backup_format`,field_default,zip,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 83]
+`ftp_port`,field_default,21,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 84]
+`gdrive_redirect_uri`,compute,"['onedrive_redirect_uri', 'gdrive_redirect_uri']",auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 85]
+`hide_active`,onchange,['backup_destination'],auto_database_backup _onchange_back_up_local,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 86]
+`is_dropbox_token_generated`,compute,['dropbox_refresh_token'],auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 87]
+`is_google_drive_token_generated`,compute,"['gdrive_access_token', 'gdrive_refresh_token']",auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 88]
+`is_onedrive_token_generated`,compute,"['onedrive_access_token', 'onedrive_refresh_token']",auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 89]
+`onedrive_redirect_uri`,compute,"['onedrive_redirect_uri', 'gdrive_redirect_uri']",auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 90]
+`sftp_port`,field_default,22,auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 91]

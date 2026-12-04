@@ -1,0 +1,12 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Công việc,-,`line.name or ''`,Tên công việc ứng tuyển,Lấy từ trường Tên công việc trên phiếu ứng tuyển,Tên công việc (line.name),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 88]
+Nơi làm việc,-,`line.description or ''`,Mô tả vị trí công việc hoặc nội dung ứng tuyển.,Lấy giá trị từ trường Mô tả của dòng ứng tuyển.,Mô tả (line.description),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 89]
+Từ ngày,-,`line.date_start and data._tools_.format_date(line.date_start) or ''`,Thời điểm bắt đầu của phiếu ứng tuyển,Lấy giá trị từ trường Ngày bắt đầu của dòng.,Ngày bắt đầu (line.date_start),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 90]
+Đến ngày,-,`line.date_end and data._tools_.format_date(line.date_end) or ''`,Thời điểm kết thúc của phiếu ứng tuyển nội bộ,Lấy giá trị từ trường Ngày kết thúc của phiếu ứng tuyển nội bộ,Ngày kết thúc của phiếu ứng tuyển nội bộ (date_end),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 91]
+Bằng cấp,-,`line.description or ''`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 92]
+Chuyên ngành,-,`line.major_id and line.major_id.name or ''`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 93]
+Tên trường/Đơn vị Đào tạo,-,`line.name or ''`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 94]
+Thời gian,-,`line.date_start and data._tools_.format_date(line.date_start) or ''`,Thời gian bắt đầu của ứng viên,Lấy giá trị từ trường Ngày bắt đầu của ứng viên.,Ngày bắt đầu của ứng viên (date_start),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 95]
+CÁC KHÓA ĐÀO TẠO ĐÃ THAM GIA,-,`line.name or ''`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 96]
+Năm đào tạo,-,`line.date_start and line.date_start.strftime('%Y') or ''`,Năm đào tạo,Lấy năm từ ngày bắt đầu đào tạo.,Năm đào tạo (date_start),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 97]
+Đơn vị Đào tạo,-,`line.description or ''`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/phieu_ung_tuyen_noi_bo.md – dòng 98]

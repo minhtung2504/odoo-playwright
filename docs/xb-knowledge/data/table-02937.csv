@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+document_user_access_request_menu,Make Request,document_user_access_request_menu_root,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 259]
+document_user_access_request_menu_in_process,Request In Process,document_user_access_request_menu_root,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 260]

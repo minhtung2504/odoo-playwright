@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1289,Có,2/4,"is_desynchronized, parent_id, to_delete",-,-,2,"""%(article_item_name)s"" is an Article Item from ""%(article_name)s"" and cannot be restored on its own. Contact the owner of ""%(article_name)s"" to have it restored instead.",-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 750]

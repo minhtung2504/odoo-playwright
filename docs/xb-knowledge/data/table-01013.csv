@@ -1,0 +1,8 @@
+Nhóm trường,Trạng thái,Khả năng chỉnh sửa,source
+Tham chiếu,Tất cả,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 369]
+Nhân viên,Tất cả,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 370]
+Ngày thôi việc,Dự thảo,Cho phép sửa,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 371]
+Ngày thôi việc,Khác Dự thảo,Khóa,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 372]
+Ngày duyệt,Tất cả,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 373]
+Kế hoạch,Dự thảo,Cho phép sửa,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 374]
+Kế hoạch,Khác Dự thảo,Khóa,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 375]

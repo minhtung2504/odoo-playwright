@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`appraisal_id`,default_get,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 35]
+`author_id`,field_default,lambda self: self.env.user.partner_id.id,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 36]
+`employee_id`,default_get,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 37]
+`recipient_ids`,default_get,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 38]
+`template_id`,default_get,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 39]

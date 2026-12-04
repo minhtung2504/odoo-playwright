@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,wizard/hr_payroll_contrib_action_resume.py:44,Không,-,"company_contrib_rate, contribution_base, employee_contrib_rate",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 82]

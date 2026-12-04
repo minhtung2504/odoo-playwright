@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-H-005,Hệ thống thực hiện xóa và cập nhật lại dữ liệu chấm công của nhân viên trong khoảng thời gian quy định khi thực hiện hành động công bố và gửi thông báo.,-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/planning_sheet.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là hành vi thay đổi logic nghiệp vụ của Xboss.,[NGUỒN: docs/assessment/HCM.md – dòng 50]
+HT-H-006,Hệ thống tính toán lại và gửi thông báo cho các yêu cầu điểm danh thủ công khi thực hiện hành động Phát hành và gửi.,-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/planning_sheet.md#chuỗi-hàm-và-ghi-đè),cần hỏi khách,[NGUỒN: docs/assessment/HCM.md – dòng 51]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,web,Chuẩn Odoo,models/models.py:1189,Không,-,datas,-,-,1,-,ref web.asset_styles_company_report; gọi _get_asset_style_b64,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2197]

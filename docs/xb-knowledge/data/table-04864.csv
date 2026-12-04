@@ -1,0 +1,7 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Title,`name`,Char,Tùy chỉnh Xboss,-,-,-,compute `_compute_name`,-,xb_hr_skill_framework:9,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 25]
+Skill Type,`skill_type_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.skill.type,xb_hr_skill_framework:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 26]
+Skill,`skill_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.skill,xb_hr_skill_framework:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 27]
+Skill Level,`skill_level_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.skill.level,xb_hr_skill_framework:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 28]
+-,`level_progress`,Integer,Tùy chỉnh Xboss,-,-,-,related `skill_level_id.level_progress`,-,xb_hr_skill_framework:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 29]
+Descriptions,`description`,Html,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_skill_framework:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 30]

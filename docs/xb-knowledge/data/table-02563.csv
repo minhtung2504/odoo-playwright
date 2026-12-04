@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/report_pdf_preview.py:1010,Không,-,-,-,-,-,-,"gọi _trim_pdf_preview_whitespace_png,_xb_build_preview_image_entry,_xb_pdf_page_content_clip_rect,_xb_render_pixmap_with_zoom_fallback",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2296]

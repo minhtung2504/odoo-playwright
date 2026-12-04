@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_leave_mandatory_day_rule_multi_company,Mandatory Day: multi company rule,"[('company_id', 'in', company_ids + [False])]",-,-,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 87]

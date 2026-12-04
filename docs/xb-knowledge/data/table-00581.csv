@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Đăng ký Đóng góp từ Lương,Người dùng nhập,mặc định theo màn hình hoặc nút mở chứng từ,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_base.md – dòng 124]
+Tiền tệ,Tự lấy,lấy từ Đăng ký Đóng góp từ Lương,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_base.md – dòng 125]
+Cơ sở tính toán cuối cùng,Tự tính,tự tính từ Đăng ký Đóng góp từ Lương,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_base.md – dòng 126]
+Cơ sở tính toán,Người dùng nhập,điền khi đổi Đăng ký Đóng góp từ Lương,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_base.md – dòng 127]

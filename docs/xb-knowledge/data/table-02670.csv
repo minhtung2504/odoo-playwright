@@ -1,0 +1,6 @@
+id,name,view_mode,domain,context,module,source
+oi_risk_management.list_of_risks_action,List of Risks,"tree,form,graph,pivot,activity",-,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 281]
+oi_risk_management.risks_view,List of Risks,"tree,form,graph,pivot,activity",-,"{             'search_default_risk': 1,         }",oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 282]
+oi_risk_management.list_of_risks_board_approval_action,List of Risks Board Approval,tree,"[('main_risk_total_score', 'in', ['high', 'very_high']),                               ('state', 'in', ['approved'])]",-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 283]
+oi_risk_management.list_of_risks_board_action,Board List of Risks,"tree,form,graph,pivot,activity","[('is_board', '=', True)]",-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 284]
+oi_risk_management.list_of_risks_exco_action,Exco List of Risks,"tree,form,graph,pivot,activity","[('main_risk_total_score', 'in', ['high', 'very_high'])]","{             'search_default_department': 1,         }",oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 285]

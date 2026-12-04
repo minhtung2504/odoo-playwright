@@ -1,0 +1,10 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`appraisal_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.appraisal,cc1_pa:12,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 24]
+-,`name`,Char,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:13,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 25]
+-,`line_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,kpi.result.line,cc1_pa:14,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 26]
+-,`date_from`,Date,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:15,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 27]
+-,`date_to`,Date,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:16,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 28]
+-,`total_score`,Float,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:17,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 29]
+-,`total_score_employee`,Float,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:18,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 30]
+-,`state`,Char,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:19,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 31]
+-,`weight`,Float,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:20,-,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 32]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_contract,Tùy chỉnh Xboss,models/resource_calendar.py:9,Không,-,-,-,-,-,-,gọi _leave_intervals_batch,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 224]

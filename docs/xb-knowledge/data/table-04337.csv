@@ -1,0 +1,12 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,-,True,-,-,hr.employee,xb_hr_holidays:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 24]
+Department,`department_id`,Many2one,Tùy chỉnh Xboss,-,True,-,-,hr.department,xb_hr_holidays:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 25]
+Date From,`date_from`,Datetime,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_holidays:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 26]
+Date To,`date_to`,Datetime,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_holidays:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 27]
+Date,`date`,Date,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_holidays:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 28]
+Days,`duration_days`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_holidays:18,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 29]
+Hours,`duration_hours`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_holidays:19,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 30]
+Time Off,`leave_id`,Many2one,Tùy chỉnh Xboss,-,True,-,-,hr.leave,xb_hr_holidays:21,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 31]
+Time Off Type,`leave_type_id`,Many2one,Tùy chỉnh Xboss,-,True,-,-,hr.leave.type,xb_hr_holidays:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 32]
+Mode,`holiday_type`,Selection,Tùy chỉnh Xboss,-,True,-,-,`employee` = By Employee; `company` = By Company; `department` = By Department; `category` = By Employee Tag,xb_hr_holidays:23,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 33]
+Status,`state`,Selection,Tùy chỉnh Xboss,-,True,-,-,`draft` = To Submit; `confirm` = To Approve; `refuse` = Refused; `validate1` = Second Approval; `validate` = Approved,xb_hr_holidays:28,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 34]

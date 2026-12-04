@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_open_view_hr_appraisal_tree,Appraisals,menu_hr_appraisal_root,base.group_user,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 804]

@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên,Chuẩn bị ghi đè,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 130]
+Khung Giờ làm việc Mặc định,Default Working Hours,Khung Giờ làm việc Mặc định,Chuẩn bị ghi đè,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 131]
+Quyền lợi tiền lương,Salary Benefits Ids,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 132]
+Cấu trúc lương thông thường,Regular Salary Structure,Cấu trúc lương thông thường,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 133]
+Cấu trúc Lương tháng 13,13th-Month Salary Structure,Cấu trúc Lương tháng 13,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 134]
+Cấu trúc lương,Salary Structures,Cấu trúc lương,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 135]

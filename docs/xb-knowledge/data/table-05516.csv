@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_business_trip_management,Tùy chỉnh Xboss,define,models/business_trip_request.py:5,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 19]
+xb_business_trip_approval,Tùy chỉnh Xboss,extend,models/employee_trip_request.py:4,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 20]

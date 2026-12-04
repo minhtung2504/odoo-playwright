@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:500,Không,-,-,-,-,-,-,gọi _format_routename,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 192]
+2,purchase_stock,Chuẩn Odoo,models/stock.py:58,Có,0/2,-,-,-,-,-,gọi _get_receive_routes_values,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 193]
+3,xb_foreign_trade,Tùy chỉnh Xboss,models/stock_warehouse.py:283,Có,0/3,"export_route_id, import_route_id",-,-,-,-,"ghi đè chuẩn; gọi _format_routename,_get_receive_routes_values",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 194]

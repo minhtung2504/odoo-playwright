@@ -1,0 +1,10 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+env_ref,Trung bình,xb_helpdesk/models/helpdesk_ticket.py:277 _check_constrains_stage_id,Tham chiếu cứng: xb_helpdesk.helpdesk_stage_cancelled,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 488]
+sudo,Trung bình,xb_helpdesk/models/helpdesk_ticket.py:317 write,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 489]
+sudo,Trung bình,xb_helpdesk/models/helpdesk_ticket.py:433 _add_followers,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 490]
+env_ref,Trung bình,xb_helpdesk/models/helpdesk_ticket.py:452 _track_subtype,"Tham chiếu cứng: xb_helpdesk.mt_ticket_blocked, xb_helpdesk.mt_ticket_ready, xb_helpdesk.mt_ticket_stage",[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 491]
+field_not_on_view,Thấp,xb_helpdesk/models/helpdesk_ticket.py:64,Trường attachment_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 492]
+field_not_on_view,Thấp,xb_helpdesk/models/helpdesk_ticket.py:141,Trường kanban_state_label không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 493]
+field_not_on_view,Thấp,xb_helpdesk/models/helpdesk_ticket.py:143,Trường sla_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 494]
+field_not_on_view,Thấp,cc1_helpdesk/models/helpdesk_ticket.py:15,Trường email_followers không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 495]
+cron,Thông tin,xb_helpdesk/data/rating_cron.xml,Cron Ticket: Send rating (None days),[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 496]

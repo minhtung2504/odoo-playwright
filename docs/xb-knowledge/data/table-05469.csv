@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`is_unpaid`,`_compute_is_unpaid`,Có,leave_type_ids,xb_hr_work_entry_holidays/models/hr_work_entry_type.py:12,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 61]

@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+document_user_access_request_action_view,Document Request,"tree,form",[],"{'default_need_transfer': True, 'search_default_filter_my_request': 1}",cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 251]
+document_user_access_request_action_view_approved,Request Approved,"tree,form","[('state', '=', 'approved')]","{'default_need_transfer': True, 'create': False, 'search_default_filter_my_related_request': 1}",cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 252]
+document_user_access_request_action_request,Document Request,form,[],{},cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 253]

@@ -1,0 +1,6 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`total`,`_compute_total`,Có,order_line_ids,construction_contracting_change_order/models/construction_change_order.py:16,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 108]
+`total_contract_amount_all_change`,`_compute_newamount`,Có,"original_contract_amount, amount_total",construction_contracting_change_order/models/construction_change_order.py:24,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 109]
+`amount_untaxed`,`_amount_all`,Có,order_line_ids.price_total,construction_contracting_change_order/models/construction_change_order.py:29,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 110]
+`amount_tax`,`_amount_all`,Có,order_line_ids.price_total,construction_contracting_change_order/models/construction_change_order.py:29,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 111]
+`amount_total`,`_amount_all`,Có,order_line_ids.price_total,construction_contracting_change_order/models/construction_change_order.py:29,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 112]

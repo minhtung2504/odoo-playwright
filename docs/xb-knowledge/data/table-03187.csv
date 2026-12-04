@@ -1,0 +1,5 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`%(hr_equipment_request_action_from_equipment)d`,action,-,-,-,maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 127]
+Return,`action_return`,object,not returnable,-,-,xb_hr_maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 128]
+-,`%(hr_equipment_allocation_request_action_from_equipment)d`,action,-,-,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 129]
+-,`%(hr_equipment_request_stock_move_from_equipment)d`,action,-,-,-,xb_stock_equipment,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 130]

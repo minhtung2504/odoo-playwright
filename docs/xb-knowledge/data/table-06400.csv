@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_issue_stage_state,Tùy chỉnh Xboss,models/project_issue.py:8,Không,-,-,-,-,-,"Please check all issue solving tasks which must be done, cancel!",-,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 354]

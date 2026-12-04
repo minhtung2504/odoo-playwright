@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+staffing_plan_custom_comp_rule,Staffing Plan Manpower Custom,"['|',('company_id','=',False),('company_id', 'in', company_ids)]",-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 233]

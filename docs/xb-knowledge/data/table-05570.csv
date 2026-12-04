@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_hr_payroll/report/hr_payroll_analysis.py:95 init,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 141]
+field_not_on_view,Thấp,xb_hr_payroll/report/hr_payroll_analysis.py:17,Trường salary_rule_name không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 142]
+field_not_on_view,Thấp,xb_hr_payroll/report/hr_payroll_analysis.py:18,Trường struct_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 143]
+field_not_on_view,Thấp,xb_hr_payroll/report/hr_payroll_analysis.py:33,Trường thirteen_month_pay không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 144]
+field_not_on_view,Thấp,xb_hr_payroll/report/hr_payroll_analysis.py:34,Trường rule_appears_on_payslip không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 145]

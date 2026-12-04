@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_issue,Tùy chỉnh Xboss,models/project_issue.py:259,Có,2/0,-,-,-,-,-,"ref xb_project_issue.mt_issue_blocked,xb_project_issue.mt_issue_ready,xb_project_issue.mt_issue_new,xb_project_issue.mt_issue_new,xb_project_issue.mt_issue_stage",[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 587]

@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đánh giá,Appraisal Id,Chọn đánh giá nhân viên tương ứng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 93]
+Tên,Name,Đặt tên cho bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 94]
+Dòng KPI,Line Ids,Danh sách các dòng KPI.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 95]
+Từ ngày,Date From,Ngày bắt đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 96]
+Đến ngày,Date To,Ngày kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 97]
+Tổng điểm,Total Score,Tổng điểm đạt được.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 98]
+Điểm tự đánh giá,Total Score Employee,Điểm tự đánh giá của nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 99]
+Trạng thái,State,Trạng thái hiện tại của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 100]
+Trọng số,Weight,Trọng số của chỉ tiêu KPI.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 101]

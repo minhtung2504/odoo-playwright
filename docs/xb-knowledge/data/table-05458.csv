@@ -1,0 +1,3 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Title,`title`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_employee_advance:17,-,[NGUỒN: docs/_tech/nhan_su_luong/advance_approval_request.md – dòng 24]
+Employee Advance,`advance_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,employee.advance,xb_hr_employee_advance:18,-,[NGUỒN: docs/_tech/nhan_su_luong/advance_approval_request.md – dòng 25]

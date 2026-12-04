@@ -1,0 +1,8 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_work_entry,Chuẩn Odoo,define,models/hr_work_entry.py:245,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 18]
+hr_work_entry_contract,Chuẩn Odoo,extend,models/hr_work_entry.py:183,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 19]
+xb_hr_work_entry,Tùy chỉnh Xboss,extend,models/hr_work_entry_type.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 20]
+hr_work_entry_holidays,Chuẩn Odoo,extend,models/hr_work_entry.py:103,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 21]
+xb_hr_overtime,Tùy chỉnh Xboss,extend,models/hr_work_entry_type.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 22]
+xb_hr_work_entry_contract_planning,Tùy chỉnh Xboss,extend,models/hr_work_entry_type.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 23]
+xb_hr_work_entry_holidays,Tùy chỉnh Xboss,extend,models/hr_work_entry_type.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 24]

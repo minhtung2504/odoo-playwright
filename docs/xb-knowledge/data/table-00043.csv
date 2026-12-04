@@ -1,0 +1,11 @@
+Báo cáo,Loại,Module,Menu,Lớp ghi đè đã cài chưa đăng ký,Tài liệu,source
+Purchase Order (.pdf),In chứng từ,cc1_purchase_report,-,-,[Nháp Ollama](../mua_hang/reports/purchase_order_pdf_cc1_purchase_report.md),[NGUỒN: docs/_registry/reports.md – dòng 194]
+Purchase Order (.xlsx),In chứng từ,cc1_purchase_report,-,-,[Nháp Ollama](../mua_hang/reports/purchase_order_xlsx_cc1_purchase_report.md),[NGUỒN: docs/_registry/reports.md – dòng 195]
+Request for Quotation (.pdf),In chứng từ,cc1_purchase_report,-,-,[Nháp Ollama](../mua_hang/reports/request_for_quotation_pdf.md),[NGUỒN: docs/_registry/reports.md – dòng 196]
+Bảng đánh giá & chấp thuận chọn NCC,In chứng từ,cc1_requisition_report,-,-,[Nháp Ollama](../mua_hang/reports/bang_danh_gia_chap_thuan_chon_ncc.md),[NGUỒN: docs/_registry/reports.md – dòng 197]
+Material Purchase Order,In chứng từ,cc1_requisition_report,-,-,[Nháp Ollama](../mua_hang/reports/material_purchase_order.md),[NGUỒN: docs/_registry/reports.md – dòng 198]
+Purchase Requisition PDF,In chứng từ,cc1_requisition_report,-,-,[Nháp Ollama](../mua_hang/reports/purchase_requisition_pdf.md),[NGUỒN: docs/_registry/reports.md – dòng 199]
+Purchase Requisition,In chứng từ,material_purchase_requisitions,-,-,[Nháp Ollama](../mua_hang/reports/purchase_requisition.md),[NGUỒN: docs/_registry/reports.md – dòng 200]
+Purchase addendum,In chứng từ,xb_purchase_amendment,-,-,[Nháp Ollama](../mua_hang/reports/purchase_addendum.md),[NGUỒN: docs/_registry/reports.md – dòng 201]
+Purchase Order & Blanket Order Union,Phân tích (SQL view),xb_purchase_requisition_request,-,-,[Nháp Ollama](../mua_hang/reports/purchase_order_blanket_order_union.md),[NGUỒN: docs/_registry/reports.md – dòng 202]
+Chênh lệch giá ĐMH và hóa đơn NCC,Phân tích (SQL view),xb_purchase_stock,-,-,[Nháp Ollama](../mua_hang/reports/chenh_lech_gia_dmh_va_hoa_don_ncc.md),[NGUỒN: docs/_registry/reports.md – dòng 203]

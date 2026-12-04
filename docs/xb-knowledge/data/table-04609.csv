@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+menu_resource_calendar,-,menu_resource_config,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 378]
+menu_resource_calendar_view,Working Schedules,menu_config_employee,group_hr_user,hr,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 379]
+menu_resource_calendar_view,-,menu_hr_work_entry_configuration,-,xb_hr_work_entry_contract,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 380]

@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Wizard Id,Wizard Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 88]
+Blanket Line Id,Blanket Line Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 89]
+Phân bổ theo chiều phân tích,Analytic Distribution,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 90]
+Product,Product,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 91]
+Unit of Measure,Unit of Measure,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 92]
+Scheduled Date,Scheduled Date,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 93]
+Remaining Uom Qty,Remaining Uom Qty,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 94]
+Quantity to Order,Quantity to Order,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 95]
+Price Unit,Price Unit,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 96]
+Currency Id,Currency Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 97]
+Nhà cung cấp,Vendor,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 98]
+Taxes Id,Taxes Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 99]

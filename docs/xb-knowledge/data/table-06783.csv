@@ -1,0 +1,9 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`currency_id`,compute,"['type', 'customer_contract_id.currency_id', 'subcontractor_contract_id.currency_id']",deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 44]
+`date_week_start`,field_default,0,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 45]
+`from_date`,onchange,"['type', 'customer_contract_id', 'subcontractor_contract_id']",deliverable_payment_plan _onchange_contract,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 46]
+`partner_id`,compute,"['type', 'customer_contract_id.partner_id', 'subcontractor_contract_id.partner_id']",deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 47]
+`s_curve_mode`,field_default,lambda self: self.env.company.s_curve_mode or 'month',deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 48]
+`state`,field_default,draft,hotfix_deliverable_payment_plan_01,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 49]
+`to_date`,onchange,"['type', 'customer_contract_id', 'subcontractor_contract_id']",deliverable_payment_plan _onchange_contract,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 50]
+`total_project_amount`,compute,"['type', 'customer_contract_id.amount_total', 'subcontractor_contract_id.amount_total']",deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 51]

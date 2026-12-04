@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-067,Trường Mô tả không xuất hiện trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc nhập liệu trực tiếp vào trường Mô tả trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_rank_skill_description.md#trường),Giữ nguyên vì trường này được thiết lập để hiển thị nội dung liên quan từ danh mục mô tả kỹ năng.,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 280]

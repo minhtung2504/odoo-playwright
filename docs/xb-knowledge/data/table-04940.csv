@@ -1,0 +1,4 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_skill_framework/models/hr_rank_skill_description.py:10,Trường name không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 186]
+field_not_on_view,Thấp,xb_hr_skill_framework/models/hr_rank_skill_description.py:12,Trường expectation không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 187]
+field_not_on_view,Thấp,xb_hr_skill_framework/models/hr_rank_skill_description.py:18,Trường description không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 188]

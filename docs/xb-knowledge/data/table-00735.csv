@@ -1,0 +1,3 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Đăng nhập,Nhân viên thực hiện đăng nhập vào hệ thống,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 127]
+Đăng xuất,Nhân viên thực hiện đăng xuất khỏi hệ thống,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 128]

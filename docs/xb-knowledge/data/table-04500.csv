@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal,Tùy chỉnh Xboss,wizard/request_appraisal.py:114,Không,-,-,-,-,-,-,message_post; mở hr.appraisal,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 89]

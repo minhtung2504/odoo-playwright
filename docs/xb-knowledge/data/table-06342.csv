@@ -1,0 +1,5 @@
+Module,Nguồn,Kiểu,File:dòng,source
+construction_contracting_change_order,Tùy chỉnh Xboss,define,models/construction_change_order.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 19]
+construction_contracting_change_order_sign,Tùy chỉnh Xboss,extend,models/construction_change_order.py:7,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 20]
+job_order_subcontracting_extend,Tùy chỉnh Xboss,extend,models/construction_change_order.py:5,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 21]
+sale_customer_contract_extend,Tùy chỉnh Xboss,extend,models/change_order.py:6,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 22]

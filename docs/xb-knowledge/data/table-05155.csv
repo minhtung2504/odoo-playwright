@@ -1,0 +1,2 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+hotfix_cc1_pa_kpi_toppion_9,models/hr_appraisal.py:10,`HrAppraisalToppion`,`_get_data_kpi_assessment`,`_get_data_kpi_assessment`,hr.appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 788]

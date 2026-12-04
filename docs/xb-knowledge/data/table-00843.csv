@@ -1,0 +1,10 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm,ẩn khi theo điều kiện trên màn hình,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 373]
+Validate,ẩn khi Trạng thái khác Cần duyệt,Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 374]
+Refuse,"ẩn khi không Có thể duyệt hoặc Trạng thái không thuộc (Cần duyệt, validate1, Đã duyệt)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 375]
+Cancel,ẩn khi không Có thể hủy hoặc Trạng thái là Đã hủy,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 376]
+Mark as Draft,"ẩn khi không Có thể đặt lại hoặc Trạng thái không thuộc [Cần duyệt, Đã từ chối]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 377]
+Reload,ẩn khi Chỉ đọc,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 378]
+Match Timesheet,ẩn khi Khớp Chấm công,no one,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 379]
+Rematch Timesheet,ẩn khi không Khớp Chấm công,no one,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 380]
+View approval await entries,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 381]

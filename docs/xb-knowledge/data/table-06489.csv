@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,deliverable_payment_plan,Tùy chỉnh Xboss,models/payment_plan.py:528,Không,-,"actual_accumulated_amount, actual_amount, actual_percentage, actual_percentage_accumulated",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan_line.md – dòng 129]

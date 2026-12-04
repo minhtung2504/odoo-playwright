@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_approval_report,Tùy chỉnh Xboss,models/workflow_config.py:54,Không,-,"main_attachment_id, is_sample_document, mimetype, raw",tạo ir.attachment,-,-,No document sample found. Please create a document sample first. Or you do not have the permission to view data from the selected model. Please check if you have been granted the necessary access righ,-,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 405]

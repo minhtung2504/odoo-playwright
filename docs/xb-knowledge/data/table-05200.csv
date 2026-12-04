@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,job_staffing_plan_manpower/models/staffing_plan.py:249 _remove_staffing_plan_details,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 263]
+sensitive_button_no_group,Trung bình,job_staffing_plan_manpower/views/staffing_plan_view.xml staffing_plan_custom_form_view,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 264]
+sensitive_button_no_group,Trung bình,job_staffing_plan_manpower/views/staffing_plan_view.xml staffing_plan_custom_form_view,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 265]
+sensitive_button_no_group,Trung bình,job_staffing_plan_manpower/views/staffing_plan_view.xml staffing_plan_custom_form_view,Nút Approve (action_approve) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 266]
+sensitive_button_no_group,Trung bình,job_staffing_plan_manpower/views/staffing_plan_view.xml staffing_plan_custom_form_view,Nút Done (action_done) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 267]
+sensitive_button_no_group,Trung bình,job_staffing_plan_manpower/views/staffing_plan_view.xml staffing_plan_custom_form_view,Nút Reset to Draft (action_reset_todraft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 268]

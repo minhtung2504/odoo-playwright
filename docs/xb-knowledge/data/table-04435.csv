@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`wizard_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,employee.upload.wizard,xb_attendance_device:10,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_line.md – dòng 24]
+Device,`device_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,attendance.device,xb_attendance_device:12,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_line.md – dòng 25]
+Employees to upload,`employee_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.employee,xb_attendance_device:14,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_line.md – dòng 26]

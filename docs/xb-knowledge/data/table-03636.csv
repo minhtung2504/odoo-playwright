@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,auto_database_backup,Tùy chỉnh Xboss,models/db_backup_configure.py:329,Không,-,is_dropbox_token_generated,-,-,-,-,-,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 153]

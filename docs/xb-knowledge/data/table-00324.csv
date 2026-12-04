@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Draft,Nháp,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 257]
+Open,Đang mở,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 258]
+Hoàn tất (tất toán),Đã hoàn tất và đã tất toán,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 259]
+Expired,Expired,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 260]

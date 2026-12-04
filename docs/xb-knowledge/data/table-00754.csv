@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 155]
+Kiểu,Người dùng nhập,mặc định CMND/CCCD,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 156]
+Mô tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 157]
+Số ngày báo trước,Người dùng nhập,mặc định 7,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 158]
+Được giữ bởi,Người dùng nhập,mặc định Nhân viên,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 159]
+Trả lại sau khi chấm dứt,Người dùng nhập,điền khi đổi Được giữ bởi,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 160]

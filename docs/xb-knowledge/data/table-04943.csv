@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`content`,field_default,lambda self: self._default_content(),xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/device_confirm_wizard.md – dòng 34]
+`device_id`,field_default,lambda self: self._default_attendance_device(),xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/device_confirm_wizard.md – dòng 35]
+`safe_checked`,field_default,-,xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/device_confirm_wizard.md – dòng 36]
+`safe_confirm`,field_default,lambda self: self._default_safe_confirm(),xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/device_confirm_wizard.md – dòng 37]
+`title`,field_default,lambda self: self._default_title(),xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/device_confirm_wizard.md – dòng 38]

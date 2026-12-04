@@ -1,0 +1,7 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_issue_date_and_expire_date`,"issue_date, expire_date",Issue date must be before Expire date,xb_employee_documents/models/employee_document.py:69,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 87]
+`_check_owner_cannot_return_to_himself`,"kept_by, return_upon_termination",Invalid action! This document %s cannot be returned to the owner while it is already being kept by the owner.,xb_employee_documents/models/employee_document.py:76,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 88]
+`_unlink_except_employee`,-,You cannot delete a document that is linked to a user or employee.,cc1_hcm_document/models/employee_document.py:10,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 89]
+`_check_required_employee_or_applicant`,"employee_id, applicant_id",This document must be linked to at least one: an employee or an applicant.,cc1_hcm_recruitment/models/employee_document.py:41,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 90]
+SQL `emplyee_doc_type_doc_name_uniq`,"unique(name, type_id, employee_id)",The document number must be unique per document type per employee!,xb_employee_documents/models/employee_document.py:6,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 91]
+SQL `applicant_doc_type_doc_name_uniq`,"unique(name, type_id, applicant_id)",The document number must be unique per document type per applicant!,cc1_hcm_recruitment/models/employee_document.py:5,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 92]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:789,Không,-,-,-,-,-,-,ref project.project_milestone_view_tree; mở project.milestone,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 761]
+2,sale_project,Chuẩn Odoo,models/project.py:230,Có,0/2,-,-,-,-,-,ref sale_project.project_milestone_view_tree,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 762]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_workflow,Tùy chỉnh Xboss,models/workflow_config.py:346,Không,-,arch,tạo ir.ui.view,-,4,-,"gọi get_custom_fields_requirement_document_form_view_arch,get_requirement_document_view_arch,get_workflow_field_name",[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 449]

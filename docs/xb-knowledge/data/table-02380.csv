@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/report_pdf_preview.py:168,Không,-,-,-,-,-,-,"gọi _get_approval_summary_print_metrics,_get_source_preview_story_h_mm",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1188]

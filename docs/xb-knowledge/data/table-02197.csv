@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:80,Có,1/1,paperformat_id,-,-,-,-,ref base.paperformat_euro,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2608]

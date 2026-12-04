@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,compute,"['employee_id', 'user_id', 'employee_id.company_id', 'user_id.company_id']",xb_hr_welfare_insurance,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 40]
+`currency_id`,field_default,lambda self: self.env.company.currency_id,xb_hr_welfare_insurance,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 41]
+`status`,field_default,new,xb_hr_welfare_insurance,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 42]
+`user_id`,related,employee_id.user_id,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 43]

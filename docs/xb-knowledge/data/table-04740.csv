@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_employee_documents,Tùy chỉnh Xboss,models/employee_document.py:101,Không,-,"days_to_notify, kept_by, return_upon_termination",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 166]

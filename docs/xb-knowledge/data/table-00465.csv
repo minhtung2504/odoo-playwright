@@ -1,0 +1,8 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Bộ thuế hóa đơn,"""Bill taxes %(first)s and %(second)s have the same rate for company %(company)s; keep only one so Get Bills knows which to use.""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 573]
+Bấm nút action_apply_workflow,"""No workflow found""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 574]
+Bấm nút action_cancel_workflow,"""No workflow found""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 575]
+Bấm nút action_open_related_data,"""No action found for this model""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 576]
+Bấm nút Preview Document,"""No document sample found. Please create a document sample first. Or you do not have the permission to view data from the selected model. Please check if you have been granted the necessary access rights.""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 577]
+Bấm nút Preview Document,"""Model don't support sample document.""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 578]
+Bấm nút Preview Document,"""No report found. Please select a report first.""",[?],[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 579]

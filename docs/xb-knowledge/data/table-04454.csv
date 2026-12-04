@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Apply,`action_register_departure`,object,-,-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 61]
+Apply,`action_register_departure_for_multiple_employees`,object,not employee_ids,-,-,cc1_hcm,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 62]

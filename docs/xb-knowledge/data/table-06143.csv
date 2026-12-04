@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:458,Có,3/4,milestone_ids,-,-,-,-,gọi map_tasks,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 783]
+2,bryntum_gantt,Tùy chỉnh Xboss,models/project_project.py:40,Có,1/6,-,tạo ?; tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 784]

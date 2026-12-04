@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu (ràng buộc cơ sở dữ liệu),"""The Code must be unique!""",[?],[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 154]
+Lưu (ràng buộc cơ sở dữ liệu),"""The state name must be unique within the same activity!""",[?],[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 155]
+Lưu (ràng buộc cơ sở dữ liệu),"""The Activity Type and Activity must be unique! Please recheck if you have previously defined an attendance status with the same Activity Type and Activity""",[?],[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 156]

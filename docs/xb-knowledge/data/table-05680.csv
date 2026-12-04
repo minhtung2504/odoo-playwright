@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,material_purchase_requisitions,Tùy chỉnh Xboss,models/purchase_requisition.py:289,Không,-,"state, partner",tạo ?; tạo ?; tạo ?; tạo ?; tạo ?,-,5,Please create some requisition lines.; Select Source location under the picking details.; Select Picking Type under the picking details.; Select Destination location under the picking details.; Please,gọi _prepare_pick_vals,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 235]
+2,xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:257,Có,0/1,business_type,-,-,-,-,gọi get_po_domain,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 236]
+3,xb_mpr_employee_advance,Tùy chỉnh Xboss,models/material_purchase_requisition.py:18,Có,0/1,-,-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 237]

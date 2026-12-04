@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_payslip_personal_income_tax_analysis,Payslip Personal Income Tax Analysis,"graph,pivot",[],{'search_default_ftr_verified':1},xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 65]

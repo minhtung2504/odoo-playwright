@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`action_view_all_rating`,object,not rating_count,xb_helpdesk.group_helpdesk_rating,-,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 146]

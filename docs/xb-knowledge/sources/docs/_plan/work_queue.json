@@ -1,0 +1,628 @@
+[
+ {
+  "batch": "B113",
+  "module": "xb_hr_payroll",
+  "version": "17.0.1.6.7",
+  "primary_models": [
+   "hr.advantage.template",
+   "hr.contract.advantage",
+   "hr.contract.type",
+   "hr.contribution.category",
+   "hr.contribution.register",
+   "hr.department.register.partner"
+  ],
+  "n_new_models": 37,
+  "extends": [
+   "hr.contract",
+   "hr.contract.history",
+   "hr.contract.type",
+   "hr.department",
+   "hr.employee",
+   "hr.job",
+   "hr.leave",
+   "hr.leave.type"
+  ]
+ },
+ {
+  "batch": "B155",
+  "module": "xb_approval_document",
+  "version": "17.0.1.0.168",
+  "primary_models": [
+   "xb.approval.assignee.template",
+   "xb.approval.audit.log",
+   "xb.approval.category",
+   "xb.approval.comment",
+   "xb.approval.lifecycle.round",
+   "xb.approval.multi.company.mixin"
+  ],
+  "n_new_models": 27,
+  "extends": [
+   "xb.approval.multi.company.mixin",
+   "xb.approval.request",
+   "xb.approval.step.naming.mixin"
+  ]
+ },
+ {
+  "batch": "B174",
+  "module": "xb_project_audit",
+  "version": "17.0.1.0.43",
+  "primary_models": [
+   "project.audit",
+   "project.audit.compliance.line",
+   "project.audit.department",
+   "project.audit.error",
+   "project.audit.error.group",
+   "project.audit.error.type"
+  ],
+  "n_new_models": 22,
+  "extends": [
+   "project.audit.recipient.mixin"
+  ]
+ },
+ {
+  "batch": "B161",
+  "module": "xb_document_base",
+  "version": "0.11.29",
+  "primary_models": [
+   "document.access.mixin",
+   "document.action",
+   "document.action.set_tag",
+   "document.auto.generate.rule",
+   "document.create.from.template.wizard",
+   "document.document"
+  ],
+  "n_new_models": 21,
+  "extends": []
+ },
+ {
+  "batch": "B108",
+  "module": "xb_attendance_device",
+  "version": "1.1.11",
+  "primary_models": [
+   "attendance.activity",
+   "attendance.command.device",
+   "attendance.data.log.device",
+   "attendance.device",
+   "attendance.device.location",
+   "attendance.device.state.line"
+  ],
+  "n_new_models": 14,
+  "extends": [
+   "hr.attendance",
+   "hr.employee",
+   "xb.base"
+  ]
+ },
+ {
+  "batch": "B156",
+  "module": "xb_approvals",
+  "version": "1.5.3",
+  "primary_models": [
+   "approval.product.line",
+   "approval.request",
+   "approval.request.approver",
+   "approval.request.confirm",
+   "approval.request.line",
+   "approval.request.type"
+  ],
+  "n_new_models": 10,
+  "extends": []
+ },
+ {
+  "batch": "B111",
+  "module": "xb_hr_employee_advance",
+  "version": "17.0.1.1.13",
+  "primary_models": [
+   "account.advance.payment.register",
+   "advance.approval.request",
+   "employee.advance",
+   "employee.advance.line",
+   "employee.advance.payment",
+   "employee.advance.reconcile"
+  ],
+  "n_new_models": 8,
+  "extends": [
+   "account.analytic.applicability",
+   "account.bank.statement.line",
+   "account.chart.template",
+   "account.journal",
+   "account.move",
+   "account.payment",
+   "account.payment.register",
+   "hr.employee"
+  ]
+ },
+ {
+  "batch": "B113",
+  "module": "xb_hr_overtime",
+  "version": "17.0.0.1.10",
+  "primary_models": [
+   "hr.employee.overtime",
+   "hr.overtime.plan",
+   "hr.overtime.plan.cancel",
+   "hr.overtime.plan.line",
+   "hr.overtime.reason",
+   "hr.overtime.request.mass"
+  ],
+  "n_new_models": 8,
+  "extends": [
+   "hr.contract",
+   "hr.employee.base",
+   "hr.work.entry",
+   "hr.work.entry.regeneration.wizard",
+   "hr.work.entry.type",
+   "xb.base"
+  ]
+ },
+ {
+  "batch": "B166",
+  "module": "xb_knowledge",
+  "version": "1.2",
+  "primary_models": [
+   "knowledge.article",
+   "knowledge.article.favorite",
+   "knowledge.article.member",
+   "knowledge.article.stage",
+   "knowledge.article.template.category",
+   "knowledge.article.thread"
+  ],
+  "n_new_models": 8,
+  "extends": []
+ },
+ {
+  "batch": "B156",
+  "module": "xb_approvals_configuration",
+  "version": "17.0.1.1.1",
+  "primary_models": [
+   "approval.request.type",
+   "cancel.approval.wizard",
+   "change.approver",
+   "request.approval.wizard",
+   "res.groups",
+   "rework.approval.wizard"
+  ],
+  "n_new_models": 7,
+  "extends": [
+   "approval.request",
+   "approval.request.type",
+   "approval.request.type.line"
+  ]
+ },
+ {
+  "batch": "B185",
+  "module": "xb_workflow",
+  "version": "17.0.1.1.12",
+  "primary_models": [
+   "workflow.config",
+   "workflow.config.category",
+   "workflow.config.requirement.template",
+   "workflow.mixin",
+   "workflow.request.wizard",
+   "workflow.requirement.document"
+  ],
+  "n_new_models": 7,
+  "extends": []
+ },
+ {
+  "batch": "B191",
+  "module": "cc1_document",
+  "version": "3.30",
+  "primary_models": [
+   "batch.document.owner.change.wizard",
+   "document.document",
+   "document.hash.qr.mixin",
+   "document.location",
+   "document.transfer",
+   "document.user.access.request"
+  ],
+  "n_new_models": 7,
+  "extends": [
+   "project.task"
+  ]
+ },
+ {
+  "batch": "B236",
+  "module": "xb_helpdesk",
+  "version": "0.9.3",
+  "primary_models": [
+   "helpdesk.sla",
+   "helpdesk.sla.line",
+   "helpdesk.stage",
+   "helpdesk.tag",
+   "helpdesk.team",
+   "helpdesk.ticket"
+  ],
+  "n_new_models": 7,
+  "extends": []
+ },
+ {
+  "batch": "B254",
+  "module": "xb_planning",
+  "version": "17.0.0.1.2",
+  "primary_models": [
+   "planning.analysis.report",
+   "planning.planning",
+   "planning.recurrency",
+   "planning.role",
+   "planning.send",
+   "planning.slot"
+  ],
+  "n_new_models": 7,
+  "extends": [
+   "hr.departure.wizard",
+   "hr.employee",
+   "hr.employee.base"
+  ]
+ },
+ {
+  "batch": "B098",
+  "module": "cc1_hcm_recruitment",
+  "version": "17.0.7.10.37",
+  "primary_models": [
+   "employee.back.to.work.wizard",
+   "hr.application.analysis.parser",
+   "hr.area",
+   "hr.university",
+   "place.of.issue",
+   "recruitment.mail.compose.message"
+  ],
+  "n_new_models": 6,
+  "extends": [
+   "hr.applicant",
+   "hr.applicant.advantage",
+   "hr.applicant.resume.line",
+   "hr.applicant.skill",
+   "hr.contract",
+   "hr.employee",
+   "hr.employee.base",
+   "hr.employee.relative"
+  ]
+ },
+ {
+  "batch": "B102",
+  "module": "cc1_hr_work_entry",
+  "version": "1.13",
+  "primary_models": [
+   "hr.work.entry.log",
+   "hr.work.entry.log.batch",
+   "hr.work.entry.log.generate",
+   "hr.work.entry.view",
+   "work.sheet.auto.create",
+   "work.sheet.auto.create.cycle"
+  ],
+  "n_new_models": 6,
+  "extends": [
+   "hr.work.entry"
+  ]
+ },
+ {
+  "batch": "B110",
+  "module": "xb_hr_appraisal",
+  "version": "1.1",
+  "primary_models": [
+   "hr.appraisal",
+   "hr.appraisal.goal",
+   "hr.appraisal.goal.tag",
+   "hr.appraisal.note",
+   "hr.appraisal.report",
+   "request.appraisal"
+  ],
+  "n_new_models": 6,
+  "extends": [
+   "hr.department",
+   "hr.departure.wizard",
+   "hr.employee",
+   "hr.employee.base",
+   "hr.employee.public"
+  ]
+ },
+ {
+  "batch": "B228",
+  "module": "xb_document_storage",
+  "version": "17.0.1.7.8",
+  "primary_models": [
+   "document.location",
+   "document.location.history",
+   "document.transfer",
+   "document.transfer.line",
+   "document.wizard.set.done.transfer",
+   "document.wizard.set.physical.storage"
+  ],
+  "n_new_models": 6,
+  "extends": []
+ },
+ {
+  "batch": "B188",
+  "module": "bryntum_gantt",
+  "version": "2.2.1",
+  "primary_models": [
+   "project.calendar.exception",
+   "project.task.assignment",
+   "project.task.baseline",
+   "project.task.linked",
+   "project.task.segment"
+  ],
+  "n_new_models": 5,
+  "extends": [
+   "project.project",
+   "project.task"
+  ]
+ },
+ {
+  "batch": "B216",
+  "module": "xb_appointment",
+  "version": "1.0.0",
+  "primary_models": [
+   "appointment.appointment",
+   "appointment.cancel",
+   "appointment.report",
+   "appointment.team",
+   "appointment.type"
+  ],
+  "n_new_models": 5,
+  "extends": []
+ },
+ {
+  "batch": "B247",
+  "module": "xb_material_requisition",
+  "version": "17.0.0.1.3",
+  "primary_models": [
+   "create.stock.move.for.material.line",
+   "create.transfer.for.material.lines",
+   "import.materila.csv",
+   "material.requisition",
+   "material.requisition.line"
+  ],
+  "n_new_models": 5,
+  "extends": [
+   "stock.picking"
+  ]
+ },
+ {
+  "batch": "B111",
+  "module": "xb_hr_contest",
+  "version": "1.5",
+  "primary_models": [
+   "hr.contest",
+   "hr.contest.category",
+   "hr.contest.entry",
+   "hr.contest.vote"
+  ],
+  "n_new_models": 4,
+  "extends": []
+ },
+ {
+  "batch": "B113",
+  "module": "xb_hr_manual_attendance",
+  "version": "1.1.6",
+  "primary_models": [
+   "hr.manual.attendance",
+   "hr.manual.attendance.cancel",
+   "hr.manual.attendance.type"
+  ],
+  "n_new_models": 3,
+  "extends": [
+   "hr.attendance",
+   "hr.employee.base"
+  ]
+ },
+ {
+  "batch": "B114",
+  "module": "xb_hr_reclassify",
+  "version": "17.0.1.1.5",
+  "primary_models": [
+   "hr.reclassify.employee",
+   "hr.reclassify.reason",
+   "hr.reclassify.type"
+  ],
+  "n_new_models": 3,
+  "extends": [
+   "hr.employee"
+  ]
+ },
+ {
+  "batch": "B197",
+  "module": "cc1_pa",
+  "version": "1.4.9",
+  "primary_models": [
+   "hr.appraisal.report.wizard",
+   "kpi.result",
+   "kpi.result.line"
+  ],
+  "n_new_models": 3,
+  "extends": [
+   "hr.appraisal",
+   "hr.appraisal.quick.create.wizard",
+   "hr.appraisal.skill",
+   "hr.rank.skill.description",
+   "hr.skill",
+   "hr.skill.description",
+   "hr.skill.level",
+   "hr.skill.type"
+  ]
+ },
+ {
+  "batch": "B115",
+  "module": "xb_hr_recruitment_request",
+  "version": "1.7",
+  "primary_models": [
+   "hr.recruitment.request",
+   "hr.recruitment.tag"
+  ],
+  "n_new_models": 2,
+  "extends": [
+   "hr.applicant",
+   "hr.employee",
+   "hr.job"
+  ]
+ },
+ {
+  "batch": "B123",
+  "module": "auto_database_backup",
+  "version": "17.0.6.0.2",
+  "primary_models": [
+   "db.backup.configure",
+   "dropbox.auth.code"
+  ],
+  "n_new_models": 2,
+  "extends": []
+ },
+ {
+  "batch": "B221",
+  "module": "xb_business_trip_management",
+  "version": "17.0.1.2.1",
+  "primary_models": [
+   "business.trip.method",
+   "employee.business.trip.request"
+  ],
+  "n_new_models": 2,
+  "extends": [
+   "hr.expense",
+   "hr.expense.sheet"
+  ]
+ },
+ {
+  "batch": "B230",
+  "module": "xb_equipment_allocation",
+  "version": "0.2.2",
+  "primary_models": [
+   "equipment.allocation",
+   "equipment.allocation.cancel"
+  ],
+  "n_new_models": 2,
+  "extends": []
+ },
+ {
+  "batch": "B255",
+  "module": "xb_project_issue",
+  "version": "17.0.0.1.1",
+  "primary_models": [
+   "project.issue",
+   "project.issue.report"
+  ],
+  "n_new_models": 2,
+  "extends": [
+   "project.project",
+   "project.task",
+   "project.task.type"
+  ]
+ },
+ {
+  "batch": "B120",
+  "module": "xb_mpr_employee_advance",
+  "version": "17.0.0.0.19",
+  "primary_models": [
+   "jsc.analytic.distribution.mixin"
+  ],
+  "n_new_models": 1,
+  "extends": [
+   "hr.expense",
+   "hr.expense.advance.line",
+   "hr.expense.sheet"
+  ]
+ },
+ {
+  "batch": "B160",
+  "module": "xb_cons_kpi_data",
+  "version": "17.0.1.0.1",
+  "primary_models": [
+   "xb.cons.kpi.opening"
+  ],
+  "n_new_models": 1,
+  "extends": [
+   "project.project"
+  ]
+ },
+ {
+  "batch": "B233",
+  "module": "xb_extract",
+  "version": "1.0",
+  "primary_models": [
+   "extract.mixin"
+  ],
+  "n_new_models": 1,
+  "extends": []
+ },
+ {
+  "batch": "B100",
+  "module": "cc1_hr_leave_accrual_plan",
+  "version": "17.0.0.0.2",
+  "primary_models": [],
+  "n_new_models": 0,
+  "extends": [
+   "hr.contract",
+   "hr.leave.accrual.level",
+   "hr.leave.accrual.plan",
+   "hr.leave.allocation"
+  ]
+ },
+ {
+  "batch": "B111",
+  "module": "xb_hr_contract",
+  "version": "0.3.2",
+  "primary_models": [],
+  "n_new_models": 0,
+  "extends": [
+   "hr.contract",
+   "hr.contract.type",
+   "hr.employee"
+  ]
+ },
+ {
+  "batch": "B112",
+  "module": "xb_hr_leave_accrual_plan",
+  "version": "17.0.1.3.2",
+  "primary_models": [],
+  "n_new_models": 0,
+  "extends": [
+   "hr.contract",
+   "hr.contract.type",
+   "hr.employee",
+   "hr.leave.accrual.level",
+   "hr.leave.accrual.plan",
+   "hr.leave.allocation"
+  ]
+ },
+ {
+  "batch": "B113",
+  "module": "xb_hr_manual_attendance_planning",
+  "version": "1.2.1",
+  "primary_models": [],
+  "n_new_models": 0,
+  "extends": [
+   "hr.manual.attendance",
+   "hr.manual.attendance.type"
+  ]
+ },
+ {
+  "batch": "B127",
+  "module": "cc1_approval",
+  "version": "17.0.0.0.25",
+  "primary_models": [],
+  "n_new_models": 0,
+  "extends": [
+   "account.move",
+   "account.move.line",
+   "account.payment.allocation.line",
+   "hr.employee.base",
+   "hr.expense",
+   "hr.expense.sheet"
+  ]
+ },
+ {
+  "batch": "B201",
+  "module": "cc1_project",
+  "version": "17.0.0.2.24",
+  "primary_models": [],
+  "n_new_models": 0,
+  "extends": [
+   "project.issue",
+   "project.project",
+   "project.task",
+   "project.task.template",
+   "project.task.template.mixin",
+   "project.task.type",
+   "project.update"
+  ]
+ }
+]

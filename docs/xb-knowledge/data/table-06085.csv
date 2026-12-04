@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_project,Tùy chỉnh Xboss,models/project_task.py:626,Không,-,"context, project_task_forward_signal, views",-,-,-,-,"ref project.view_task_form2,project.action_view_task",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2923]

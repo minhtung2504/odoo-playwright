@@ -1,0 +1,6 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Bấm nút Generate Lines,"""You cannot generate lines which is not draft !""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 451]
+Bấm nút Generate Lines,"""Please switch to %s company!""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 452]
+Bấm nút Submit,"""Data line not found""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 453]
+Bấm nút Submit,"""Data out of sync! Please re-generate lines""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 454]
+Bấm nút Approve,"""Department in lines must be the same with department in the decision !""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 455]

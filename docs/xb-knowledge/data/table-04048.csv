@@ -1,0 +1,3 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_welfare_insurance/models/hr_welfare_insurance.py:24,Trường user_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 142]
+field_not_on_view,Thấp,xb_hr_welfare_insurance/models/hr_welfare_insurance.py:25,Trường employee_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 143]

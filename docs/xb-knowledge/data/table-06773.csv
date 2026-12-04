@@ -1,0 +1,5 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`move_ids`,`_compute_move_ids`,Có,"order_id.ipc_ids, order_id.ipc_ids.retention_ids.move_id, order_id.ipc_ids.retention_ids.purchase_retention_id",xb_account_ipc/models/purchase_order_retention.py:25,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 48]
+`amount_total`,`_compute_amount_total`,Có,"order_id, order_id.amount_total",xb_account_ipc/models/purchase_order_retention.py:20,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 49]
+`actual_amount`,`_compute_actual_amount`,Có,"order_id.ipc_ids, order_id.ipc_ids.retention_ids.move_id, order_id.ipc_ids.retention_ids.purchase_retention_id",xb_account_ipc/models/purchase_order_retention.py:30,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 50]
+`amount_paid`,`_compute_amount_paid`,Có,"order_id.ipc_ids, order_id.ipc_ids.retention_ids.move_id, order_id.ipc_ids.retention_ids.move_id.line_ids.amount_residual",xb_account_ipc/models/purchase_order_retention.py:35,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 51]

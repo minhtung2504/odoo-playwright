@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/report_pdf_preview.py:91,Không,-,-,-,-,-,-,ref xb_approval_document_report.paperformat_xb_approval_summary,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 948]

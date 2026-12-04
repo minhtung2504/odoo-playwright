@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-090,Trường Thiết bị không xuất hiện trên giao diện nhưng vẫn được định nghĩa trong cửa sổ xác nhận thiết bị.,Không ảnh hưởng đến nghiệp vụ vì trường này chỉ dùng để xác định thiết bị cần thực hiện hành động.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/device_confirm_wizard.md#trường),cần hỏi khách,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 227]

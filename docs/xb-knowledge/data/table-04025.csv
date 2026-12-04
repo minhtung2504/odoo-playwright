@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hotfix_max_betong_dashboard,Tùy chỉnh Xboss,models/mrp_production.py:6,Có,1/2,warning_sync,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/mrp_production.md – dòng 36]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request_workflow_mode.py:20,Không,-,-,-,-,-,-,"gọi _sorted_pipeline_steps,_xb_report_approval_step_visible",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2351]

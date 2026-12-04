@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/document_user_access_request.py:158,Không,-,"default_access_request_id, default_owner_id, default_receiver_id, default_sender_id",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 201]

@@ -1,0 +1,4 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,xb_hr_employee_resign/views/hr_employee_resignation_views.xml hr_employee_resignation_form,Nút Approve (action_approve) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 197]
+sensitive_button_no_group,Trung bình,xb_hr_employee_resign/views/hr_employee_resignation_views.xml hr_employee_resignation_form,Nút Set to Draft (action_draft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 198]
+sensitive_button_no_group,Trung bình,xb_hr_employee_resign/views/hr_employee_resignation_views.xml hr_employee_resignation_form,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 199]

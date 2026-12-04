@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,material_purchase_requisitions,Tùy chỉnh Xboss,models/purchase_requisition.py:225,Không,-,"approve_manager_id, managerapp_date, state",-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 596]

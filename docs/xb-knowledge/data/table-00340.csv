@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Blanket Order Id,Blanket Order Id,Liên kết với Hợp đồng nguyên tắc.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 138]
+Đơn mua hàng (viết tắt: đơn mua),Purchase Order,Liên kết với Đơn bán.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 139]
+Lines,Lines,Danh sách các dòng sản phẩm.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 140]

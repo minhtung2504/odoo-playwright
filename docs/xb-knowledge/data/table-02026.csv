@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:129,Không,-,-,tạo ?; ghi hr.contract,-,-,-,ref base.vn; gọi _generate_vietnam_personal_tax_rules_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1545]

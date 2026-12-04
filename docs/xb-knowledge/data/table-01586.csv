@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_inter_company_sale_purchase,Tùy chỉnh Xboss,models/sale_order.py:94,Không,-,-,-,-,2,-,gọi _generate_inter_comp_sequence,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 676]
+2,xb_inter_company_sale_purchase_stock,Tùy chỉnh Xboss,models/sale_order.py:8,Có,0/2,picking_type_id,-,-,-,Configure correct warehouse for company %s from Menu: Settings/ General Setting/ Multi Company,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 677]
+3,xb_inter_company_sale_purchase_contract,Tùy chỉnh Xboss,models/sale_order.py:19,Có,0/2,is_sub_contract,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 678]

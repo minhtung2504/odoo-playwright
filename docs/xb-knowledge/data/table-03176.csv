@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+approval_request_type_menu,New Request,-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 614]
+approval_request_type_menu_configuration,Approval Types,-,group_approval_admin,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 615]
+menu_approval_request_type_recruitment,Approval Request,xb_recruitment_approval_root_menu,-,xb_hr_recruitment_approval,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 616]

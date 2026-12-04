@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_hr_decision/models/hr_decision.py:95 activity_update,Chạy quyền hệ thống (7 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 258]
+env_ref,Trung bình,xb_hr_decision/models/hr_decision.py:124 generate_lines,Tham chiếu cứng: xb_hr_decision.view_hr_decision_employees,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 259]
+sensitive_button_no_group,Trung bình,xb_hr_decision/views/hr_decision_views.xml hr_decision_view_form,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 260]
+sensitive_button_no_group,Trung bình,xb_hr_decision/views/hr_decision_views.xml hr_decision_view_form,Nút Approve (action_approve) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 261]
+sensitive_button_no_group,Trung bình,xb_hr_decision/views/hr_decision_views.xml hr_decision_view_form,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 262]
+sensitive_button_no_group,Trung bình,xb_hr_decision/views/hr_decision_views.xml hr_decision_view_form,Nút Set to Draft (action_draft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 263]

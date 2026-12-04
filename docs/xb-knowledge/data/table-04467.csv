@@ -1,0 +1,6 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state not in ['draft'],-,-,xb_hr_award,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 88]
+Confirm,`action_confirm`,object,state not in ['to_confirm'],-,-,xb_hr_award,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 89]
+Approve,`action_approve`,object,state not in ['to_approve'],-,-,xb_hr_award,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 90]
+Cancel,`action_cancel`,object,"state not in ['to_confirm','to_approve','validate']",-,-,xb_hr_award,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 91]
+Set to Draft,`action_draft`,object,"state not in ['to_confirm','cancel']",-,-,xb_hr_award,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 92]

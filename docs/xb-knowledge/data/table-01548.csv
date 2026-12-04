@@ -1,0 +1,4 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Participant,Participant,`t-field=entry.code`,Cho biết người tham gia.,Lấy từ trường Mã người tham gia (entry.code).,Mã người tham gia (entry.code),[Code],[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 91]
+Entry,Entry,`t-field=entry.name`,Cho biết tên bài dự thi.,Lấy từ trường Tên bài dự thi (entry.name).,Tên bài dự thi (entry.name),[Code],[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 92]
+Rating,Rating,`t-field=entry.vote_count`,Cho biết số lượt bình chọn.,Lấy từ trường Số lượt bình chọn (entry.vote_count).,Số lượt bình chọn (entry.vote_count),[Code],[NGUỒN: docs/nhan_su_luong/reports/in_ket_qua_cuoc_thi.md – dòng 93]

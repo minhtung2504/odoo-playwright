@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_business_trip_approval,Tùy chỉnh Xboss,models/approval_request.py:29,Không,-,trip_request_id,tạo employee.business.trip.request,-,1,-,"gọi _get_business_trip_request_data,write",[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 652]

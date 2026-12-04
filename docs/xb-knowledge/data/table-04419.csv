@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 41]
+`archived_skill_count`,compute,['skill_ids'],xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 42]
+`hr_skill_descriptions_count`,compute,['hr_skill_description_ids'],xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 43]
+`skill_type_group`,field_default,other,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 44]

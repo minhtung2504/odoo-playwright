@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_task.py:1378,Có,3/0,-,-,-,-,-,"ref project.mt_task_stage,mail_message_subtype_per_state[self.state]",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1073]
+2,cc1_project,Tùy chỉnh Xboss,models/project_task.py:361,Có,2/0,-,-,-,-,-,"ghi đè chuẩn; ref project.mt_task_new,cc1_project.mt_task_update,cc1_project.mt_task_update",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1074]

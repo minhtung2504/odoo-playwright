@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`hr_recruitment.group_hr_recruitment_user`,RWCD,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 245]
+`xb_hr_recruitment_request.group_user`,R---,cc1_hcm_recruitment_staffing_plan,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 246]

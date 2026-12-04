@@ -1,0 +1,6 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state not in ['draft'],-,-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 92]
+Confirm,`action_confirm`,object,state not in ['to_confirm'],-,-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 93]
+Approve,`action_approve`,object,state not in ['to_approve'],-,-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 94]
+Cancel,`action_cancel`,object,"state not in ['to_confirm','to_approve','validate']",-,-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 95]
+Set to Draft,`action_draft`,object,"state not in ['to_confirm','cancel']",-,-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 96]

@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`hr.group_hr_user`,RWCD,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 153]
+`base.group_user`,R---,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 154]
+`xb_hr_skill_framework.group_skill_officer`,RWCD,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 155]

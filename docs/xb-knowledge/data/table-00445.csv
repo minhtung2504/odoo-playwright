@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Extract state,Extract state,Trạng thái trích xuất.,Tùy chỉnh Xboss,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 122]
+Extract status,Extract status,Trạng thái trích xuất chi tiết.,Tùy chỉnh Xboss,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 123]
+Can show the  send button,Can show the  send button,Cho phép hiển thị nút gửi.,Tùy chỉnh Xboss,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 124]
+Is In Extractable State,Is In Extractable State,Kiểm tra trạng thái có thể trích xuất.,Tùy chỉnh Xboss,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 125]
+Extract State Processed,Extract State Processed,Đã xử lý trạng thái trích xuất.,Tùy chỉnh Xboss,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 126]

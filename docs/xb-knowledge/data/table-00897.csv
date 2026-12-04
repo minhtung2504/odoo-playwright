@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Quy tắc Thuế TNCN,Personal Tax Rule,Chọn quy tắc tính thuế thu nhập cá nhân.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 131]
+Quốc gia,Country Id,Chọn quốc gia áp dụng quy lệ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 132]
+Tiền tệ,Currency Id,Chọn loại tiền tệ sử dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 133]
+Cơ sở tính thuế,Tax Base,Nhập cơ sở tính thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 134]
+Thuế suất,Tax Rate,Nhập thuế suất áp dụng cho phần vượt quá cơ sở tính thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 135]

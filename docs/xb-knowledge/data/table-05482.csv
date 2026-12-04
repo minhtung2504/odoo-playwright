@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,wizard/hr_payroll_contrib_action_resume.py:20,Không,-,-,-,-,-,All the selected Payroll Contribution Registers must have the same currency; All the selected Payroll Contribution Registers must have the same Computation Base; The selected Payroll Contribution Regi,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 75]

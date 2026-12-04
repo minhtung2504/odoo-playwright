@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_customer_contract_odoo,Tùy chỉnh Xboss,models/customer_contract.py:90,Không,-,domain,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2315]

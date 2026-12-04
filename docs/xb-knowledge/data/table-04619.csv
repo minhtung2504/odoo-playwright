@@ -1,0 +1,3 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_appraisal:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_goal_tag.md – dòng 24]
+Color,`color`,Integer,Tùy chỉnh Xboss,-,-,_get_default_color,-,-,xb_hr_appraisal:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_goal_tag.md – dòng 25]

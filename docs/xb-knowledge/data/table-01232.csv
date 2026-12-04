@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 141]
+Khung Giờ làm việc Mặc định,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 142]
+Quyền lợi tiền lương,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 143]
+Cấu trúc lương thông thường,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 144]
+Cấu trúc Lương tháng 13,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 145]
+Cấu trúc lương,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_structure_type.md – dòng 146]

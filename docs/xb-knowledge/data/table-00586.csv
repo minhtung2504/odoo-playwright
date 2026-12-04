@@ -1,0 +1,6 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Mới,Đã xác nhận,Confirm,-,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 101]
+Đã xác nhận,Đang diễn ra,Start,Contest Organizer,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 102]
+Đang diễn ra,Kết thúc,Done,Contest Organizer,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 103]
+"Mới, Đã xác nhận, Kết thúc",Hủy,Cancel,Contest Organizer,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 104]
+Hủy,Mới,Reset to New,Administrator,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 105]

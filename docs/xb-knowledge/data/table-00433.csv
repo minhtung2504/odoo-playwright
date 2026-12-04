@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-CNTT-010,Trường Không gian làm việc không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến chức năng nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/he_thong_cntt/mail_activity_type.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho các logic xử lý ngầm.,[NGUỒN: docs/he_thong_cntt/models/mail_activity_type.md – dòng 304]

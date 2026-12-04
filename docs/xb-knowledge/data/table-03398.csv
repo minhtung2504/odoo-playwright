@@ -1,0 +1,10 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_document_base,Tùy chỉnh Xboss,define,models/document_document.py:34,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 19]
+xb_document_storage,Tùy chỉnh Xboss,extend,models/document_document.py:8,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 20]
+xb_document_thumbnail,Tùy chỉnh Xboss,extend,models/document_document.py:13,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 21]
+xb_document_type_url,Tùy chỉnh Xboss,extend,models/document_document.py:3,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 22]
+xb_workflow,Tùy chỉnh Xboss,extend,models/document_document.py:5,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 23]
+hotfix_xb_approval_27,Tùy chỉnh Xboss,extend,models/document_document.py:5,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 24]
+xb_office,Tùy chỉnh Xboss,extend,models/document_document.py:4,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 25]
+cc1_document,Tùy chỉnh Xboss,extend,models/document_document.py:6,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 26]
+hrr4_documentary,Tùy chỉnh Xboss,extend,models/document_document.py:4,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 27]

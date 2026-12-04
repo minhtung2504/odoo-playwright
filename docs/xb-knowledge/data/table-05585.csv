@@ -1,0 +1,11 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+stacked_overrides,Trung bình,_select,"4 module Xboss lần lượt ghi đè hàm này (xb_hr_timesheet_timer, xb_hr_timesheet_approval, xb_project_timesheet_leave, xb_hr_payroll_timesheet_wfh); chỉ bản cuối và các tầng nó gọi super mới có hiệu lực",[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 176]
+field_not_on_view,Thấp,xb_hr_timesheet_approval/report/timesheets_analysis_report.py:8,Trường approval_state không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 177]
+field_not_on_view,Thấp,xb_hr_timesheet_approval/report/timesheets_analysis_report.py:9,Trường timesheet_approved không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 178]
+field_not_on_view,Thấp,xb_project_timesheet_leave/report/timesheets_analysis_report.py:7,Trường holiday_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 179]
+field_not_on_view,Thấp,xb_hr_payroll_timesheet_wfh/report/timesheets_analysis_report.py:7,Trường pow_for_timeoff_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 180]
+overrides_core,Thông tin,xb_hr_timesheet_timer/report/timesheets_analysis_report.py:12 _select,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 181]
+overrides_core,Thông tin,xb_hr_timesheet_approval/report/timesheets_analysis_report.py:12 _select,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 182]
+overrides_core,Thông tin,xb_project_timesheet_leave/report/timesheets_analysis_report.py:10 _select,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 183]
+overrides_core,Thông tin,xb_hr_payroll_timesheet_wfh/report/timesheets_analysis_report.py:10 _select,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 184]
+overrides_core,Thông tin,xb_hr_timesheet_approval/report/timesheets_analysis_report.py:19 _from,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 185]

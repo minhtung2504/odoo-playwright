@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`access_token`,related,user_input_id.access_token,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 76]
+`page_id`,related,question_id.page_id,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 77]
+`question_sequence`,related,question_id.sequence,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 78]
+`survey_id`,related,user_input_id.survey_id,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 79]

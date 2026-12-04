@@ -1,0 +1,8 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,hotfix_xb_stock_costprice2/wizard/compute_cost_price_wizard.py:19 _get_product_domain,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 275]
+override_without_super,Cao,hotfix_xb_stock_costprice2/wizard/compute_cost_price_wizard.py:29 _get_compute_cost_price_product,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 276]
+override_without_super,Cao,hotfix_xb_stock_costprice2/wizard/compute_cost_price_wizard.py:32 _get_list_product,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 277]
+override_without_super,Cao,hotfix_xb_stock_costprice/wizard/compute_cost_price_wizard.py:15 _action_compute_update,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 278]
+env_ref,Trung bình,xb_stock_costprice/wizard/compute_cost_price_wizard.py:222 _check_diff_price_allocation,Tham chiếu cứng: xb_stock_costprice.price_difference_allocation_action,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 279]
+env_ref,Trung bình,xb_stock_costprice/wizard/compute_cost_price_wizard.py:328 action_compute_all_and_update,Tham chiếu cứng: account.action_move_line_form,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 280]
+field_not_on_view,Thấp,xb_stock_costprice/wizard/compute_cost_price_wizard.py:37,Trường currency_id không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 281]

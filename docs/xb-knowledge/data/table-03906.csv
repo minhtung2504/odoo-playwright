@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:163,Có,10/4,"active, depend",-,-,-,"Changing the company of this record is forbidden at this point, you should rather archive it and create a new one.; You still have ongoing operations for picking types %s in warehouse %s; %s use defau",gọi _check_multiwarehouse_group,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 258]
+2,xb_foreign_trade,Tùy chỉnh Xboss,models/stock_warehouse.py:366,Có,1/2,-,-,-,-,-,ghi đè chuẩn; gọi switch_foreign_trade,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 259]

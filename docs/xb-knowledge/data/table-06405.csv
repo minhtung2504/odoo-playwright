@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_project_issue,Tùy chỉnh Xboss,models/_project_issue_checklist.py:45,Không,-,checklist_readonly,-,-,-,-,gọi checkRuleChecklist,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 387]

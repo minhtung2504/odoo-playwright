@@ -1,0 +1,8 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Giai đoạn,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 188]
+Ngày dừng,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 189]
+Bao gồm các ca mở,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 190]
+Thông điệp ngoài,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 191]
+Nhân viên,Tự tính,"tự điền lúc tạo mới; tự tính từ Giai đoạn, Ngày dừng (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 192]
+Chỗ,Tự tính,"tự tính từ Giai đoạn, Ngày dừng (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 193]
+Nhân viên không có email,Tự tính,tự tính từ Nhân viên,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 194]

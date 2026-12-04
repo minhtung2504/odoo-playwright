@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+custom_consumed_material_comp_rule,Consumed Material multi-company,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]",-,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 95]

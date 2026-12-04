@@ -1,0 +1,4 @@
+Tên,Thời gian Bắt đầu,Thời gian Kết thúc,Người dùng,Đối tác,Loại Cuộc hẹn,Trạng thái,Thời lượng(Giờ),Công ty,source
+Cuộc hẹn 1,08:00,09:00,1,10,1,Đang thực hiện,1,1,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 84]
+Cuộc hẹn 2,09:00,10:00,1,10,2,Đã hoàn thành,1,1,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 85]
+Cuộc hẹn 3,10:00,11:00,2,11,1,Đã hoàn thành,1,1,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 86]

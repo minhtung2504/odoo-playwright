@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_planning_holidays,Tùy chỉnh Xboss,models/resource_calendar_leave.py:76,Không,-,-,-,-,-,-,gọi _process_shifts_domain,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 256]

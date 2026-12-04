@@ -1,0 +1,2 @@
+id,name,interval,active,code,module,source
+ir_cron_scheduler_send_email,Post Notif. of Expire HR Docs,1 days,True,model.cron_notify_expire_docs(),xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 237]

@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tiêu đề,Tự tính,tự tính,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 118]
+Loại Kỹ năng,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 119]
+Kỹ năng,Người dùng nhập,điền khi đổi Loại Kỹ năng,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 120]
+Cấp độ Kỹ năng,Người dùng nhập,điền khi đổi Loại Kỹ năng,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 121]
+Cấp độ,Tự lấy,lấy từ Cấp độ Kỹ năng,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 122]
+Mô Tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description_abstract.md – dòng 123]

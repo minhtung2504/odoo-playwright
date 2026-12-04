@@ -1,0 +1,3 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`employee_contrib_rate`,`_compute_employee_contrib_rate`,Có,payroll_contribution_reg_ids.employee_contrib_rate,xb_hr_payroll/wizard/hr_payroll_contrib_action_change_rates.py:61,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 41]
+`company_contrib_rate`,`_compute_company_contrib_rate`,Có,payroll_contribution_reg_ids.company_contrib_rate,xb_hr_payroll/wizard/hr_payroll_contrib_action_change_rates.py:69,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 42]

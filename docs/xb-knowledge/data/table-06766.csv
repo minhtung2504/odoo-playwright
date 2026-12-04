@@ -1,0 +1,3 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`currency_id`,related,sale_order_id.currency_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 37]
+`sequence`,field_default,10,xb_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 38]

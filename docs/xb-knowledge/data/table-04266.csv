@@ -1,0 +1,12 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Machine User,`device_user_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,attendance.device.user,xb_attendance_device:11,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 24]
+Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,-,False,-,compute `_compute_employee_id` (lưu),hr.employee,xb_attendance_device:13,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 25]
+UId,`uid`,Integer,Tùy chỉnh Xboss,-,-,-,related `device_user_id.uid`,-,xb_attendance_device:16,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 26]
+ID Number,`user_id`,Char,Tùy chỉnh Xboss,-,-,-,related `device_user_id.user_id`,-,xb_attendance_device:18,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 27]
+Attendance Machine,`device_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `device_user_id.device_id`,attendance.device,xb_attendance_device:20,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 28]
+Finger Id,`fid`,Integer,Tùy chỉnh Xboss,-,-,-,-,-,xb_attendance_device:22,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 29]
+Valid,`valid`,Integer,Tùy chỉnh Xboss,-,-,-,-,-,xb_attendance_device:23,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 30]
+Template,`template`,Binary,Tùy chỉnh Xboss,-,-,-,-,-,xb_attendance_device:25,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 31]
+Active,`active`,Boolean,Tùy chỉnh Xboss,-,False,True,compute `_compute_active` (lưu),-,xb_attendance_device:29,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 32]
+Protocol,`protocol`,Selection,Tùy chỉnh Xboss,-,True,-,related `device_id.protocol`,-,xb_attendance_device:30,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 33]
+Size Of Finger Template,`size`,Integer,Tùy chỉnh Xboss,-,-,-,-,-,xb_attendance_device:33,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 34]

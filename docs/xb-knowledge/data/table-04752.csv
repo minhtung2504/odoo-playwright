@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+rule_employee_doc_multi_comp,Employee Document multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 257]
+employee_document_rule,Personal Employee Documents,"[('employee_id.user_id.id','=',user.id)]",['base.group_user'],"{'read': '1', 'write': '1', 'create': '1', 'unlink': '0'}",xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 258]
+employee_document_rule_officer,All Employee Documents,"[(1,'=',1)]",['hr.group_hr_user'],"{'read': '1', 'write': '1', 'create': '1', 'unlink': '1'}",xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 259]
+applicant_document_rule_officer,All Applicant Documents,"[('applicant_id', '!=', False)]",['hr_recruitment.group_hr_recruitment_user'],"{'read': '1', 'write': '1', 'create': '1', 'unlink': '1'}",cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 260]

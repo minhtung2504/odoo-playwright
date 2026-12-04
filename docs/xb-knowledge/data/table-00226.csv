@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-H-007,Hệ thống gán giá trị cho trường Tên hiển thị dựa trên trường Tên riêng dựa trên quyền hệ thống.,-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_leave.md#chuỗi-hàm-và-ghi-đè),cần hỏi khách,[NGUỒN: docs/assessment/HCM.md – dòng 65]
+HT-H-008,Họp tác vụ vô hiệu hóa các bản ghi công việc liên quan đến kỳ nghỉ khi người dùng điều chỉnh ngày tháng.,Hất bỏ trạng thái cũ của bản ghi công việc để khớp với trạng thái kỳ nghỉ.,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_leave.md#chuỗi-hàm-và-ghi-đè),cần hỏi khách,[NGUỒN: docs/assessment/HCM.md – dòng 66]

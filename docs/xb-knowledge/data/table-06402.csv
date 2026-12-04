@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_project_issue,Tùy chỉnh Xboss,models/project_issue.py:382,Không,-,"allow_next_stage_user, allow_next_stage_user_ids, move_stage_by_approver_only",-,-,-,-,gọi _get_issue_approver,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 368]

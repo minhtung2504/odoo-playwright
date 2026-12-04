@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Đối soát,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 135]
+Mô tả,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 136]
+Định khoản,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 137]
+Tài khoản,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 138]
+Ngày,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 139]
+Tổng tiền,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 140]
+Loại,Hệ thống điền,-,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 141]
+Công ty,Tự lấy,lấy từ Đối soát,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 142]

@@ -1,0 +1,9 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`%(hr.act_employee_from_department)d`,action,-,-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 154]
+-,`action_plan_from_department`,object,-,-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 155]
+-,`%(act_employee_from_department)d`,action,-,-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 156]
+-,`%(hr.act_employee_from_department)d`,action,-,-,-,hr_org_chart,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 157]
+-,`action_view_grades`,object,-,-,-,xb_hr_employee_grade,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 158]
+-,`action_view_roles`,object,-,-,-,xb_hr_role,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 159]
+-,`action_view_ranks`,object,-,-,-,xb_hr_rank,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 160]
+View,`action_read_distribution_model`,object,-,-,-,xb_hr_account,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 161]

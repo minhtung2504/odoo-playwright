@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:439,Không,-,"to_check, state",-,-,-,This sign request cannot be signed,"message_post; gọi _check_is_encrypted,_send_completed_document,write",[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 468]

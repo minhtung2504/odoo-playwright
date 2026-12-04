@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/resource_calendar_leave.py:9,Không,-,-,-,-,2,Could not remove the resource leave related to the time off '%s' while it is still referred by the payslip '%s'. Please cancel the payslip first.,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 281]

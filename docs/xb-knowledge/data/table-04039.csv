@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`company_id`,`_compute_company_id`,Có,"employee_id, user_id, employee_id.company_id, user_id.company_id",xb_hr_welfare_insurance/models/hr_welfare_insurance.py:39,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 49]

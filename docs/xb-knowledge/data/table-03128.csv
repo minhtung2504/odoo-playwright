@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals_configuration,Tùy chỉnh Xboss,models/multi_approval_type.py:360,Không,-,-,tạo ?; tạo ir.model.data,-,-,Not found the action !,"ref xb_approvals_configuration.request_approval_action,xb_approvals_configuration.action_open_request,xb_approvals_configuration.rework_approval_action; gọi _get_view_name",[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 306]

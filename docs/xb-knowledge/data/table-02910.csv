@@ -1,0 +1,6 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`extra_document_ids`,`_compute_extra_document_ids`,Có,"document_ids, document_transfer_ids.line_ids.document_id, document_user_access_ids.document_ids",cc1_document/models/document_user_access_request.py:89,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 72]
+`document_transfer_count`,`_compute_document_transfer_count`,Có,document_transfer_ids,cc1_document/models/document_user_access_request.py:65,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 73]
+`document_user_access_count`,`_compute_document_user_access_count`,Có,document_user_access_ids,cc1_document/models/document_user_access_request.py:70,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 74]
+`can_adjust_access`,`_compute_can_adjust_access`,Không,people_in_charge_ids,cc1_document/models/document_user_access_request.py:83,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 75]
+`document_request_domain`,`_compute_document_request_domain`,Không,"people_in_charge_ids, need_transfer",cc1_document/models/document_user_access_request.py:75,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 76]

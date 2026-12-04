@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll_attendance,Tùy chỉnh Xboss,models/hr_payslip_run.py:18,Không,-,"context, domain",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 452]

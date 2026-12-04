@@ -1,0 +1,6 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`group_hr_user`,RWCD,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 636]
+`base.group_user`,R---,xb_hr_base,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 637]
+`group_hr_recruitment_interviewer`,R---,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 638]
+`xb_hr_recruitment_request.group_user`,R---,xb_hr_recruitment_request,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 639]
+`hr_recruitment.group_hr_recruitment_manager`,RWC-,xb_hr_recruitment_request,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 640]

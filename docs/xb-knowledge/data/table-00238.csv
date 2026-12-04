@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-HC-011,Hệ thống sử dụng tham chiếu cứng đến loại hoạt động Todo để tạo hoạt động nhắc nhở cho bước phê duyệt. Việc sử dụng tham chiếu cứng có thể gây lỗi nếu loại hoạt động này bị xóa hoặc thay đổi trong hệ thống.,-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/hanh_chinh/xb_approval_request.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì logic xử lý nhắc nhở cho bước phê duyệt là chức năng nghiệp vụ riêng biệt của Xboss.,[NGUỒN: docs/assessment/hanh_chinh.md – dòng 65]

@@ -1,0 +1,2 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary_type.md – dòng 32]

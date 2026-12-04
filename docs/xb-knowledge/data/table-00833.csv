@@ -1,0 +1,9 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Từ ngày, Đến ngày","""The 'Date Start' of the payslip batch '%s' must be earlier than its 'Date End'.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 542]
+Lưu,"""You may not be able to delete the Payslip Batch '%s' which contains payslip(s). Please delete the payslip(s) first.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 543]
+Bấm nút Cancel,"""You cannot cancel the payslips having full or partial reconciled accounting journal entries. Please ask someone who has Accountant access rights for help removing reconciliation for the following accounting entries first. %s""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 544]
+Bấm nút Request Payments,"""Payslips Batches was not in cancel state.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 545]
+Bấm nút Request Payments,"""Payslips Batches has no Journal Entries. Please create Journal Entries first.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 546]
+Bấm nút Request Payments,"""You can only request payment for one currency at a time.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 547]
+Bấm nút Request Payments,"""Payslips Batches was not in draft state.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 548]
+Bấm nút Request Payments,"""You can only request payment for one company at a time.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 549]

@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-113,Trường Thu nhập chịu thuế không xuất hiện trên giao diện báo cáo.,Người dùng không thể xem dữ liệu Thu nhập chịu thuế trên báo cáo.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md#trường),Giữ nguyên vì trường này được định nghĩa trong truy vấn SQL để phục vụ việc tính toán hoặc xử lý dữ liệu nội bộ.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 687]

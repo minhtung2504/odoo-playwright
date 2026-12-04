@@ -1,0 +1,5 @@
+Module,Version,Depends,Ghi đè,Phân hạng,Ghi chú,source
+hotfix_cc1_requisition_report,17.0.1.0.1,cc1_requisition_report,Hàm in báo cáo: làm tròn số lượng theo độ chính xác đơn vị,C,Xem mục báo cáo,[NGUỒN: docs/_registry/yeu_cau_mua_hang_modules.md – dòng 36]
+hotfix_xb_job_costing_management,17.0.0.0.1,xb_job_costing_management,Hàm cập nhật kế hoạch vật tư khi xóa yêu cầu,C,Cần BA xác nhận: khác với bản trong module gốc,[NGUỒN: docs/_registry/yeu_cau_mua_hang_modules.md – dòng 37]
+hotfix_xb_job_costing_management_5,17.0.0.0.1,xb_job_costing_management,"Hàm tạo đơn mua: thêm thông báo lỗi, khác bản trong module gốc",C,Cần BA xác nhận thứ tự ghi đè,[NGUỒN: docs/_registry/yeu_cau_mua_hang_modules.md – dòng 38]
+hotfix_xb_job_costing_management_7,17.0.0.0.1,xb_job_costing_management,Trường mã sản phẩm trên dòng yêu cầu được tính lại,C,,[NGUỒN: docs/_registry/yeu_cau_mua_hang_modules.md – dòng 39]

@@ -1,0 +1,4 @@
+id,name,state,binding,module,source
+action_portal_confirm_mpr,Portal Confirm Material Purchase Requisition,code,-,mpr_portal,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 696]
+action_portal_cancel_mpr,Portal Cancel Material Purchase Requisition,code,-,mpr_portal,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 697]
+action_portal_reset_draft_mpr,Portal Set to Draft Material Purchase Requisition,code,-,mpr_portal,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 698]

@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`complete_name`,`_compute_complete_name`,Có,"name, parent_id.complete_name",project_role/models/project_role.py:79,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 45]

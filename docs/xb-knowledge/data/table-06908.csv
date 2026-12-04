@@ -1,0 +1,11 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,job_costing_work_package:15,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 25]
+Date,`date`,Date,Tùy chỉnh Xboss,True,-,fields.date.today(),-,-,job_costing_work_package:20,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 26]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,True,lambda self: self.env.company,-,res.company,job_costing_work_package:26,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 27]
+Responsible User,`user_id`,Many2one,Tùy chỉnh Xboss,True,-,lambda self: self.env.user.id,-,res.users,job_costing_work_package:34,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 28]
+Project,`project_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,project.project,job_costing_work_package:41,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 29]
+Work Package Lines,`task_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,project.task,job_costing_work_package:47,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 30]
+Number,`number`,Char,Tùy chỉnh Xboss,-,True,-,-,-,job_costing_work_package:52,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 31]
+Customer,`partner_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,res.partner,job_costing_work_package:57,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 32]
+Stage,`state`,Selection,Tùy chỉnh Xboss,-,-,draft,-,`draft` = Draft; `confirm` = Confirmed; `sent` = Sent; `cancel` = Cancelled,job_costing_work_package:63,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 33]
+Internal Notes,`internal_notes`,Text,Tùy chỉnh Xboss,-,-,-,-,-,job_costing_work_package:73,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 34]

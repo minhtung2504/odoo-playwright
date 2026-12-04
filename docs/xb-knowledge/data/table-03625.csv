@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 166]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 167]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 168]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 169]
+`hr_recruitment.base.group_user`,-,hr_recruitment.group_applicant_cv_display,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 170]
+`xb_hr_recruitment_request.xb_hr_recruitment_request.group_user`,Recruitment Request Users,base.group_user,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 171]

@@ -1,0 +1,4 @@
+Hợp đồng,Nhân viên,Công ty,Bộ phận,# Nhân viên,# Nhân viên nghỉ việc trong tháng,# Nhân viên mới,Hợp đồng thời hạn,Tiền công/tiền lương,Ngày,source
+CON-001,EMP-001,CO-01,DEP-01,1,0,1,1,"10,000,000",2023-10-01,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_phan_tich_hop_dong_nhan_vien.md – dòng 93]
+CON-002,EMP-002,CO-01,DEP-01,1,1,0,1,"12,000,000",2023-10-01,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_phan_tich_hop_dong_nhan_vien.md – dòng 94]
+CON-003,EMP-003,CO-01,DEP-02,1,0,0,1,"8,000,000",2023-10-01,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_phan_tich_hop_dong_nhan_vien.md – dòng 95]

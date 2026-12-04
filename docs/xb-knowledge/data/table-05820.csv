@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_timesheet_timer,Tùy chỉnh Xboss,models/project_task.py:167,Không,-,-,-,-,2,You cannot log another timesheet while you are currently logging on the project '%s'. Please end the current timesheet logging first.; You cannot log another timesheet while you are currently logging,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1231]

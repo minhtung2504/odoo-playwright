@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_payslip_contribution_line_comp_rule,Payslip Contribution Line Multi Company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 223]

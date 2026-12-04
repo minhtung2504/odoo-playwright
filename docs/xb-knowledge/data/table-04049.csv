@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_skills,Chuẩn Odoo,define,report/hr_employee_skill_report.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 17]
+xb_hr_skill_framework,Tùy chỉnh Xboss,extend,report/hr_employee_skill_report.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 18]

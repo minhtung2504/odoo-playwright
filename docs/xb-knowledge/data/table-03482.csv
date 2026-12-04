@@ -1,0 +1,6 @@
+id,name,view_mode,domain,context,module,source
+action_document_document_template_view,Documents template,"tree,kanban,form","[('active','=',False),('is_template','=',True)]","{'default_is_template': True, 'default_active': False}",xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 716]
+document_document_action,Documents,"kanban,tree","[             '|',             '&',             ('active', '=', True),             ('is_illusion_folder', '=', False),             '&',             '&',             ('active', '=', False),",{},xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 717]
+document_document_action_with_search_compact,Documents,"kanban,tree","[             '|',             '&',             ('active', '=', True),             ('is_illusion_folder', '=', False),             '&',             '&',             ('active', '=', False),",{},xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 718]
+document_document_add_link_action,Add a Link,form,-,{'form_view_ref': 'xb_document_base.document_document_add_link_view_form'},xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 719]
+document_document_action_quick_view,Documents,"tree,form",-,{'create': False},cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 720]

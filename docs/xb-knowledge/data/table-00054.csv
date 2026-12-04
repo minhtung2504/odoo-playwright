@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-012,Trường Hoàn tiền gốc không xuất hiện trên bất kỳ giao diện nào.,Việc thiếu hiển thị không ảnh hưởng đến tính toán hoặc dữ liệu kế toán.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/loan_borrowing_order.md#trường),Giữ nguyên vì trường này có thể được sử dụng trong các view cấu hình hoặc báo cáo chưa được quét.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 54]

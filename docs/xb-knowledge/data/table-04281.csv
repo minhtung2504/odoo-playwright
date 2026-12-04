@@ -1,0 +1,4 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_parent_id`,parent_id,You cannot create recursive departments.,hr/models/hr_department.py:82,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 146]
+`_check_department_analytic_account`,analytic_account_id,You may not have a single analytic account that links to multiple HR departments.,xb_hr_account/models/hr_department.py:31,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 147]
+SQL `code_unique_per_company`,"UNIQUE(code, company_id)",The department code must be unique per company!,xb_hr_department/models/hr_department.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 148]

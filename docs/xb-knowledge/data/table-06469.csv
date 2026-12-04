@@ -1,0 +1,8 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:9,Trường classification không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 114]
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:14,Trường ipc_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 115]
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:15,Trường previous_executed_value không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 116]
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:16,Trường current_executed_value không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 117]
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:17,Trường cumulative_executed_value không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 118]
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:18,Trường currency_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 119]
+field_not_on_view,Thấp,xb_account_ipc/models/executed_value_after_vat.py:19,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 120]

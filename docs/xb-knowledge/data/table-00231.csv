@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-H-020,"Hệ thống lấy giá trị mặc định cho Chu kỳ lương từ cấu hình Công ty nếu có, nếu không có sẽ lấy từ tham chiếu mặc định của module.",-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_payslip.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là cơ chế bảo vệ dữ liệu.,[NGUỒN: docs/assessment/HCM.md – dòng 131]

@@ -1,0 +1,7 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Bản nháp,Đã trình,Submit,Chưa xác định [?],Trạng thái khác Bản nháp,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 117]
+Đã trình,Đã xác nhận,Confirm,Chưa xác định [?],Trạng thái khác Đã trình,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 118]
+Đã xác nhận,Đã duyệt,Approve,Chưa xác định [?],Trạng thái khác Đã xác nhận,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 119]
+Đã xác nhận,Đã từ chối,Reject,Chưa xác định [?],"Trạng thái không thuộc (Đã xác nhận, Đã trình)",[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 120]
+Bản nháp,Bản nháp,Reset To Draft,Chưa xác định [?],"Trạng thái không thuộc (Đã từ chối, Đã trình, Đã hủy)",[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 121]
+Bản nháp,Bản nháp,Send Email,Chưa xác định [?],"Trạng thái thuộc (Bản nháp, Đã hủy)",[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 122]

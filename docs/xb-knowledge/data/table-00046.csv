@@ -1,0 +1,11 @@
+Báo cáo,Loại,Module,Menu,Lớp ghi đè đã cài chưa đăng ký,Tài liệu,source
+Báo cáo Tuổi tồn kho,Màn hình JS (client action),xb_stock_age_report,Tồn kho → Báo cáo → Báo cáo Tuổi tồn kho,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 270]
+CC1-KDVT-01-BM20_BIEN BAN GIAO NHAN HANG HOA,In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 271]
+Phiếu Xuất Kho (PDF),In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 272]
+Phiếu Xuất Kho (XLSX),In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 273]
+[CC1-KDVT] BIÊN BẢN GIAO NHẬN VẬT TƯ KHÁC - PDF,In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 274]
+[CC1-KDVT] BIÊN BẢN GIAO NHẬN VẬT TƯ KHÁC - XLSX,In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 275]
+[CC1-KDVT] BIÊN BẢN GIAO NHẬN VẬT TƯ THÉP - PDF,In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 276]
+[CC1-KDVT] BIÊN BẢN GIAO NHẬN VẬT TƯ THÉP - XLSX,In chứng từ,cc1_stock_report,-,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 277]
+Báo cáo kho,Phân tích (SQL view),xb_stock,Tồn kho → Báo cáo → Phân tích kho,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 278]
+Bảng kê phiếu nhập,Wizard (PDF/Excel),cc1_stock_report,Kế toán → Báo cáo → Báo cáo tồn kho → Bảng kê phiếu nhập,-,Chưa có,[NGUỒN: docs/_registry/reports.md – dòng 279]

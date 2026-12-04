@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr,Chuẩn Odoo,models/hr_job.py:60,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 230]
+2,hr_recruitment,Chuẩn Odoo,models/hr_job.py:271,Có,2/4,-,-,-,1,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 231]

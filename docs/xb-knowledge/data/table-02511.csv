@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request.py:184,Không,-,-,-,-,-,-,"gọi _create_your_turn_activity,_notify_phase_your_turn_email,_unlink_user_your_turn_activities",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1979]

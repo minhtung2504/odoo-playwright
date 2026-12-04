@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:733,Không,-,"can_add_step_ui, can_open_document_registry_ui, can_preview_ui, can_print_ui, can_return_ui, can_share_ui, can_submit_ui",-,-,-,-,"gọi _can_add_end_step_by_user,_can_manage_share_link,_can_submit_by_user,_user_can_execute_return,_user_can_print_summary",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 797]

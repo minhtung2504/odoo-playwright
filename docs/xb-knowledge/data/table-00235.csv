@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-HC-008,Trường Bookings không xuất hiện trên giao diện người dùng.,Người dùng không thể thấy hoặc tương tác với trường Bookings trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/hanh_chinh/fleet_vehicle.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho mục đích nội bộ hoặc chưa được gán vào giao diện.,[NGUỒN: docs/assessment/hanh_chinh.md – dòng 41]

@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-095,"Hệ thống kiểm tra trạng thái dòng lãi suất trước khi tạo hóa đơn, yêu cầu trạng thái Xác nhận và kiểm tra xem dòng lãi suất đã được hóa đơn đầy đủ chưa.",Việc kiểm tra này đảm bảo dữ liệu hóa đơn được tạo ra từ các dòng lãi suất hợp lệ và chưa được thanh toán.,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/abstract_interest_invoicing_wizard.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là kiểm tra nghiệp vụ quan trọng.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 558]

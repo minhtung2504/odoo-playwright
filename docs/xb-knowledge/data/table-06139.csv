@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,job_costing_dashboard,Tùy chỉnh Xboss,models/project.py:106,Không,-,default_project_id,-,-,-,-,mở project.task,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 754]
+2,xb_job_costing_management,Tùy chỉnh Xboss,models/project_project.py:103,Có,0/2,views,-,-,-,-,ref project.view_task_form2,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 755]

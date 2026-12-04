@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,ipc_interim_payment_certificates_odoo,Tùy chỉnh Xboss,models/ipc.py:434,Không,-,"default_composition_mode, default_model, default_res_ids, default_template_id, default_use_template",-,-,-,-,mở mail.compose.message,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1085]

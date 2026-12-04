@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+staffing_plan_report_custom,Staffing Plan,qweb-pdf,job_staffing_plan_manpower.staffing_plan_custom_template,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 211]

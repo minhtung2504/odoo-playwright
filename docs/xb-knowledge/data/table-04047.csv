@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 134]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 135]
+`hr.group_hr_user`,Officer: Manage all employees,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 136]

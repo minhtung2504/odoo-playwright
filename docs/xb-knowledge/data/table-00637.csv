@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Báo cáo,Report,Chọn báo cáo cần trích xuất.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_report_wizard.md – dòng 109]
+Các đánh giá,Appraisals,Chọn các đánh giá cần trích xuất.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_report_wizard.md – dòng 110]
+Ngày bắt đầu,Date Start,Chọn ngày bắt bày đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_report_wizard.md – dòng 111]
+Ngày kết thúc,Date End,Chọn ngày kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_report_wizard.md – dòng 112]
+Sắp xếp theo,Sort By,Chọn tiêu chí sắp xếp dữ liệu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_report_wizard.md – dòng 113]

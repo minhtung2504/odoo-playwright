@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:1448,Không,-,-,-,-,-,-,"gọi _append_post_flow_pipeline_pseudo_items,_get_step_pipeline_items",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 311]
+2,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request.py:43,Có,0/3,-,-,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 312]

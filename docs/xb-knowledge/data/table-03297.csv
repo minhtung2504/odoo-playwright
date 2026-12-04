@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_appointment,Tùy chỉnh Xboss,models/appointment_appointment.py:84,Không,-,"is_hatched, is_striked",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 170]

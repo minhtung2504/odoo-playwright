@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,ipc_interim_payment_certificates_odoo,Tùy chỉnh Xboss,models/ipc.py:231,Không,-,total_amount,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 425]
+2,xb_account_ipc,Tùy chỉnh Xboss,models/construction_ipc.py:283,Không,-,"adjustment_amount, total_adjustment_amount, total_amount, total_amount_tax, total_amount_untaxed",-,-,-,-,gọi _get_boq_tax_base_lines,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 426]
+3,xb_account_aggregated_tax,Tùy chỉnh Xboss,models/ipc.py:43,Có,0/1,"total_amount, total_amount_tax",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 427]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 347]
+`xb_hr_contest.group_hr_contest_user`,RWCD,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 348]

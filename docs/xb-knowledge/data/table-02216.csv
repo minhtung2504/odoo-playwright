@@ -1,0 +1,4 @@
+id,name,state,binding,module,source
+open_kiosk_url,Open Kiosk Url,code,hr_attendance.model_res_company,hr_attendance,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2738]
+action_check_hash_integrity,Data Inalterability Check,code,-,account,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2739]
+action_new_bank_setting,Add a Bank Account,code,-,account,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2740]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_mpr_employee_advance,Tùy chỉnh Xboss,models/material_purchase_requisition.py:14,Không,-,employee_advance_count,-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 368]

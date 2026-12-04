@@ -1,0 +1,2 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+-,-,Request Appraisal,Người dùng có quyền hr appraisal user,Theo điều kiện trên màn hình [?],[NGUỒN: docs/nhan_su_luong/models/hr_employee_public.md – dòng 91]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_helpdesk,Tùy chỉnh Xboss,models/helpdesk_ticket.py:535,Không,-,"all_high_priority, all_low_priority, all_priority, all_urgent_priority, month_average_rating_tickets, month_closed_tickets, today_average_rating_tickets, today_closed_tickets, week_average_rating_tick",-,-,-,-,gọi _prepare_dashboard_ticket_domain,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 397]

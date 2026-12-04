@@ -1,0 +1,6 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Mới,Chứng từ mới tạo,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 283]
+Đã xác nhận,Chứng từ đã được xác nhận,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 284]
+Đang diễn ra,Cuộc thi đang diễn ra,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 285]
+Kết thúc,Cuộc thi đã kết thúc,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 286]
+Hủy,Chứng từ bị hủy,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 287]

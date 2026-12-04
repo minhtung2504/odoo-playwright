@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4230,Không,-,-,-,-,-,Only requester or approval users can manage share link.; Please attach a PDF before creating a share link.,mở xb.approval.wizard.share.link; gọi _can_manage_share_link,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2497]

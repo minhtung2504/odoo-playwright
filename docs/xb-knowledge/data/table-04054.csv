@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+hr_employee_skill_report_action,Employee Skills,"tree,pivot",-,"{             'search_default_employee': 1,             'search_default_employees_with_skills': 1,         }",hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 81]

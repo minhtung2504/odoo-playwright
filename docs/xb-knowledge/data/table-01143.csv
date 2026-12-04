@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-022,Trường Công ty không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_employee_skill.md#trường),Giữ nguyên vì trường này là trường liên quan và không cần hiển thị trên giao diện.,[NGUỒN: docs/nhan_su_luong/models/hr_employee_skill.md – dòng 251]

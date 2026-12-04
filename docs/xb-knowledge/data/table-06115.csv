@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:815,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 563]
+2,project_account,Chuẩn Odoo,models/project_project.py:101,Có,2/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 564]
+3,project_purchase,Chuẩn Odoo,models/project_project.py:76,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 565]
+4,sale_project,Chuẩn Odoo,models/project.py:236,Có,3/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 566]
+5,sale_timesheet,Chuẩn Odoo,models/project.py:301,Có,2/0,-,-,-,-,-,ref sale_timesheet.view_hr_timesheet_line_graph_invoice_employee; gọi action_billable_time_button,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 567]

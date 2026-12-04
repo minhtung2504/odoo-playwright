@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,resource,Chuẩn Odoo,models/res_company.py:19,Không,-,resource_calendar_id,tạo resource.calendar,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1361]

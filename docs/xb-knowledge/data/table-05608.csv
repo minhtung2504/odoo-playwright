@@ -1,0 +1,4 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_skill_type`,"skill_id, skill_type_id",The skill %(name)s and skill type %(type)s doesn't match,hr_recruitment_skills/models/hr_applicant_skill.py:43,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 62]
+`_check_skill_level`,"skill_type_id, skill_level_id",The skill level %(level)s is not valid for skill type: %(type)s,hr_recruitment_skills/models/hr_applicant_skill.py:49,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 63]
+SQL `_unique_skill`,"unique (applicant_id, skill_id)",Two levels for the same skill is not allowed,hr_recruitment_skills/models/hr_applicant_skill.py:8,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 64]

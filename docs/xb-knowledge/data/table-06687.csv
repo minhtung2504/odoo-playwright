@@ -1,0 +1,12 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_project_issue/report/project_issue_report.py:34 init,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 115]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:12,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 116]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:13,Trường opening_date không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 117]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:15,Trường date_closed không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 118]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:16,Trường date_last_stage_update không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 119]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:20,Trường working_hours_open không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 120]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:22,Trường working_hours_close không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 121]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:24,Trường delay_open không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 122]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:26,Trường delay_close không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 123]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:28,Trường priority không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 124]
+field_not_on_view,Thấp,xb_project_issue/report/project_issue_report.py:32,Trường email không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue_report.md – dòng 125]

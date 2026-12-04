@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_pa_progress_report,PA Progress Report,xb_hr_appraisal.menu_hr_appraisal_report,xb_hr_appraisal.group_hr_appraisal_manager,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 93]
+menu_pa_result_summary,PA Result Summary,xb_hr_appraisal.menu_hr_appraisal_report,xb_hr_appraisal.group_hr_appraisal_manager,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 94]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_helpdesk,Tùy chỉnh Xboss,models/res_company.py:8,Có,0/3,team_default_ticket_type_ids,-,-,-,-,"ref xb_helpdesk.helpdesk_ticket_type_issue,xb_helpdesk.helpdesk_ticket_type_question",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2536]

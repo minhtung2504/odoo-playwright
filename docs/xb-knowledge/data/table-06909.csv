@@ -1,0 +1,7 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 40]
+`date`,field_default,fields.date.today(),job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 41]
+`number`,create_override,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 42]
+`partner_id`,onchange,['project_id'],job_costing_work_package _onchange_custom_project_customer,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 43]
+`state`,field_default,draft,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 44]
+`user_id`,field_default,lambda self: self.env.user.id,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 45]

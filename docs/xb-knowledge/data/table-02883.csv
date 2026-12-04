@@ -1,0 +1,2 @@
+id,name,state,binding,module,source
+action_open_request,Open My Approval Requests,code,xb_approvals.model_approval_request,xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 999]

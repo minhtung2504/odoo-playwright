@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_account,Tùy chỉnh Xboss,models/hr_department.py:54,Không,-,-,-,-,-,Please select Analytic Plan on the Settings/Invoicing to be able to automatically create an analytic account for this department.,gọi _get_default_department_analytic_plan,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 384]

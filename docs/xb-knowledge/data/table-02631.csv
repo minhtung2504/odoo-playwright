@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4546,Không,-,-,-,-,-,Only draft requests can be edited from preview.; You are not allowed to edit this request.; Request name is required.; One or more tags are not available for this company.,"gọi _can_submit_by_user,_get_available_tags_for_preview,get_preview_payload,write",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2719]

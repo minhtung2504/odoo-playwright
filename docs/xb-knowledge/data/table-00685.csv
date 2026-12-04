@@ -1,0 +1,5 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Đệ trình,Chờ Duyệt,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 95]
+Chờ Duyệt,Đã từ chối,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 96]
+Chờ Duyệt,Chấp thuận Lần 2,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 97]
+Chấp thuận Lần 2,Đã phê duyệt,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 98]

@@ -1,0 +1,4 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+No extract requested,Waiting extraction,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 77]
+Waiting extraction,An error occurred,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 78]
+An error occurred,Completed flow,Chưa xác định [?],Chưa xác định [?],Chưa xác định [?],[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 79]

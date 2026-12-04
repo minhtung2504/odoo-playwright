@@ -1,0 +1,4 @@
+STT,Mã NV,Họ tên,Phòng ban,Chức danh,Ngày,Thứ,Giờ làm việc ngoài giờ (kế hoạch) / Từ,Giờ làm việc ngoài giờ (kế hoạch) / Đến,"150,00%","210,00%","200,00%","270,00%",source
+1,NV001,Nguyễn Văn A,Nhân sự,Nhân viên,2023-10-25,4,08:00,10:00,2,0,0,0,[NGUỒN: docs/nhan_su_luong/reports/in_bang_tinh_chi_phi_lam_them_gio.md – dòng 95]
+2,NV002,Trần Thị B,Sản xuất,Kỹ thuật viên,2023-10-28,CN,18:00,21:00,0,0,3,0,[NGUỒN: docs/nhan_su_luong/reports/in_bang_tinh_chi_phi_lam_them_gio.md – dòng 96]
+3,NV003,Lê Văn C,Kinh doanh,Đại diện,2023-10-29,2,20:00,23:00,0,0,0,3,[NGUỒN: docs/nhan_su_luong/reports/in_bang_tinh_chi_phi_lam_them_gio.md – dòng 97]

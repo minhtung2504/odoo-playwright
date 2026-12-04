@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Trợ giúp,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 129]
+Cấu trúc lương,Tự lấy,lấy từ Trợ giúp,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 130]
+Quy tắc tính lương,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 131]
+Số tiền,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 132]
+Miêu tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 133]

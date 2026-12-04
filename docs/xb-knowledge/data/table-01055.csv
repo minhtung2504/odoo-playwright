@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Theo nhân viên,Phân bổ theo cá nhân,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 348]
+Bởi công ty,Phân bổ theo tổ chức,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 349]
+Theo Phòng/Ban,Phân bổ theo đơn vị quản lý,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 350]
+Theo Tag Nhân viên,Phân bổ theo thẻ định danh,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 351]

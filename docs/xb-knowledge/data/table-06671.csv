@@ -1,0 +1,7 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_construction_ipc,IPC Report,qweb-pdf,ipc_interim_payment_certificates_odoo.report_construction_ipc_document,-,ipc_interim_payment_certificates_odoo,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1276]
+action_report_construction_ipc,IPC Report,qweb-pdf,ipc_interim_payment_certificates_odoo.report_construction_ipc_document,-,odoo_customer_vendor_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1277]
+construction_value_sheet_action_report,Construction Value Sheet,controller,construction_value_sheet,-,cc1_ipc_report,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1278]
+payment_summary_action_report,Payment Summary,controller,construction_ipc_payment_summary,-,cc1_ipc_report,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1279]
+construction_value_sheet_action_report_pdf,Construction Value Sheet PDF,controller,construction_value_sheet_pdf,-,cc1_ipc_report,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1280]
+payment_summary_action_report_pdf,Payment Summary PDF,controller,construction_ipc_payment_summary_pdf,-,cc1_ipc_report,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1281]

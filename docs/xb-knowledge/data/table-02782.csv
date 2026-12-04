@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/approval_request.py:229,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 326]
+2,xb_approvals_configuration,Tùy chỉnh Xboss,models/multi_approval.py:51,Có,0/1,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 327]
+3,xb_hr_manual_attendance_planning_approvals,Tùy chỉnh Xboss,models/approval_request.py:28,Có,0/1,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 328]

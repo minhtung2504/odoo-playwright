@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:1066,Không,-,-,-,-,-,You cannot cancel a locked order. Please unlock it first.,"ref sale.sale_order_cancel_view_form; mở sale.order.cancel; gọi _action_cancel,_show_cancel_wizard",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2165]

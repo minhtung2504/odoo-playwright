@@ -1,0 +1,2 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+hotfix_cc1_project_operation,models/project_importer.py:124,`ProjectProjectImport`,`import_mpp_tasks`,`import_mpp_tasks`,project.project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1990]

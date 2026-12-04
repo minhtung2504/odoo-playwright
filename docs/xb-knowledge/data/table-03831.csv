@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,asset_mro_maintenance_management,Tùy chỉnh Xboss,models/maintenance_request.py:152,Không,-,"is_requisition, domain",tạo material.purchase.requisition; tạo material.purchase.requisition.line,-,-,Select Material Lines.; Select Destination Location.; Select Employee.; Select Department on Employee.,-,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 267]

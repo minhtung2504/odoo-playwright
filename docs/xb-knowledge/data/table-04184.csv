@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_recruitment_approval,Tùy chỉnh Xboss,models/hr_job.py:13,Không,-,recuitment_approvals_count,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 362]

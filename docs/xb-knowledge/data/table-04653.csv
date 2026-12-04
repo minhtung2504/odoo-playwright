@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_payslip_run.py:211,Không,-,state,-,-,-,-,gọi write,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 174]
+2,xb_hr_payroll_account,Tùy chỉnh Xboss,models/hr_payslip_run.py:159,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 175]
+3,xb_hr_payroll_account_entry_analytic,Tùy chỉnh Xboss,models/hr_payslip_run.py:30,Có,7/0,-,-,-,2,You cannot cancel the payslips having full or partial reconciled accounting journal entries. Please ask someone who has Accountant access rights for help removing reconciliation for the following acco,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 176]

@@ -1,0 +1,9 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_sign,Tùy chỉnh Xboss,define,models/sign_request.py:57,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 19]
+xb_sign_extend,Tùy chỉnh Xboss,extend,models/sign_request.py:21,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 20]
+hotfix_xb_sign_extend,Tùy chỉnh Xboss,extend,models/sign_request.py:3,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 21]
+xb_sign_mysign,Tùy chỉnh Xboss,extend,models/sign_request.py:6,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 22]
+xb_sign_rule,Tùy chỉnh Xboss,extend,models/sign_request.py:4,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 23]
+xb_sign_mysign_companies,Tùy chỉnh Xboss,extend,models/sign_request.py:3,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 24]
+cc1_hcm_payslip_report_mysign,Tùy chỉnh Xboss,extend,models/sign_request.py:8,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 25]
+xb_hr_contract_mysign,Tùy chỉnh Xboss,extend,models/sign_request.py:5,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 26]

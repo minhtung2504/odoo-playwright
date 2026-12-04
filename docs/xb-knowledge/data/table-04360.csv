@@ -1,0 +1,10 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Administrative Region,`administrative_region_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,administrative.region,xb_hr_payroll_administrative_region:9,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 25]
+Payroll Contribution Type,`payroll_contribution_type_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.payroll.contribution.type,xb_hr_payroll_administrative_region:10,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 26]
+-,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `payroll_contribution_type_id.company_id`,-,xb_hr_payroll_administrative_region:11,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 27]
+-,`country_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `administrative_region_id.country_id`,-,xb_hr_payroll_administrative_region:12,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 28]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `company_id.currency_id`,-,xb_hr_payroll_administrative_region:13,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 29]
+Max. Contribution Base,`max_contribution_base`,Monetary,Tùy chỉnh Xboss,True,-,0.0,-,-,xb_hr_payroll_administrative_region:14,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 30]
+Min. Contribution Base,`min_contribution_base`,Monetary,Tùy chỉnh Xboss,True,False,0.0,compute `_compute_min_contribution_base` (lưu),-,xb_hr_payroll_administrative_region:17,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 31]
+Max. Contribution by Employee,`max_contribution_employee`,Monetary,Tùy chỉnh Xboss,-,-,0.0,-,-,xb_hr_payroll_administrative_region:22,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 32]
+Max. Contribution by Company,`max_contribution_company`,Monetary,Tùy chỉnh Xboss,-,-,0.0,-,-,xb_hr_payroll_administrative_region:24,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 33]

@@ -1,0 +1,12 @@
+Trạng thái,Hạng,Số module,Xử lý,source
+documented,A,14,Đã viết xong,[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 11]
+documented_in_parent,A,1,Gom vào tài liệu cha,[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 12]
+partial,A,19,Đã viết một phần từ đợt trước. Rà soát trước khi bổ sung (mục 4),[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 13]
+pending,A,33,"Chưa viết. Hàng đợi trong `work_queue.json`, còn 32 module sau khi trừ các module đã xong",[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 14]
+partial,B,2,Rà soát cùng cụm với tài liệu cha,[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 15]
+pending,B,349,"Gom vào tài liệu cha, không viết file riêng (mục 3)",[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 16]
+pending,C,118,Chỉ ghi registry. Không viết,[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 17]
+pending,None,3,Kiểm tra lại phân hạng,[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 18]
+deferred_native,NATIVE,201,Bỏ qua ở lượt này. Chưa có tài liệu (mục 5),[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 19]
+pending_unplanned,UNPLANNED,87,"Đưa vào kế hoạch viết, phân loại trước khi viết (mục 6)",[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 20]
+skipped_no_source,X,152,Bỏ qua theo yêu cầu,[NGUỒN: docs/_plan/ke_hoach_chay_tiep.md – dòng 21]

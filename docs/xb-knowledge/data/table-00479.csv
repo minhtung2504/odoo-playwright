@@ -1,0 +1,7 @@
+Cột,Tiêu đề,Biểu thức,source
+1,Chưa xác định [?],`count`,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 47]
+2,Chưa xác định [?],`line.filename or ''`,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 48]
+3,Chưa xác định [?],`line.dataformat or ''`,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 49]
+4,Chưa xác định [?],`line.create_uname or ''`,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 50]
+5,Chưa xác định [?],`line.create_date or ''`,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 51]
+6,Chưa xác định [?],`line.type or ''`,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 52]

@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Mức tin cậy,source
+HT-NS-123,"Hệ thống sử dụng quyền sudo để lấy tên đăng ký của phiếu lương, có thể làm lộ dữ liệu lương của nhân viên khác.",Người dùng không có quyền xem phiếu lương của nhân viên khác bị xem được dữ liệu.,Cao,[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong.md – dòng 158]
+HT-NS-124,Truy vấn SQL lấy dữ liệu phiếu lương không có điều kiện lọc theo công ty,[?],Cao,[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong.md – dòng 159]

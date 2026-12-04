@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:180,Không,-,-,-,-,-,-,"gọi _collect_reexecute_source_steps,_effective_confirmation_assignee,_effective_sign_assignee,_get_frozen_post_approval_flow,_return_plan_line,_return_plan_line_from_step",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2701]

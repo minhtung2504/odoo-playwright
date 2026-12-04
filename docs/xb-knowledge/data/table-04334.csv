@@ -1,0 +1,8 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 523]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 524]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 525]
+`hr.group_hr_user`,Officer: Manage all employees,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 526]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 527]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 528]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 529]

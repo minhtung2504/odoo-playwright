@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên của mục này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 94]
+Thứ tự,Sequence,Thứ tự hiển thị của mục.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 95]
+Performance Appraisal,Performance Appraisal,Đánh dấu mục thuộc loại Đánh giá năng lực.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 96]
+Phản hồi khảo sát,Survey Feedback,Đánh dấu mục thuộc loại Phản hồi khảo sát.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 97]
+Khảo sát SOP,SOP Survey,Đánh giá mục thuộc loại Khảo sát SOP.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 98]

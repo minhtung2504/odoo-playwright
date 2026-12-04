@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,RWC-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 184]
+`hr.group_hr_user`,RWCD,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 185]

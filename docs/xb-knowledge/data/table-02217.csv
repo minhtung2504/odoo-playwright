@@ -1,0 +1,2 @@
+id,name,subject,email_to,partner_to,module,source
+mail_template_sinvoice_failure_alert,S-Invoice: Alert Unsuccessful E-Invoices,[Cảnh báo E-Invoice] Phát hiện hóa đơn chưa phát hành thành công,-,-,l10n_vn_xb_accounting_sinvoice,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2746]

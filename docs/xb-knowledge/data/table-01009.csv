@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tham chiếu,Hệ thống điền,mặc định New; gán thêm khi lưu mới,Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 209]
+Nhân viên,Hệ thống điền,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 210]
+Tình trạng,Người dùng nhập,mặc định Dự thảo,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 211]
+Lý do,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 212]
+Ngày thôi việc,Người dùng nhập,-,Luôn bắt buộc,Khóa khi Tình trạng khác Dự thảo,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 213]
+Ngày duyệt,Hệ thống điền,-,-,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 214]
+Kế hoạch,Tự tính,tự tính từ Nhân viên (có lưu),Luôn bắt buộc,Khóa khi Tình trạng khác Dự thảo,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 215]
+Công ty,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 216]

@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:876,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 611]
+2,project_purchase,Chuẩn Odoo,models/project_project.py:120,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 612]
+3,sale_timesheet,Chuẩn Odoo,models/project.py:407,Có,1/0,-,-,-,-,-,gọi _fetch_sale_order_item_ids,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 613]

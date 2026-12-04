@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_appraisal_id`,appraisal_id,employee_ids,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:51,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 53]
+`_onchange_employee_ids`,employee_ids,employee_ids,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:81,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 54]
+`_onchange_template_id`,template_id,attachment_ids,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:95,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 55]

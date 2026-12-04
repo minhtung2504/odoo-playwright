@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/res_company.py:177,Không,-,-,-,-,-,-,"gọi _create_inventory_loss_location,_create_production_location,_create_scrap_location,_create_transit_location",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1331]

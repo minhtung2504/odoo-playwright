@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_project,Chuẩn Odoo,models/project.py:977,Không,-,-,-,-,1,You cannot link the order item %(order_id)s - %(product_id)s to this task because it is a re-invoiced expense.,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1258]

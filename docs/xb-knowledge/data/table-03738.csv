@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_costprice,Tùy chỉnh Xboss,wizard/compute_cost_price_wizard.py:207,Không,-,-,-,-,-,-,"gọi _create_history_avg_cost,_update_and_create_entry_cost,_update_anglo_saxon_cost",[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 122]

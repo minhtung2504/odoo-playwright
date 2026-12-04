@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_ipc,Tùy chỉnh Xboss,models/construction_ipc.py:256,Không,-,tax_totals,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 415]
+2,hotfix_xb_account_ipc_6,Tùy chỉnh Xboss,models/construction_ipc.py:8,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 416]
+3,hrr4_pms,Tùy chỉnh Xboss,models/construction_ipc.py:22,Có,0/1,"tax_totals, adjustment_amount, formatted_adjustment_amount, formatted_original_amount_untaxed, formatted_total_adjustment_amount, original_amount_untaxed, total_adjustment_amount",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 417]
+4,xb_account_aggregated_tax,Tùy chỉnh Xboss,models/ipc.py:28,Có,1/2,tax_totals,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 418]

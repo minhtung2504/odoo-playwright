@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/document_user_access_request.py:98,Có,1/0,code,tạo ?,-,-,-,số CT document.user.access.request,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 232]

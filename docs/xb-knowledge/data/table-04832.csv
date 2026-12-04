@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_resource_resource,-,menu_resource_config,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 226]
+planning_menu_settings_resource,Materials,planning_menu_settings,xb_planning.group_planning_manager,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 227]

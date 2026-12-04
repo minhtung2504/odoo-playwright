@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,report/report_payslip_details.py:88,Không,-,-,-,-,-,-,"gọi get_details_by_rule_category,get_lines_by_contribution_register",[NGUỒN: docs/_tech/nhan_su_luong/report_xb_hr_payroll_report_payslipdetails.md – dòng 39]

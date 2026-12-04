@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_account,Tùy chỉnh Xboss,models/hr_department.py:31,Không,-,-,-,-,-,You may not have a single analytic account that links to multiple HR departments.,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 198]

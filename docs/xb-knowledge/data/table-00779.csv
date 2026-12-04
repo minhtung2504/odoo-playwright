@@ -1,0 +1,8 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Nhóm năng lực,Skill Type Id,Phân loại nhóm năng lực.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 105]
+Năng lực,Skill Id,Chọn năng lực cụ thể.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 106]
+Cấp độ kỹ năng,Skill Level Id,Chọn cấp độ kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 107]
+Bắt buộc theo Chức danh,Required by Ranks,Xác định chức danh bắt buộc phải có năng lực này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 108]
+Có thì tốt hơn theo Chức danh,Preferred by Ranks,Xác định chức danh ưu tiên có năng lực này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 109]
+Tiêu đề,Name,Tiêu đề của năng lực.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 110]
+Cấp độ kỹ năng,Skill Level,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_description.md – dòng 111]

@@ -1,0 +1,8 @@
+id,name,parent,groups,module,source
+menu_view_hr_job,-,menu_config_recruitment,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 597]
+menu_hr_job_position,By Job Positions,menu_crm_case_categ0_act_job,hr_recruitment.group_hr_recruitment_user,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 598]
+menu_hr_job_position_interviewer,By Job Positions,menu_crm_case_categ0_act_job,hr_recruitment.group_hr_recruitment_interviewer,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 599]
+menu_orgchart_job,Job Position,menu_orgchart_root,hr.group_hr_user,organization_chart,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 600]
+menu_hr_job,Job Positions,menu_configuration,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 601]
+menu_hr_job_dashboard,Job Positions,menu_dashboard,hr.group_hr_user,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 602]
+menu_hr_job_position,Job Positions,-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 603]

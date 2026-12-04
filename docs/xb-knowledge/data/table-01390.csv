@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đánh giá,Appraisal Id,Chọn đánh giá cho quy trình.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 159]
+Nhân viên đánh giá,Appraisal Employee,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 160]
+Mẫu mail,Template Id,Chọn mẫu thư điện tử.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 161]
+Tệp đính kèm,Attachments,Đính kèm các tệp tin liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 162]
+Tác giả,Author,Người tạo lập bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 163]
+Mẫu khảo sát,Survey Template Id,Chọn mẫu khảo sát.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 164]
+Người nhận,Recipients,Danh sách người nhận.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 165]
+Hạn trả lời,Answer Deadline,Ngày hết hạn trả lời.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 166]

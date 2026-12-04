@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-040,Hệ thống sử dụng quyền hệ thống để xóa các chi tiết kế hoạch nhân sự khi thực hiện thao tác xóa kế hoạch.,-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/staffing_plan_custom.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là hành vi chuẩn để xử lý dữ liệu liên quan.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 200]

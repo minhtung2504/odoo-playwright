@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,fleet,Chuẩn Odoo,models/fleet_vehicle.py:353,Không,-,"driver_id, future_driver_id, plan_to_change_bike, plan_to_change_car",-,-,2,-,-,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 379]

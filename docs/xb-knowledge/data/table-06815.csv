@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_unlink_except_related_objects`,-,You cannot delete a Job Costing that has related Employee Advances.; You cannot delete a Job Costing that has related Expenses.,xb_mpr_employee_advance/models/job_costing.py:11,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 234]

@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Personal Tax Rule,`rule_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,personal.tax.rule,xb_hr_payroll:11,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 25]
+-,`country_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `rule_id.country_id`,-,xb_hr_payroll:12,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 26]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `rule_id.currency_id`,-,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 27]
+Tax Base,`base`,Monetary,Tùy chỉnh Xboss,True,-,0.0,-,-,xb_hr_payroll:14,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 28]
+Tax Rate,`rate`,Float,Tùy chỉnh Xboss,True,-,0.0,-,-,xb_hr_payroll:15,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 29]

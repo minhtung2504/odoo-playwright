@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+hr_award_action_open_view,Awards,"kanban,tree,pivot,graph,form","[('employee_id', '!=', False)]",-,xb_hr_award,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 212]

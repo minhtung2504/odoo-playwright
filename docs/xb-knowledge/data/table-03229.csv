@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/office_documentary.py:151,Không,-,"default_description, default_name, default_office_documentary_id, default_project_id, default_project_type, default_tag_ids",-,-,2,-,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 253]
+2,hotfix_golive_ce,Tùy chỉnh Xboss,models/office_documentary.py:48,Có,0/8,-,-,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 254]

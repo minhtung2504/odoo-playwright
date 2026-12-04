@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_survey_jobtest,Tùy chỉnh Xboss,models/jobtest_survey.py:34,Không,-,-,-,-,-,You cannot add questions to a Jobtest survey.,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 310]

@@ -1,0 +1,10 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1029]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1030]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1031]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1032]
+`xb_approvals.group_approval_officer`,Officer,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1033]
+`xb_approvals.group_approval_admin`,Administrator,group_approval_officer,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1034]
+`hr_recruitment.base.group_user`,-,hr_recruitment.group_applicant_cv_display,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1035]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1036]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 1037]

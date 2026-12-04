@@ -1,0 +1,9 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:7,Trường sale_order_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 98]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:8,Trường purchase_order_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 99]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:9,Trường sequence không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 100]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:10,Trường description không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 101]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:11,Trường reference_number không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 102]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:12,Trường effective_date không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 103]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:13,Trường amount_subtotal không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 104]
+field_not_on_view,Thấp,xb_job_costing_management/models/contract_detail.py:14,Trường currency_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/contract_detail.md – dòng 105]

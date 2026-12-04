@@ -1,0 +1,6 @@
+Thành phần,Quan hệ,Ghi chú,source
+Shift Schedule,Danh sách dòng con của chứng từ,Luân chuyển ca,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 1006]
+Đề xuất lương,Danh sách dòng con của chứng từ,Gói lương Đề xuất,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 1007]
+Dòng Kế hoạch Tăng ca,Danh sách dòng con của chứng từ,Chi tiết kế hoạch tăng ca,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 1008]
+Phúc lợi hàng tháng,Danh sách dòng con của chứng từ,Phúc lợi của nhân viên trên hợp đồng,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 1009]
+Appendices,Danh sách dòng con của chứng từ,Hợp đồng,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 1010]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/project_task.py:236,Không,-,-,-,-,-,Please select a subcontractor first.,"ref purchase_subcontractor_contract_odoo.action_subcontractor_contract_purchase,purchase_subcontractor_contract_odoo.purchase_order_form_inherit_sub_contract; gọi _create_subcontractor_contract",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2471]

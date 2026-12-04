@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Submit to Manager,ẩn khi Tình trạng không thuộc [Dự thảo],user,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 398]
+Approve,ẩn khi Tình trạng không thuộc [Chờ phê duyệt],Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 399]
+Refuse,"ẩn khi Tình trạng không thuộc [Chờ phê duyệt, Đã phê duyệt]",Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 400]
+Set to Draft,"ẩn khi Tình trạng không thuộc [Chờ phê duyệt, Bị từ chối]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 401]
+Start Recruitment,ẩn khi Tình trạng không thuộc [Đã phê duyệt],Officer: Manage all applicants,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 402]
+Set to Done,ẩn khi Tình trạng không thuộc [Đang tuyển dụng],"Officer: Manage all applicants, Administrator",Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 403]

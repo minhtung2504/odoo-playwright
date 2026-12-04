@@ -1,0 +1,7 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 41]
+`appears_on_payslip`,field_default,True,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 42]
+`company_id`,related,struct_id.company_id,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 43]
+`quantity`,field_default,1.0,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 44]
+`register_category_id`,related,register_id.category_id,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 45]
+`sequence`,field_default,5,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 46]

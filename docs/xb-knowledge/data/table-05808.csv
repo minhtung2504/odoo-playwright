@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_job_costing_management,Tùy chỉnh Xboss,models/task.py:163,Không,-,domain,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1152]
+2,job_order_material_consumption,Tùy chỉnh Xboss,models/project_task.py:20,Không,-,"context, domain",-,-,-,-,**ghi đè không super**,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1153]

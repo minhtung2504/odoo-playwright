@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 112]
+`xb_planning.group_planning_user`,R---,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 113]
+`xb_planning.group_planning_manager`,RWCD,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 114]

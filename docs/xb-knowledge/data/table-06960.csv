@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,odoo_job_costing_management/wizard/purchase_order.py:63 create_purchase_requistion,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_wizard.md – dòng 104]

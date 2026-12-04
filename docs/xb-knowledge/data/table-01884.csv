@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_amendment,Tùy chỉnh Xboss,models/sale_amendment.py:84,Có,0/14,-,-,2,-,"The amendment must have at least one product line.; The amendment must have at least one change line.; Product ""%s"": new quantity (%.2f) cannot be less than delivered quantity (%.2f).; You cannot amen",-,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 69]

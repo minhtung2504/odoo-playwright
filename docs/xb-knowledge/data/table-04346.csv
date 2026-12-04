@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+hr_leave_details_menu,Time Off Details,hr_holidays.menu_hr_holidays_report,-,xb_hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 99]

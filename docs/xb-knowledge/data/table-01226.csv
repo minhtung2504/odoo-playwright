@@ -1,0 +1,13 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm,ẩn khi theo điều kiện trên màn hình,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 471]
+Mark as Done,ẩn khi Trạng thái khác Chờ thực hiện hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 472]
+Send by email,ẩn khi Trạng thái khác Chờ xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 473]
+Cancel,ẩn khi Trạng thái khác Chờ thực hiện hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 474]
+Reopen,ẩn khi Trạng thái khác Hoàn tất và Trạng thái khác Đã hủy hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 475]
+action_open_goals,luôn hiện,-,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 476]
+action_open_employee_appraisals,ẩn khi Số đánh giá < 2 hoặc không Nhân viên,hr user,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 477]
+action_calendar_event,luôn hiện,-,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 478]
+Ask Feedback,ẩn khi Trạng thái khác Chờ thực hiện,-,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 479]
+action_open_survey_inputs,ẩn khi không Đã yêu cầu phản hồi hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 480]
+Start performance appraisal,ẩn khi Đang thực hiện là sai,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 481]
+Return,"ẩn khi Trạng thái không thuộc (Chờ N+1 xác nhận, Đã gửi đến N) hoặc (Trạng thái là Chờ N+1 xác nhận và không Là quản lý gián tiếp) hoặc (Trạng thái là Đã gửi đến N và không Là quản lý)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 482]

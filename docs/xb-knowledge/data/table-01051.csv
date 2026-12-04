@@ -1,0 +1,13 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Để Trình,Cần phê duyệt,Confirm,-,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 104]
+Cần phê duyệt,Phê duyệt lần hai,Approve,-,Trạng thái không Đang hoạt động hoặc không Có thể phê duyệt hoặc Trạng thái khác Cần phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 105]
+Cần phê duyệt,Đã phê duyệt,Phê duyệt,Time Off Responsible,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 106]
+Cần phê duyệt,Phê duyệt lần hai,Xác nhận,Time Off Responsible,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 107]
+Cần phê duyệt,Bị từ chối,Từ chối,Time Off Responsible,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 108]
+Phê duyệt lần hai,Đã phê duyệt,Validate,"Officer: Manage, all requests",Trạng thái khác Phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 109]
+"Cần phê duyệt, Phê duyệt lần hai, Đã phê duyệt",Bị từ chối,Refuse,-,"Trạng thái không Đang hoạt động hoặc không Có thể phê duyệt hoặc Trạng thái không thuộc (Cần phê duyệt, Phê duyệt lần hai, Đã phê duyệt)",[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 110]
+"Cần phê duyệt, Bị từ chối",Để Trình,Mark as Draft,-,"Trạng thái không Có thể đặt lại hoặc Trạng thái không thuộc [Cần phê duyệt, Bị từ chối]",[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 111]
+-,-,Cancel,-,Trạng thái không Đang hoạt động hoặc không Có thể huỷ,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 112]
+-,-,Adjust Dates,Administrator,Ngày nghỉ theo khác day hoặc Trạng thái khác Đã phê duyệt hoặc không Nhân viên,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 113]
+-,-,PoW Timesheet Not Required,Officer: Manage all requests,Trạng thái khác Đã phê duyệt hoặc không Bắt buộc chấm công PoW,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 114]
+-,-,PoW Timesheet Required,Officer: Manage all requests,Trạng thái khác Đã phê duyệt hoặc Bắt buộc chấm công PoW,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 115]

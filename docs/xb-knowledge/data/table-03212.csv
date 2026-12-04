@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_maintenance_equipment_qr_code,QR Code,qweb-pdf,xb_hr_maintenance.report_maintenance_equipment_qr_code,-,xb_hr_maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 308]

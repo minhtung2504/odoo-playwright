@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/res_company.py:46,Không,-,"internal_transit_location_id, property_stock_customer, property_stock_supplier",tạo stock.location,-,-,-,ref stock.stock_location_locations,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1379]

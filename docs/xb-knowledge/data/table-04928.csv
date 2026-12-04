@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_skill_framework,Tùy chỉnh Xboss,models/hr_rank_skill_description.py:30,Không,-,skill_description_id,-,-,-,-,gọi _lookup_skill_description,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 80]

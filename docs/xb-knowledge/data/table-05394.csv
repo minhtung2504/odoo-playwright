@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Chuẩn bị ghi đè,True,-,-,-,-,hr_contract:11,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 27]
+Default Working Hours,`default_resource_calendar_id`,Many2one,Chuẩn bị ghi đè,-,-,lambda self: self.env.company.resource_calendar_id,-,resource.calendar,hr_contract:12,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 28]
+Country,`country_id`,Many2one,Chuẩn Odoo,-,-,lambda self: self.env.company.country_id,-,res.country,hr_contract:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 29]
+-,`country_code`,Char,Chuẩn Odoo,-,-,-,related `country_id.code`,-,hr_contract:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 30]
+-,`salary_benefits_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,hr.contract.salary.benefit,xb_hr_contract_salary:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 31]
+Regular Salary Structure,`property_regular_struct_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.payroll.structure,xb_hr_payroll:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 32]
+13th-Month Salary Structure,`property_thirteen_month_struct_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.payroll.structure,xb_hr_payroll:21,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 33]
+Salary Structures,`struct_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,hr.payroll.structure,xb_hr_payroll:25,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 34]

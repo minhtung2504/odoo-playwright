@@ -1,0 +1,10 @@
+Vai trò nghiệp vụ,Nhóm quyền / trường trong nguồn,Làm gì trong quy trình,source
+Người lập PAKD,"`job costing user`, `project manager`","Lập, xác nhận, duyệt PAKD (xem tài liệu cung ứng)",[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 23]
+Nhân viên mua hàng / phụ trách hợp đồng,"`purchase user`, `purchase manager` (đơn mua); nút Create Subcontractor Contract không ghi nhóm","Lập đơn mua, tạo và xác nhận hợp đồng NTP, đóng hợp đồng",[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 24]
+Nhà thầu phụ,"Nhóm Cổng thông tin (Portal) có quyền đọc, ghi, tạo trên báo cáo sản lượng; chỉ xem trên IPC",Lập báo cáo sản lượng trên cổng thông tin (**[?]** N6),[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 25]
+Kỹ sư công trường,"Trường ""Kỹ sư công trường"" trên IPC","Kiểm khối lượng nghiệm thu (**[?]**, nguồn chỉ có tên trường)",[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 26]
+Người duyệt báo cáo sản lượng,"Trường ""Progress Report Approver"", lấy từ hợp đồng NTP",Bấm Approve / Reject báo cáo sản lượng (nhóm quyền nút: **[?]**),[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 27]
+Quản lý dự án,"Trường ""Quản lý dự án"" trên IPC; nhóm `project manager`",Lập và theo dõi IPC,[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 28]
+Người phê duyệt IPC,"Trường ""Người phê duyệt"" trên IPC; giai đoạn IPC cấu hình riêng",Duyệt IPC (cách duyệt: **[?]** N8),[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 29]
+Kế toán,"Nhóm `Billing`, `User` (toàn quyền IPC); `account invoice`","Lập, vào sổ Vendor Bill; tạo bút toán giữ lại; thanh toán",[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 30]
+Người đề nghị thanh toán / người duyệt,Theo [tài liệu mua hàng](./mua_hang_rfq_den_thanh_toan.md#5-điểm-kiểm-soát),"Lập, trình, duyệt đề nghị thanh toán",[NGUỒN: docs/quy_trinh/thi_cong_nha_thau_phu.md – dòng 31]

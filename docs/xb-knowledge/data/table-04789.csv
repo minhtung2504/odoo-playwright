@@ -1,0 +1,6 @@
+Module,Nguồn,Kiểu,File:dòng,source
+survey,Chuẩn Odoo,define,models/survey_user_input.py:697,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 18]
+xb_survey,Tùy chỉnh Xboss,extend,models/survey_user_input.py:130,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 19]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survey_extra_fields/models/survey.py:612,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 20]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survey_extra_fields_adv/models/survey.py:336,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 21]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survey_matrix_adv/models/survey.py:146,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 22]

@@ -1,0 +1,3 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+cc1_scm,models/stock_picking_type.py:46,`BasePickingType`,`write`,`write`,stock.picking.type,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 405]
+hotfix_cc1_scm,models/stock_picking_type.py:46,`BasePickingType`,`write`,`write`,stock.picking.type,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 406]

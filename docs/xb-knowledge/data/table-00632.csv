@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 101]
+Mô tả,Description,Mô tả chi tiết nội dung bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 102]
+Kích hoạt,Active,Trạng thái kích hoạt của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 103]
+Thêm lương,Salary Adjustment,Loại hình thức thêm lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 104]
+Tùy chọn,Option,Lựa chọn chi tiết cho việc thêm lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 105]
+Ngày,Days,Số ngày tính toán cho việc thêm lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 106]
+Số tiền,Amount,Số tiền điều chỉnh lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 107]
+Dựa trên,Based On,Tùy chọn dựa trên cơ sở tính toán.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 108]
+Hành động,Action,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 109]

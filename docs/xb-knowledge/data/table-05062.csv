@@ -1,0 +1,11 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Chuẩn bị ghi đè,True,-,-,-,-,hr_skills:12,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 26]
+-,`sequence`,Integer,Chuẩn Odoo,-,-,10,-,-,hr_skills:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 27]
+-,`skill_type_id`,Many2one,Chuẩn Odoo,True,-,-,-,hr.skill.type,hr_skills:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 28]
+Code,`code`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_skill_framework:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 29]
+Description,`description`,Text,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_skill_framework:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 30]
+Skill Levels,`skill_level_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,compute `_compute_skill_level_ids` (lưu),hr.skill.level,xb_hr_skill_framework:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 31]
+Active,`active`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_hr_skill_framework:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 32]
+Grades,`grade_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,hr.employee.grade,cc1_pa:7,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 33]
+-,`skill_type_group`,Selection,Tùy chỉnh Xboss,-,-,-,related `skill_type_id.skill_type_group`,-,cc1_pa:8,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 34]
+Jobs,`job_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,hr.job,cc1_pa:9,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 35]

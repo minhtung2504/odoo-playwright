@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request_workflow_notify.py:81,Không,-,-,-,-,-,-,"gọi _get_type_notify_flag,_get_workflow_email_from,_is_approval_workflow,_resolve_formal_approval_to_requester_email_recipients,_send_workflow_template_mail",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1694]

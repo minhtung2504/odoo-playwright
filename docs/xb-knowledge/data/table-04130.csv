@@ -1,0 +1,8 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_erp_manager`,Access Rights,group_user,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 363]
+`base.group_system`,Settings,"group_erp_manager, group_sanitize_override",[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 364]
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 365]
+`mail.base.group_system`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 366]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 367]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 368]
+`hr_holidays.group_hr_holidays_user`,Officer: Manage all requests,hr_holidays.group_hr_holidays_responsible,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 369]

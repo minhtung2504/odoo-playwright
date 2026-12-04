@@ -1,0 +1,5 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_unlink_except_confirmed`,-,Confirmed opening entries cannot be deleted. Set them back to draft first.,xb_cons_kpi_data/models/kpi_opening.py:64,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 66]
+`_check_not_future_month`,"year, month",The opening month %(month)s/%(year)s is in the future. Select %(cur_month)s/%(cur_year)s or an earlier month.,xb_cons_kpi_data/models/kpi_opening.py:96,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 67]
+SQL `unique_opening`,"UNIQUE(company_id, project_id, year, month)",Opening entry already exists for this project/year/month,xb_cons_kpi_data/models/kpi_opening.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 68]
+SQL `check_month`,CHECK(month >= 1 AND month <= 12),The month of an opening entry must be between 1 and 12.,xb_cons_kpi_data/models/kpi_opening.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 69]

@@ -1,0 +1,7 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Bản nháp,Đã xác nhận,Confirm,-,Trạng thái không thuộc Bản nháp [?],[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 104]
+Bản nháp,Đã hủy,Cancel,-,Trạng thái không thuộc Bản nháp [?],[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 105]
+Đã xác nhận,Tán thành,Approve,-,Trạng thái không thuộc Đã xác nhận [?],[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 106]
+Đã xác nhận,Vật bị loại bỏ,Reject,-,Trạng thái không thuộc Đã xác nhận [?],[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 107]
+Tán thành,Xong,Done,-,Trạng thái không thuộc Tán thành [?],[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 108]
+Đã hủy,Bản nháp,Reset to Draft,-,Trạng thái không thuộc Đã hủy [?],[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 109]

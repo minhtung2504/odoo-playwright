@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+stock_location_comp_rule,Location multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 346]

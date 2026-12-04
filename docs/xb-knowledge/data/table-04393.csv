@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+hr_award_decision_menu_view,Award Decision,hr_decision_menu_employee_view_root,"xb_hr_discipline.group_hr_discipline_user,xb_hr_award.group_hr_award_user",xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 214]
+hr_discipline_menu_view,Disciplinesss Decision,hr_decision_menu_employee_view_root,"xb_hr_discipline.group_hr_discipline_user,xb_hr_award.group_hr_award_user",xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 215]

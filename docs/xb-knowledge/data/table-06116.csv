@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:485,Có,3/1,"company_id, label_tasks, stage_id",tạo ?,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 574]
+2,hr_timesheet,Chuẩn Odoo,models/project_project.py:149,Có,2/0,analytic_account_id,tạo ?,-,-,-,"gọi _create_analytic_account_from_values,default_get",[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 575]
+3,project_role,Tùy chỉnh Xboss,models/project_project.py:57,Có,1/0,-,tạo ?,-,-,-,ghi đè chuẩn; gọi _project_role_create_assignment_values,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 576]
+4,project_sequence,Tùy chỉnh Xboss,models/project_project.py:68,Có,1/2,"name, sequence_code",tạo ?,-,-,-,ghi đè chuẩn; số CT project.sequence,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 577]
+5,sale_project,Chuẩn Odoo,models/project.py:155,Có,0/3,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 578]

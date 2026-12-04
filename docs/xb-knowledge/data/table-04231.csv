@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_vote_dates`,"vote_start, vote_end, has_voting, start_date, end_date, submission_start, submission_end",%s cannot be set before %s.,xb_hr_contest/models/contest.py:134,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 119]

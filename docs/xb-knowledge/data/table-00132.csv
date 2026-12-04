@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-192,Hệ thống sử dụng quyền hệ thống để đọc tên của Vị trí kho và Loại phiếu xuất nhập kho khi hiển thị báo cáo.,Hệ thống hiển thị dữ liệu từ các bản ghi mà người dùng không có quyền truy cập trực tiếp.,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/report_l10n_vn_xb_stock_reports_report_c200_s12dn.md#chuỗi-hàm-và-ghi-đè),cần hỏi khách,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 1122]

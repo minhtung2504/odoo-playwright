@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:922,Không,-,name,-,-,1,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 166]
+2,purchase_stock,Chuẩn Odoo,models/stock.py:63,Có,0/3,name,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 167]
+3,xb_foreign_trade,Tùy chỉnh Xboss,models/stock_warehouse.py:343,Có,0/2,name,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 168]
+4,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/stock_warehouse.py:145,Có,0/2,name,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 169]

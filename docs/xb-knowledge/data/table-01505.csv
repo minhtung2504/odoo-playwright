@@ -1,0 +1,3 @@
+Bộ lọc,Mặc định,Hệ thống lọc thế nào,Ảnh hưởng,source
+Từ ngày,Ngày 01 của tháng hiện tại,Lọc theo trường Ngày bắt đầu,Ảnh hưởng đến dòng phát sinh và dòng tổng.,[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong_theo_dang_ky_dong_gop_xb_hr_payroll.ollama.md – dòng 41]
+Đến ngày,Ngày cuối cùng của tháng hiện tại,Lọc theo trường Đến ngày,Ảnh hưởng đến dòng phát sinh và dòng tổng.,[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong_theo_dang_ky_dong_gop_xb_hr_payroll.ollama.md – dòng 42]

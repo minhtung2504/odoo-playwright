@@ -1,0 +1,3 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_ticket_type_id`,"ticket_type_id, team_id",The ticket type '%s' is not available for the team '%s'. Please change the type or adjust the team settings.,xb_helpdesk/models/helpdesk_ticket.py:167,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 139]
+`_check_constrains_stage_id`,stage_id,"You do not have the right set to Cancelled for Ticket '%s', only the Team Leader can do this.",xb_helpdesk/models/helpdesk_ticket.py:277,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 140]

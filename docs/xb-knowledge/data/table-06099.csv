@@ -1,0 +1,11 @@
+id,name,subject,email_to,partner_to,module,source
+mail_template_data_project_task,Project: Request Acknowledgment,Reception of {{ object.name }},-,-,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3062]
+rating_project_request_email_template,Project: Task Rating Request,{{ object.project_id.company_id.name or user.env.company.name }}: Satisfaction Survey,-,{{ object._rating_get_partner().id }},project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3063]
+update_task_email_template,Update Task,${object.name or 'Task'} has updated,-,"${', '.join(object.message_follower_ids.mapped('partner_id').ids)}",xb_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3064]
+email_subcontractor_template,Sub Contractor Notification - Send by Email,New Sub Contractor Job: ${object.name},${object.partner_id.email},-,job_order_subcontracting,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3065]
+email_subcontractor_template,Sub Contractor Notification - Send by Email,New Sub Contractor Job: {{object.name}},{{object.partner_id.email}},-,job_order_subcontracting,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3066]
+email_template_job_order_custom,Job Order - Send by Email,{{object.name}} - {{object.job_number}},{{object.job_partner_email}},-,job_workorder_website_request,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3067]
+email_template_job_order_custom,Job Order - Send by Email,${object.name} - ${object.job_number},${object.job_partner_email},-,job_workorder_website_request,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3068]
+email_template_job_order,Job Order - Send by Email,${ctx['subject']} - (${ctx['job_number']}),${ctx['email']},-,job_workorder_website_request,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3069]
+mau_mail_thong_bao_nhien_vu,Tác vụ: Thông báo nhiệm vụ,[TB] Nhiệm vụ: {{ object.name }},-,"{{ ','.join(filter(None, str(object.sudo().message_partner_ids.filtered('active')))) }}",cc1_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3070]
+mail_template_task_stage_update,Công việc - Thông báo cập nhật trạng thái,[Thông báo trạng thái] Công việc {{ object.name or '' }} đã cập nhật trạng thái,-,{{ object.user_ids.partner_id.ids }},cc1_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3071]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_contest,Tùy chỉnh Xboss,models/contest.py:179,Không,-,is_review_open,-,-,-,-,gọi _search_is_review_open,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 181]

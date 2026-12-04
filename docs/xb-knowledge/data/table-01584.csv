@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:1294,Không,-,"invoice_origin, payment_reference, ref",tạo ?; tạo ?,-,1,-,"message_post_with_source; gọi _create_account_invoices,_get_invoice_grouping_keys,_get_invoiceable_lines,_nothing_to_invoice_error_message,_prepare_down_payment_section_line,_prepare_invoice",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 660]
+2,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:680,Có,0/3,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 661]
+3,sale_timesheet,Chuẩn Odoo,models/sale_order.py:150,Có,0/3,-,-,-,-,-,gọi _reset_has_displayed_warning_upsell_order_lines,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 662]

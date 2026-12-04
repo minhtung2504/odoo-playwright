@@ -1,0 +1,12 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Câu hỏi lựa chọn: một câu trả lời duy nhất,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 330]
+Câu hỏi lựa chọn: cho phép nhiều câu trả lời,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 331]
+Hộp văn bản nhiều dòng,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 332]
+Hộp văn bản 1 dòng,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 333]
+Giá trị kiểu số,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 334]
+Ngày,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 335]
+Datetime,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 336]
+Ma trận,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 337]
+QR Code,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 338]
+Mã vạch,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 339]
+Địa điểm,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 340]

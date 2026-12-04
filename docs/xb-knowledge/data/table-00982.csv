@@ -1,0 +1,11 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Ngày đánh giá kế tiếp,"""You cannot set 'Next Appraisal Date' in the past.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1148]
+"Lưu thay đổi Bộ phận, Cấp bậc","""Department Inconsistency! The grade '%s' is applicable to the employees of the department '%s' only while the employee '%s' belongs to the department '%s'. Please change either the grade or the employee department or revise the grade's applicable department.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1149]
+Lưu thay đổi Người thân,"""The employee %(name)s can not have both husband and wife at the same time.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1150]
+"Lưu thay đổi Bộ phận, Vai trò","""Department Inconsistency! The role '%s' is applicable to the employees of the department '%s' only while the employee '%s' belongs to the department '%s'. Please change either the role or the employee department or revise the role's applicable department.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1151]
+"Lưu thay đổi Ngày HĐ chính thức đầu tiên, Ngày hợp đồng chính thức đầu tiên","""The first contract date cannot be later than the actual first contract date in the first non trial contract. Please check and correct the date.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1152]
+Lưu (ràng buộc cơ sở dữ liệu),"""Error: each employee token must be unique""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1153]
+Lưu thay đổi MÃ SỐ,"""The PIN must be a sequence of digits.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1154]
+Lưu,"""You cannot delete an employee with a running contract.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1155]
+Lưu (ràng buộc cơ sở dữ liệu),"""The Badge ID must be unique, this one is already assigned to another employee.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1156]
+Lưu (ràng buộc cơ sở dữ liệu),"""A user cannot be linked to multiple employees in the same company.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 1157]

@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+hr_award_decision_action,Award Decision,"tree,form","[('type', '=', 'award')]",{'default_type': 'award'},xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 207]
+hr_discipline_decision_action,Discipline Decision,"tree,form","[('type', '=', 'discipline')]",{'default_type': 'discipline'},xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 208]

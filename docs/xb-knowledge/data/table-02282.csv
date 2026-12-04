@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:525,Có,2/5,-,-,-,1,%(record)s: %(field)s '%(user)s' must be allowed to access at least one company in the workflow scope (%(companies)s).,-,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 582]

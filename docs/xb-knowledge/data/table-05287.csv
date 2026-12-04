@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_survey_feedback,Contribution Feedback Confirmation Report,qweb-html,cc1_survey.report_survey_feedback,-,cc1_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 773]

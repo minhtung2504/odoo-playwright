@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project,Tùy chỉnh Xboss,models/project.py:117,Không,-,"default_name, default_parent_id, default_partner_id, default_project_id, search_default_project_id",-,-,-,-,ref project.project_task_action_sub_task,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 886]
+2,odoo_job_costing_management,Tùy chỉnh Xboss,models/task.py:187,Có,0/2,default_parent_task_id,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 887]
+3,cc1_project,Tùy chỉnh Xboss,models/project_task.py:352,Có,0/6,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 888]

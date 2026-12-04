@@ -1,0 +1,9 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:8,Trường reconcile_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 93]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:10,Trường name không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 94]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:11,Trường move_line_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 95]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:13,Trường account_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 96]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:15,Trường date không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 97]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:16,Trường amount không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 98]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:17,Trường type không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 99]
+field_not_on_view,Thấp,xb_hr_employee_advance/models/employee_advance_reconcile_line.py:21,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 100]

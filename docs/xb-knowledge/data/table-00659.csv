@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên của chứng từ hoặc đối tượng.,Chuẩn bị ghi đè,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 124]
+Trình tự,Sequence,Số thứ tự hiển thị trên danh sách.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 125]
+Model,Model,Loại mẫu chứng từ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 126]
+Nhóm,Group,Nhóm loại dòng cho chứng từ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_resume_line_type.md – dòng 127]

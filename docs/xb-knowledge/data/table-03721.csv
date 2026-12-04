@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+menu_workflow_config,Workflow Config,menu_workflow_root,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 475]
+menu_approval_workflow_config,Workflow Config,menu_approval_workflow_root,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 476]
+menu_workflow_overview,Overview,xb_workflow.xb_approval_root,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 477]

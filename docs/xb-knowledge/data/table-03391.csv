@@ -1,0 +1,7 @@
+id,name,parent,groups,module,source
+menu_document_transfer_request,Request,menu_document_transfer,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 493]
+menu_document_transfer_receive,Receive,menu_document_transfer,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 494]
+menu_document_transfer_transfer,Transfer,menu_document_transfer,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 495]
+menu_document_transfer_lend,Lend,menu_document_transfer,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 496]
+menu_document_transfer_return,Return,menu_document_transfer,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 497]
+menu_document_transfer_destroy,Destroy,menu_document_transfer,xb_document_storage.group_document_storage_user,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 498]

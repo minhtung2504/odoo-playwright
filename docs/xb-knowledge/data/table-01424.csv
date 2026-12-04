@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Mức tin cậy,source
+HT-?,Mẫu in đọc thẳng giá trị trên danh sách có thể gồm nhiều bản ghi (10 ô),"Chứng từ có từ 2 bản ghi con trở lên (ví dụ nhiều nhân viên, nhiều dòng) thì in bị lỗi; không có bản ghi con thì ô để trống",Cao,[Code],[NGUỒN: docs/nhan_su_luong/reports/in_bang_tinh_chi_phi_lam_them_gio.md – dòng 146]
+HT-?,"Mẫu in chọn dữ liệu theo tên viết cứng: TC 150%, TC 200%, TC 210%, TC 270%, TC 300%, TC 390%",Đổi tên danh mục (hoặc tên khác ngôn ngữ) thì cột tương ứng ra 0 mà không báo lỗi,Trung bình,[Code],[NGUỒN: docs/nhan_su_luong/reports/in_bang_tinh_chi_phi_lam_them_gio.md – dòng 147]

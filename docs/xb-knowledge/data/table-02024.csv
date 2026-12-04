@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_overtime,Tùy chỉnh Xboss,models/res_company.py:127,Không,-,-,tạo hr.overtime.rule,-,-,-,"gọi _prepare_holiday_overtime_rule_vals_list,_prepare_overtime_rule_vals_list",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1533]

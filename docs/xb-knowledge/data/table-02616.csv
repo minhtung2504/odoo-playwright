@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:2775,Có,4/5,"code, company_id, document_attachment_id, pdf_upload, pdf_upload_filename",tạo ?,-,3,Direct state changes are not allowed.,"gọi _check_type_group_permission,_is_admin,_process_pdf_upload,_xb_prepare_requester_department_vals,_xb_request_code_should_allocate,_xb_resolve_company_for_new_request_code",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2626]

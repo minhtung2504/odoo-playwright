@@ -1,0 +1,7 @@
+Vai trò nghiệp vụ,Nhóm quyền trong nguồn,Làm gì trong quy trình,source
+Nhân viên mua hàng,`purchase user` (Người dùng mua hàng),"Lập RFQ, gửi nhà cung cấp, xác nhận đơn, tạo hóa đơn từ đơn",[NGUỒN: docs/quy_trinh/mua_hang_rfq_den_thanh_toan.md – dòng 23]
+Quản lý mua hàng,`purchase manager`,"Toàn quyền xem, sửa, tạo, xóa đơn mua",[NGUỒN: docs/quy_trinh/mua_hang_rfq_den_thanh_toan.md – dòng 24]
+Người phê duyệt đơn,Nút Approve Order ghi nhóm `Administrator`,Duyệt đơn ở trạng thái To Approve,[NGUỒN: docs/quy_trinh/mua_hang_rfq_den_thanh_toan.md – dòng 25]
+Thủ kho,`User` nhóm kho; `material delivery user` chỉ xem,Xác nhận phiếu nhập kho (Validate),[NGUỒN: docs/quy_trinh/mua_hang_rfq_den_thanh_toan.md – dòng 26]
+Kế toán,"`Billing`, `account invoice`, ""Hiển thị đầy đủ tính năng kế toán""","Vào sổ hóa đơn, đối soát hóa đơn đầu vào, vào sổ và thanh toán",[NGUỒN: docs/quy_trinh/mua_hang_rfq_den_thanh_toan.md – dòng 27]
+Người đề nghị / người phê duyệt bộ phận,"`user`, `Team Approver`","Lập, trình, duyệt đề nghị thanh toán",[NGUỒN: docs/quy_trinh/mua_hang_rfq_den_thanh_toan.md – dòng 28]

@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_violation_type.md – dòng 183]
+Hr Discipline User,có,có,có,-,[NGUỒN: docs/nhan_su_luong/models/hr_violation_type.md – dòng 184]
+Hr Discipline Manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_violation_type.md – dòng 185]

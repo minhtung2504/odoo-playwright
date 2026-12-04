@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:957,Không,-,-,-,-,-,-,gọi _get_input_output_locations,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 148]
+2,xb_foreign_trade,Tùy chỉnh Xboss,models/stock_warehouse.py:132,Có,0/3,"exp_custom_zone_type_id, exp_type_id, imp_custom_zone_type_id, imp_type_id",-,-,-,-,ghi đè chuẩn; gọi _get_input_output_locations,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 149]
+3,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/stock_warehouse.py:120,Có,0/2,-,-,-,-,-,ghi đè chuẩn; gọi _get_inter_warehouse_picking_type_update_values,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 150]
+4,xb_stock_asset,Tùy chỉnh Xboss,models/stock_warehouse.py:36,Có,0/2,asset_type_id,-,-,-,-,ghi đè chuẩn; ref xb_stock_asset.stock_location_asset,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 151]

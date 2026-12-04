@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+hr_department_kanban_action,Departments,"kanban,tree,form",-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 477]
+hr_department_tree_action,Departments,"tree,form,kanban",-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 478]
+action_hr_department,Departments,"tree,form",-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 479]

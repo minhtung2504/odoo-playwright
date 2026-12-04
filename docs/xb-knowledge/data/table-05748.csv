@@ -1,0 +1,5 @@
+id,name,report_type,report_name,paperformat,module,source
+report_purchase_requisition,Purchase Requisition,qweb-pdf,material_purchase_requisitions.purchase_requisition,-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 679]
+report_purchase_requisition_pdf,Purchase Requisition PDF,controller,material_purchase_requisitions.purchase_requisition_pdf,-,cc1_requisition_report,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 680]
+material_purchase_requisitions.report_purchase_requisition,CC1-CU & CT-30-01-PURCHASE REQUISITION,controller,material_purchase_requisitions.purchase_requisition,-,cc1_requisition_report,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 681]
+bang_danh_gia_va_chap_thuan_chon_ncc_action_report,Bảng đánh giá & chấp thuận chọn NCC,controller,bang_danh_gia_va_chap_thuan_chon_ncc,-,cc1_requisition_report,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 682]

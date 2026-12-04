@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:1387,Không,-,-,-,-,-,-,"gọi _has_comment_on_step,_pipeline_archive_chip_fields,_pipeline_status_key,_pipeline_step_assignee_swapped,_pipeline_step_is_current,_sorted_pipeline_steps",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1405]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:49,Không,-,"company_contrib_rate, computation_method, employee_contrib_rate, max_unpaid_days",-,-,2,-,ref base.vn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2153]

@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_document_transfer_qr_code,Document Transfer Report QR Code,qweb-html,cc1_document.report_document_transfer_qr_code,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 504]

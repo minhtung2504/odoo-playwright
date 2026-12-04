@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_action_location_form,-,menu_warehouse_config,stock.group_stock_multi_locations,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 318]

@@ -1,0 +1,12 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_task.py:924,Có,9/8,"company_id, date_assign, date_last_stage_update, display_in_project, name, personal_stage_type_id, project_id, recurrence_id, stage_id, user_ids",tạo ?; tạo project.task.recurrence,-,1,-,"gọi _ensure_fields_write,_get_portal_sudo_context,_get_portal_sudo_vals,_get_recurrence_fields,_task_message_auto_subscribe_notify,update_date_end",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 838]
+2,concept_recurring_task_gen,Tùy chỉnh Xboss,models/project_task.py:53,Có,1/0,is_recurrent,tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 839]
+3,bryntum_gantt,Tùy chỉnh Xboss,models/project_task.py:266,Có,0/2,-,tạo ?; tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 840]
+4,odoo_job_costing_management,Tùy chỉnh Xboss,models/task.py:155,Có,2/0,job_number,tạo ?,-,-,-,ghi đè chuẩn; số CT project.task,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 841]
+5,cc1_project,Tùy chỉnh Xboss,models/project_task.py:525,Có,0/4,-,tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 842]
+6,sale_project,Chuẩn Odoo,models/project.py:1000,Có,0/3,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 843]
+7,cc1_project_task_report,Tùy chỉnh Xboss,models/project_task.py:33,Có,2/0,is_report_task,tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 844]
+8,cc1_project_task_template,Tùy chỉnh Xboss,models/project_task.py:10,Có,1/0,"active, is_template_task, user_ids",tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 845]
+9,hrr4_documentary,Tùy chỉnh Xboss,models/project_task.py:63,Có,2/2,project_id,tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 846]
+10,subcontractor_cost_lines,Tùy chỉnh Xboss,models/project_task.py:20,Có,1/0,-,tạo ?,-,-,-,ghi đè chuẩn; gọi _assign_subcontractor_sequence,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 847]
+11,job_order_contract_lines,Tùy chỉnh Xboss,models/project_task.py:49,Có,0/2,-,tạo ?,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 848]

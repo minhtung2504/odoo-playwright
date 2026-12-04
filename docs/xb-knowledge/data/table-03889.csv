@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Routes,`action_view_all_routes`,object,-,-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 119]
+locations,`%(stock.action_prod_inv_location_form)d`,action,-,-,-,xb_product_cost_by_warehouse,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 120]

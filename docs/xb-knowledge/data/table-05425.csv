@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_violation_type.md – dòng 79]
+`xb_hr_discipline.group_hr_discipline_user`,RWC-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_violation_type.md – dòng 80]
+`xb_hr_discipline.group_hr_discipline_manager`,RWCD,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_violation_type.md – dòng 81]

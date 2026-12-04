@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-HC-009,Hệ thống sử dụng quyền hệ thống để truy cập thông tin người dùng khi gửi thông báo tự động cho trưởng nhóm khi tạo lịch hẹn.,Việc sử dụng quyền hệ thống ở đây là cần thiết để đảm bảo hệ thống có thể truy cập và xử lý thông ý tin nhắn cho trưởng nhóm.,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/hanh_chinh/appointment_appointment.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là hành vi thay đổi logic chuẩn để phục vụ yêu cầu nghiệp vụ cụ thể.,[NGUỒN: docs/assessment/hanh_chinh.md – dòng 49]

@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+finger_template_menu,Finger Template,attendace_device_menu,hr_attendance.group_hr_attendance_officer,xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 95]

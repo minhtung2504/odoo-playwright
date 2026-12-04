@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,maintenance,Chuẩn Odoo,models/maintenance.py:309,Có,0/3,"close_date, maintenance_team_id",tạo ?,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 141]
+2,hr_maintenance,Chuẩn Odoo,models/equipment.py:100,Có,0/2,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 142]
+3,asset_mro_maintenance_management,Tùy chỉnh Xboss,models/maintenance_request.py:212,Có,0/2,-,tạo ?; tạo maintenance.equipment.checklist; tạo maintenance.request.material,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 143]

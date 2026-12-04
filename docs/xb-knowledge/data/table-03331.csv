@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_document_storage,Tùy chỉnh Xboss,define,models/document_transfer.py:19,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 19]
+cc1_document,Tùy chỉnh Xboss,extend,models/document_transfer.py:4,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 20]

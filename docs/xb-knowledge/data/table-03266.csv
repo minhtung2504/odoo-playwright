@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hrr4_documentary,Tùy chỉnh Xboss,models/office_documentary.py:122,Có,2/3,-,-,-,-,-,gọi _send_follow_invitation_to_receivers,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 495]

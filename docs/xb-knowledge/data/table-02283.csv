@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3481,Không,-,-,-,-,-,"All existing steps are processed or running; a step can only be added at the end (Step No. %s).; Step No. must be between 1 and %s.; Step %(no)s ""%(name)s"" is %(state)s, so a new step cannot be added",-,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 588]

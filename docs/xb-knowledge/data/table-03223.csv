@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_office,Tùy chỉnh Xboss,models/office_documentary.py:133,Không,-,root_workspace_id,-,-,-,-,"ref xb_office.document_workspace_incoming_documentary,xb_office.document_workspace_internal_documentary,xb_office.document_workspace_outgoing_documentary",[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 208]
+2,cc1_document,Tùy chỉnh Xboss,models/office_documentary.py:56,Có,1/1,root_workspace_id,-,-,-,-,"ref cc1_document.document_workspace_chairman_documentary,cc1_document.document_workspace_company_documentary",[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 209]
+3,hotfix_golive_ce,Tùy chỉnh Xboss,models/office_documentary.py:32,Không,-,root_workspace_id,-,-,-,-,gọi _default_root_workspace_data,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 210]

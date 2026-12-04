@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_question.py:379,Không,-,-,-,-,-,"You cannot delete questions from surveys ""%(survey_names)s"" while live sessions are in progress.",-,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 424]

@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+act_hr_timesheet_report,Timesheets by Employee,"pivot,graph","[('project_id', '!=', False)]",{},hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 116]
+timesheet_action_report_by_project,Timesheets by Project,"pivot,graph","[('project_id', '!=', False)]",{},hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 117]
+timesheet_action_report_by_task,Timesheets by Task,"pivot,graph","[('project_id', '!=', False)]",{},hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 118]

@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Nhập tên của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 136]
+Mô tả,Description,Nhập mô tả chi tiết cho bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 137]
+Kích hoạt,Active,Đánh dấu bản ghi đang hoạt động hay không.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 138]

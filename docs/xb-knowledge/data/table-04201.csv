@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_recruitment,Chuẩn Odoo,models/hr_job.py:300,Không,-,-,-,-,-,-,"ref hr_recruitment.ir_attachment_view_search_inherit_hr_recruitment,hr_recruitment.ir_attachment_hr_recruitment_list_view; mở ir.attachment; gọi _get_attachments_domain",[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 469]

@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Tài khoản Quản trị,"""You may not have a single analytic account that links to multiple HR departments.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 377]
+Lưu (ràng buộc cơ sở dữ liệu),"""The department code must be unique per company!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 378]
+Lưu thay đổi Phòng/Ban cấp trên,"""You cannot create recursive departments.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 379]

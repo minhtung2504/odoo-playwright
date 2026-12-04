@@ -1,0 +1,6 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Bấm nút Confirm,"""The sheet must be in draft state to be confirmed.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 393]
+Bấm nút Confirm,"""The sheet must have at least one slot to be confirmed.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 394]
+Bấm nút Publish and Send,"""You are not allowed to publish and send this sheet.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 395]
+Bấm nút Cancel,"""You are not allowed to cancel this sheet.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 396]
+Bấm nút Draft,"""The sheet must be in cancelled state to be reset to draft.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 397]

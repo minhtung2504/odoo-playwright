@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb,Tùy chỉnh Xboss,models/res_company.py:33,Không,-,"account_journal_early_pay_discount_gain_account_id, account_journal_early_pay_discount_loss_account_id, account_type, loss_account_id, name, profit_account_id, reconcile",-,2,-,-,"mã cứng 1131,635,515,711,811; ref xml; gọi _filter_vietnam_coa,_fix_vietnam_user_defined_sub_accounts_income_financial_income_deduction,_get_account_to_deprecated",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1473]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,mail,Chuẩn Odoo,models/mail_activity_type.py:87,Không,-,"mail_template_ids, res_model_change",-,-,1,-,-,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 167]

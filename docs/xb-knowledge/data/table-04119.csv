@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_holidays,Chuẩn Odoo,models/resource.py:51,Không,-,state,-,-,2,-,ref hr_holidays.holiday_status_sl; gọi _get_domain,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 262]

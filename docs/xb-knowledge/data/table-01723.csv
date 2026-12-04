@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:1053,Không,-,-,-,-,-,-,"ref xb_sale_subscription.mail_template_request_subscription_payment,xb_sale_subscription.mail_template_notice_before_close_subscription,xb_sale_subscription.mail_template_notice_when_renew_subscriptio",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 1607]

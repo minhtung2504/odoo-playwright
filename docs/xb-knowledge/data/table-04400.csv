@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`activity_id`,related,attendance_state_id.activity_id,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 33]
+`code`,related,attendance_state_id.code,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 34]
+`type`,related,attendance_state_id.type,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 35]

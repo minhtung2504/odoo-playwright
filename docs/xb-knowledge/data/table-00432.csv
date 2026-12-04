@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+user,có,-,-,-,[NGUỒN: docs/he_thong_cntt/models/mail_activity_type.md – dòng 286]
+Settings,có,có,có,có,[NGUỒN: docs/he_thong_cntt/models/mail_activity_type.md – dòng 287]
+Administrator,có,có,có,có,[NGUỒN: docs/he_thong_cntt/models/mail_activity_type.md – dòng 288]

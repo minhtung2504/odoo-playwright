@@ -1,0 +1,4 @@
+Nhóm trường,Trạng thái,source
+Root Sale Order,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 222]
+Change Lines,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 223]
+Related stock transfers,Không sửa tay,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 224]

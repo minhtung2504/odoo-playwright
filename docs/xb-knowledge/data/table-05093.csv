@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_pa,Tùy chỉnh Xboss,models/hr_appraisal.py:104,Không,-,"capacity_score, employee_capacity_score",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 386]

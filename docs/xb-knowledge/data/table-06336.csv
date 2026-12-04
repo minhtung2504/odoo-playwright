@@ -1,0 +1,3 @@
+id,name,interval,active,code,module,source
+ir_cron_rating_project,Project: Send rating,None days,-,model._send_rating_all(),project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2031]
+ir_cron_auto_generate_daily_logs,Project Daily Log: Auto Generate Daily Logs,1 days,-,"today = (datetime.datetime.now() + datetime.timedelta(hours=7)).date() projects = model.search([('auto_generate_daily_log', '=', True)]) if projects:     existing = env['project.daily.log'].search([",xb_project_daily_log,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2032]

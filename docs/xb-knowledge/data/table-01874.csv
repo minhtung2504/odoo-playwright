@@ -1,0 +1,9 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`analytic_distribution`,related,blanket_line_id.analytic_distribution,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 42]
+`currency_id`,related,blanket_line_id.currency_id,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 43]
+`partner_id`,related,blanket_line_id.partner_id,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 44]
+`price_unit`,related,blanket_line_id.price_unit,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 45]
+`product_id`,related,blanket_line_id.product_id,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 46]
+`product_uom`,related,blanket_line_id.product_uom,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 47]
+`remaining_uom_qty`,related,blanket_line_id.remaining_uom_qty,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 48]
+`taxes_id`,related,blanket_line_id.taxes_id,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 49]

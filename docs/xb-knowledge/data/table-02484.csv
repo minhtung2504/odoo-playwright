@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3045,Không,-,mimetype,-,-,1,Only draft requests can be submitted.; Only the request creator can submit this request.; -; Please upload a PDF before submit.; Only PDF document is allowed.,"gọi _can_submit_by_user,_check_type_group_permission,_collect_submit_blockers,_document_attachment_is_allowed_pdf,_get_request_type_sudo",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1815]

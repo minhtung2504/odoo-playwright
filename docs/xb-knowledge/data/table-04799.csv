@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_user_input.py:775,Có,1/0,-,tạo ?,-,-,-,gọi _get_answer_score_values,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 142]

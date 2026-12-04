@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,job_costing_work_package,Tùy chỉnh Xboss,models/project_work_package.py:115,Không,-,state,-,-,-,-,"ref job_costing_work_package.email_work_packages_templates_custom_new,mail.email_compose_message_wizard_form; mở mail.compose.message",[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 99]

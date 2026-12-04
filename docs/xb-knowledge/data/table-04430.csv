@@ -1,0 +1,5 @@
+id,name,parent,groups,module,source
+hr_skill_type_menu,Skill Types,hr.menu_config_employee,hr.group_hr_user,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 120]
+hr_recruitment_skill_type_menu,Skill Types,hr_recruitment.menu_hr_recruitment_config_employees,-,hr_recruitment_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 121]
+menu_skill_types,Skill Types,menu_skills,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 122]
+menu_skills,Skills,xb_hr_skill_framework.menu_skills,base.group_user,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 123]

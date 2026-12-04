@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+action_material_purchase_requisition,Purchase Requisitions,"tree,form",-,-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 665]
+action_material_purchase_requisition_job_costing,Material Requisitions/ BOQ,"tree,form",-,-,odoo_job_costing_management,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 666]

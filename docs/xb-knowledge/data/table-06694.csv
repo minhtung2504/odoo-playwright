@@ -1,0 +1,8 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`account.group_account_invoice`,Billing,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 88]
+`account.group_account_manager`,Billing Administrator,group_account_invoice,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 89]
+`project.group_project_user`,User,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 90]
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 91]
+`hr_timesheet.project.group_project_manager`,-,hr_timesheet.group_hr_timesheet_approver,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 92]
+`xb_account_accountant.account.group_account_manager`,Administrator,"account.group_account_invoice, account.group_account_user",[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 93]
+`xb_account_accountant.account.group_account_invoice`,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 94]

@@ -1,0 +1,3 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,xb_equipment_allocation/views/equipment_allocation_views.xml allocation_requests_view_form,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 217]
+sensitive_button_no_group,Trung bình,xb_equipment_allocation/views/equipment_allocation_views.xml allocation_requests_view_form,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 218]

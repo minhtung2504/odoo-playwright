@@ -1,0 +1,4 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_dates`,"date_start, date_end",The 'Date Start' of the payslip batch '%s' must be earlier than its 'Date End'.,xb_hr_payroll/models/hr_payslip_run.py:194,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 128]
+`_unlink_except_draft_and_slip_ids`,-,You may not be able to delete the Payslip Batch '%s' which contains payslip(s). Please delete the payslip(s) first.,xb_hr_payroll/models/hr_payslip_run.py:249,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 129]
+`_check_thirteen_month_pay_year`,"thirteen_month_pay, thirteen_month_pay_year",-,xb_hr_payroll/models/hr_payslip_run.py:332,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 130]

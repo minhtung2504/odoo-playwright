@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Bấm nút Apply,"""User not found""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 263]
+Bấm nút Apply,"""The user %s is used for multiple companies and cannot be archived this way. Please proceed manually.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 264]
+Bấm nút Apply,"""Departure date can't be earlier than the start date of current contract.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 265]

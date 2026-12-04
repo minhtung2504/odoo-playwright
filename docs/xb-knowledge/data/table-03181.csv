@@ -1,0 +1,10 @@
+Module,Nguồn,Kiểu,File:dòng,source
+maintenance,Chuẩn Odoo,define,models/maintenance.py:121,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 19]
+hr_maintenance,Chuẩn Odoo,extend,models/equipment.py:6,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 20]
+xb_hr_maintenance,Tùy chỉnh Xboss,extend,models/equipment.py:12,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 21]
+xb_equipment_allocation,Tùy chỉnh Xboss,extend,models/maintenance_equipment.py:7,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 22]
+xb_maintenance_approval,Tùy chỉnh Xboss,extend,models/maintenance_equipment.py:10,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 23]
+xb_stock_equipment,Tùy chỉnh Xboss,extend,models/maintenance_equipment.py:4,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 24]
+asset_mro_maintenance_management,Tùy chỉnh Xboss,extend,models/maintenance_equipment.py:6,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 25]
+job_equipments_maintenance_request,Tùy chỉnh Xboss,extend,models/maintenance_equipment.py:6,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 26]
+xb_stock_asset_equipment,Tùy chỉnh Xboss,extend,models/maintenance_equipment.py:4,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 27]

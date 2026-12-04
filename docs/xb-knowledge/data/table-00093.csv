@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-098,Trường Công ty không hiển thị trên giao diện nhưng được sử dụng để kiểm tra tính hợp lệ của dữ liệu.,-,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/abstract_loan_disbursement_payment_wizard.md#trường),Giữ nguyên vì trường này là biến trung gian để thực hiện các ràng buộc kiểm tra dữ liệu.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 575]

@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `unique_key`,unique (key),Key must be unique,xb_report/models/report_template_config.py:7,[NGUỒN: docs/_tech/he_thong_cntt/report_template_config.md – dòng 67]

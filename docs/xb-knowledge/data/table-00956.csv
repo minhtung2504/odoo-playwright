@@ -1,0 +1,4 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Refresh Work Entries,ẩn khi Trạng thái khác Nháp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 261]
+Regenerate Work Entries,ẩn khi Trạng thái khác Nháp hoặc không Hợp đồng,hr contract manager,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 262]
+action_open_work_entries,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 263]

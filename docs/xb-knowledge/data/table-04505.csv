@@ -1,0 +1,5 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_survey,Tùy chỉnh Xboss,define,models/survey_category.py:5,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 18]
+cc1_appraisal_survey_base,Tùy chỉnh Xboss,extend,models/survey_category.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 19]
+cc1_survey,Tùy chỉnh Xboss,extend,models/survey_category.py:5,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 20]
+cc1_survey_sop,Tùy chỉnh Xboss,extend,models/survey_category.py:5,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 21]

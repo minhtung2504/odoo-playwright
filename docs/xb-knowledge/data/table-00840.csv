@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Theo Nhân viên,Lập kế hoạch dựa trên danh sách nhân viên,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 334]
+Theo Công ty,Lập kế hoạch dựa trên cấu trúc công ty,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 335]
+Theo Phòng ban,Lập kế hoạch dựa trên cấu trúc phòng ban,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 336]
+Theo Nhãn Nhân viên,-,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 337]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal,Tùy chỉnh Xboss,models/hr_appraisal.py:93,Không,-,"can_see_employee_publish, can_see_manager_publish",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 379]

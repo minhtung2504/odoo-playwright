@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_subscription,Tùy chỉnh Xboss,models/res_company.py:27,Không,-,-,-,-,-,"The Alert Days Before Close Subscription value must be a comma-separated days. Example: 5,4,3,2,1",-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1121]

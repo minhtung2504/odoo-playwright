@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/project_task.py:247,Không,-,-,-,-,-,Can't create a new Purchase Requisition with the material which has not marked as Can be Purchased: - %s  Please select an alternative Material.,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2459]

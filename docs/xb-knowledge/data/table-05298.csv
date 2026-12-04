@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_attendance_device,Tùy chỉnh Xboss,models/attendance_activity.py:23,Không,-,status_count,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 60]

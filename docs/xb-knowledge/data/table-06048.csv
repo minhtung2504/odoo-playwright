@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/project_task.py:165,Không,-,"context, display_name, domain, views",-,-,-,-,ref hr_timesheet.view_hr_timesheet_line_graph_by_employee,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2693]

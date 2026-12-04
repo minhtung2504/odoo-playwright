@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_project_work_package,Work Packages,odoo_job_costing_management.menu_job_cost_orders,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 126]
+menu_project_work_package,Work Packages,odoo_job_costing_management.menu_job_cost_orders,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 127]

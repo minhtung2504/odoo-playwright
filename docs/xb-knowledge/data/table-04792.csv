@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_answer_type_skipped`,"skipped, answer_type","A question is either skipped, either answered. Not both.",sh_survey_all_in_one/sh_survey_matrix_adv/models/survey.py:151,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 85]

@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_trans_flag.md – dòng 72]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_trans_flag.md – dòng 73]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_trans_flag.md – dòng 74]

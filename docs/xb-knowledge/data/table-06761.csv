@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 79]
+`analytic.group_analytic_accounting`,RWCD,xb_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 80]

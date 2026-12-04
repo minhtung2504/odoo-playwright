@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_attendance_device,Tùy chỉnh Xboss,models/finger_template.py:44,Không,-,employee_id,-,1,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 76]

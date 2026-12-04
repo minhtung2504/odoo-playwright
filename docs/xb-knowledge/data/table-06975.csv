@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_system`,Settings,"group_erp_manager, group_sanitize_override",[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 148]
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 149]
+`mail.base.group_system`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 150]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 151]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 152]
+`project.group_project_user`,User,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 153]

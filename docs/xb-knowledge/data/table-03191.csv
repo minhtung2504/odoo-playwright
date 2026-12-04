@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,maintenance,Chuẩn Odoo,models/maintenance.py:183,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 163]
+2,hr_maintenance,Chuẩn Odoo,models/equipment.py:58,Có,4/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 164]

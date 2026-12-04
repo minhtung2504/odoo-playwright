@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-095,Trường Đánh giá không xuất hiện trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc tương tác với trường này trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_appraisal_report_wizard.md#trường),Giữ nguyên vì trường này được tính toán tự động và chỉ dùng để phục vụ hành động in báo cáo.,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_report_wizard.md – dòng 216]

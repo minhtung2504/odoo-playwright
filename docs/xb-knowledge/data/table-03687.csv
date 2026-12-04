@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_approval_invoice_auto_fetch,Tùy chỉnh Xboss,models/workflow_config.py:26,Không,-,-,-,-,-,Bill taxes %(first)s and %(second)s have the same rate for company %(company)s; keep only one so Get Bills knows which to use.,gọi _get_bill_tax_key,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 259]

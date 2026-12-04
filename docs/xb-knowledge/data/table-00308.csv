@@ -1,0 +1,11 @@
+Thành phần,Quan hệ,Ghi chú,source
+Giá trị tùy chỉnh,Danh sách dòng con của chứng từ,Giá trị tùy chỉnh của thuộc tính sản phẩm,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 534]
+Chi tiết phân tích,Danh sách dòng con của chứng từ,Dòng phân tích,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 535]
+Chi tiết sản phẩm tuỳ chọn,Danh sách dòng con của chứng từ,Tùy chọn bán,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 536]
+Chi tiết mua hàng đã tạo,Danh sách dòng con của chứng từ,Chi tiết mua hàng,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 537]
+Điều chuyển tồn kho,Danh sách dòng con của chứng từ,Điều chuyển tồn kho,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 538]
+Mốc thời gian đã đạt,Danh sách dòng con của chứng từ,Mốc thời gian dự án,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 539]
+Bảng chấm công,Danh sách dòng con của chứng từ,Dòng phân tích,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 540]
+Các dòng IPC,Danh sách dòng con của chứng từ,Chi tiết hạng mục BOQ,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 541]
+Các báo cáo sản lượng khác,Danh sách dòng con của chứng từ,Báo cáo Sản Lượng,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 542]
+Amendment Lines,Danh sách dòng con của chứng từ,-,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 543]

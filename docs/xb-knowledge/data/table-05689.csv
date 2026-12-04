@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:374,Không,-,-,-,-,-,-,gọi _material_plans_to_sync_qty,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 301]
+2,hotfix_xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:7,Không,-,-,-,-,-,-,**ghi đè không super**,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 302]

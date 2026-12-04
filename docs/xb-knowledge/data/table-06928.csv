@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_cons_kpi_data,Tùy chỉnh Xboss,define,models/kpi_opening.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 18]
+hotfix_xb_website_cons_kpi_dashboard_04,Tùy chỉnh Xboss,extend,models/kpi_opening.py:4,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 19]
+hotfix_xb_website_cons_kpi_dashboard_06,Tùy chỉnh Xboss,extend,models/kpi_opening.py:4,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 20]

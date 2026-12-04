@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,ipc_interim_payment_certificates_odoo,Tùy chỉnh Xboss,models/ipc.py:283,Không,-,"analytic_id, project_manager_id, retention_percent",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 970]

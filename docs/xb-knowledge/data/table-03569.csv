@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_web_approval,Tùy chỉnh Xboss,models/web_approval.py:323,Không,-,-,tạo action.approval.entry,1,2,Only %s members can approve this rule.; This rule has already been approved/rejected.; -; -,"gọi _clean_context,_get_rule_domain",[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 167]

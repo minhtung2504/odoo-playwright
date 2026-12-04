@@ -1,0 +1,4 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm,`action_confirm`,object,-,"project.group_project_manager,xb_cons_kpi_data.group_kpi_board_manager",-,xb_cons_kpi_data,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 75]
+Confirm,`action_confirm`,object,state != 'draft',"project.group_project_manager,xb_cons_kpi_data.group_kpi_board_manager",-,xb_cons_kpi_data,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 76]
+Set to Draft,`action_set_to_draft`,object,state != 'confirmed',"project.group_project_manager,xb_cons_kpi_data.group_kpi_board_manager",-,xb_cons_kpi_data,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 77]

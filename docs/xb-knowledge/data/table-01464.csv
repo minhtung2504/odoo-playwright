@@ -1,0 +1,4 @@
+Nhân viên,Mã số Thẻ,Chính sách thuế,Cơ sở tính thuế,Thu nhập bị tính thuế,Thuế suất trung bình (%),Giá trị Thuế,Lương tổng,Quy tắc Thuế TNCN,Phiếu lương,Thuế Luỹ tiến,Ngày,Tình trạng,Công ty,source
+NV001,B001,Chính sách A,"10,000,000","10,000,000",10%,"1,000,000","11,000,000",Quy tắc 1,SL001,Bậc 1,2023-12-31,verified,Công ty A,[NGUỒN: docs/nhan_su_luong/reports/phan_tich_thue_thu_nhap_ca_nhan.md – dòng 90]
+NV002,B002,Chính sách B,"20,000,000","20,000,000",15%,"3,000,000","22,000,000",Quy tắc 2,SL002,Bậc 2,2023-12-31,verified,Công ty A,[NGUỒN: docs/nhan_su_luong/reports/phan_tich_thue_thu_nhap_ca_nhan.md – dòng 91]
+NV003,B003,Chính sách A,"5,000,000","5,000,000",5%,"250,000","6,000,000",Quy tắc 1,SL003,Bậc 1,2023-12-31,draft,Công ty B,[NGUỒN: docs/nhan_su_luong/reports/phan_tich_thue_thu_nhap_ca_nhan.md – dòng 92]

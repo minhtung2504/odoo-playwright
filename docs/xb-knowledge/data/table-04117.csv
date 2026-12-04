@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_planning_holidays,Tùy chỉnh Xboss,models/resource_calendar_leave.py:64,Không,-,-,-,-,-,-,"gọi _get_list_domain_for_recompute_shifts,_recompute_shifts_in_leave_periods",[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 250]

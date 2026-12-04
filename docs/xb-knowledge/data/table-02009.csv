@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_subscription,Tùy chỉnh Xboss,models/res_company.py:11,Không,-,-,-,-,-,-,ref account.account_payment_term_15days,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1442]

@@ -1,0 +1,3 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_dates`,"start_date, end_date",End date cannot be before start date.,xb_project_audit/models/project_audit_plan.py:334,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 98]
+`_check_start_date_not_past`,"start_date, company_id","f""{_('Invalid Start Date')}\n\n{plan._start_date_not_past_message()}""",hotfix_xb_project_audit/models/project_audit_plan.py:26,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 99]

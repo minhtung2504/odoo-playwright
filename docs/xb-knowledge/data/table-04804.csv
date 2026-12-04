@@ -1,0 +1,5 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`(mọi người)`,----,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 195]
+`base.group_user`,----,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 196]
+`group_survey_user`,R---,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 197]
+`group_survey_manager`,RWCD,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 198]

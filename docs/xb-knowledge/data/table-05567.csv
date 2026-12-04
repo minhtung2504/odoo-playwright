@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+hr_payroll_analysis_team_leader_rule,HR Payroll Analysis - Team Leader,"[             	'|',             	('employee_id', 'in', (user.employee_id.subordinate_ids | user.employee_ids.subordinate_ids).ids),             	('employee_id.department_id.manager_id.user_id', '=',",['xb_hr_payroll.group_hr_payroll_team_leader'],"{'read': '1', 'write': '0', 'create': '0', 'unlink': '0'}",xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 122]
+hr_payroll_analysis_payroll_officer_rule,Officer - Payroll Analysis,"[(1,'=',1)]",['xb_hr_payroll.group_hr_payroll_user'],-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 123]
+hr_payroll_analysis_comp_rule,HR Payroll Analysis multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 124]

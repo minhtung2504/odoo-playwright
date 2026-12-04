@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`appraisal_id`,Many2one,Tùy chỉnh Xboss,-,-,"lambda self: self.env.context.get('active_id', None)",-,hr.appraisal,xb_hr_appraisal_survey:29,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 26]
+Appraisal Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `appraisal_id.employee_id`,-,xb_hr_appraisal_survey:30,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 27]
+-,`template_id`,Many2one,Tùy chỉnh Xboss,-,-,"lambda self: self.env.ref('xb_hr_appraisal_survey.mail_template_appraisal_ask_feedback', raise_if_not_found=False)",-,-,xb_hr_appraisal_survey:31,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 28]
+Attachments,`attachment_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,ir.attachment,xb_hr_appraisal_survey:33,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 29]
+Author,`author_id`,Many2one,Tùy chỉnh Xboss,True,-,lambda self: self.env.user.partner_id.id,-,res.partner,xb_hr_appraisal_survey:36,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 30]
+-,`survey_template_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,survey.survey,xb_hr_appraisal_survey:40,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 31]
+Recipients,`employee_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,hr.employee,xb_hr_appraisal_survey:41,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 32]
+Answer Deadline,`deadline`,Date,Tùy chỉnh Xboss,True,False,-,compute `_compute_deadline` (lưu),-,xb_hr_appraisal_survey:43,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 33]

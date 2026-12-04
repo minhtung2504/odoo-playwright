@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:102,Không,-,-,-,-,-,-,gọi _get_contribution_register,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1037]
+2,l10n_vn_xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:40,Có,0/2,-,-,-,-,-,ref base.vn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1038]

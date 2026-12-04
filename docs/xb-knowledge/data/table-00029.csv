@@ -1,0 +1,2 @@
+Module,Version,Depends (rút gọn),Vai trò,Phân hạng,Trạng thái,source
+material_purchase_requisitions,10.9.16,"stock, hr, purchase","Định nghĩa `material.purchase.requisition` và `material.purchase.requisition.line`: trạng thái, nút, phiếu kho, đơn mua, nhóm quyền, quy tắc bản ghi, báo cáo gốc. Không có thư mục i18n (chưa có bản dịch tiếng Việt).",A,"Đã có tài liệu, cần viết lại theo bản gộp",[NGUỒN: docs/_registry/yeu_cau_mua_hang_modules.md – dòng 10]

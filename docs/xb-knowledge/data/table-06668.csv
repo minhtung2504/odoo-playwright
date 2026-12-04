@@ -1,0 +1,3 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+xb_account_ipc,models/construction_ipc.py:25,`ConstructionIPCOrigin`,`create`,`create`,construction.ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1249]
+xb_account_ipc,models/construction_ipc_override.py:21,`ConstructionIPC`,`create`,`create`,construction.ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1250]

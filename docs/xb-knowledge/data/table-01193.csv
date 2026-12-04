@@ -1,0 +1,7 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Chờ báo cáo,Chưa có nội dung báo cáo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 391]
+Để Trình,Đang chờ phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 392]
+Đã Trình,Đã gửi yêu cầu phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 393]
+Đã phê duyệt,Đấy nội dung đã được phê duyệt,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 394]
+Hoàn tất,Đường trình phê duyệt đã,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 395]
+Bị từ chối,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 396]

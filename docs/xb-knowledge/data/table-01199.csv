@@ -1,0 +1,4 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Create Report,ẩn khi Số lượng đính kèm ≤ 0 hoặc Báo cáo chi phí,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 462]
+View Report,ẩn khi không Báo cáo chi phí hoặc Số lượng đính kèm < 1,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 463]
+Split Expense,ẩn khi Báo cáo chi phí hoặc Sản phẩm có chi phí,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 464]

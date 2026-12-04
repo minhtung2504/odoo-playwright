@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Nhân viên,Employee,Chọn nhân viên thực hiện hoặc tham gia.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 144]
+Phòng ban,Department,Chọn phòng ban quản lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 145]
+Ngày bắt đầu,Date From,Chọn ngày bắt đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 146]
+Ngày kết thúc,Date To,Chọn ngày kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 147]
+Ngày,Date,Chọn ngày diễn ra.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 148]
+Ngày,Days,Số ngày nghỉ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 149]
+Giờ,Hours,Số giờ nghỉ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 150]
+Nghỉ,Time Off,Chọn loại nghỉ phép.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 151]
+Kiểu Nghỉ,Time Off Type,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 152]
+Chế độ,Mode,Chọn chế độ nghỉ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 153]
+Tình trạng,Status,Xem trạng thái hiện tại của đơn.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_leave_detail.md – dòng 154]

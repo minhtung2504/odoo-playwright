@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-HC-033,Hệ thống thực hiện kiểm tra và sửa lỗi chuỗi số tự động của PostgreSQL khi phát hiện chuỗi số không tồn tại trong cơ sở dữ liệu.,Việc bỏ qua phân quyền và record rule trong truy vấn SQL trực tiếp là cần thiết để hệ thống tự động sửa lỗi cấu trúc dữ liệu cơ sở dữ liệu.,Cao,Code,[Hồ sơ kỹ thuật](../../_tech/hanh_chinh/res_company.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là cấu trúc hệ thống.,[NGUỒN: docs/assessment/hanh_chinh.md – dòng 154]

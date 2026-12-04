@@ -1,0 +1,8 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Classification,`classification`,Selection,Tùy chỉnh Xboss,-,-,-,-,`in_plan` = In Plan; `unplanned` = Unplanned,xb_account_ipc:9,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 24]
+IPC,`ipc_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,construction.ipc,xb_account_ipc:14,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 25]
+Previous Executed Value,`previous_executed_value`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_account_ipc:15,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 26]
+Current Executed Value,`current_executed_value`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_account_ipc:16,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 27]
+Cumulative Executed Value,`cumulative_executed_value`,Float,Tùy chỉnh Xboss,-,-,-,compute `_compute_cumulative_executed_value`,-,xb_account_ipc:17,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 28]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `ipc_id.currency_id`,res.currency,xb_account_ipc:18,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 29]
+-,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `ipc_id.company_id`,res.company,xb_account_ipc:19,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 30]

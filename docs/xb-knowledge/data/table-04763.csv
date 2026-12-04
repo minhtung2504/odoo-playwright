@@ -1,0 +1,6 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr,Chuẩn Odoo,define,models/hr_employee_public.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 19]
+xb_hr_appraisal,Tùy chỉnh Xboss,extend,models/hr_employee_public.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 20]
+xb_hr_base,Tùy chỉnh Xboss,extend,models/hr_employee_public.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 21]
+hrr4_hcm,Tùy chỉnh Xboss,extend,models/hr_employee.py:12,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 22]
+xb_hr_employee_birthday,Tùy chỉnh Xboss,extend,models/hr_employee_public.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 23]

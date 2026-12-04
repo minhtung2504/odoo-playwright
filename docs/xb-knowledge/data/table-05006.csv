@@ -1,0 +1,7 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`skill_type_id`,Many2one,Chuẩn Odoo,-,-,-,-,hr.skill.type,hr_skills:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 26]
+-,`name`,Char,Chuẩn Odoo,True,-,-,-,-,hr_skills:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 27]
+Progress,`level_progress`,Integer,Chuẩn Odoo,-,-,-,-,-,hr_skills:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 28]
+-,`default_level`,Boolean,Chuẩn Odoo,-,-,-,-,-,hr_skills:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 29]
+Code,`code`,Char,Tùy chỉnh Xboss,-,-,-,-,-,cc1_pa:7,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 30]
+Level,`level`,Integer,Tùy chỉnh Xboss,-,-,1,-,-,cc1_pa:8,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 31]

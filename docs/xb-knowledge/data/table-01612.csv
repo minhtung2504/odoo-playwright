@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/sale_order.py:68,Không,-,job_cost_line_ids,tạo ?,-,-,Job Cost Sheet already created for this Sale Order.,"gọi _prepare_job_costing,action_view_job_cost_sheet",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 873]
+2,cc1_sale_order_type_trading,Tùy chỉnh Xboss,models/sale_order.py:41,Có,1/0,-,-,-,-,-,gọi _check_steel_order_lines,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 874]

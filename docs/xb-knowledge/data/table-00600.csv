@@ -1,0 +1,8 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+%(hr.act_employee_from_department)d,luôn hiện,-,-,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 291]
+action_plan_from_department,luôn hiện,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 292]
+%(act_employee_from_department)d,luôn hiện,-,-,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 293]
+action_view_grades,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 294]
+action_view_roles,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 295]
+action_view_ranks,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 296]
+View,luôn hiện,-,-,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 297]

@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`validate_line_ids`,line_ids,There are documents added to the loan slip!,xb_document_storage/models/document_transfer.py:403,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 120]

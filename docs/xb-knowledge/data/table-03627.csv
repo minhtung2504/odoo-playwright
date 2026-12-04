@@ -1,0 +1,2 @@
+Module,Nguồn,Kiểu,File:dòng,source
+auto_database_backup,Tùy chỉnh Xboss,define,models/db_backup_configure.py:53,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 18]

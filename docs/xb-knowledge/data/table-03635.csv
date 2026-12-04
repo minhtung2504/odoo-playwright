@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,auto_database_backup,Tùy chỉnh Xboss,models/db_backup_configure.py:552,Không,-,-,-,-,-,Invalid Database Name!; Invalid Master Password!,-,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 146]

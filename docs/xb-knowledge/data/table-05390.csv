@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_hr_recruitment_stage,Stages,menu_hr_recruitment_config_jobs,base.group_no_one,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 104]

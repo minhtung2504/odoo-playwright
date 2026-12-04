@@ -1,0 +1,9 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_hr_discipline/models/hr_discipline.py:104 activity_update,Chạy quyền hệ thống (5 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 272]
+sensitive_button_no_group,Trung bình,xb_hr_discipline/views/hr_discipline_views.xml hr_discipline_view_form,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 273]
+sensitive_button_no_group,Trung bình,xb_hr_discipline/views/hr_discipline_views.xml hr_discipline_view_form,Nút Approve (action_approve) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 274]
+sensitive_button_no_group,Trung bình,xb_hr_discipline/views/hr_discipline_views.xml hr_discipline_view_form,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 275]
+sensitive_button_no_group,Trung bình,xb_hr_discipline/views/hr_discipline_views.xml hr_discipline_view_form,Nút Set to Draft (action_draft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 276]
+todo_debug,Thấp,xb_hr_discipline/models/hr_discipline.py:263 write,Có TODO/FIXME hoặc lệnh print,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 277]
+field_not_on_view,Thấp,xb_hr_discipline/models/hr_discipline.py:85,Trường payslip_status không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 278]
+field_not_on_view,Thấp,xb_hr_decision/models/hr_discipline.py:9,Trường code không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 279]

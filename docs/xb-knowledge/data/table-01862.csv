@@ -1,0 +1,7 @@
+id,name,parent,groups,module,source
+menu_sale_quotations,-,-,sales_team.group_sale_salesman,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2473]
+menu_sale_order,Orders,-,sales_team.group_sale_salesman,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2474]
+menu_sale_order_invoice,-,-,-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2475]
+menu_sale_order_upselling,-,-,-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2476]
+menu_customer_contract,Customer Contracts,sale.sale_order_menu,sales_team.group_sale_salesman,sale_customer_contract_odoo,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2477]
+sale_subscription_menu_action,Subscriptions,sale_subscription_menu,sales_team.group_sale_salesman,xb_sale_subscription,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2478]

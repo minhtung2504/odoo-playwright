@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_office,Tùy chỉnh Xboss,models/office_documentary.py:262,Không,-,state,-,-,-,-,mở ir.actions.client; gọi _process_attached_documents,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 216]
+2,cc1_document,Tùy chỉnh Xboss,models/office_documentary.py:218,Có,5/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 217]
+3,hrr4_documentary,Tùy chỉnh Xboss,models/office_documentary.py:254,Có,1/0,sent_date,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 218]

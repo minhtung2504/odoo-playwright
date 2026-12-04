@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_document_base/models/mail_activity_type.py:8,Trường workspace_id không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 244]

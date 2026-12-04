@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr,Chuẩn Odoo,models/hr_employee_public.py:61,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 126]
+2,xb_hr_appraisal,Tùy chỉnh Xboss,models/hr_employee_public.py:11,Có,0/0,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 127]

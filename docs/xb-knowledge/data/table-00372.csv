@@ -1,0 +1,4 @@
+Cách xem,Nút,Kiểm tra trước khi chạy,Khác biệt,source
+Excel,"In > ""[CC1-KDVT-01-BM06] Steel Material Quotation (Trading)""",Không kiểm tra trạng thái hay dữ liệu,"File .xlsx, tên file ""CC1-KDVT-01-BM06_QUOTATION_FOR_STEEL_MATERIALS (TRADING) - <số báo giá>""",[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 35]
+PDF,"In > ""[CC1-KDVT-01-BM06] Steel Material Quotation (Trading - PDF)""",Không kiểm tra,"Cùng một file mẫu, cùng cột và cùng số liệu; chỉ khác định dạng file",[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 36]
+Mẫu có thêm vật tư khác,"In > ""[CC1-KDVT-01-BM06] Others And Steel Material Quotation (Trading)""",Không kiểm tra,"Là mẫu khác, có tài liệu riêng",[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 37]

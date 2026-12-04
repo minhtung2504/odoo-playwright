@@ -1,0 +1,7 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Để xác nhận,Chưa được xác nhận,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 344]
+Cần phê duyệt,Đang chờ duyệt,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 345]
+Đã từ chối,Đã bị từ chối,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 346]
+Phê duyệt thứ hai,Đang chờ duyệt lần 2,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 347]
+Đã phê duyệt,Đã được duyệt,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 348]
+Đã hủy,Đã bị hủy,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 349]

@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Devices,`device_ids`,Many2many,Tùy chỉnh Xboss,True,False,-,-,attendance.device,xb_attendance_device:35,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_wizard.md – dòng 24]
+Employees to upload,`employee_ids`,Many2many,Tùy chỉnh Xboss,True,-,lambda self: self._default_get_employee_ids(),-,hr.employee,xb_attendance_device:45,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_wizard.md – dòng 25]
+Upload Details,`line_ids`,One2many,Tùy chỉnh Xboss,-,False,-,compute `_compute_line_ids` (lưu),employee.upload.line,xb_attendance_device:48,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_wizard.md – dòng 26]

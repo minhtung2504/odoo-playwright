@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_project,Tùy chỉnh Xboss,models/project_task.py:661,Không,-,parent_id,-,-,1,Task already have parent task,"gọi _get_multi_level_control_task_receivers,copy,write",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2513]

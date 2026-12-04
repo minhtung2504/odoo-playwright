@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+planning_menu_settings_role,Roles,planning_menu_settings,xb_planning.group_planning_manager,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 80]

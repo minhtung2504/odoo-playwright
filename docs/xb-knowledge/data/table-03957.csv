@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_unique_lot`,"name, product_id, company_id",The combination of serial number and product must be unique across a company. Following combination contains duplicates:,stock/models/stock_lot.py:92,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 98]

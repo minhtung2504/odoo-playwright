@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+stock_warehouse_comp_rule,Warehouse multi-company,"[('company_id', 'in', company_ids)]",-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 538]

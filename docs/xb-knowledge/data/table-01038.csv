@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Trợ giúp,Wizard,Chọn trợ giúp từ danh sách.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 119]
+Cấu trúc lương,Structure,Chọn cấu trúc lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 120]
+Quy tắc tính lương,Salary Rule,Chọn quy tắc tính lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 121]
+Số tiền,Amount,Nhập số tiền.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 122]
+Miêu tả,Description,Nhập miêu tả cho dữ liệu nhập.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 123]

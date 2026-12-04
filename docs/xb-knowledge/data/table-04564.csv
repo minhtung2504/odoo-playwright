@@ -1,0 +1,8 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`attendance_ids`,`_compute_attendance_ids`,Có,company_id,resource/models/resource_calendar.py:115,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 79]
+`global_leave_ids`,`_compute_global_leave_ids`,Có,company_id,resource/models/resource_calendar.py:126,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 80]
+`hours_per_day`,`_compute_hours_per_day`,Có,"attendance_ids, attendance_ids.hour_from, attendance_ids.hour_to, two_weeks_calendar",resource/models/resource_calendar.py:109,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 81]
+`tz_offset`,`_compute_tz_offset`,Không,tz,resource/models/resource_calendar.py:134,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 82]
+`two_weeks_explanation`,`_compute_two_weeks_explanation`,Không,two_weeks_calendar,resource/models/resource_calendar.py:156,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 83]
+`contracts_count`,`_compute_contracts_count`,Không,-,hr_contract/models/resource.py:31,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 84]
+`associated_leaves_count`,`_compute_associated_leaves_count`,Không,-,hr_holidays/models/resource.py:163,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 85]

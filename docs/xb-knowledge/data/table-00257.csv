@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-MH-002,Trường Số lượng sản phẩm không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/mua_hang/product_return_reason.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/mua_hang.md – dòng 44]
+HT-MH-003,Trường Stock Moves không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến chức năng nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/mua_hang/product_return_reason.md#trường),cần hỏi khách,[NGUỒN: docs/assessment/mua_hang.md – dòng 45]

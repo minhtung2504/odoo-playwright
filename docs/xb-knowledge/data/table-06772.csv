@@ -1,0 +1,7 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`actual_amount`,compute,"['order_id.ipc_ids', 'order_id.ipc_ids.retention_ids.move_id', 'order_id.ipc_ids.retention_ids.purchase_retention_id']",xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 37]
+`amount_paid`,compute,"['order_id.ipc_ids', 'order_id.ipc_ids.retention_ids.move_id', 'order_id.ipc_ids.retention_ids.move_id.line_ids.amount_residual']",xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 38]
+`amount_total`,compute,"['order_id', 'order_id.amount_total']",xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 39]
+`company_id`,related,order_id.company_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 40]
+`currency_id`,related,order_id.currency_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 41]
+`move_ids`,compute,"['order_id.ipc_ids', 'order_id.ipc_ids.retention_ids.move_id', 'order_id.ipc_ids.retention_ids.purchase_retention_id']",xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 42]

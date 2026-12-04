@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_job_costing,Job Cost Sheets,"tree,form",-,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 757]

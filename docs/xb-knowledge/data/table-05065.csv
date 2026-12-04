@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `code_unique`,UNIQUE(code),The Code must be unique for each skill!,xb_hr_skill_framework/models/hr_skill.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 56]

@@ -1,0 +1,7 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_partner_manager`,R---,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 352]
+`stock.group_stock_manager`,RWCD,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 353]
+`base.group_user`,R---,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 354]
+`purchase.group_purchase_user`,R---,purchase_stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 355]
+`purchase.group_purchase_manager`,R---,purchase_stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 356]
+`project.group_project_user`,R---,odoo_job_costing_management,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 357]

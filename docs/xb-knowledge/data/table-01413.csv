@@ -1,0 +1,5 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,source
+Nhân viên (Số phát sinh),Employee,`employee_id`,Tên nhân viên được đánh giá,Lấy từ hồ sơ nhân sự,Tên của nhân viên (`employee_id`),[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.md – dòng 54]
+Đánh giá (Số phát sinh),Evaluation,`evaluation_score`,Điểm đánh giá trung bình,Tổng điểm / Số tiêu chí,Điểm đánh giá (`evaluation_score`),[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.md – dòng 55]
+Trạng thái (Số phát sinh),Status,`state`,Trạng thái hiện tại của quá trình đánh giá,Trạng thái hệ thống,Trạng thái (`state`),[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.md – dòng 56]
+Tổng điểm (Số phát sinh),Total Score,`total_score`,Tổng điểm tích lũy,Tổng điểm của các kỳ đánh giá,Tổng điểm (`total_score`),[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.md – dòng 57]

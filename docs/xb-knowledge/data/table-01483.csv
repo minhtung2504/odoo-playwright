@@ -1,0 +1,5 @@
+Bộ lọc,Mặc định,Hệ thống lọc thế nào,Ảnh hưởng,source
+Báo cáo (ẩn theo điều kiện),-,Lọc theo model hr.appraisal và report_type controller,Ảnh hưởng đến dòng phát sinh và dòng tổng.,[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.ollama.md – dòng 44]
+Ngày bắt đầu,[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.ollama.md – dòng 45]
+Ngày kết thúc,[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.ollama.md – dòng 46]
+Sắp xếp theo (ẩn theo điều kiện),department_id,[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bao_cao_tien_do_danh_gia_pa_cc1_pa.ollama.md – dòng 47]

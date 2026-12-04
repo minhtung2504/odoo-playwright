@@ -1,0 +1,4 @@
+Tên,Log đơn bán,Ngày đặt hàng,Ngày kết thúc,Khách hàng,Nhân viên kinh doanh,Đội ngũ bán hàng,Công ty,Đơn bán,MRR,Ngày ghi nhận MRR,Ngày ghi nhận thuê bao mới,Kiểu,source
+Đơn hàng 01,LOG001,01/01/2023,01/01/2023,Khách hàng A,NV01,Team A,Công ty 1,SO001,1000,01/01/2023,01/01/2023,new_biz,[NGUỒN: docs/ban_hang/reports/phan_tich_mrr_ty_le_giu_chan_roi_bo.md – dòng 320]
+Đơn hàng 02,LOG002,02/01/2023,02/01/2023,Khách hàng B,NV02,Team B,Công ty 1,SO002,2000,02/01/2023,-,renewal,[NGUỒN: docs/ban_hang/reports/phan_tich_mrr_ty_le_giu_chan_roi_bo.md – dòng 321]
+Đơn hàng 03,LOG003,03/01/2023,03/01/2023,Khách hàng C,NV01,Team A,Công ty 1,SO003,1500,03/01/2023,03/01/2023,new_biz,[NGUỒN: docs/ban_hang/reports/phan_tich_mrr_ty_le_giu_chan_roi_bo.md – dòng 322]

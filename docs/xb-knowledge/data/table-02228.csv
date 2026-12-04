@@ -1,0 +1,13 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,not can_submit_ui,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 211]
+Preview,`action_open_preview`,object,not can_preview_ui,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 212]
+Documents,`action_open_document_registry`,object,not can_open_document_registry_ui,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 213]
+Move to Next Step,`action_move_next`,object,1,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 214]
+Add step,`action_open_add_end_step_wizard`,object,not can_add_step_ui,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 215]
+Change assignees,`action_open_change_assignee_wizard`,object,"state not in ('running', 'confirmed') or not type_allow_change_assignee_on_request",xb_approval_document.group_xb_approval_user,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 216]
+Return,`action_open_return_wizard`,object,not can_return_ui,xb_approval_document.group_xb_approval_user,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 217]
+Cancel,`action_cancel`,object,"state in ('done', 'cancelled') or not user_can_cancel",-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 218]
+Share Link,`action_generate_share_link`,object,not can_share_ui,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 219]
+Cancel Share Link,`action_disable_share_link`,object,not can_share_ui or not share_token,-,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 220]
+Skip,`action_user_skip_from_step_list`,object,not is_current_active_step,xb_approval_document.group_xb_approval_admin,-,xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 221]
+Print Summary PDF,`action_open_summary_print_options_wizard`,object,not can_print_ui,-,-,xb_approval_document_report,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 222]

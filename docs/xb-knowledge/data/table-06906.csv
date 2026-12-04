@@ -1,0 +1,5 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_account_ipc/models/retention_mixin.py:13,Trường product_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 131]
+field_not_on_view,Thấp,xb_account_ipc/models/retention_mixin.py:14,Trường percentage không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 132]
+field_not_on_view,Thấp,xb_account_ipc/models/retention_mixin.py:15,Trường option không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 133]
+field_not_on_view,Thấp,xb_account_ipc/models/retention_mixin.py:26,Trường can_delete không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 134]

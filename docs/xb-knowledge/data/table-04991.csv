@@ -1,0 +1,5 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Error Type,`error_type`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_attendance_device_qrcode_log:9,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_qrcode_issue_log.md – dòng 24]
+Machine,`machine_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,attendance.device,xb_attendance_device_qrcode_log:10,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_qrcode_issue_log.md – dòng 25]
+Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.employee,xb_attendance_device_qrcode_log:11,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_qrcode_issue_log.md – dòng 26]
+Data,`data`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_attendance_device_qrcode_log:12,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_qrcode_issue_log.md – dòng 27]

@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_employee_public_comp_rule,Employee multi company rule,"[('company_id', 'in', company_ids + [False])]",-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 256]

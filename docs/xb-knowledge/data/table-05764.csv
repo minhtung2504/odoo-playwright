@@ -1,0 +1,12 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_project_id`,project_id,"custom_subcontracting_job_costsheet_id, custom_subcontracting_job_costsheet_line_ids, partner_id",xb_job_costing_management/models/project_task.py:184,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 601]
+`_onchange_task_company`,company_id,project_id,project/models/project_task.py:537,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 602]
+`_onchange_recurring_task`,recurring_task,is_recurrent,concept_recurring_task_gen/models/project_task.py:45,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 603]
+`_onchange_checklist_items`,checklist_ids,-,xb_task_checklist/models/project_task.py:21,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 604]
+`_onchange_miscellaneous`,"date_finished, planned_date_end",miscellaneous,bryntum_gantt/models/project_task.py:198,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 605]
+`_onchange_constraint_type`,constraint_type,constraint_date,bryntum_gantt/models/project_task.py:299,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 606]
+`onchange_task`,task_id,custom_note_project_id,odoo_job_costing_management/models/note.py:12,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 607]
+`_onchange_checkdate_finished`,date_finished,date_finished,xb_project_stage_state/models/project_task.py:52,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 608]
+`onchange_project_type`,project_type,"project_id, project_type",cc1_project/models/project_task.py:315,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 609]
+`_onchange_partner_id`,sale_line_id,partner_id,sale_project/models/project.py:1076,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 610]
+`_onchange_custom_project`,project_id,"rfi_price_rate, rfi_product_id",project_request_for_information/models/project_task.py:25,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 611]

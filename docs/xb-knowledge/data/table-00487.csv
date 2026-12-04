@@ -1,0 +1,4 @@
+No.,Employee,Paid by department,Method,Stay,Travel / Return,Approved by(Director/Chief),Confirm expense-sharing(Department Manager),Review by(Department Manager),Requester,source
+1,Phòng Hành chính,Phòng Hành chính,Máy bay,Khách sạn,-,-,-,Phòng Nhân sự,Nhân viên A,[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 98]
+2,Phòng Kinh doanh,Phòng Kinh doanh,Ô tô,Nhà trọ,-,-,-,Phòng Kinh doanh,Nhân viên B,[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 99]
+3,Phòng Kỹ thuật,Phòng Kỹ thuật,Xe máy,Căn hộ,-,-,-,Phòng Kỹ thuật,Nhân viên C,[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 100]

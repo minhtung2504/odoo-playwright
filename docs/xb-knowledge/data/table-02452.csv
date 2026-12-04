@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:740,Không,-,-,-,-,-,-,"gọi _get_report_line_datetime,_get_report_user_avatar_data_uri,_get_report_user_avatar_initial,_report_insert_index_for_return_event,_sanitize_report_timeline_rows_for_pdf",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1622]

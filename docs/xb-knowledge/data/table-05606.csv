@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`level_progress`,related,skill_level_id.level_progress,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 44]
+`skill_description`,compute,"['skill_type_id', 'skill_id', 'skill_level_id']",xb_hr_skill_framework_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 45]
+`skill_id`,compute,['skill_type_id'],hr_recruitment_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 46]
+`skill_level_id`,compute,['skill_id'],hr_recruitment_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 47]
+`skill_type_group`,related,skill_type_id.skill_type_group,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 48]

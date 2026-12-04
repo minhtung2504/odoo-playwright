@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_stock_costprice,Tùy chỉnh Xboss,define,wizard/compute_cost_price_wizard.py:13,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 19]
+hotfix_xb_stock_costprice,Tùy chỉnh Xboss,extend,wizard/compute_cost_price_wizard.py:12,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 20]
+hotfix_xb_stock_costprice2,Tùy chỉnh Xboss,extend,wizard/compute_cost_price_wizard.py:7,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 21]

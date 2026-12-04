@@ -1,0 +1,3 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,project_role/models/project_role.py:20,Trường parent_path không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 159]
+field_not_on_view,Thấp,project_role/models/project_role.py:27,Trường child_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 160]

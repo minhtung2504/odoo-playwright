@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_sale_amendment,Contract Amendment,qweb-pdf,xb_sale_amendment.report_sale_amendment_document,base.paperformat_euro,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 136]

@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Người dùng thiết bị,Machine User,Người dùng thiết bị xác định chủ sở hữu mẫu vân tay.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 101]
+Nhân viên,Employee,Nhân viên sở hữu mẫu vân tay này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 102]
+UId,UId,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 103]
+Số ID,ID Number,Số định danh của người dùng trên máy chấm công.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 104]
+Máy chấm công,Attendance Machine,Máy chấm công chứa mẫu vân tay này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 105]
+ID mẫu vân tay,Finger Id,Số định danh mẫu vân tay trên máy chấm công.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 106]
+Hợp lệ,Valid,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 107]
+Mẫu,Template,Dữ liệu mẫu vân tay.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 108]
+Có hiệu lực,Active,Trạng thái hoạt động của mẫu vân tay.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 109]
+Giao thức,Protocol,Phương thức kết nối với máy chấm công.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 110]
+Kích thước của vân tay,Size Of Finger Template,Kích thước của mẫu vân tay.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 111]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,product_lot_sequence,Tùy chỉnh Xboss,models/stock_lot.py:28,Không,-,name,-,-,-,-,gọi _get_sequence_policy,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 311]

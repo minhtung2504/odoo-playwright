@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_lot.py:104,Không,-,-,-,-,-,"You are not allowed to create a lot or serial number with this operation type. To change this, go on the operation type and tick the box ""Create New Lots/Serial Numbers"".",-,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 134]

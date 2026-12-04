@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll_account,Tùy chỉnh Xboss,models/hr_payslip_run.py:141,Không,-,move_id,tạo account.move,-,1,-,gọi _prepare_account_move_data,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 197]
+2,xb_hr_payroll_account_entry_analytic,Tùy chỉnh Xboss,models/hr_payslip_run.py:463,Có,2/0,move_ids,tạo account.move,-,1,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 198]

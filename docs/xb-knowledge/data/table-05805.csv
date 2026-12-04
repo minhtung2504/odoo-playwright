@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_job_costing_management,Tùy chỉnh Xboss,models/project.py:57,Không,-,-,-,-,-,-,gọi mapped,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1131]
+2,xb_job_costing_management,Tùy chỉnh Xboss,models/project_task.py:636,Không,-,-,-,-,-,-,**ghi đè không super**; gọi get_all_related_job_cost,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1132]

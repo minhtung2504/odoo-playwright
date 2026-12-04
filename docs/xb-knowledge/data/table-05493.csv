@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_discipline,Tùy chỉnh Xboss,models/hr_discipline.py:101,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 106]
+2,xb_hr_decision,Tùy chỉnh Xboss,models/hr_discipline.py:12,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 107]

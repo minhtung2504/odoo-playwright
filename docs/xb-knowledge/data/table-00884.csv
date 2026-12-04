@@ -1,0 +1,7 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Dự thảo,Chứng từ đang trong quá trình soạn thảo.,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 355]
+Bị từ chối,Chứng từ bị từ chối.,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 356]
+Chờ phê duyệt,Chứng từ đang chờ người quản lý phê duyệt.,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 357]
+Đã phê duyệt,Chứng từ đã được phê duyệt.,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 358]
+Đang tuyển dụng,Chứng từ đang trong quá trình tuyển dụng.,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 359]
+Hoàn thành,Chứng từ đã hoàn thành.,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 360]

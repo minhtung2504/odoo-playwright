@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Phiếu lương,Payslip,Chọn Phiếu lương để liên kết với quy tắc thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 127]
+Quy tắc Thuế TNCN,Personal Tax Rule,Chọn Quy tắc Thuế TNCN để áp dụng cho dòng thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 128]
+Chính sách thuế,Tax Policy,Chọn Chính sách thuế để xác định loại thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 129]
+Thuế Luỹ tiến,Tax Escalation,Chọn Quy tắc thuế TNCN lũy tiến để áp dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 130]
+Tiền tệ,Currency,Chọn loại Tiền tệ cho các giá trị tiền tệ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 131]
+Cơ sở tính thuế,Tax Computation Base,Nhập Cơ sở tính thuế để làm căn cứ tính thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 132]
+Thu nhập bị tính thuế,Taxed Income,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 133]
+Thuế suất,Tax Rate,Nhập Thuế suất để xác định tỷ lệ thuế.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 134]
+Giá trị Thuế,Tax Amount,Hệ thống tự động tính Giá trị Thuế dựa trên Cơ sở tính thuế và Thuế suất.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/payslip_personal_income_tax.md – dòng 135]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_job_costing_management,Tùy chỉnh Xboss,models/task.py:50,Không,-,"description, product_uom",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 60]

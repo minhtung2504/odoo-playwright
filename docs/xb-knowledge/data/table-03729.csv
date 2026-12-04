@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`onchange_company_id`,company_id,warehouse_ids,xb_stock_costprice/wizard/compute_cost_price_wizard.py:46,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 58]
+`onchange_date_from`,date_from,"date_from, date_to",xb_stock_costprice/wizard/compute_cost_price_wizard.py:54,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 59]
+`onchange_date_to`,date_to,"date_from, date_to",xb_stock_costprice/wizard/compute_cost_price_wizard.py:63,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 60]

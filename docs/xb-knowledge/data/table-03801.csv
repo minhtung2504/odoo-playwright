@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_pickingtype,Operations Types,stock.menu_warehouse_config,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 420]
+stock_picking_type_menu,Overview,menu_stock_root,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 421]

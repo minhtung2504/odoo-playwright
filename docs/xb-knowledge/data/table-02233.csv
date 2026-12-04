@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3675,Không,-,-,tạo xb.approval.request.step,-,-,Approval type has no configured step.; Cannot resolve assignee for step %s,"gọi _activate_created_steps,_assign_steps_to_current_round,_get_max_step_sequence_on_request,_get_post_approval_flow_snapshot_value,_get_request_type_sudo,_open_lifecycle_round",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 262]
+2,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request_build_steps.py:13,Có,0/1,-,-,-,-,-,gọi _xb_apply_type_step_show_on_report,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 263]

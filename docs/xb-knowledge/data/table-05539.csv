@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+business_trip_request_report,Business Trip Request Report,qweb-pdf,xb_business_trip_approval.trip_request_to_sign_form,paperformat_a4_landscape,xb_business_trip_approval,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 212]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:2917,Có,4/0,-,-,-,-,Only draft approval requests can be deleted. Requests not in draft: %s; You can only delete your own draft approval requests. Not allowed: %s,gọi _user_can_delete_request,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2713]

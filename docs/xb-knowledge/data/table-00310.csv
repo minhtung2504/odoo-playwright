@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Root Sale Order,Root Sale Order,Liên kết với đơn bán.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 158]
+Change Lines,Change Lines,Thay đổi các dòng hàng.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 159]
+Related stock transfers,Related stock transfers,Các phiếu kho liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 160]
+Currency,Currency,Chọn loại tiền tệ.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 161]
+Root Contract,Root Contract,Số hợp đồng gốc.,Tùy chỉnh Xboss,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 162]

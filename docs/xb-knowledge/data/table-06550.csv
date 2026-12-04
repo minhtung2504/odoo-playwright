@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,purchase_subcontractor_contract_odoo,Tùy chỉnh Xboss,models/vendor_ipc.py:16,Không,-,vendor_advance_payment,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 498]
+2,odoo_customer_vendor_ipc,Tùy chỉnh Xboss,models/ipc.py:156,Không,-,vendor_advance_payment,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 499]

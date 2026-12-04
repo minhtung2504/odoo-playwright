@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_task.py:1198,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1145]
+2,xb_project,Tùy chỉnh Xboss,models/project.py:109,Không,-,-,-,-,-,-,**ghi đè không super**; ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1146]

@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên kỹ năng,Chuẩn bị ghi đè,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 149]
+Kỹ năng,Skills,Chọn các kỹ năng cần thiết.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 150]
+Cấp độ,Levels,Chọn các cấp độ kỹ năng.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 151]
+Bản ghi mô tả,Description Entries,Chọn các bản ghi mô tả.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 152]
+SL Bản ghi mô tả,Description Entries Count,Số lượng bản ghi mô tả.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 153]
+Hiệu Lực,Active,Kích hoạt hoặc vô hiệu hóa kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 154]
+SL Kỹ Năng Đã Lưu Trữ,Archived Skill Count,Số lượng kỹ năng đã lưu trữ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 155]
+Nhóm,Group,Chọn nhóm kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 156]

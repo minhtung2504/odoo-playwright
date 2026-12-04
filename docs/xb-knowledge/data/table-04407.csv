@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,RWC-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 75]
+`xb_hr_appraisal.group_hr_appraisal_manager`,RWCD,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 76]

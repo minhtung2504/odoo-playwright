@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_hr_skill_framework,Tùy chỉnh Xboss,define,models/hr_rank_skill_description.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 19]
+cc1_pa,Tùy chỉnh Xboss,extend,models/hr_rank_skill_description.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 20]

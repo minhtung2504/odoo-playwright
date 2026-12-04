@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_employee_resignation_rule_company,HR Employee Resignation: Multi Company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 172]

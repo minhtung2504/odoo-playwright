@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_timesheet,Chuẩn Odoo,models/project.py:607,Không,-,is_project_map_empty,-,-,1,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1463]

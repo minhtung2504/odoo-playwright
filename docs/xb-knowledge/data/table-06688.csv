@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+ipc_interim_payment_certificates_odoo,Tùy chỉnh Xboss,define,models/ipc_type.py:5,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 18]
+xb_account_ipc,Tùy chỉnh Xboss,extend,models/ipc_type.py:5,[NGUỒN: docs/_tech/du_an_thi_cong/ipc_type.md – dòng 19]

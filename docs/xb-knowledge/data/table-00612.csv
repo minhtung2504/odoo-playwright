@@ -1,0 +1,9 @@
+Thành phần,Quan hệ,Ghi chú,source
+Nhân viên,Danh sách dòng con của chứng từ,Nhân viên,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 564]
+Đơn ứng tuyển,Danh sách dòng con của chứng từ,Ứng viên,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 565]
+Tài liệu,Danh sách dòng con của chứng từ,tệp đính kèm,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 566]
+Chức danh bắt buộc,Danh sách dòng con của chứng từ,Dòng xếp hạng công việc nhân sự,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 567]
+Chức năng,Danh sách dòng con của chứng từ,Chức năng theo chức vụ,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 568]
+Yêu cầu tuyển dụng,Danh sách dòng con của chứng từ,Yêu cầu tuyển dụng,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 569]
+Phúc lợi hàng tháng,Danh sách dòng con của chứng từ,Phúc lợi của nhân viên trên vị trí công việc,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 570]
+Yêu cầu tuyển dụng,Danh sách dòng con của chứng từ,Đề nghị Phê duyệt,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 571]

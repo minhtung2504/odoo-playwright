@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/approval_request.py:505,Không,-,"date_done, forcing_approver_id, state",-,-,2,Only requests that are not done can be canceled.,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 334]
+2,xb_business_trip_approval,Tùy chỉnh Xboss,models/approval_request.py:72,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 335]
+3,xb_hr_timesheet_approval,Tùy chỉnh Xboss,models/approval_request.py:66,Có,1/0,-,-,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 336]

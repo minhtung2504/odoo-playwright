@@ -1,0 +1,5 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`delay_label`,`_compute_delay_label`,Không,"delay_unit, delay_count",mail/models/mail_activity_type.py:96,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 82]
+`triggered_next_type_id`,`_compute_triggered_next_type_id`,Có,chaining_type,mail/models/mail_activity_type.py:116,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 83]
+`suggested_next_type_ids`,`_compute_suggested_next_type_ids`,Có,chaining_type,mail/models/mail_activity_type.py:104,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 84]
+`initial_res_model`,`_compute_initial_res_model`,Không,-,mail/models/mail_activity_type.py:91,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 85]

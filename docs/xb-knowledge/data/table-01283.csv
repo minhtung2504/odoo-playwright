@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Bấm nút Submit,"""All employee advances must belong to the same employee: %s""",[?],[NGUỒN: docs/nhan_su_luong/models/advance_approval_request.md – dòng 180]
+Bấm nút Submit,"""Cannot submit the Advance Request '%s' when it does not have any advance lines.""",[?],[NGUỒN: docs/nhan_su_luong/models/advance_approval_request.md – dòng 181]
+Bấm nút Submit,"""Cannot submit the Advance Request '%s' that has been linked to an approval request.""",[?],[NGUỒN: docs/nhan_su_luong/models/advance_approval_request.md – dòng 182]

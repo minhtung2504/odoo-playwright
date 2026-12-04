@@ -1,0 +1,9 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`auto_send_mail`,field_default,True,cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 46]
+`is_ready_to_hire`,compute,['hired_stage'],cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 47]
+`is_warning_visible`,compute,['hired_stage'],hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 48]
+`legend_blocked`,field_default,lambda self: _('Blocked'),hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 49]
+`legend_done`,field_default,lambda self: _('Ready for Next Stage'),hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 50]
+`legend_normal`,field_default,lambda self: _('In Progress'),hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 51]
+`report_template_ids`,related,template_id.report_template_ids,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 52]
+`sequence`,field_default,10,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 53]

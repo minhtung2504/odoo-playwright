@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_approval,Tùy chỉnh Xboss,models/workflow_config.py:24,Không,-,allow_direct_payable_payment,-,-,-,-,-,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 208]
+2,hotfix_xb_hr_expense_emp_adv_request_2,Tùy chỉnh Xboss,model/workflow_config.py:11,Không,-,allow_direct_payable_payment,-,-,-,-,-,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 209]

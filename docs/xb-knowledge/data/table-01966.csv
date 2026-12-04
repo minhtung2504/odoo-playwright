@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:361,Không,-,-,-,-,-,The %s of a subsidiary must be the same as it's root company.,gọi _get_company_root_delegated_field_names,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1162]

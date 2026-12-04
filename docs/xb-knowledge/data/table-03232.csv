@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_office,Tùy chỉnh Xboss,models/office_documentary.py:143,Có,0/2,res_id,tạo ?,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 275]
+2,hrr4_documentary,Tùy chỉnh Xboss,models/office_documentary.py:117,Có,0/2,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 276]

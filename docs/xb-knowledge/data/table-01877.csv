@@ -1,0 +1,13 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:211,Trường wizard_id không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 105]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:212,Trường blanket_line_id không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 106]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:213,Trường analytic_distribution không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 107]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:214,Trường product_id không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 108]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:217,Trường product_uom không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 109]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:220,Trường date_schedule không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 110]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:221,Trường remaining_uom_qty không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 111]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:222,Trường qty không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 112]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:223,Trường price_unit không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 113]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:224,Trường currency_id không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 114]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:225,Trường partner_id không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 115]
+field_not_on_view,Thấp,sale_blanket_order/wizard/create_sale_orders.py:228,Trường taxes_id không có trên view nào đã quét,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 116]

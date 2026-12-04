@@ -1,0 +1,8 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Active,`active`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_planning:2181,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 25]
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_planning:2182,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 26]
+Color,`color`,Integer,Tùy chỉnh Xboss,-,-,_get_default_color,-,-,xb_planning:2183,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 27]
+Resources,`resource_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,resource.resource,xb_planning:2184,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 28]
+-,`sequence`,Integer,Tùy chỉnh Xboss,-,-,-,-,-,xb_planning:2186,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 29]
+Planning Slot Properties,`slot_properties_definition`,PropertiesDefinition,Tùy chỉnh Xboss,-,-,-,-,-,xb_planning:2187,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 30]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,lambda self: self.env.company,-,res.company,xb_planning:2188,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 31]

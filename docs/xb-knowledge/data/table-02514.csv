@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request.py:332,Không,-,-,-,-,-,-,"ref template_xmlid; send_mail; gọi _exclude_cc_from_to,_get_preview_mail_url,_get_workflow_email_from",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1997]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:323,Không,-,"name, company_id, return_picking_type_id",tạo ?; tạo ?,-,2,-,"gọi _get_picking_type_create_values,_get_picking_type_update_values,_get_sequence_values",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 209]
+2,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/stock_warehouse.py:167,Có,0/4,return_picking_type_id,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 210]

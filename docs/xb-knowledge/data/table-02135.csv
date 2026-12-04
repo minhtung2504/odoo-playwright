@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:555,Không,-,account_opening_move_id,tạo account.move; tạo ?,-,-,"You cannot import the ""openning_balance"" if the opening move (%s) is already posted.                 If you are absolutely sure you want to modify the opening balance of your accounts, reset the move","gọi _get_default_opening_move_values,get_unaffected_earnings_account",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2216]

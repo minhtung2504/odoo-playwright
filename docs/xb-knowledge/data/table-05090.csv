@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal,Tùy chỉnh Xboss,models/hr_appraisal.py:286,Không,-,-,-,-,-,The manager feedback cannot be changed by an employee.; The employee feedback cannot be changed by managers.,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 366]

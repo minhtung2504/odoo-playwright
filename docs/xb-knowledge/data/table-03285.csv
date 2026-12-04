@@ -1,0 +1,2 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_attendees`,"partner_id, user_id",partner_ids,xb_appointment/models/appointment_appointment.py:127,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 74]

@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_attendance_device:8,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 24]
+Attendance Status,`attendance_status_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,attendance.state,xb_attendance_device:11,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 25]
+Status Count,`status_count`,Integer,Tùy chỉnh Xboss,-,-,-,compute `_compute_status_count`,-,xb_attendance_device:14,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 26]

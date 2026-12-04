@@ -1,0 +1,7 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+hr recruitment interviewer,có,có,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 1366]
+hr recruitment user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 1367]
+user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 1368]
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 1369]
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 1370]
+site candidate,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 1371]

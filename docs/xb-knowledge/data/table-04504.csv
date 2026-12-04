@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+env_ref,Trung bình,xb_hr_appraisal/wizard/request_appraisal.py:19 default_get,"Tham chiếu cứng: xb_hr_appraisal.mail_template_appraisal_request, xb_hr_appraisal.mail_template_appraisal_request_from_employee, xb_hr_appraisal.mail_template_appraisal_request",[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 146]
+sudo,Trung bình,xb_hr_appraisal/wizard/request_appraisal.py:46 _get_recipients,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 147]
+sudo,Trung bình,xb_hr_appraisal/wizard/request_appraisal.py:70 _compute_subject,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 148]
+sudo,Trung bình,xb_hr_appraisal/wizard/request_appraisal.py:81 _compute_body,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 149]
+field_not_on_view,Thấp,xb_hr_appraisal/wizard/request_appraisal.py:60,Trường appraisal_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 150]

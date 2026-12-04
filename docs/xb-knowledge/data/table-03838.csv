@@ -1,0 +1,6 @@
+id,name,parent,groups,module,source
+menu_m_request_form,Maintenance Requests,menu_m_request,"group_equipment_manager,base.group_user",maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 317]
+menu_m_request_calendar,Maintenance Calendar,menu_m_request,"group_equipment_manager,base.group_user",maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 318]
+maintenance_request_reporting,-,maintenance_reporting,-,maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 319]
+menu_item_maintenance_requests,Maintenance Requests,menu_jobs_maintenance,-,construction_maintenance_equipment,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 320]
+menu_job_cost_maintenance_request,Maintenance Requests,menu_job_maintenance,-,job_equipments_maintenance_request,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 321]

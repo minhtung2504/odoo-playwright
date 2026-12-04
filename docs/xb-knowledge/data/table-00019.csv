@@ -1,0 +1,9 @@
+Tài liệu,Mã,Trả lời,source
+[Cung ứng cho bán hàng](./cung_ung_cho_ban_hang.md),C1,Nút Tạo PR chỉ hiện khi PAKD ở trạng thái Nháp (HT-QT-03),[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 353]
+[Cung ứng cho bán hàng](./cung_ung_cho_ban_hang.md),C2,Mỗi đơn bán tối đa một PAKD; PAKD đã hủy vẫn được tính (HT-QT-06),[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 354]
+[Cung ứng cho bán hàng](./cung_ung_cho_ban_hang.md),C11,"Hủy đơn bán không hủy PAKD, PR, PO (HT-QT-06)",[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 355]
+[Cung ứng cho bán hàng](./cung_ung_cho_ban_hang.md),C12,Không có liên kết giữa thanh toán NCC và giao hàng / hóa đơn KH (HT-QT-22),[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 356]
+[Thi công nhà thầu phụ](./thi_cong_nha_thau_phu.md),N1,"HĐ NTP còn tạo được trực tiếp từ gói thầu phụ, không chỉ từ đơn mua",[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 357]
+[Thi công nhà thầu phụ](./thi_cong_nha_thau_phu.md),N7,Báo cáo sản lượng nối sang IPC qua Khối lượng hoàn thành trên dòng hợp đồng,[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 358]
+[Thi công nhà thầu phụ](./thi_cong_nha_thau_phu.md),"N10, N12","Giữ lại và thu hồi tạm ứng được ghi bằng bút toán riêng, đối trừ khi ghi sổ hóa đơn",[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 359]
+[Thi công nhà thầu phụ](./thi_cong_nha_thau_phu.md),N15,Không chặn khối lượng vượt (HT-QT-12),[NGUỒN: docs/quy_trinh/quy_trinh_tong_the.md – dòng 360]

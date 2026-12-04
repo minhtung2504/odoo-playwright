@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_foreign_trade,Tùy chỉnh Xboss,models/res_company.py:35,Không,-,import_tax_payment_term_id,-,-,-,-,ref account.account_payment_term_30days,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1260]

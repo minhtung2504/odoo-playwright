@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_recruitment,Chuẩn Odoo,models/hr_job.py:243,Có,0/3,"alias_defaults, alias_model_id, company_id, department_id, job_id, user_id",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 243]

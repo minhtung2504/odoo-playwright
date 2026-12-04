@@ -1,0 +1,3 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Attendance Request,`manual_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.manual.attendance,xb_hr_manual_attendance:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_manual_attendance_cancel.md – dòng 24]
+-,`reason`,Text,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_manual_attendance:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_manual_attendance_cancel.md – dòng 25]

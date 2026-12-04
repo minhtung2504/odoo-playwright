@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `unique_name`,UNIQUE(name),The Name of the attendance activity must be unique!,xb_attendance_device/models/attendance_activity.py:4,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 44]

@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_job_costing_management,Tùy chỉnh Xboss,models/job_costing.py:36,Không,-,material_total,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 299]
+2,xb_job_costing_management_manufacturer,Tùy chỉnh Xboss,models/job_cost.py:24,Không,-,material_total,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 300]
+3,hotfix_xb_job_costing_management_manufacturer,Tùy chỉnh Xboss,models/job_cost.py:11,Không,-,material_total,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 301]

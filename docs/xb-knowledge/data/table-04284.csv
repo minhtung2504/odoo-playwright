@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr,Chuẩn Odoo,models/hr_department.py:98,Có,1/0,-,-,-,-,-,gọi _update_employee_manager,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 181]
+2,xb_hr_base,Tùy chỉnh Xboss,models/hr_department.py:42,Có,0/2,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 182]
+3,cc1_hr_department,Tùy chỉnh Xboss,models/hr_department.py:23,Có,2/2,groups_id,-,-,2,-,ghi đè chuẩn; ref cc1_hr_department.group_hr_department_manager,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 183]
+4,xb_hr_account,Tùy chỉnh Xboss,models/hr_department.py:42,Có,0/2,name,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 184]

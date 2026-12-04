@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,job_order_contract_lines,Tùy chỉnh Xboss,models/project_task.py:34,Không,-,-,tạo custom.contract.lines,-,-,Please select a Customer Contract first on the job order.,gọi _create_contract_line_from_sale_line,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2501]

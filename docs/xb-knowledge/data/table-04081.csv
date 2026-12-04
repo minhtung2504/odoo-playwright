@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Advantage,`template_id`,Many2one,Tùy chỉnh Xboss,True,True,-,-,hr.advantage.template,xb_hr_payroll:8,-,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 24]
+Contracts,`contract_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,hr.contract,xb_hr_payroll:9,-,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 25]
+Amount,`amount`,Monetary,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_payroll:11,-,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 26]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `template_id.currency_id`,-,xb_hr_payroll:12,-,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 27]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,lambda self: self.env.company,-,res.company,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 28]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_hr_welfare_insurance,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 129]
+`hr.group_hr_user`,RWCD,xb_hr_welfare_insurance,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 130]

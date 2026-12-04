@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:402,Không,-,-,-,-,-,-,gọi _generate_global_route_rules_values,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 184]
+2,xb_foreign_trade,Tùy chỉnh Xboss,models/stock_warehouse.py:220,Có,0/4,"buy_import_pull_id, foreign_mto_pull_id",-,-,-,-,"ghi đè chuẩn; gọi _find_or_create_global_route,_format_rulename,_get_input_output_locations",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 185]
+3,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/stock_warehouse.py:34,Có,0/5,warehouse_ids,-,-,-,-,"ghi đè chuẩn; gọi _find_global_route,_format_rulename,_get_transit_locations",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 186]

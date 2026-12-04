@@ -1,0 +1,5 @@
+id,name,view_mode,domain,context,module,source
+ticket_priority_kanban_view_from_team_kanban_action,Tickets Priority,"kanban,tree,form,pivot,calendar,graph","[('team_id', '=', active_id)]","{'default_team_id': active_id,}",xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 416]
+my_tickets_action,My Tickets,"kanban,tree,form,pivot,calendar,graph",-,"{'search_default_ftr_myticket': 1, 'search_default_ftr_assigned_to_me': 1}",xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 417]
+all_tickets_action,All Tickets,"kanban,tree,form,pivot,calendar,graph",-,-,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 418]
+ticket_action_dashboard_list,My Tickets,"kanban,tree,form,pivot,calendar,graph",-,-,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 419]

@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+hr_employee_resignation_menu,Resignations,resignations_root_menu,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 146]

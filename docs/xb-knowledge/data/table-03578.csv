@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_web_approval,Tùy chỉnh Xboss,models/web_approval.py:448,Không,-,-,-,-,2,"Approvals can only be done on a method or an action, not both.","gọi _clean_context,_get_rule_domain",[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 226]

@@ -1,0 +1,7 @@
+Kiểm soát,Kết quả,Bằng chứng,source
+YC vật tư vượt định mức kế hoạch,Chặn,"`xb_job_costing_management/models/material_purchase_requisition.py:189-206`, `material_purchase_requisition_line.py:300-310`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 69]
+YC vật tư / PO / HĐ NTP vượt dòng PAKD,Tô màu,"`subcontractor_job_cost_sheet_validation/models/material_purchase_requisition_line.py:18-33`, `purchase_order_line.py:44-77`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 70]
+PO vượt ngân sách,Tô màu,`xb_account_budget/models/purchase_order_line.py:9-11`,[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 71]
+TƯ BĐH vượt dòng PAKD,Cờ `over_advance_committed`,`xb_mpr_employee_advance/models/job_cost_line.py:35-55`,[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 72]
+Chi phí thực tế PAKD,"Từ PO đã xác nhận, bill đã ghi sổ, timesheet; không từ xuất kho","`job_costing_cost_actual/models/job_cost_line.py:13-112`, `stock_analytic/models/stock_move.py:27-45`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 73]
+Giữ lại / thu hồi trên IPC,"Bút toán riêng `create_manual_entries`, tự đối trừ khi ghi sổ","`construction_ipc.py:516-528`, `xb_account_ipc/models/account_move.py`, `hotfix/hotfix_xb_account_ipc_10`",[NGUỒN: docs/_tech/quy_trinh/quy_trinh_tong_the.md – dòng 74]

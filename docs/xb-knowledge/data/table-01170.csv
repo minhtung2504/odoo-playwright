@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên kỹ năng dùng để định danh kỹ năng.,Chuẩn bị ghi đè,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 130]
+Loại kỹ năng,Skill Type Id,Loại kỹ năng giúp phân loại kỹ năng.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 131]
+Mã,Code,Mã định danh cho kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 132]
+Mô tả,Description,Mô tả ngắn gọn về kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 133]
+Cấp độ Kỹ năng,Skill Levels,Các cấp độ liên quan đến kỹ năng này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 134]
+Hiệu Lực,Active,Trạng thái kích hoạt của kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 135]
+Cấp bậc,Grades,Cấp bậc của kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 136]
+Nhóm,Skill Type Group,Nhóm kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 137]
+Chức danh,Jobs,Chức danh liên quan đến kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill.md – dòng 138]

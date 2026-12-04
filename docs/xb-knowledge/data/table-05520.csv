@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state != 'draft',-,-,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 86]
+Confirm,`action_confirm`,object,state != 'submitted',-,-,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 87]
+Approve,`action_approve`,object,state != 'confirmed',-,-,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 88]
+Reject,`action_reject`,object,"state not in ('confirmed', 'submitted')",-,-,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 89]
+Send Email,`action_send_business_trip_details_email`,object,"state in ('draft', 'cancel')",-,Send email to employees now?,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 90]
+Reset To Draft,`action_draft`,object,"state not in ('rejected', 'submitted', 'cancelled')",-,-,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 91]

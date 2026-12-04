@@ -1,0 +1,13 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_payroll:9,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 24]
+Salary Structure,`struct_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.payroll.structure,xb_hr_payroll:10,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 25]
+-,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `struct_id.company_id`,-,xb_hr_payroll:11,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 26]
+-,`code`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 27]
+-,`sequence`,Integer,Tùy chỉnh Xboss,True,-,5,-,-,xb_hr_payroll:16,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 28]
+-,`quantity`,Char,Tùy chỉnh Xboss,-,-,1.0,-,-,xb_hr_payroll:18,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 29]
+Category,`category_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.salary.rule.category,xb_hr_payroll:23,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 30]
+-,`active`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_hr_payroll:25,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 31]
+Appears on Payslip,`appears_on_payslip`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_hr_payroll:27,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 32]
+Contribution Register,`register_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.contribution.register,xb_hr_payroll:29,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 33]
+Contribution Register Category,`register_category_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `register_id.category_id`,hr.contribution.category,xb_hr_payroll:31,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 34]
+Description,`note`,Text,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:33,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 35]

@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_equipment_allocation,Tùy chỉnh Xboss,define,models/equipment_allocation.py:7,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 19]
+xb_equipment_allocation_approval,Tùy chỉnh Xboss,extend,models/equipment_allocation.py:4,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 20]

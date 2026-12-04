@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_account_ipc,Tùy chỉnh Xboss,define,models/construction_ipc_retention.py:6,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_retention.md – dòng 19]
+hotfix_xb_account_ipc,Tùy chỉnh Xboss,extend,models/construction_ipc_retention.py:6,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_retention.md – dòng 20]

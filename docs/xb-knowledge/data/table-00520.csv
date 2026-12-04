@@ -1,0 +1,4 @@
+STT,Tên phòng/ban,Thời điểm hoàn thành,Ngày thực hiện,source
+1,Phòng CNTT (nguyễn văn a@example.com),2023-10-27 10:00:00,2023-10-27,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_xac_nhan_phan_hoi_dong_gop.md – dòng 65]
+2,Phòng Nhân sự (trần thị b@example.com),2023-10-27 11:30:00,2023-10-27,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_xac_nhan_phan_hoi_dong_gop.md – dòng 66]
+3,Phòng Kinh doanh (lê vinh c@example.com),2023-10-28 09:15:00,2023-10-28,[NGUỒN: docs/he_thong_cntt/reports/bao_cao_xac_nhan_phan_hoi_dong_gop.md – dòng 67]

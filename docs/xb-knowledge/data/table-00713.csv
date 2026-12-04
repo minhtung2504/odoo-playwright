@@ -1,0 +1,3 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+action_view_archive_skills,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 192]
+action_view_description_entries,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 193]

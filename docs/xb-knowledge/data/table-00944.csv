@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên tài nguyên,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 151]
+Đang hoạt động,Active,Ẩn bản ghi mà không xóa,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 152]
+Công ty,Company,Công ty quản lý,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 153]
+Loại,Type,Loại tài nguyên,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 154]
+Người dùng,User,Người dùng quản lý quyền truy cập,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 155]
+Hệ số Hiệu suất,Efficiency Factor,Hệ số tính toán thời gian làm việc dự kiến,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 156]
+Thời gian làm việc,Working Time,Lịch làm việc,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 157]
+Múi giờ,Timezone,Múi giờ,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 158]
+Màu sắc,Color,Màu sắc hiển thị,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 159]
+Hình đại diện 128,Avatar 128,Hình đại diện,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 160]
+Qui tắc,Roles,Các quy tắc vai trò,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 161]
+Vai trò mặc định,Default Role,Vai trò mặc định khi lập kế hoạch,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/resource_resource.md – dòng 162]

@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm,`action_confirm`,object,state not in 'draft',-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 87]
+Cancel,`action_cancel`,object,state not in 'draft',-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 88]
+Approve,`action_approve`,object,state not in 'confirmed',-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 89]
+Reject,`action_reject`,object,state not in 'confirmed',-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 90]
+Done,`action_done`,object,state not in 'approved',-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 91]
+Reset to Draft,`action_reset_todraft`,object,state not in 'cancel',-,-,job_staffing_plan_manpower,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 92]

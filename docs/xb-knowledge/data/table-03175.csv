@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+approval_request_type_action,Approval Request Types,"tree,form",-,{},xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 606]
+approval_request_type_kanban,Dashboard,"kanban,form",-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 607]
+approval_request_type_recruitment_action,Approval Request Types,kanban,"[('type','=','recruitment')]",{},xb_hr_recruitment_approval,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 608]

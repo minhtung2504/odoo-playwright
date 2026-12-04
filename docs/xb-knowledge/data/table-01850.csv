@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_blanket_order,Tùy chỉnh Xboss,models/sale_orders.py:39,Không,-,-,-,-,-,The customer must be equal to the blanket order lines customer,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2388]

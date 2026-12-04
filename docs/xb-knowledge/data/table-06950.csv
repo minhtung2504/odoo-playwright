@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`xb_cons_kpi_data.group_kpi_board_user`,KPI Board / User,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 211]
+`xb_cons_kpi_data.group_kpi_board_manager`,KPI Board / Manager,group_kpi_board_user,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 212]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`hr_recruitment.group_hr_recruitment_interviewer`,RWCD,hr_recruitment_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 150]
+`xb_hr_recruitment_request.group_user`,R---,cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 151]

@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Quy tắc Thuế TNCN,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 141]
+Quốc gia,Tự lấy,lấy từ Quy tắc Thuế TNCN,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 142]
+Tiền tệ,Tự lấy,lấy từ Quy tắc Thuế TNCN,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 143]
+Cơ sở tính thuế,Người dùng nhập,mặc định 0.0,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 144]
+Thuế suất,Người dùng nhập,mặc định 0.0,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/personal_tax_rule_escalation.md – dòng 145]

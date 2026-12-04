@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_document.py:438,Không,-,-,-,-,-,Workflow type '%s' has no comment attachment extensions configured. Set them on the Customization tab of the approval type.; File type '%(ext)s' is not allowed for comment attachments on this workflow,gọi _get_comment_allowed_extension_set,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2135]

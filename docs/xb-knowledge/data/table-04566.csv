@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Switch to 2 weeks calendar,`switch_calendar_type`,object,two_weeks_calendar,-,Are you sure you want to switch this calendar to 2 weeks calendar? All entries will be lost,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 98]
+Switch to 1 week calendar,`switch_calendar_type`,object,not two_weeks_calendar,-,Are you sure you want to switch this calendar to 1 week calendar? All entries will be lost,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 99]
+-,`%(resource_calendar_leaves_action_from_calendar)d`,action,-,base.group_no_one,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 100]
+-,`%(resource_resource_action_from_calendar)d`,action,-,base.group_user,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 101]
+-,`action_open_contracts`,object,-,hr_contract.group_hr_contract_manager,-,hr_contract,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 102]
+-,`%(resource_calendar_global_leaves_action_from_calendar)d`,action,-,-,-,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 103]

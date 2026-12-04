@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal_skills,Tùy chỉnh Xboss,models/hr_skills.py:55,Không,-,-,tạo hr.appraisal.skill,-,1,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 322]
+2,cc1_pa,Tùy chỉnh Xboss,models/hr_appraisal.py:252,Không,-,"key_capacity_ids, previous_skill_level_id, skill_level_id",tạo hr.appraisal.skill,-,1,-,"**ghi đè không super**; ref cc1_pa.hr_core_competencies,cc1_pa.hr_leadership_competencies,cc1_pa.hr_professional_competencies",[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 323]
+3,cc1_pa_survey,Tùy chỉnh Xboss,models/hr_appraisal.py:30,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 324]

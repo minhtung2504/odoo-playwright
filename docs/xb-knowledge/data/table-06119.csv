@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:752,Không,-,"active_test, create",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 602]
+2,hr_timesheet,Chuẩn Odoo,models/project_project.py:289,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 603]
+3,sale_project,Chuẩn Odoo,models/project.py:819,Có,1/2,-,tạo project.milestone,-,-,-,gọi _get_hide_partner,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 604]
+4,xb_job_costing_management,Tùy chỉnh Xboss,models/project_project.py:108,Có,1/2,"view_mode, views",-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 605]

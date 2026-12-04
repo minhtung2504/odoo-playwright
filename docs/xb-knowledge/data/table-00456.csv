@@ -1,0 +1,10 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+-,-,Mở quy trình,-,-,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 133]
+-,-,Áp dụng quy trình,-,Module ID hoặc Quy trình là sai và Áp dụng quy trình là đúng,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 134]
+-,-,Hủy quy trình,-,Module ID hoặc Quy trình là sai và Áp dụng quy trình là sai,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 135]
+-,-,Xem phiên bản,-,Số phiên bản là 0,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 136]
+-,-,Xem yêu cầu,-,-,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 137]
+-,-,Xem dữ liệu liên quan,-,-,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 138]
+-,-,Tạo dữ liệu liên quan,-,không Cho phép tạo,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 139]
+-,-,Xem trước tài liệu,-,-,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 140]
+-,-,Chỉnh sửa,-,-,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 141]

@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+hr_overtime_rule_code_menu,Overtime Codes,hr_overtime_config_menu,xb_hr_overtime.group_overtime_officer,xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 57]

@@ -1,0 +1,4 @@
+Nhóm trường,Trạng thái,Khả năng chỉnh sửa,source
+Công ty,-,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 226]
+Ngày nghỉ lễ,Khóa khi Tài nguyên,Không thể chỉnh sửa,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 227]
+Thời gian làm việc,Khóa khi Tài nguyên,Không thể chỉnh sửa,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 228]

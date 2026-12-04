@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Khối chức năng,Chức năng nghiệp vụ của hệ thống,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 269]
+Phòng ban,Đơn vị hành chính quản lý,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 270]
+Ban điều hành,Đơn vị quản lý cấp cao,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 271]
+Bộ phận,Đơn vị thực thi công việc,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 272]

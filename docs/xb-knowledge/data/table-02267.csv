@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:1214,Không,-,-,-,-,-,-,"gọi _build_report_assignee_change_row,_build_report_transcript_post_flow_milestone_row,_get_report_forward_phase_assignee_change_logs,_get_report_forward_phase_comments,_get_report_line_datetime,_repo",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 492]

@@ -1,0 +1,7 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Internal Reminder (chưa có bản dịch),-,không,180,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 239]
+Configuration,Configuration (chưa có bản dịch),-,không,200,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 240]
+Configuration → Types,Types (chưa có bản dịch),Internal Reminder Types,Manager,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 241]
+Internal Reminders,Internal Reminders (chưa có bản dịch),-,Manager,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 242]
+Internal Reminders → Reminders,Reminders (chưa có bản dịch),Internal Reminders,Manager,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 243]
+Internal Reminders → Users,Users (chưa có bản dịch),Internal Reminder Users,Manager,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 244]

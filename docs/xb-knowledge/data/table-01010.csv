@@ -1,0 +1,7 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Dự thảo,Chứng từ đang trong quá trình soạn thảo,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 224]
+Đã nộp,Chứng từ đã được gửi để phê duyệt,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 225]
+Đã duyệt,Nhân viên được phê duyệt,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 226]
+Đã từ chối,Chứng từ bị từ chối,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 227]
+Hoàn thành,Chứng từ đã hoàn thành,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 228]
+Đã hủy,Chứng từ đã bị hủy,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 229]

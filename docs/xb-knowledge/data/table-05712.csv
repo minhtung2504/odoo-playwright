@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:478,Có,0/2,product.id,-,-,-,-,gọi _get_product_price_and_data,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 455]

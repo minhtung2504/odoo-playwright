@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_register_partner`,register_id,The contribution category '%s' requires a partner for its contribution registers. Please specify a partner for the contribution register '%s',xb_hr_payroll/models/abstract_hr_salary_rule.py:36,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 52]

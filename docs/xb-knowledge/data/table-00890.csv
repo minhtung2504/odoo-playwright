@@ -1,0 +1,3 @@
+Thành phần,Quan hệ,Ghi chú,source
+Ứng viên,Danh sách dòng con của chứng từ,Ứng viên,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 608]
+Nhân viên đã tuyển,Danh sách dòng con của chứng từ,Nhân viên,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 609]

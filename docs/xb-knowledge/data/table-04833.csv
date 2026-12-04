@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+resource_resource_multi_company,resource.resource multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 253]

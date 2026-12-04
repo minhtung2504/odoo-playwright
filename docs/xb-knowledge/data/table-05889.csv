@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/project_task.py:140,Không,-,subtask_effective_hours,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1705]

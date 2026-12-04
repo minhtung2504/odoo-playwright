@@ -1,0 +1,5 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Mức tin cậy,source
+HT-BH-009,"Ngày trên thư lấy ngày đặt hàng theo giờ chuẩn quốc tế, không đổi sang giờ Việt Nam",Báo giá lập từ 0 giờ đến trước 7 giờ sáng in ra ngày hôm trước,Trung bình,[Code],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 160]
+HT-BH-010,"Cột ""Khối lượng tạm tính (Kg)"" và dòng tổng khối lượng không quy đổi đơn vị",Dòng tính theo tấn hoặc cái làm sai số kg gửi khách,Trung bình,[Code],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 161]
+HT-BH-011,Bảng hàng in cả dòng tiêu đề nhóm và dòng ghi chú như một dòng hàng,"Có hàng chỉ có chữ, cột Barem và Đơn giá in ""-""",Thấp,[Code],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 162]
+HT-BH-012,"Không có cột số thứ tự, dù hệ thống đã chuẩn bị số thứ tự cho mẫu",Khó đối chiếu dòng khi trao đổi với khách,Thấp,[Code],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 163]

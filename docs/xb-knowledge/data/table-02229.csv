@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:1777,Không,-,-,-,-,-,-,"gọi _get_report_step_state_label,_has_comment_on_step,_report_pdf_safe_text",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 232]
+2,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:774,Có,0/4,-,-,-,-,-,gọi _pipeline_archive_chip_fields,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 233]
+3,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_workflow_mode.py:351,Có,2/0,-,-,-,-,-,"gọi _get_report_pipeline_aligned_presentation,_is_approval_workflow",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 234]

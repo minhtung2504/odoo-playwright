@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,wizard/abstract_hr_payroll_contrib_action.py:15,Không,-,-,-,-,-,"You should input a date that is later than %s, which is the Start Date of the current contribution history '%s'.",-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_payroll_contrib_act.md – dòng 46]

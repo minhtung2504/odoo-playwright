@@ -1,0 +1,4 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_attendance_device/wizard/employee_upload_wizard.py:10,Trường wizard_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_line.md – dòng 90]
+field_not_on_view,Thấp,xb_attendance_device/wizard/employee_upload_wizard.py:12,Trường device_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_line.md – dòng 91]
+field_not_on_view,Thấp,xb_attendance_device/wizard/employee_upload_wizard.py:14,Trường employee_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_line.md – dòng 92]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/sale_order.py:58,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 844]
+2,cc1_sale_order_type_trading,Tùy chỉnh Xboss,models/sale_order.py:34,Có,0/3,template_report,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 845]

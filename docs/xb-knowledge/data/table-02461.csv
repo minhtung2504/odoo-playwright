@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:439,Không,-,-,-,-,-,-,message_post; gọi _schedule_return_rework_activity,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1676]

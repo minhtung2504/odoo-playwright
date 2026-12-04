@@ -1,0 +1,7 @@
+id,name,parent,groups,module,source
+official_notification_menu,Internal Notification,office_documentary_menu_root,-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 521]
+office_document_imcoming_menu,Incoming Documentary,office_documentary_menu_root,-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 522]
+office_document_outgoing_menu,Outgoing Documentary,office_documentary_menu_root,-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 523]
+office_document_imcoming_detail_menu,Incoming Documentary Details,xb_office.office_documentary_menu_root,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 524]
+office_document_imcoming_detail_menu,Company Documentary,xb_office.office_documentary_menu_root,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 525]
+office_document_chairman_detail_menu,Chairman Documentary,xb_office.office_documentary_menu_root,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 526]

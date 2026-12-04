@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 144]
+Mô tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 145]
+Kích hoạt,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_award_type.md – dòng 146]

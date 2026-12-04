@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_audit_dashboard,Tùy chỉnh Xboss,models/project_audit_plan.py:92,Không,-,-,-,-,-,-,"gọi _count_plans_in_year,_dashboard_company_domain,_get_ncr_dashboard_data,_get_onsite_dashboard_data",[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 379]

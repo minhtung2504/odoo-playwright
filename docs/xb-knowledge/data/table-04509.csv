@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_survey_sop_category,Survey Category,cc1_survey_sop.survey_sop_menu_config,-,cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 56]

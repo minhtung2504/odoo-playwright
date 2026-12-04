@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`status_count`,`_compute_status_count`,Không,attendance_status_ids,xb_attendance_device/models/attendance_activity.py:23,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 38]

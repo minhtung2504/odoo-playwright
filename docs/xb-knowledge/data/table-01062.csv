@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 795]
+Officer: Manage all requests,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 796]
+user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_leave.md – dòng 797]

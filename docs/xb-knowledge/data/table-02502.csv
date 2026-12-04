@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request.py:401,Không,-,-,-,-,-,-,"gọi _exclude_cc_from_to,_filter_mention_users_for_comment_email,_format_user_email,_get_all_pipeline_participant_user_ids,_get_comment_notify_scope,_get_open_lifecycle_participant_user_ids",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1925]

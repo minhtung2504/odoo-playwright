@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_skills,Chuẩn Odoo,define,models/hr_skill_level.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 18]
+xb_hr_skill_framework,Tùy chỉnh Xboss,extend,models/hr_skill_level.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 19]
+cc1_pa,Tùy chỉnh Xboss,extend,models/hr_skill_level.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_level.md – dòng 20]

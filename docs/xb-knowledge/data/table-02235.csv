@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_workflow_mode.py:226,Không,-,-,tạo ?,-,-,-,gọi _get_type_step_sequence_offset,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 276]
+2,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request_workflow_return.py:7,Có,0/4,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 277]

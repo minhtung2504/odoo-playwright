@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/office_documentary.py:182,Không,-,attachment_ids,tạo ?,-,1,-,gọi write,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 417]

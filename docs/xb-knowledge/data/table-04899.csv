@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_employee_resign,Tùy chỉnh Xboss,models/hr_employee_resignation.py:83,Không,-,"date_approved, state",-,-,-,You can only cancel the resignations that are in either Approved state or Submitted state!,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 96]

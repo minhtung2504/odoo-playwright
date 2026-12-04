@@ -1,0 +1,12 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Nhân viên,Employee,`employee_id`,Cho biết nhân viên thực hiện nghỉ.,Lấy từ trường employee_id.,Nhân viên (employee_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 65]
+Phòng ban,Department,`department_id`,Cho biết phòng ban của nhân viên.,Lấy từ trường department_id.,Phòng ban (department_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 66]
+Ngày bắt đầu,Date From,`date_from`,Cho biết ngày bắt đầu nghỉ.,Lấy từ trường date_from.,Ngày bắt đầu (date_from),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 67]
+Ngày kết thúc,Date To,`date_to`,Cho biết ngày kết thúc nghỉ.,Lấy từ trường date_to.,Ngày kết thúc (date_to),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 68]
+Ngày,Date,`date`,Ngày của bản ghi nghỉ phép.,Lấy từ trường date_from đến date_to.,Ngày (date),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 69]
+Ngày,Days,`duration_days`,[?],Lấy từ trường number_of_days.,Số ngày nghỉ (number_of_days),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 70]
+Giờ,Hours,`duration_hours`,[?],Lấy từ trường number_of_hours.,Số giờ nghỉ (number_of_hours),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 71]
+Nghỉ,Time Off,`leave_id`,[?],Lấy từ trường leave_id.,ID nghỉ (leave_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 72]
+Kiểu Nghỉ,Time Off Type,`leave_type_id`,Loại hình thức nghỉ của nhân viên.,Lấy từ trường holiday_status_id trên bảng hr_leave.,Kiểu Nghỉ (holiday_status_id),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 73]
+Chế độ,Mode,`holiday_type`,Hình thức chế độ nghỉ.,Lấy từ trường holiday_type trên bảng hr_leave.,Chế độ (holiday_type),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 74]
+Tình trạng,Status,`state`,Trạng thái hiện tại của đơn nghỉ.,Lấy từ trường state trên bảng hr_leave.,Tình trạng (state),[Code],[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 75]

@@ -1,0 +1,5 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Draft,Open,Confirm,[?],Trạng thái khác Draft,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 110]
+Open,Draft,To Draft,[?],"Trạng thái không thuộc [Expired, Hoàn tất (tất toán)]",[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 111]
+Open,Draft,Cancel,[?],Trạng thái khác Open,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 112]
+Draft,Open,Create Sale Order,[?],Trạng thái khác Open,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 113]

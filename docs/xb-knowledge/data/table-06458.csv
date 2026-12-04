@@ -1,0 +1,2 @@
+Mã,Tên,Tiền tố,Số chữ số,Theo kỳ,Module,source
+project.issue,Project issue default sequence,ISSUE/%(y)s.,4,True,cc1_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 759]

@@ -1,0 +1,10 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm,ẩn khi theo điều kiện trên màn hình,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 498]
+Approve,ẩn khi không Có thể phê duyệt hoặc Trạng thái khác Cần phê duyệt,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 499]
+Validate,ẩn khi Trạng thái khác Phê duyệt thứ hai,Officer: Manage attendances,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 500]
+Refuse,"ẩn khi không Có thể phê duyệt hoặc Trạng thái không thuộc (Cần phê duyệt, Phê duyệt thứ hai, Đã phê duyệt)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 501]
+Cancel,ẩn khi không Có thể hủy hoặc Trạng thái là Đã hủy,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 502]
+Mark as Draft,"ẩn khi không Có thể đặt lại hoặc Trạng thái không thuộc [Cần phê duyệt, Đã từ chối]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 503]
+action_approve,luôn hiện,Manual Attendance Responsible,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 504]
+action_validate,luôn hiện,Officer: Manage attendances,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 505]
+action_refuse,luôn hiện,Officer: Manage attendances,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 506]

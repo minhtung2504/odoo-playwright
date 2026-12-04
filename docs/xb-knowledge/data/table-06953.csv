@@ -1,0 +1,3 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Suppliers,`supplier_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,res.partner,odoo_job_costing_management:13,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_wizard.md – dòng 22]
+Product Lines,`product_line_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,product.lines,odoo_job_costing_management:18,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_wizard.md – dòng 23]

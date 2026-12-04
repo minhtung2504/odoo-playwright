@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Putaway Rules,`%(location_open_putaway)d`,action,-,stock.group_stock_multi_locations,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 127]
+Current Stock,`%(location_open_quants)d`,action,-,-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 128]

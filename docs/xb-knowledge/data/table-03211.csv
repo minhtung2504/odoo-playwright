@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_equipment_form,Equipment,menu_maintenance_title,"group_equipment_manager,base.group_user",maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 301]
+menu_job_cost_maintenance_equipment,Maintenance Equipments,menu_job_maintenance,-,job_equipments_maintenance_request,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 302]

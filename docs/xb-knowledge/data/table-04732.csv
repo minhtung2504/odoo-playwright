@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_employee_documents,Tùy chỉnh Xboss,models/employee_document.py:55,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 109]
+2,cc1_hcm_recruitment,Tùy chỉnh Xboss,models/employee_document.py:26,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 110]

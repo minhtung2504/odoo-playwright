@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm Amendment,`action_confirm`,object,state != 'draft',-,Confirming will update the root Sale Order and create stock transfers. Are you sure?,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 42]
+Cancel,`action_cancel`,object,state != 'draft',-,-,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 43]
+Reset to Draft,`action_reset_draft`,object,state != 'cancelled',-,-,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 44]
+Import lines,`action_open_import_wizard`,object,state != 'draft',-,-,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 45]
+🖨️ Print Amendment,`action_print_amendment`,object,-,-,-,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 46]
+-,`action_view_pickings`,object,picking_count == 0,-,-,xb_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 47]

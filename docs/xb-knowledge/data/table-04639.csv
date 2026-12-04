@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Time Off,`leave_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.leave,xb_hr_holidays:9,-,[NGUỒN: docs/_tech/nhan_su_luong/adjustment_leave.md – dòng 24]
+Date From,`date_from`,Date,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_holidays:10,-,[NGUỒN: docs/_tech/nhan_su_luong/adjustment_leave.md – dòng 25]
+Date To,`date_to`,Date,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_holidays:11,-,[NGUỒN: docs/_tech/nhan_su_luong/adjustment_leave.md – dòng 26]

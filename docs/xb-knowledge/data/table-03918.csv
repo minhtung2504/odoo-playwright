@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:384,Không,-,-,-,-,-,-,gọi _find_or_create_global_route,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 332]

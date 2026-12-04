@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_planning/models/planning.py:2187,Trường slot_properties_definition không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 127]

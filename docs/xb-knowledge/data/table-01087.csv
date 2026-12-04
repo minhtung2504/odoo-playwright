@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Loại lỗi,Error Type,Chọn loại lỗi xảy ra.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_qrcode_issue_log.md – dòng 104]
+Máy chấm công,Machine,Chọn máy chấm công.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_qrcode_issue_log.md – dòng 105]
+Nhân viên,Employee,Chọn nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_qrcode_issue_log.md – dòng 106]
+Data,Data,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_qrcode_issue_log.md – dòng 107]

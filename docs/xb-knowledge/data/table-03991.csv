@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_action_production_lot_form,-,menu_stock_inventory_control,stock.group_production_lot,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 331]

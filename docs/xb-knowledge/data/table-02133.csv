@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_loan_management,Tùy chỉnh Xboss,models/res_company.py:60,Không,-,"company_id, loan_borrowing_journal_id, loan_lending_journal_id",tạo ?; tạo ?,-,-,-,"gọi _prepare_borrowing_loan_journal_data,_prepare_lending_loan_journal_data",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2204]

@@ -1,0 +1,10 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 770]
+`base.group_portal`,Portal,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 771]
+`base.base.group_portal`,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 772]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 773]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 774]
+`project.base.group_portal`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 775]
+`project.group_project_user`,User,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 776]
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 777]
+`hr_timesheet.project.group_project_manager`,-,hr_timesheet.group_hr_timesheet_approver,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 778]

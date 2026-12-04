@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,hotfix_xb_website_cons_kpi_dashboard_06/models/kpi_opening.py:28 _latest_before_period,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 218]
+sudo,Trung bình,xb_cons_kpi_data/models/kpi_opening.py:68 action_confirm,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 219]
+sudo,Trung bình,xb_cons_kpi_data/models/kpi_opening.py:74 action_set_to_draft,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 220]
+sudo,Trung bình,xb_cons_kpi_data/models/kpi_opening.py:106 _latest_before_period,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 221]
+sudo,Trung bình,hotfix_xb_website_cons_kpi_dashboard_06/models/kpi_opening.py:15 _confirmed_before_period,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 222]

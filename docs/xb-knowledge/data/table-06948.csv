@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+rule_kpi_opening_company,KPI Opening: Multi-Company,"[('company_id', 'in', company_ids)]",-,-,xb_cons_kpi_data,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 200]

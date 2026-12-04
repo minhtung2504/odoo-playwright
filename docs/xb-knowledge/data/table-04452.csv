@@ -1,0 +1,13 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`departure_reason_id`,Many2one,Chuẩn Odoo,True,-,"lambda self: self.env['hr.departure.reason'].search([], limit=1)",-,hr.departure.reason,hr:20,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 30]
+Additional Information,`departure_description`,Html,Chuẩn Odoo,-,-,-,-,-,hr:21,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 31]
+Departure Date,`departure_date`,Date,Chuẩn Odoo,True,-,_get_default_departure_date,-,-,hr:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 32]
+Employee,`employee_id`,Many2one,Chuẩn Odoo,True,-,"lambda self: self.env.context.get('active_id', None)",-,hr.employee,hr:23,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 33]
+Set Contract End Date,`set_date_end`,Boolean,Chuẩn Odoo,-,-,lambda self: self.env.user.user_has_groups('hr_contract.group_hr_contract_manager'),-,-,hr_contract:20,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 34]
+Cancel Future Time Off,`cancel_leaves`,Boolean,Chuẩn Odoo,-,-,True,-,-,hr_holidays:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 35]
+Archive Employee Allocations,`archive_allocation`,Boolean,Chuẩn Odoo,-,-,True,-,-,hr_holidays:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 36]
+Cancel Future Appraisals,`cancel_appraisal`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_hr_appraisal:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 37]
+-,`cancel_onboarding`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,cc1_hcm:8,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 38]
+Mail Template Cancel Onboarding,`cancel_onboarding_mail_template_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,mail.template,cc1_hcm:9,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 39]
+Employees,`employee_ids`,Many2many,Tùy chỉnh Xboss,-,-,"lambda self: self.env.context.get('active_ids', [])",-,hr.employee,cc1_hcm:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 40]
+-,`archive_user`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,cc1_hcm:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 41]

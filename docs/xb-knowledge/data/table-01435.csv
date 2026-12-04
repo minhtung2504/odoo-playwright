@@ -1,0 +1,11 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+STT,STT,`t-out=stt`,Số thứ tự của dòng trong báo cáo.,Lấy giá trị từ biến stt.,Số thứ tự (stt),[Code],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 70]
+Ngày chứng từ,Ngày chứng từ,-,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 71]
+Số chứng từ,Số chứng từ,-,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 72]
+Diễn giải,Diễn giải,`t-field=line.name ; t-value=o._report_get_analytic_account_name(line.id) ; t-out=line_analytic_name`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 73]
+Số tiền,Số tiền,`t-field=line.amount`,Số tiền của từng dòng chi tiết.,Lấy từ trường amount của dòng chi tiết.,Số tiền (line.amount),[Code],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 74]
+STT,STT,`t-out=stt`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 75]
+Ngày chứng từ,Ngày chứng từ,-,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 76]
+Số chứng từ,Số chứng từ,-,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 77]
+Diễn giải,Diễn giải,`t-field=line.name ; t-value=o._report_get_analytic_account_name(line.id) ; t-out=line_analytic_name`,Cho biết nội dung diễn giải của từng dòng trong đề nghị tạm ứng.,Lấy giá trị từ hàm _report_get_analytic_account_name dựa trên ID của dòng.,Diễn giải (line.name),[Code],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 78]
+Số tiền,Số tiền,`t-field=line.amount`,[?],[?],[?],[?],[NGUỒN: docs/nhan_su_luong/reports/bm_01tt_bao_cao_de_nghi_tam_ung.md – dòng 79]

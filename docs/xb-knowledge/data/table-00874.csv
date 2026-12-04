@@ -1,0 +1,3 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên yêu cầu tuyển dụng,Name,Tên yêu cầu tuyển dụng dùng để định danh yêu cầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_tag.md – dòng 127]
+Màu,Color,Màu dùng để phân loại yêu cầu tuyển dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_tag.md – dòng 128]

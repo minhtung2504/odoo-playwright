@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 223]
+Hr Discipline User,có,có,có,-,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 224]
+Hr Discipline Manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 225]

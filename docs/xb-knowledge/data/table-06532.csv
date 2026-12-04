@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,odoo_job_costing_management/models/task.py:57,Trường product_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 111]
+field_not_on_view,Thấp,odoo_job_costing_management/models/task.py:61,Trường description không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 112]
+field_not_on_view,Thấp,odoo_job_costing_management/models/task.py:64,Trường product_uom_qty không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 113]
+field_not_on_view,Thấp,odoo_job_costing_management/models/task.py:68,Trường product_uom không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 114]
+field_not_on_view,Thấp,odoo_job_costing_management/models/task.py:72,Trường consumed_task_material_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 115]
+field_not_on_view,Thấp,odoo_job_costing_management/models/task.py:76,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 116]

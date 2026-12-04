@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_job_costing_management/models/job_cost_group.py:11,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 98]

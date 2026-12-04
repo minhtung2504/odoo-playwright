@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+action_employee_document,Employee Document,"tree,form",-,-,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 219]
+action_employee_document_context,Employee Document,"tree,form",-,"{'search_default_employee_id': active_id, 'default_employee_id': active_id}",xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 220]
+action_applicant_document,Applicant Documents,"kanban,tree,form","[('applicant_id', '!=', False)]",{'from_applicant': True},cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 221]

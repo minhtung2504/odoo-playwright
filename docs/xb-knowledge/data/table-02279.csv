@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:5029,Không,-,-,-,-,-,-,"gọi _get_mention_guest_comment_steps,_get_request_type_sudo,_is_active_phase_assignee,_is_admin,_is_approval_user",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 564]

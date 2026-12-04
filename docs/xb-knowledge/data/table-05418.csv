@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 118]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 119]
+`xb_planning.group_planning_user`,User,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 120]
+`xb_planning.group_planning_manager`,Administrator,group_planning_user,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 121]

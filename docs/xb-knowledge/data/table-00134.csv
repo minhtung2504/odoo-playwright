@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-197,Hệ thống sử dụng quyền hệ thống để đọc tên hiển thị của địa điểm kho trong báo cáo nhập xuất tồn.,"Hường dữ liệu hiển thị đầy đủ, tránh lỗi hiển thị khi người dùng không có quyền truy cập trực tiếp vào địa điểm kho.",Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/report_l10n_vn_xb_stock_reports_report_stockinout.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là kỹ thuật xử lý hiển thị báo cáo.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 1141]

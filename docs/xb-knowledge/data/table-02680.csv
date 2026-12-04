@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_equipment_status`,"request_status, equipment_id",Equipment %s is already allocated.,xb_equipment_allocation/models/equipment_allocation.py:106,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 70]

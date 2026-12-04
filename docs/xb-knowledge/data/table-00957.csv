@@ -1,0 +1,2 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Ngày bắt đầu, Ngày kết thúc, Nhân viên","""You've already requested a work log for %(employee_name)s from %(created_start)s to %(created_end)s which overlaps with this period: %(start)s - %(end)s""",[?],[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 316]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_asset_equipment,Tùy chỉnh Xboss,models/maintenance_equipment.py:12,Không,-,asset_status,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 268]

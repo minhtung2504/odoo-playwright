@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`survey.group_survey_user`,R---,xb_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 86]
+`survey.group_survey_manager`,RWCD,xb_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 87]
+`group_survey_sop_manager`,R---,cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 88]

@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+employee_document_type_menu,Document Type,hr.menu_human_resources_configuration,-,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 87]

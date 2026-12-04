@@ -1,0 +1,13 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_hr_contest/models/contest.py:253 create,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 361]
+sudo,Trung bình,xb_hr_contest/models/contest.py:264 write,Chạy quyền hệ thống (3 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 362]
+sensitive_button_no_group,Trung bình,xb_hr_contest/views/hr_contest_views.xml hr_contest_view_form,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 363]
+todo_debug,Thấp,xb_hr_contest/models/contest.py:298 action_cancel,Có TODO/FIXME hoặc lệnh print,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 364]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:93,Trường is_review_open không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 365]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:99,Trường user_status không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 366]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:101,Trường sequence_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 367]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:120,Trường vote_with_comments không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 368]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:124,Trường can_vote không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 369]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:127,Trường all_entry_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 370]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:129,Trường entry_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 371]
+field_not_on_view,Thấp,xb_hr_contest/models/contest.py:130,Trường winner_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 372]

@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`hr_recruitment.group_hr_recruitment_user`,Officer: Manage all applicants,"hr.group_hr_user, group_hr_recruitment_interviewer",[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_tag.md – dòng 84]
+`xb_hr_recruitment_request.hr_recruitment.group_hr_recruitment_user`,-,xb_hr_recruitment_request.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_tag.md – dòng 85]
+`cc1_hr_site.group_site_candidate`,Site candidate,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_tag.md – dòng 86]

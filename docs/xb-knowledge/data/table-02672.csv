@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+rule_risk_user_own_records,Risk: User sees only own records (by responsible_id),"[('responsible_id.user_id', '=', user.id)]",['oi_risk_management.group_risk_user'],"{'read': 'True', 'write': 'True', 'create': 'True', 'unlink': 'True'}",xb_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 321]
+rule_risk_department_records,Risk: User sees own department,"['|', ('department_id', '=', False), ('department_id.member_ids.user_id', '=', user.id)]",['base.group_user'],"{'read': 'True', 'write': 'False', 'create': 'False', 'unlink': 'False'}",xb_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 322]
+rule_risk_manager_all_records,Risk: Manager sees all records,"[(1, '=', 1)]",['oi_risk_management.group_risk_manager'],"{'read': 'True', 'write': 'True', 'create': 'True', 'unlink': 'True'}",xb_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 323]

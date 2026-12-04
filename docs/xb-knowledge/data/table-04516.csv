@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_owner_cannot_return_to_himself`,"kept_by, return_upon_termination",Invalid configuration! This type of document cannot be set returned to the owner while it is already being kept by the owner.,xb_employee_documents/models/employee_document_type.py:39,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 51]

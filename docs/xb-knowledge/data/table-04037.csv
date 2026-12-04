@@ -1,0 +1,12 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Welfare No,`welfare_no`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_welfare_insurance:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 24]
+Welfare Vendor,`welfare_vendor_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,res.partner,xb_hr_welfare_insurance:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 25]
+Amount,`amount`,Monetary,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_welfare_insurance:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 26]
+Effective Date,`effective_date`,Date,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_welfare_insurance:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 27]
+Expired Date,`expired_date`,Date,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_welfare_insurance:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 28]
+Beneficiary,`beneficiary`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_welfare_insurance:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 29]
+-,`status`,Selection,Tùy chỉnh Xboss,-,-,new,-,`new` = New; `running` = Running; `exprired` = Exprired,xb_hr_welfare_insurance:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 30]
+Currency,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,lambda self: self.env.company.currency_id,-,res.currency,xb_hr_welfare_insurance:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 31]
+User,`user_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `employee_id.user_id`,res.users,xb_hr_welfare_insurance:24,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 32]
+Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,hr.employee,xb_hr_welfare_insurance:25,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 33]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,True,-,compute `_compute_company_id` (lưu),res.company,xb_hr_welfare_insurance:26,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 34]

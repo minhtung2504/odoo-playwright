@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Đánh giá,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 172]
+Nhân viên đánh giá,Tự lấy,lấy từ Đánh giá,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 173]
+Mẫu mail,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 174]
+Tệp đính kèm,Người dùng nhập,điền khi đổi Mẫu mail,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 175]
+Tác giả,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 176]
+Mẫu khảo sát,Người dùng nhập,tự điền lúc tạo mới,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 177]
+Người nhận,Người dùng nhập,điền khi đổi Đánh giá; điền khi đổi Người nhận,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 178]
+Hạn trả lời,Tự tính,tự tính (có lưu),Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/appraisal_ask_feedback.md – dòng 179]

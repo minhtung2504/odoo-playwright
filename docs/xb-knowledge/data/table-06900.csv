@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`can_delete`,field_default,True,xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 43]
+`name`,compute,['journal_id'],xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 44]
+`option`,field_default,percentage,xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 45]
+`sequence`,field_default,10,xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 46]

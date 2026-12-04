@@ -1,0 +1,7 @@
+id,name,domain,groups,perms,module,source
+hr_appraisal_all_rule,All Appraisal,"[(1, '=', 1)]",['xb_hr_appraisal.group_hr_appraisal_user'],-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 837]
+hr_appraisal_emp_rule,Employee Appraisal,"['|', ('employee_id.user_id', '=', user.id), ('manager_ids', 'in', user.employee_id.ids)]",['base.group_user'],-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 838]
+hr_appraisal_implicit_rule,Employee Appraisal historically implicit,"['|', ('employee_id.user_id', '=', user.id), ('manager_ids', 'in', user.employee_id.ids)]",['base.group_user'],-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 839]
+hr_appraisal_rule_base_user,Employee Appraisal: read todo,"[                 '|',                 ('employee_id.user_id', '=', user.id),                 ('manager_ids.user_id', 'in', user.ids),             ]",['base.group_user'],"{'write': 'False', 'create': 'False', 'unlink': 'False'}",xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 840]
+hr_appraisal_comp_rule,Appraisal multi-company,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]",-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 841]
+hr_appraisal_emp_rule_indirect_manager,Employee Appraisal: Indirect_manager,"[('indirect_manager_id', 'in', user.employee_id.ids)]",['base.group_user'],"{'read': 'True', 'write': 'True', 'create': 'False', 'unlink': 'False'}",cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 842]

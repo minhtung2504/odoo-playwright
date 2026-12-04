@@ -1,0 +1,2 @@
+id,name,subject,email_to,partner_to,module,source
+email_template_doc_expire_notif,Employee Document Expire Notif. - Post,{{object.type_id.name}} '{{object.name}}' is about to expire,-,{{object.user_id.partner_id.id}},xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 251]

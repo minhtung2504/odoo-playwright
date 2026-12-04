@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:185,Có,2/2,-,-,-,-,-,gọi _get_company_root_delegated_field_names,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 987]
+2,xb_partner,Tùy chỉnh Xboss,models/res_company.py:26,Có,0/2,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 988]

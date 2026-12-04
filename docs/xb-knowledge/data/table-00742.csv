@@ -1,0 +1,9 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Bản nháp,Chứng từ chưa được kiểm tra,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 298]
+Đã trình,-,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 299]
+Đã xác nhận,Chứng từ đã được người quản lý xác nhận,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 300]
+Đã duyệt,Chứng từ đã được phê duyệt,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 301]
+Đã trả lại,Chứng từ đã được yêu cầu chỉnh sửa,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 302]
+Đã từ chối,Chứng sử dụng không hợp lệ,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 303]
+Chi phí đã nộp,Chứng từ đã được thanh toán,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 304]
+Đã hủy,Chứng từ không còn giá trị,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 305]

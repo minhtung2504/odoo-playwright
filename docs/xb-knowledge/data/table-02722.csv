@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:238,Không,-,-,-,-,-,A shared sign request should only have one signer with an empty partner; A non-shared sign request's should not have any signer with an empty partner,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 271]

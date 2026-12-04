@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1467,Không,-,"article_member_ids, article_properties, internal_permission, name",tạo ?,-,-,Cannot create an article under article %(parent_name)s which is a non-private parent,gọi create,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 769]

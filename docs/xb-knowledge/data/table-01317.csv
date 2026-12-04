@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 197]
+Trạng thái,State,Trạng thái,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 198]
+Lên kế hoạch bởi,Planned by,Lên kế hoạch bởi,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 199]
+Ngày bắt đầu,Start Date,Ngày bắt đầu,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 200]
+Ngày kết thúc,End Date,Ngày kết thúc,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 201]
+Ca làm việc,Slots,Ca làm việc,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 202]
+Số lượng ca làm việc,Slot Count,Số lượng ca làm việc,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 203]
+Công ty,Company,Công ty,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 204]
+Lý do,Reasons,Lý do,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 205]
+Nhập,Imported,Nhập,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 206]
+Lịch sử đã phân ca,Planning Slots Values,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 207]
+Cảnh báo tính lại dữ liệu vào/ra,Recompute Attendance Warning Message,Cảnh báo tính lại dữ liệu vào/ra,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 208]

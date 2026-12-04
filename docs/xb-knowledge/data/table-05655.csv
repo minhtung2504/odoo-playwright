@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`deadline`,`_compute_deadline`,Có,appraisal_id.date_close,xb_hr_appraisal_survey/wizard/appraisal_ask_feedback.py:75,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 61]

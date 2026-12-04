@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 92]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 93]
+`xb_hr_overtime.group_overtime_admin`,Administrator,xb_hr_overtime.group_overtime_officer,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 94]

@@ -1,0 +1,12 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Power BI Connector (chưa có bản dịch),-,không,-,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 155]
+Configuration,Configuration (chưa có bản dịch),-,không,6,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 156]
+Configuration → Connection,Connection (chưa có bản dịch),Power BI Connection,không,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 157]
+Dashboard,Dashboard (chưa có bản dịch),Dashboard,không,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 158]
+Power BI Reports,Power BI Reports (chưa có bản dịch),-,không,4,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 159]
+Power BI Reports → Dashboards,Dashboards (chưa có bản dịch),Powerbi Dashboard,không,2,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 160]
+Power BI Reports → Reports,Reports (chưa có bản dịch),Power BI Report,không,4,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 161]
+Workspace,Workspace (chưa có bản dịch),-,không,2,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 162]
+Workspace → Datasets,Datasets (chưa có bản dịch),Power BI Dataset,không,4,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 163]
+Workspace → Tables,Tables (chưa có bản dịch),Power BI Table,không,6,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 164]
+Workspace → Workspaces,Workspaces (chưa có bản dịch),Power BI Workspace,không,2,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 165]

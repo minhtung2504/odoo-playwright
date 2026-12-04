@@ -1,0 +1,8 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_ensure_stage_has_same_company`,stage_id,-,project/models/project_project.py:640,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 446]
+`_check_allow_timesheet`,"allow_timesheets, analytic_account_id",You cannot use timesheets without an analytic account.,hr_timesheet/models/project_project.py:120,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 447]
+`_unlink_except_contains_entries`,-,-,hr_timesheet/models/project_project.py:186,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 448]
+`_check_sale_line_type`,sale_line_id,You cannot link a billable project to a sales order item that is not a service.; You cannot link a billable project to a sales order item that comes from an expense or a vendor bill.,sale_timesheet/models/project.py:214,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 449]
+SQL `project_date_greater`,check(date >= date_start),The project's start date must be before its end date.,project/models/project_project.py:16,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 450]
+SQL `name_required`,CHECK(name IS NOT NULL),Project name is required,project_sequence/models/project_project.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 451]
+SQL `sequence_code_unique`,UNIQUE(sequence_code),Sequence code must be unique,project_sequence/models/project_project.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 452]

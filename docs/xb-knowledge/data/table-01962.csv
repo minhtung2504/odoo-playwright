@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:218,Không,-,-,-,-,-,Invalid fiscal year last day,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1135]

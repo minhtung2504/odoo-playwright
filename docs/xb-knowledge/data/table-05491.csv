@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`onchange_corrective_action`,corrective_action_id,"salary_adjustment, salary_adjustment_amount, salary_adjustment_based_on, salary_adjustment_days, salary_adjustment_option",xb_hr_discipline/models/hr_discipline.py:89,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 84]
+`change_company`,company_id,"department_id, employee_id, job_id",xb_hr_discipline/models/hr_discipline.py:291,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 85]
+`onchange_employee_id`,employee_id,"department_id, job_id, manager_id",xb_hr_discipline/models/hr_discipline.py:297,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 86]

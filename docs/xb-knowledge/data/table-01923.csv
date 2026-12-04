@@ -1,0 +1,10 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:268,Không,-,-,-,-,-,-,"gọi _get_contribution_register,_get_salary_rule_categ",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 843]
+2,l10n_vn_xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:118,Có,0/2,amount_python_compute,-,-,-,-,ref base.vn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 844]
+3,xb_hr_overtime_payroll,Tùy chỉnh Xboss,models/res_company.py:76,Có,0/2,-,-,-,-,-,gọi _prepare_overtime_salary_rules,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 845]
+4,xb_hr_payroll_meal,Tùy chỉnh Xboss,models/res_company.py:26,Có,0/2,-,-,-,-,-,gọi _prepare_meal_order_salary_rules,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 846]
+5,xb_hr_timesheet_payroll,Tùy chỉnh Xboss,models/res_company.py:30,Có,0/2,-,-,-,-,-,gọi _prepare_timesheet_salary_rules,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 847]
+6,l10n_vn_xb_hr_payroll_account,Tùy chỉnh Xboss,models/res_company.py:130,Có,1/3,-,-,-,-,-,gọi _get_vietnam_salary_rule_map,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 848]
+7,xb_hr_expense_payroll,Tùy chỉnh Xboss,models/res_company.py:29,Có,0/2,amount_python_compute,-,-,-,-,gọi _prepare_expense_salary_rules,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 849]
+8,xb_hr_payroll_timesheet_wfh,Tùy chỉnh Xboss,models/res_company.py:50,Có,1/2,-,-,-,-,-,gọi _prepare_pow_timesheet_salary_rule_vals,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 850]
+9,l10n_vn_xb_hr_payroll_account_overtime,Tùy chỉnh Xboss,models/res_company.py:31,Có,1/3,-,-,-,-,-,gọi _get_ot_salary_rule_map,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 851]

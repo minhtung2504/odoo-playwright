@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`extract_can_show_send_button`,compute,"['is_in_extractable_state', 'extract_state', 'message_main_attachment_id']",xb_extract,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 35]
+`extract_state`,field_default,no_extract_requested,xb_extract,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 36]
+`extract_state_processed`,compute,['extract_state'],xb_extract,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 37]
+`is_in_extractable_state`,compute,-,xb_extract,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 38]

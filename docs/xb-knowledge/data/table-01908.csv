@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_blanket_order,Tùy chỉnh Xboss,wizard/create_sale_orders.py:15,Không,-,-,-,-,-,You can't create a sale order from an expired blanket order!,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 86]

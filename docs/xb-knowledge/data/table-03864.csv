@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_location.py:262,Không,-,-,-,-,-,-,gọi _check_access_putaway,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 225]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_location.py:122,Không,-,next_inventory_date,-,-,-,The selected Inventory Frequency (Days) creates a date too far into the future.,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 192]

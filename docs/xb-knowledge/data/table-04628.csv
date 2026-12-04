@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_appraisal/models/hr_appraisal_goal_tag.py:14,Trường color không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_goal_tag.md – dòng 115]

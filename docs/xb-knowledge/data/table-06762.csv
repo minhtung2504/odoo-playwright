@@ -1,0 +1,10 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 84]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 85]
+`analytic.group_analytic_accounting`,Analytic Accounting,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 86]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 87]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 88]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 89]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 90]
+`sale_management.base.group_user`,-,sale_management.group_sale_order_template,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 91]
+`sale_timesheet.base.group_user`,-,uom.group_uom,[NGUỒN: docs/_tech/du_an_thi_cong/job_cost_group.md – dòng 92]

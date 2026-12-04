@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/res_company.py:94,Không,-,-,-,-,-,-,"gọi _xb_company_master_code_abbr,_xb_pick_unique_random_approval_abbr,_xb_stored_sequence_abbr",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2396]

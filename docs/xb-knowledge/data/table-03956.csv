@@ -1,0 +1,11 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`product_qty`,`_product_qty`,Không,"quant_ids, quant_ids.quantity",stock/models/stock_lot.py:180,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 83]
+`display_complete`,`_compute_display_complete`,Không,name,stock/models/stock_lot.py:112,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 84]
+`delivery_ids`,`_compute_delivery_ids`,Không,-,stock/models/stock_lot.py:121,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 85]
+`delivery_count`,`_compute_delivery_ids`,Không,-,stock/models/stock_lot.py:121,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 86]
+`last_delivery_partner_id`,`_compute_last_delivery_partner_id`,Không,-,stock/models/stock_lot.py:127,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 87]
+`location_id`,`_compute_single_location`,Có,"quant_ids, quant_ids.quantity",stock/models/stock_lot.py:138,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 88]
+`equipment_id`,`_compute_equipment_id`,Có,equipment_ids,xb_stock_equipment/models/stock_lot.py:21,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 89]
+`maintenance_history_count`,`_compute_maintenance_history_count`,Không,maintenance_ids,xb_stock_equipment/models/stock_lot.py:16,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 90]
+`purchase_order_ids`,`_compute_purchase_order_ids`,Không,name,purchase_stock/models/stock.py:227,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 91]
+`purchase_order_count`,`_compute_purchase_order_ids`,Không,name,purchase_stock/models/stock.py:227,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 92]

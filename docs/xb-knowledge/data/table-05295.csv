@@ -1,0 +1,2 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`status_count`,compute,['attendance_status_ids'],xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 32]

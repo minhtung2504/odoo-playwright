@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Delete Attendance,`action_cancel_manual`,object,-,-,-,xb_hr_manual_attendance,[NGUỒN: docs/_tech/nhan_su_luong/hr_manual_attendance_cancel.md – dòng 31]

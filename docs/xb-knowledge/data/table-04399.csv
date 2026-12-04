@@ -1,0 +1,5 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+State Code,`attendance_state_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,attendance.state,xb_attendance_device:1884,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 24]
+Machine,`device_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,attendance.device,xb_attendance_device:1885,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 25]
+Code Number,`code`,Integer,Tùy chỉnh Xboss,-,True,-,related `attendance_state_id.code`,-,xb_attendance_device:1886,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 26]
+-,`type`,Selection,Tùy chỉnh Xboss,-,-,-,related `attendance_state_id.type`,-,xb_attendance_device:1887,-,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 27]

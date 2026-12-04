@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_discipline,Tùy chỉnh Xboss,models/hr_discipline.py:297,Không,-,"department_id, job_id, manager_id",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 197]

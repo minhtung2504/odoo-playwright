@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_timesheet_timer,Tùy chỉnh Xboss,models/project_task.py:38,Không,-,timesheet_wip,-,-,1,-,gọi _get_wip_timesheet_line_domain,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1724]

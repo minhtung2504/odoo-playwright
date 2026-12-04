@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/res_company.py:30,Không,-,-,tạo approval.request.type,-,1,-,gọi _prepare_approval_request_type_vals_list,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 944]
+2,xb_hr_recruitment_approval,Tùy chỉnh Xboss,models/res_company.py:33,Không,-,-,tạo approval.request.type,-,1,-,**ghi đè không super**; gọi _prepare_approval_request_type_vals_list,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 945]

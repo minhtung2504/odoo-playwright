@@ -1,0 +1,13 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm,`action_confirm`,object,state != 'new' or 'uid' not in manager_user_ids and employee_user_id != uid and not is_manager,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 255]
+Mark as Done,`action_done`,object,state != 'pending' or 'uid' not in manager_user_ids and not is_manager,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 256]
+Send by email,`action_send_appraisal_request`,object,state != 'new',-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 257]
+Cancel,`action_cancel`,object,state != 'pending' or 'uid' not in manager_user_ids and not is_manager,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 258]
+Reopen,`action_back`,object,state != 'done' and state != 'cancel' or 'uid' not in manager_user_ids and not is_manager,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 259]
+-,`action_open_goals`,object,-,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 260]
+-,`action_open_employee_appraisals`,object,employee_appraisal_count < 2 or not employee_id,hr.group_hr_user,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 261]
+-,`action_calendar_event`,object,-,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 262]
+Ask Feedback,`action_ask_feedback`,object,state != 'pending',-,-,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 263]
+-,`action_open_survey_inputs`,object,not employee_feedback_ids or 'uid' not in manager_user_ids and not is_manager,-,-,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 264]
+Start performance appraisal,`open_appraisal_survey`,object,is_processing == False,-,-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 265]
+Return,`action_return`,object,"state not in ('confirmed', 'submitted') or (state == 'confirmed' and not is_indirect_manager) or (state == 'submitted' and not is_manager)",-,Are you sure? The appraisal will be returned to the previous step.,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 266]

@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_create_sale_order,Create Sale Order,form,-,-,sale_blanket_order,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 99]

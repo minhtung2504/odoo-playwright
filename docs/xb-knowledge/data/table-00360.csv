@@ -1,0 +1,5 @@
+Bộ lọc,Mã sản phẩm,Số lượng,Đơn giá,Thành tiền,source
+Không chọn lọc,SP001,10,100,1000,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_others_and_steel_material_quotation_trading.md – dòng 95]
+Không chọn lọc,SP002,5,200,1000,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_others_and_steel_material_quotation_trading.md – dòng 96]
+Chọn SP001,SP001,10,100,1000,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_others_and_steel_material_quotation_trading.md – dòng 97]
+Chọn SP002,SP002,5,200,1000,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_others_and_steel_material_quotation_trading.md – dòng 98]

@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+User,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 170]
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 171]
+survey sop manager,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_category.md – dòng 172]

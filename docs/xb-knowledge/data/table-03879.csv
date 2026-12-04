@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_location_barcode,Location Barcode,qweb-pdf,stock.report_location_barcode,product.paperformat_label_sheet,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 324]

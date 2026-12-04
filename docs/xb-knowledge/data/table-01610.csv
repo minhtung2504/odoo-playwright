@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:1154,Không,-,show_update_pricelist,-,-,-,-,gọi _get_update_prices_lines,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 859]
+2,sale_management,Chuẩn Odoo,models/sale_order.py:182,Có,0/3,-,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 860]

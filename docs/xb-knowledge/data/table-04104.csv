@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_holidays,Chuẩn Odoo,models/resource.py:15,Không,-,-,-,-,-,Two public holidays cannot overlap each other for the same working hours.,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 170]

@@ -1,0 +1,7 @@
+Nhóm trường,Trạng thái,source
+Trưởng phòng,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 490]
+Allowed User Ids,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 491]
+Update Key,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 492]
+Likes Count,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 493]
+Comments Count,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 494]
+Yêu cầu tuyển dụng,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/hr_job.md – dòng 495]

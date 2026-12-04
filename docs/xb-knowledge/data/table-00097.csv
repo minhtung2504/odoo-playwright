@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-105,Trường Công ty không hiển thị trên giao diện nhưng được sử dụng để kiểm tra tính hợp lệ của dữ liệu.,"Hục hệ thống vẫn thực hiện kiểm tra ràng buộc dữ liệu, việc thiếu hiển thị không ảnh hiện thị đến tính toàn vẹn của dữ liệu.",Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/abstract_loan_refund_payment_wizard.md#trường),Giất giữ nguyên vì trường này là trường tính toán và kiểm tra ràng buộc.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 616]

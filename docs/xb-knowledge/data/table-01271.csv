@@ -1,0 +1,8 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đang hoạt động,Active,Trạng thái hoạt động của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 114]
+Tên,Name,Tên của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 115]
+Màu sắc,Color,Màu sắc hiển thị trên hệ thống.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 116]
+Nhân viên,Resources,Danh sách nhân viên tích hợp.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 117]
+Trình tự,Sequence,Trứ tự hiển thị của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 118]
+Lập kế hoạch thuộc tính ca làm,Planning Slot Properties,Lập kế hoạch thuộc tính ca làm.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 119]
+Công ty,Company,Công ty quản lị bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_role.md – dòng 120]

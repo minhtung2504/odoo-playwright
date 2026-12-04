@@ -1,0 +1,5 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 454]
+`stock.group_stock_user`,R---,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 455]
+`stock.group_stock_manager`,RWCD,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 456]
+`project.group_project_user`,R---,odoo_job_costing_management,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 457]

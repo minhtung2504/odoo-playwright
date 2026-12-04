@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,wizard/hr_payroll_contrib_action_change_rates.py:17,Không,-,-,-,-,-,You may not be able to modify registers of different types (%s) at the same time. Please filter for a single type first.; The contribution registers of `%s` you selected have different employee contri,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 64]

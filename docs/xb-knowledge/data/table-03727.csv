@@ -1,0 +1,11 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`period`,Selection,Tùy chỉnh Xboss,-,-,lambda self: self.env.user.company_id.period,-,`monthly` = Monthly; `quarterly` = Quarterly,xb_stock_costprice:32,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 27]
+Category,`category_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,product.category,xb_stock_costprice:33,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 28]
+-,`product_ids`,Many2many,Tùy chỉnh Xboss,False,False,-,-,product.product,xb_stock_costprice:34,hotfix_xb_stock_costprice2,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 29]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,lambda self: self.env.company,-,res.company,xb_stock_costprice:36,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 30]
+Currency,`currency_id`,Many2one,Tùy chỉnh Xboss,-,True,-,related `company_id.currency_id`,res.currency,xb_stock_costprice:37,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 31]
+Warehouse,`warehouse_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,stock.warehouse,xb_stock_costprice:38,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 32]
+Excluded Location,`excluded_location_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,stock.location,xb_stock_costprice:39,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 33]
+-,`mode`,Selection,Tùy chỉnh Xboss,True,-,all,-,`all` = All Products; `products` = Specific Products; `categories` = Specific Categories,xb_stock_costprice:41,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 34]
+Date From,`date_from`,Date,Tùy chỉnh Xboss,True,-,-,-,-,xb_stock_costprice:42,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 35]
+Date To,`date_to`,Date,Tùy chỉnh Xboss,True,-,-,-,-,xb_stock_costprice:43,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 36]

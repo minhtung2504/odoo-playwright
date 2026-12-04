@@ -1,0 +1,12 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,source
+STT,STT,`line.name`,Số thứ tự,Lấy từ tên dòng,Tên dòng (`line.name`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 29]
+Mã sản phẩm,Mã sản phẩm,`line.product_id.default_code`,Mã định danh sản phẩm,Lấy từ mã mặc định của sản phẩm,Mã mặc định (`product_id.default_code`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 30]
+Tên sản phẩm,Tên sản phẩm,`line.product_id.name`,Tên gọi của sản phẩm,Lấy từ tên sản phẩm,Tên sản phẩm (`product_id.name`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 31]
+Diễn giải,Diễn giải,`line.name`,Mô tả chi tiết,Lấy từ tên dòng,Tên dòng (`line.name`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 32]
+Qui cách & Thương hiệu,Qui cách & Thương hiệu,`line.brand_manufacturer_id.name`,Thông tin thương hiệu,Lấy từ tên nhà sản xuất thương hiệu,Tên nhà sản xuất thương hiệu (`brand_manufacturer_id.name`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 33]
+Đơn vị,Đơn vị,`line.product_uom.name`,Đơn vị tính,Lấy từ tên đơn vị tính,Tên đơn vị tính (`product_uom.name`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 34]
+Đơn giá(VNĐ),Đơn giá(VNĐ),`line.price_unit`,Giá bán trên một đơn vị,Lấy từ đơn giá,Đơn giá (`line.price_unit`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 35]
+Khối lượng,Khối lượng,`line.product_uom_qty`,Số lượng đặt hàng,Lấy từ số lượng đơn vị tính,Số lượng đơn vị tính (`line.product_uom_qty`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 36]
+Thành tiền(VNĐ),Thành tiên(VNĐ),`line.price_subtotal`,Thành tiền,Lấy từ tổng tiền dòng,Tổng tiền dòng (`line.price_subtotal`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 37]
+Ghi chú,Ghi chú,`line.name`,Ghi chú bổ sung,Lấy từ tên dòng,Tên dòng (`line.name`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 38]
+Tổng giá trị,Tổng giá trị,`data._object_.amount_untaxed`,Tổng giá trị chưa thuế,Lấy từ tổng tiền chưa thuế của đơn hàng,Tổng tiền chưa thuế (`amount_untaxed`),[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md – dòng 39]

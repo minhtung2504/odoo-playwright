@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Ref.,`name`,Char,Tùy chỉnh Xboss,True,True,New,-,-,xb_hr_employee_resign:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 25]
+Employee,`employee_id`,Many2one,Tùy chỉnh Xboss,True,True,lambda self: self.env.user.employee_id,-,hr.employee,xb_hr_employee_resign:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 26]
+Status,`state`,Selection,Tùy chỉnh Xboss,True,-,draft,-,`draft` = Draft; `submitted` = Submitted; `approved` = Approved; `refused` = Refused; `done` = Done; `cancelled` = Cancelled,xb_hr_employee_resign:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 27]
+Reason,`reason`,Text,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_employee_resign:21,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 28]
+Date Resign,`date_resign`,Date,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_employee_resign:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 29]
+Date Approved,`date_approved`,Datetime,Tùy chỉnh Xboss,-,True,-,-,-,xb_hr_employee_resign:24,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 30]
+Plan,`plan_id`,Many2one,Tùy chỉnh Xboss,True,False,-,compute `_compute_plan_id` (lưu),mail.activity.plan,xb_hr_employee_resign:25,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 31]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,True,-,lambda self: self.env.company,-,res.company,xb_hr_employee_resign:27,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 32]

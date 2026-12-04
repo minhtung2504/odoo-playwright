@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+hr_holidays_mandatory_day_menu_configuration,Mandatory Days,menu_hr_holidays_configuration,hr_holidays.group_hr_holidays_manager,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 61]

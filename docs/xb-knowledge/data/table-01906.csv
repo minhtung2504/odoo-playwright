@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_blanket_order,Tùy chỉnh Xboss,wizard/create_sale_orders.py:30,Không,-,-,-,-,-,The sale has already been completed.; Sale Blanket Order %s is not open; You have to select lines from the same company.,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 72]

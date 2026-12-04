@@ -1,0 +1,11 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Trình ký chủ trương,-,base.group_user,35,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 187]
+Bảng điều khiển của tôi,Bảng điều khiển của tôi,Bảng điều khiển của tôi,không,5,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 188]
+Cấu hình,Cấu hình,-,Quản trị Trình ký chủ trương,90,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 189]
+Cấu hình → Các mẫu người được giao,Các mẫu người được giao,Các mẫu người được giao,không,40,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 190]
+Cấu hình → Danh mục,Danh mục,Danh mục phê duyệt,không,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 191]
+Cấu hình → Danh mục thẻ,Danh mục thẻ,Danh mục thẻ,không,25,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 192]
+Cấu hình → Loại phê duyệt,Loại phê duyệt,Loại phê duyệt,không,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 193]
+Cấu hình → Thẻ yêu cầu,Thẻ yêu cầu,Thẻ yêu cầu,không,30,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 194]
+Phân tích SLA,Phân tích SLA,Phân tích SLA,không,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 195]
+Yêu cầu,Yêu cầu,Yêu cầu phê duyệt,không,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 196]

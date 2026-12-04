@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_inter_company_sale_purchase,Tùy chỉnh Xboss,models/sale_order.py:44,Không,-,-,-,-,-,-,gọi inter_company_create_purchase_order,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 880]
+2,xb_inter_company_sale_purchase_contract,Tùy chỉnh Xboss,models/sale_order.py:8,Có,3/0,-,-,-,-,-,gọi inter_company_create_purchase_order,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 881]

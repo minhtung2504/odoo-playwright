@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-106,Trường Matched Amount không xuất hiện trên giao diện người dùng.,-,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/abstract_payment_match.md#trường),Giữ nguyên vì trường này được sử dụng trong logic xử lý dữ liệu ngầm.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 624]
+HT-KT-107,Trường Tiền tệ không xuất hiện trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc chọn Tiền tệ trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/abstract_payment_match.md#trường),Giữ nguyên vì trường này được sử dụng để tính toán và kiểm tra logic nghiệp vụ.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 625]

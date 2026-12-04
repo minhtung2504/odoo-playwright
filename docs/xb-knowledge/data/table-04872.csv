@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Wizard,`wizard_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.payroll.payslips.edit.inputs.salary,xb_hr_payroll:49,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 24]
+Structure,`struct_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `wizard_id.struct_id`,-,xb_hr_payroll:50,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 25]
+Salary Rule,`salary_rule_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.salary.rule,xb_hr_payroll:51,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 26]
+Amount,`amount`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:52,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 27]
+Description,`description`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:53,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_payslips_edit_inputs_salary_line.md – dòng 28]

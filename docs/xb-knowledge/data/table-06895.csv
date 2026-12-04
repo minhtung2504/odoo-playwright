@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`project.group_project_manager`,RWCD,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 807]
+`base.group_user`,R---,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 808]

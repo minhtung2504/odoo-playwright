@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-H-018,Trường Ngày tính toán không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ vì trường này không được hiển thị cho người dùng.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_work_entry_log.md#trường),Giữ nguyên vì đây là trường tính toán nội bộ.,[NGUỒN: docs/assessment/HCM.md – dòng 116]
+HT-H-019,Trường Giờ làm việc trực nhật không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến nghiệp vụ vì trường này không được hiển thị.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_work_entry_log.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho các tính toán nội bộ hoặc báo cáo.,[NGUỒN: docs/assessment/HCM.md – dòng 117]

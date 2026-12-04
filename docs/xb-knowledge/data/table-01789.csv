@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:1021,Không,-,-,-,-,-,-,"gọi _get_mail_template_subscription,_prepare_context_to_send_mail",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2019]

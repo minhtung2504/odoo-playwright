@@ -1,0 +1,6 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Submit,ẩn khi Các tiểu bang không thuộc [draft],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 281]
+Confirm,ẩn khi Các tiểu bang không thuộc [to_confirm],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 282]
+Approve,ẩn khi Các tiểu bang không thuộc [to_approve],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 283]
+Cancel,"ẩn khi Các tiểu bang không thuộc [to_confirm, to_approve, validate]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 284]
+Set to Draft,"ẩn khi Các tiểu bang không thuộc [to_confirm, cancel]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_discipline.md – dòng 285]

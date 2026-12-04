@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_appointment,Tùy chỉnh Xboss,define,models/appointment_appointment.py:8,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 19]
+xb_appointment_website,Tùy chỉnh Xboss,extend,models/appointment_appointment.py:7,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 20]

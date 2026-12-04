@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_workflow,Tùy chỉnh Xboss,models/workflow_config.py:75,Không,-,model_id,-,-,-,-,-,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 245]
+2,xb_hr_expense_employee_advance_request,Tùy chỉnh Xboss,models/workflow_config.py:62,Có,1/0,"model_id, paid_by",-,-,-,-,"ref hr_expense.model_hr_expense_sheet,xb_hr_employee_advance.model_employee_advance",[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 246]

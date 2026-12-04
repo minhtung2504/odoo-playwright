@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:261,Không,-,company_id,-,-,-,The project and the associated partner must be linked to the same company.; The project's company cannot be changed if its analytic account has analytic lines or if more than one project is linked to,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1451]

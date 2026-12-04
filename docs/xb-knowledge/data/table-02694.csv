@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+add_menu_allocation_requests,Allocation Requests,menu_equipment,"maintenance.group_equipment_manager,base.group_user",xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 170]

@@ -1,0 +1,10 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Để xác nhận,Cần phê duyệt,Confirm,-,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 116]
+Cần phê duyệt,Phê duyệt thứ hai,Approve,-,Không Có thể phê duyệt hoặc Trạng thái khác Cần phê duyệt,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 117]
+Phê duyệt thứ hai,Đã phê duyệt,Validate,Officer: Manage attendances,Trạng thái khác Phê duyệt thứ hai,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 118]
+"Cần phê duyệt, Phê duyệt thứ hai, Đã phê duyệt",Đã từ chối,Refuse,-,"Không Có thể phê duyệt hoặc Trạng thái không thuộc (Cần phê duyệt, Phê duyệt thứ hai, Đã phê duyệt)",[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 119]
+Đã hủy,Đã hủy,Cancel,-,Không Có thể hủy hoặc Trạng thái là Đã hủy,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 120]
+"Cần phê duyệt, Đã từ chối",Để xác nhận,Mark as Draft,-,"Không Có thể đặt lại hoặc Trạng thái không thuộc [Cần phê duyệt, Đã từ chối]",[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 121]
+-,-,Phê duyệt,Manual Attendance Responsible,Luôn,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 122]
+-,-,Validate,Officer: Manage attendances,Luôn,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 123]
+-,-,Refuse,Officer: Manage attendances,Luôn,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 124]

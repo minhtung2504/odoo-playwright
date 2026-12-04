@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_office,Tùy chỉnh Xboss,models/office_documentary.py:112,Có,0/3,workspace_id,-,-,-,-,"ref xb_office.document_workspace_incoming_documentary,xb_office.document_workspace_internal_documentary,xb_office.document_workspace_outgoing_documentary",[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 283]
+2,cc1_document,Tùy chỉnh Xboss,models/office_documentary.py:43,Có,0/3,workspace_id,-,-,-,-,"ref cc1_document.document_workspace_company_documentary,cc1_document.document_workspace_chairman_documentary",[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 284]

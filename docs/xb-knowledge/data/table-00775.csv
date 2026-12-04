@@ -1,0 +1,8 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Ngày hiệu lực, Ngày kết thúc","""%s ""Expired date"" must be greater than ""Effective date"".""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 554]
+Bấm nút Confirmed,"""Decided not to change reclassify.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 555]
+Bấm nút Confirmed,"""Expired date is set. Can't set to confirm.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 556]
+Bấm nút Set to expired,"""State must be confirmed. Unable to set as expired.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 557]
+Bấm nút Set to Draft,"""Can't set the effective reclassification to draft""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 558]
+Bấm nút Cancel,"""Expired date is set. Unable to set as cancel.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 559]
+Bấm nút Create Appendix,"""A valid contract could not be found as the basis for the appendix.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 560]

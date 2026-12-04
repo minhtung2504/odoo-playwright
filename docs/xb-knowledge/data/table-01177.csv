@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Ngày,Người dùng nhập,mặc định fields.Date.today,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_batch.md – dòng 150]
+Sổ nhật ký tạm ứng nhân viên,Người dùng nhập,mặc định _default_journal_id,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_batch.md – dòng 151]
+Miền nhân viên,Tự tính,"tự tính từ Sổ nhật ký tạm ứng nhân viên, Ngày",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_batch.md – dòng 152]
+Nhân viên,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_batch.md – dòng 153]

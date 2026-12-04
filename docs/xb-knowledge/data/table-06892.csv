@@ -1,0 +1,6 @@
+id,name,report_type,report_name,paperformat,module,source
+job_costing_report,Job Costing,qweb-pdf,odoo_job_costing_management.report_job_costing,odoo_job_costing_management.paperformat_my_jobcost_landscape_report,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 769]
+act_report_steel_materials_jcs_xlsx,Steel Materials JCS (TRADING - XLSX),controller,cc1_pms_report.steel_materials_jcs_xlsx,-,cc1_pms_report,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 770]
+act_report_steel_materials_jcs_pdf,Steel Materials JCS (TRADING - PDF),controller,cc1_pms_report.steel_materials_jcs_pdf,-,cc1_pms_report,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 771]
+act_report_other_materials_jcs_xlsx,Other Materials JCS (TRADING - XLSX),controller,cc1_pms_report.other_materials_jcs_xlsx,-,cc1_pms_report,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 772]
+act_report_other_materials_jcs_pdf,Other Materials JCS (TRADING - PDF),controller,cc1_pms_report.other_materials_jcs_pdf,-,cc1_pms_report,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 773]

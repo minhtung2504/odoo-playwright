@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:1505,Có,0/6,-,-,-,-,-,"nuốt lỗi; gọi _has_to_be_paid,_has_to_be_signed,get_portal_last_transaction",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 1783]

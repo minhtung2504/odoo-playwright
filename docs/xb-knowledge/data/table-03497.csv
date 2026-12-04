@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_helpdesk,Tùy chỉnh Xboss,define,models/helpdesk_ticket.py:24,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 19]
+cc1_helpdesk,Tùy chỉnh Xboss,extend,models/helpdesk_ticket.py:6,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 20]

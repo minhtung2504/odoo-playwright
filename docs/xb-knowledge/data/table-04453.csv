@@ -1,0 +1,10 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`archive_allocation`,field_default,True,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 47]
+`archive_user`,field_default,True,cc1_hcm,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 48]
+`cancel_appraisal`,field_default,True,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 49]
+`cancel_leaves`,field_default,True,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 50]
+`departure_date`,field_default,_get_default_departure_date,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 51]
+`departure_reason_id`,field_default,"lambda self: self.env['hr.departure.reason'].search([], limit=1)",hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 52]
+`employee_id`,field_default,"lambda self: self.env.context.get('active_id', None)",hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 53]
+`employee_ids`,field_default,"lambda self: self.env.context.get('active_ids', [])",cc1_hcm,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 54]
+`set_date_end`,field_default,lambda self: self.env.user.user_has_groups('hr_contract.group_hr_contract_manager'),hr_contract,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 55]

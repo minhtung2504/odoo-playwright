@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+attendance_activity_menu,Attendance Activity,attendace_device_menu,hr_attendance.group_hr_attendance_manager,xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/attendance_activity.md – dòng 79]

@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_hr_payslip_run_tree,Payslips Batches,"tree,kanban,form,pivot,graph",-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 532]

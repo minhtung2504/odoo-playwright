@@ -1,0 +1,13 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 552]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 553]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 554]
+`sales_team.group_sale_salesman`,User: Own Documents Only,base.group_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 555]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 556]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 557]
+`stock.group_stock_manager`,Administrator,group_stock_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 558]
+`purchase.group_purchase_user`,User,base.group_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 559]
+`purchase.group_purchase_manager`,Administrator,group_purchase_user,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 560]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 561]
+`sale_management.base.group_user`,-,sale_management.group_sale_order_template,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 562]
+`sale_timesheet.base.group_user`,-,uom.group_uom,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 563]

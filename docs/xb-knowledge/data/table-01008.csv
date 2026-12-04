@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tham chiếu,Ref.,Dùng để đặt tên cho hồ sơ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 196]
+Nhân viên,Employee,Chọn nhân viên liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 197]
+Tình trạng,Status,Hiển thị trạng thái hiện tại.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 198]
+Lý do,Reason,Ghi lý do cho hồ sơ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 199]
+Ngày thôi việc,Date Resign,Ngày chấm dứt mọi hợp đồng của nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 200]
+Ngày duyệt,Date Approved,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 201]
+Kế hoạch,Plan,Chọn kế hoạch hoạt động liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 202]
+Công ty,Company,Chọn công ty quản lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 203]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_picking.py:238,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 191]
+2,xb_stock,Tùy chỉnh Xboss,models/stock_picking_type.py:7,Không,-,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 192]

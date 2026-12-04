@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-H-009,Trường Mã phân bổ không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_leave_allocation.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/HCM.md – dòng 74]
+HT-H-010,Hệ thống có chứa các dòng chú thích TODO hoặc FIXME và lệnh in dữ liệu trong mã nguồn.,Việc tồn tại các dòng chú thích này không ảnh hưởng đến nghiệp vụ và tính năng của hệ thống.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/HCM/hr_leave_allocation.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là các ghi chú của lập trình viên.,[NGUỒN: docs/assessment/HCM.md – dòng 75]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:279,Không,-,max_tax_lock_date,-,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 923]
+2,cc1_account_accountant,Tùy chỉnh Xboss,models/res_company.py:65,Có,1/1,max_tax_lock_date,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 924]

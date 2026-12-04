@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_resource_calendar_form,Working Schedules,"tree,form","['|', ('company_id', '=', False), ('company_id', 'in', allowed_company_ids)]",-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 372]

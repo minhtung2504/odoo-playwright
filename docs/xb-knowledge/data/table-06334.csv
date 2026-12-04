@@ -1,0 +1,11 @@
+id,name,parent,groups,module,source
+menu_projects,Projects,-,-,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2009]
+menu_projects_group_stage,Projects,-,project.group_project_stages,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2010]
+menu_projects_config_group_stage,Projects,-,project.group_project_stages,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2011]
+menu_projects_config,Projects,-,-,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2012]
+menu_project_submenu_add,Projects,project_risk_management.menu_risk_projects_tasks,-,project_risk_management,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2013]
+menu_job_projects,Projects,menu_job_cost_project,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2014]
+job_cost_sheet_dashboard_menu,Dashboard,odoo_job_costing_management.menu_job_managmt,-,job_costing_dashboard,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2015]
+odoo_job_costing_management.menu_job_projects,Projects,odoo_job_costing_management.menu_job_cost_project,-,job_costing_dashboard,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2016]
+job_cost_sheet_dashboard_menu,Dashboard,odoo_job_costing_management.menu_job_managmt,-,job_costing_dashboard,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2017]
+odoo_job_costing_management.menu_job_projects,Projects,odoo_job_costing_management.menu_job_cost_project,-,job_costing_dashboard,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2018]

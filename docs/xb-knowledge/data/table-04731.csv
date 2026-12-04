@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Return to owner,`action_return_to_owner`,object,not return_upon_termination or kept_by == 'employee',hr.group_hr_user,-,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 98]

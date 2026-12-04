@@ -1,0 +1,9 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirmed,"ẩn khi Trạng thái không thuộc (Nháp, Trình)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 404]
+Submit,ẩn khi Trạng thái khác Nháp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 405]
+Set to expired,ẩn khi Là kiêm nhiệm là sai hoặc Trạng thái khác Đã xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 406]
+Set to Draft,"ẩn khi Trạng thái không thuộc (Trình, Huỷ)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 407]
+Cancel,ẩn khi Trạng thái khác Đã xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 408]
+toogle,luôn hiện,-,-,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 409]
+Apply,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 410]
+Create Appendix,"ẩn khi Trạng thái không thuộc [Trình, Đã xác nhận] hoặc Loại khác reclassify",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 411]

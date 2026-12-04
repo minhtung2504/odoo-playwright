@@ -1,0 +1,2 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`onchange_product_id`,product_id,"description, product_uom",odoo_job_costing_management/models/task.py:50,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 44]

@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_rule.py:289,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 110]
+2,stock_analytic,Tùy chỉnh Xboss,models/stock_rule.py:7,Có,0/0,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 111]
+3,sale_stock,Chuẩn Odoo,models/stock.py:85,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 112]

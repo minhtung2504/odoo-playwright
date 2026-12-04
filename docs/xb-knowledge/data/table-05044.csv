@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,wizard/hr_payroll_contribution_register_report.py:15,Không,-,-,-,-,-,-,ref xb_hr_payroll.action_contribution_register,[NGUỒN: docs/_tech/nhan_su_luong/payslip_lines_contribution_register.md – dòng 48]

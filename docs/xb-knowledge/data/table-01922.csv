@@ -1,0 +1,12 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:299,Có,5/7,active,-,-,1,The company hierarchy cannot be changed.,"gọi _get_company_address_field_names,_get_company_root_delegated_field_names,cache_invalidation_fields",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 827]
+2,web,Chuẩn Odoo,models/models.py:1173,Có,0/3,-,-,-,-,-,gọi _update_asset_style,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 828]
+3,product,Chuẩn Odoo,models/res_company.py:53,Có,0/4,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 829]
+4,hr_attendance,Chuẩn Odoo,models/res_company.py:65,Có,7/3,overtime_start_date,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 830]
+5,xb_approval_document,Tùy chỉnh Xboss,models/res_company.py:327,Có,0/2,-,-,-,-,-,ghi đè chuẩn; gọi _xb_ensure_approval_request_sequence,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 831]
+6,account,Chuẩn Odoo,models/company.py:397,Có,2/0,-,-,-,-,You cannot change the currency of the company since some journal items already exist,gọi _validate_fiscalyear_lock,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 832]
+7,l10n_vn_xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:145,Có,1/2,-,-,-,-,-,"ghi đè chuẩn; gọi _add_phone_allowance_to_tax_base_deduction_vietnam,_set_payroll_contrib_data",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 833]
+8,xb_account_budget_job_costing,Tùy chỉnh Xboss,models/res_company.py:22,Có,0/2,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 834]
+9,xb_foreign_trade,Tùy chỉnh Xboss,models/res_company.py:51,Có,0/2,-,-,-,-,-,ghi đè chuẩn; gọi _update_property_stock_customer,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 835]
+10,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/res_company.py:14,Có,0/2,"active, int_wh_steps",-,-,1,-,ghi đè chuẩn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 836]
+11,l10n_vn_xb_hr_payroll_administrative_region,Tùy chỉnh Xboss,models/res_company.py:7,Có,1/2,-,-,-,-,-,ghi đè chuẩn; gọi _l10n_vn_generate_admin_region_payroll_contrib,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 837]

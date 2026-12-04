@@ -1,0 +1,5 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Vị trí cần tuyển, Cấp bậc, Phòng ban, Tình trạng","""An existing request for this job position already exists.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 508]
+"Lưu thay đổi Phòng ban, Cấp bậc","""Department Inconsistency! The grade '%s' is applicable to the employees of the department '%s' only while the employee '%s' belongs to the department '%s'. Please change either the grade or the employee department or revise the grade's applicable department.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 509]
+Bấm nút Approve,"""Please select an existing job or contact your administrator for further help.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 510]
+Lưu (ràng buộc cơ sở dữ liệu),"""Expected Employees must be greater than 0""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 511]

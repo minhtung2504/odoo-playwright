@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+equipment_request_rule_user,Users are allowed to access their own maintenance requests,"['|', '|', ('owner_user_id', '=', user.id), ('message_partner_ids', 'in', [user.partner_id.id]), ('user_id', '=', user.id)]",['base.group_user'],-,maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 349]
+equipment_request_rule_admin_user,Administrator of maintenance requests,"[(1, '=', 1)]",['group_equipment_manager'],-,maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 350]
+maintenance_request_comp_rule,Maintenance Request Multi-company rule,"[('company_id', 'in', company_ids + [False])]",-,-,maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 351]

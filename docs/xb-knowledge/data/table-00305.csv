@@ -1,0 +1,8 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Sản phẩm,"""The product in the blanket order and in the sales order must match category and unit of measure""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 442]
+Lưu thay đổi Tiền tệ,"""The currency of the blanket order must match with that of the sale order.""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 443]
+"Lưu thay đổi Sản phẩm, Là dòng thuê bao","""You cannot add a subscription product into a non-subscription order. Please check the ""Is Subscription"" box on the order and try again.""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 444]
+Lưu thay đổi Sản phẩm,"""Subcontract products cannot be used on commercial sales orders. Product: %s""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 445]
+Lưu,"""Once a sales order is confirmed, you can't remove one of its lines (we need to track if something gets invoiced or delivered).                 Set the quantity to 0 instead.""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 446]
+Lưu (ràng buộc cơ sở dữ liệu),"""Missing required fields on accountable sale order line.""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 447]
+Lưu (ràng buộc cơ sở dữ liệu),"""Forbidden values on non-accountable sale order line""",[?],[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 448]

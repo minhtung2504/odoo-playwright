@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên trạng thái điểm danh.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 107]
+Mã số,Code Number,Mã số định danh cho trạng thái.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 108]
+Kiểu hoạt động,Activity Type,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 109]
+Có hiệu lực,Active,Trạng thái có hiệu lực để sử dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_state.md – dòng 110]

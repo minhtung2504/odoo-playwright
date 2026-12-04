@@ -1,0 +1,4 @@
+Thành phần,Quan hệ,Ghi chú,source
+Năng lực,Danh sách dòng con của chứng từ,Năng lực nhân viên,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 790]
+Đánh giá KPI,Danh sách dòng con của chứng từ,Kết quả KPI,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 791]
+Năng lực chuyên môn,Danh sách dòng con của chứng từ,Năng lực nhân viên,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 792]

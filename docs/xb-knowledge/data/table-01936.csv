@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:681,Không,-,-,tạo ?; tạo ?,-,2,-,"gọi _generate_contribution_register,_generate_hr_advantage_templates,_generate_payrol_contribution_types,_generate_salary_rule_categories,_parepare_salary_rules_data,_prepare_salary_structure_data",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 958]
+2,xb_hr_payroll_administrative_region,Tùy chỉnh Xboss,models/res_company.py:7,Có,0/2,-,-,-,-,-,gọi _generate_admin_region_payroll_contrib,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 959]

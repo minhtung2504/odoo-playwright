@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_survey.py:981,Không,-,-,-,-,-,-,ref survey.mail_template_user_input_invite; mở survey.invite; gọi check_validity,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 260]
+2,cc1_survey,Tùy chỉnh Xboss,models/survey_survey.py:40,Có,0/2,default_deadline,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 261]
+3,cc1_survey_sop,Tùy chỉnh Xboss,models/survey_survey.py:41,Có,0/2,default_partner_ids,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 262]

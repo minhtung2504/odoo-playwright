@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+hr_payroll_contrib_action_change_rates_action,Change Contribution Rates,form,-,{'default_payroll_contribution_reg_ids': active_ids},xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 91]

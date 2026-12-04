@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+project_role_comp_rule,Project Role multi-company,"['|',('company_id','=',False),('company_id','child_of',[user.company_id.id])]",-,-,project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 136]

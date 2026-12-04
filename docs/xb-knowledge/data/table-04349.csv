@@ -1,0 +1,5 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_hr_holidays/reports/hr_leave_detail.py:114 init,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 139]
+field_not_on_view,Thấp,xb_hr_holidays/reports/hr_leave_detail.py:15,Trường date_from không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 140]
+field_not_on_view,Thấp,xb_hr_holidays/reports/hr_leave_detail.py:16,Trường date_to không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 141]
+field_not_on_view,Thấp,xb_hr_holidays/reports/hr_leave_detail.py:23,Trường holiday_type không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 142]

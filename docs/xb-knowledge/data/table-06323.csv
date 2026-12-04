@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_project_team,Tùy chỉnh Xboss,models/project.py:9,Không,-,"project_engineer_id, security_guard_ids, store_officer_ids, team_member_ids, user_id",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1935]

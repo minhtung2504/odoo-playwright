@@ -1,0 +1,3 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Bắt đầu bình chọn, Kết thúc bình chọn, Có bình chọn, Ngày bắt đầu","""%s cannot be set before %s.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 440]
+Bấm nút action_view_entries,"""The contest is still open for submissions. You can view the entries after the submission deadline.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 441]

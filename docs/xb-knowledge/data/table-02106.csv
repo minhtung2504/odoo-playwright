@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_overtime,Tùy chỉnh Xboss,models/res_company.py:21,Không,-,-,-,-,-,-,"ref xb_hr_overtime.rule_code_ot0006,xb_hr_overtime.rule_code_ot0618,xb_hr_overtime.rule_code_ot1822,xb_hr_overtime.rule_code_ot2224,xb_hr_overtime.rule_code_ot0006,xb_hr_overtime.rule_code_ot0618,xb_h",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2038]

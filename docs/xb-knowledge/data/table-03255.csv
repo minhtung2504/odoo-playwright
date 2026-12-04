@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hrr4_documentary,Tùy chỉnh Xboss,models/office_documentary.py:180,Không,-,-,-,-,3,-,gọi _invite_followers,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 429]

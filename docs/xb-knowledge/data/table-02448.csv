@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request.py:86,Không,-,-,-,-,1,-,"ref mail.mail_activity_data_todo; gọi _approval_activity_type_ids,_close_all_mention_guest_activities,_feedback_request_activities,_find_request_activities,_request_activity_domain",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1598]

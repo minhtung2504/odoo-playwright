@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_attendance_device/wizard/device_confirm_wizard.py:21,Trường device_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/device_confirm_wizard.md – dòng 127]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_hr_payroll_administrative_region,Tùy chỉnh Xboss,models/res_company.py:21,Không,-,"max_contribution_base, max_contribution_employee",tạo admin.region.payroll.contrib,-,4,-,ref base.vn; gọi write,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1925]

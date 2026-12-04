@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+oi_risk_management,Tùy chỉnh Xboss,define,models/risk.py:18,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 19]
+xb_risk_management,Tùy chỉnh Xboss,extend,models/risk.py:7,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 20]

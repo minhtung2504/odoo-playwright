@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/project_task.py:561,Không,-,user_id,tạo ?,-,-,-,"gọi _blanket_order_vendor,_material_plan_product_lines,_prepare_blanket_order_line_vals",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2228]

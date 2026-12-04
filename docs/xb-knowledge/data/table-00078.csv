@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-068,"Hệ thống cho phép nhiều module cùng ghi đè hàm xử lý việc tải dữ liệu, nhưng chỉ bản ghi đè cuối cùng và các tầng gọi hàm gốc từ bản ghi đè đó mới có hiệu trình lực.",Việc ghi đè chồng chéo có thể gây khó khăn cho việc bảo trì và nâng cấp hệ thống.,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_chart_template.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là cấu trúc kỹ thuật của O tạo đơn hàng.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 404]

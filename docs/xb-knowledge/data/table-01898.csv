@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_sale_amendment/models/sale_amendment.py:84 _amendment_confirm_extra_checks,"2 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 174]
+env_ref,Trung bình,xb_sale_amendment/models/sale_amendment.py:59 action_print_amendment,Tham chiếu cứng: xb_sale_amendment.action_report_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 175]
+sensitive_button_no_group,Trung bình,xb_sale_amendment/views/sale_amendment_views.xml view_sale_amendment_form,Nút Confirm Amendment (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 176]
+sensitive_button_no_group,Trung bình,xb_sale_amendment/views/sale_amendment_views.xml view_sale_amendment_form,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 177]
+sensitive_button_no_group,Trung bình,xb_sale_amendment/views/sale_amendment_views.xml view_sale_amendment_form,Nút Reset to Draft (action_reset_draft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 178]

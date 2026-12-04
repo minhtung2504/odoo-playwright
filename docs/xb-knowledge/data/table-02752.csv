@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:476,Không,-,-,-,-,1,The sign request has not been fully signed,"message_post; gọi _check_senders_validity,_generate_completed_document,_get_cc_partners,_send_completed_document_mail",[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 462]

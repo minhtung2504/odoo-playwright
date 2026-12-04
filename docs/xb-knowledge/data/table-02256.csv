@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_workflow_mode.py:290,Không,-,"current_step_id, current_user_id, state",-,-,-,This request has no requester to return to.,"gọi _close_lifecycle_round,_log_action,_mark_all_approval_activities_done,_mark_steps_superseded,_open_lifecycle_round,_record_step_disagree_reason",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 424]
+2,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request_workflow_notify.py:126,Có,1/2,-,-,-,-,-,"gọi _notify_workflow_return_to_requester_email,_schedule_requester_rework_activity",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 425]

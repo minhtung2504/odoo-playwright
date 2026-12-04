@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/approval_request.py:448,Không,-,-,-,-,-,Only users who are members of the group `%s` can force approval. Please contact your administrator.; You can only force approve requests that are in 'Submitted' status.,ref xb_approvals.group_approval_officer; gọi action_force_approve_with_reason,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 789]

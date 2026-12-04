@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 98]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 99]
+`hr_holidays.group_hr_holidays_manager`,Administrator,hr_holidays.group_hr_holidays_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 100]

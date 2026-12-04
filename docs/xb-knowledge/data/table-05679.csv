@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,material_purchase_requisitions,Tùy chỉnh Xboss,models/purchase_requisition.py:266,Không,-,-,-,-,1,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 226]
+2,material_requisition_cost_sheet,Tùy chỉnh Xboss,models/material_purchase_requisition.py:10,Có,0/2,"job_cost_id, job_cost_line_id",-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 227]
+3,xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:241,Có,0/2,"analytic_distribution, name, price_unit",-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 228]
+4,xb_job_costing_management_manufacturer,Tùy chỉnh Xboss,models/purchase_requisition.py:20,Có,0/4,"brand_manufacturer_id, manufacturere_id, secondary_uom",-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 229]

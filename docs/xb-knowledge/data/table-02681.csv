@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm,`action_confirm`,object,request_status != 'new',-,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 76]
+Approve,`action_approve`,object,request_status != 'confirm',maintenance.group_equipment_manager,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 77]
+Allocate,`action_allocate`,object,request_status != 'approved',maintenance.group_equipment_manager,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 78]
+Return,`action_return`,object,request_status != 'allocated',maintenance.group_equipment_manager,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 79]
+Cancel,`action_cancel`,object,"request_status not in ('confirm', 'approved')",-,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 80]
+Set To New,`action_set_to_new`,object,request_status != 'cancelled',-,-,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 81]

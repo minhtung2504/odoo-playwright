@@ -1,0 +1,13 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,auto_database_backup/models/db_backup_configure.py:1069 _dump_db_manifest,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 329]
+sudo,Trung bình,auto_database_backup/models/db_backup_configure.py:314 _compute_redirect_uri,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 330]
+sudo,Trung bình,auto_database_backup/models/db_backup_configure.py:352 action_get_onedrive_auth_code,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 331]
+sudo,Trung bình,auto_database_backup/models/db_backup_configure.py:382 action_get_gdrive_auth_code,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 332]
+sudo,Trung bình,auto_database_backup/models/db_backup_configure.py:410 generate_onedrive_refresh_token,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 333]
+sudo,Trung bình,auto_database_backup/models/db_backup_configure.py:441 get_onedrive_tokens,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 334]
+sudo,Trung bình,auto_database_backup/models/db_backup_configure.py:504 get_gdrive_tokens,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 335]
+env_ref,Trung bình,auto_database_backup/models/db_backup_configure.py:609 _schedule_auto_backup,"Tham chiếu cứng: auto_database_backup.mail_template_data_db_backup_successful, auto_database_backup.mail_template_data_db_backup_failed",[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 336]
+env_ref,Trung bình,auto_database_backup/models/db_backup_configure.py:1022 dump_data,Tham chiếu cứng: auto_database_backup.ir_cron_auto_db_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 337]
+field_not_on_view,Thấp,auto_database_backup/models/db_backup_configure.py:129,Trường backup_filename không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 338]
+field_not_on_view,Thấp,auto_database_backup/models/db_backup_configure.py:131,Trường generated_exception không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 339]
+cron,Thông tin,auto_database_backup/data/ir_cron_data.xml,Cron Backup : Automatic Database Backup (1 days),[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 340]

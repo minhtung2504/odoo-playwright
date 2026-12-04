@@ -1,0 +1,10 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Reset to draft,ẩn khi Tình trạng khác Đã huỷ,Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 344]
+Confirm,ẩn khi Tình trạng khác Dự thảo,Officer,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 345]
+Change Computation Base,"ẩn khi Tình trạng không thuộc [Đã xác nhận, Tái tham gia]",Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 346]
+Change Rates,"ẩn khi Tình trạng không thuộc [Đã xác nhận, Tái tham gia]",Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 347]
+Suspend,"ẩn khi Tình trạng không thuộc [Đã xác nhận, Tái tham gia]",Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 348]
+Resume,"ẩn khi Tình trạng không thuộc [Đã đóng, Tạm dừng]",Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 349]
+Close,"ẩn khi Tình trạng không thuộc [Đã xác nhận, Tạm dừng, Tái tham gia]",Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 350]
+Cancel,"ẩn khi Tình trạng không thuộc [Đã đóng, Đã xác nhận, Đã xác nhận, Tái tham gia]",Officer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 351]
+action_view_payslips,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 352]

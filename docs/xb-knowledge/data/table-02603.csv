@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:792,Không,-,-,-,-,-,You do not have permission to return this request.,mở xb.approval.wizard.return; gọi _user_can_execute_return,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2547]

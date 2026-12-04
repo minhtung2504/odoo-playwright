@@ -1,0 +1,5 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_replenish_location`,"replenish_location, location_id, usage","Another parent/sub replenish location %s exists, if you wish to change it, uncheck it first",stock/models/stock_location.py:172,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 118]
+`_check_scrap_location`,scrap_location,You cannot set a location as a scrap location when it assigned as a destination location for a manufacturing type operation.,stock/models/stock_location.py:181,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 119]
+SQL `barcode_company_uniq`,"unique (barcode,company_id)",The barcode for a location must be unique per company!,stock/models/stock_location.py:15,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 120]
+SQL `inventory_freq_nonneg`,check(cyclic_inventory_frequency >= 0),The inventory frequency (days) for a location must be non-negative,stock/models/stock_location.py:15,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 121]

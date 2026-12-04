@@ -1,0 +1,4 @@
+#,Product,Old Qty,New Qty,Change,Note,BEFORE ADDENDUM,AFTER ADDENDUM,Product,Qty,Subtotal,Product,Qty,Subtotal,source
+1,Sản phẩm A,10,15,5,Cần thêm,10,15,Sản phẩm A,10,100,Sản phẩm A,15,150,[NGUỒN: docs/ban_hang/reports/contract_amendment.md – dòng 84]
+2,Sản phẩm B,5,2,-3,Giảm số lượng,5,2,Sản phẩm B,5,50,Sản phẩm B,2,20,[NGUỒN: docs/ban_hang/reports/contract_amendment.md – dòng 85]
+3,Sản phẩm C,20,20,0,Giữ nguyên,20,20,Sản phẩm C,20,200,Sản phẩm C,20,200,[NGUỒN: docs/ban_hang/reports/contract_amendment.md – dòng 86]

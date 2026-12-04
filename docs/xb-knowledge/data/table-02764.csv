@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign_extend,Tùy chỉnh Xboss,models/sign_request.py:36,Có,0/2,-,-,-,-,-,gọi _on_request_expired,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 536]

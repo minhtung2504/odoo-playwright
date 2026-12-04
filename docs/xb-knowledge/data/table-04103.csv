@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_holidays,Tùy chỉnh Xboss,models/resource_calendar_leaves.py:23,Không,-,state,-,-,2,-,gọi _get_domain,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 162]
+2,xb_hr_work_entry_holidays,Tùy chỉnh Xboss,models/resource_calendar_leaves.py:8,Có,0/2,-,-,-,-,-,gọi _regenerate_work_entries,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 163]

@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 150]
+`hr_timesheet.project.group_project_manager`,-,hr_timesheet.group_hr_timesheet_approver,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 151]

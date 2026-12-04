@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+menu_survey_form,Surveys,menu_surveys,-,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 765]
+menu_hr_appraisal_surveys,360 Feedback,xb_hr_appraisal.menu_hr_appraisal_configuration,xb_hr_appraisal.group_hr_appraisal_manager,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 766]
+menu_survey_sop_form,Surveys,cc1_survey_sop.survey_sop_menu,-,cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 767]

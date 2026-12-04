@@ -1,0 +1,7 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Chờ xác nhận,Nhân viên đang chờ người quản lý xác nhận.,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 422]
+Chờ thực hiện,Nhân viên đang chờ thực hiện các bước tiếp theo.,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 423]
+Đã gửi đến N,Đã gửi đến cấp quản lý trực tiếp.,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 424]
+Chờ N+1 xác nhận,Nhân viên đang chờ cấp quản lý cấp trên của cấp quản lý trực tiếp.,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 425]
+Hoàn tất,Quá trình đánh giá kết thúc.,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 426]
+Đã hủy,-,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 427]

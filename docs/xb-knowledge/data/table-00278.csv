@@ -1,0 +1,5 @@
+Hạng,Ý nghĩa,Số module,Xử lý,source
+A,Chứng từ nghiệp vụ,68,"Viết tài liệu đầy đủ, gộp theo model",[NGUỒN: docs/_plan/ke_hoach_tai_lieu.md – dòng 358]
+B,"Phụ, mở rộng nhỏ",351,Gom vào tài liệu của chứng từ cha,[NGUỒN: docs/_plan/ke_hoach_tai_lieu.md – dòng 359]
+C,"Kỹ thuật, giao diện, hotfix",118,Chỉ ghi registry,[NGUỒN: docs/_plan/ke_hoach_tai_lieu.md – dòng 360]
+X,Không có mã nguồn,116,"Ghi registry, chờ mã nguồn",[NGUỒN: docs/_plan/ke_hoach_tai_lieu.md – dòng 361]

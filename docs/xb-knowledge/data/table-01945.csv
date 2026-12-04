@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_edi,Tùy chỉnh Xboss,models/res_company.py:18,Không,-,-,-,-,-,-,"ref base.module_l10n_vn_xb_accounting_sinvoice,base.module_l10n_vn_xb_accounting_vninvoice,base.module_l10n_vn_xb_accounting_meinvoice",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1023]
+2,l10n_vn_xb_accounting_sinvoice,Tùy chỉnh Xboss,models/res_company.py:7,Có,0/2,provider,-,-,-,-,ref base.module_l10n_vn_xb_accounting_sinvoice,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1024]

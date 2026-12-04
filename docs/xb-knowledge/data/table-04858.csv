@@ -1,0 +1,3 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Jobs,`object_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,_model_merge,deltatech_merge_hr_job:11,-,[NGUỒN: docs/_tech/nhan_su_luong/merge_hr_job_wizard.md – dòng 25]
+Destination Job,`dst_object_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,_model_merge,deltatech_merge_hr_job:12,-,[NGUỒN: docs/_tech/nhan_su_luong/merge_hr_job_wizard.md – dòng 26]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,construction_contracting_change_order,Tùy chỉnh Xboss,models/construction_change_order.py:230,Có,2/0,name,tạo ?,-,-,-,số CT construction.change.order.seq,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 141]
+2,sale_customer_contract_extend,Tùy chỉnh Xboss,models/change_order.py:24,Có,0/2,"appendix_version, name",tạo ?,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 142]

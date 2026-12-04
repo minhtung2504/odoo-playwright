@@ -1,0 +1,4 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-068,Trường Required by Ranks không xuất hiện trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc tương tác với trường này trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_skill_description.md#trường),Giữ nguyên vì trường này không có trên view nào.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 348]
+HT-NS-069,Trường Preferred by Ranks không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến chức năng nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_skill_description.md#trường),cần hỏi khách,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 349]
+HT-NS-070,Trường Mức độ kỹ năng không xuất hiện trên bất kỳ giao diện nào.,-,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_skill_description.md#trường),Giữ nguyên vì trường này chỉ phục vụ việc tính toán nội bộ.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 350]

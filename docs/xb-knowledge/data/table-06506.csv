@@ -1,0 +1,8 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`can_delete`,field_default,True,xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 42]
+`company_id`,related,ipc_id.company_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 43]
+`cumulative_recovery_amount`,compute,"['previous_recovery_amount', 'amount']",xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 44]
+`currency_id`,related,ipc_id.currency_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 45]
+`is_customer_ipc`,related,ipc_id.is_customer_ipc,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 46]
+`name`,compute,['journal_id'],xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 47]
+`sequence`,field_default,10,xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 48]

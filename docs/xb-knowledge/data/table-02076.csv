@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:380,Không,-,-,-,-,-,-,gọi _get_user_fiscal_lock_date,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1852]

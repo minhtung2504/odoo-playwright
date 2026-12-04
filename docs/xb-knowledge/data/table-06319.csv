@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:430,Không,-,"display_in_project, project_id, tasks",-,-,-,-,gọi _map_tasks_default_valeus,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1908]

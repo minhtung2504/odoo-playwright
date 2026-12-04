@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:344,Không,-,-,-,-,-,The company %(company_name)s cannot be archived because it is still used as the default company of %(active_users)s users.,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 899]
+2,website,Chuẩn Odoo,models/res_company.py:24,Có,0/1,-,-,-,-,The company %(company_name)r cannot be archived because it has a linked website %(website_name)r. Change that website's company first.,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 900]

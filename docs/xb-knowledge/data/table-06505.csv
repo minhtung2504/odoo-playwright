@@ -1,0 +1,13 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Sequence,`sequence`,Integer,Tùy chỉnh Xboss,-,-,10,-,-,xb_account_ipc:11,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 25]
+Journal,`journal_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,account.journal,xb_account_ipc:12,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 26]
+Description,`name`,Char,Tùy chỉnh Xboss,-,False,-,compute `_compute_name` (lưu),-,xb_account_ipc:13,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 27]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `ipc_id.currency_id`,res.currency,xb_account_ipc:14,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 28]
+-,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `ipc_id.company_id`,res.company,xb_account_ipc:15,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 29]
+-,`can_delete`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_account_ipc:16,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 30]
+Construction IPC,`ipc_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,construction.ipc,xb_account_ipc:18,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 31]
+Journal Entry,`move_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,account.move,xb_account_ipc:19,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 32]
+-,`previous_recovery_amount`,Monetary,Tùy chỉnh Xboss,-,-,-,-,-,xb_account_ipc:20,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 33]
+Current Recovery Amount,`amount`,Monetary,Tùy chỉnh Xboss,-,-,-,-,-,xb_account_ipc:21,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 34]
+-,`cumulative_recovery_amount`,Monetary,Tùy chỉnh Xboss,-,-,-,compute `_compute_cumulative_recovery_amount`,-,xb_account_ipc:22,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 35]
+Is Customer IPC,`is_customer_ipc`,Boolean,Tùy chỉnh Xboss,-,-,-,related `ipc_id.is_customer_ipc`,-,xb_account_ipc:23,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 36]

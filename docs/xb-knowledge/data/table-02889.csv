@@ -1,0 +1,11 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Tùy chỉnh Xboss,-,-,-,compute `_compute_name` (lưu),-,xb_web_approval:682,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 24]
+Approved/rejected by,`user_id`,Many2one,Tùy chỉnh Xboss,True,-,lambda s: s._default_user_id(),-,res.users,xb_web_approval:683,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 25]
+Approval Rule,`rule_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,action.approval.rule,xb_web_approval:686,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 26]
+Model Name,`model`,Char,Tùy chỉnh Xboss,-,-,-,related `rule_id.model_name`,-,xb_web_approval:689,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 27]
+Method,`method`,Char,Tùy chỉnh Xboss,-,-,-,related `rule_id.method`,-,xb_web_approval:690,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 28]
+-,`action_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `rule_id.action_id`,ir.actions.actions,xb_web_approval:691,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 29]
+Record ID,`res_id`,Many2oneReference,Tùy chỉnh Xboss,True,-,-,-,-,xb_web_approval:692,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 30]
+Reference,`reference`,Char,Tùy chỉnh Xboss,-,-,-,compute `_compute_reference`,-,xb_web_approval:693,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 31]
+Approved,`approved`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,xb_web_approval:694,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 32]
+Group,`group_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `rule_id.group_id`,res.groups,xb_web_approval:695,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 33]

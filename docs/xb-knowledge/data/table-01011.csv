@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Submit,ẩn khi Tình trạng khác Dự thảo,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 246]
+Approve,ẩn khi Tình trạng khác Đã nộp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 247]
+Refuse,ẩn khi Tình trạng khác Đã nộp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 248]
+Set to Draft,"ẩn khi Tình trạng không thuộc [Đã hủy, Đã từ chối]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 249]
+Cancel,"ẩn khi Tình trạng không thuộc [Đã nộp, Đã duyệt]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 250]
+Done,ẩn khi Tình trạng khác Đã duyệt,hr manager,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 251]

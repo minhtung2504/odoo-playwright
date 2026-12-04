@@ -1,0 +1,4 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Ngày,Tính toán dựa trên ngày,[NGUỒN: docs/nhan_su_luong/models/hr_payslip_contribution_line.md – dòng 196]
+Tuần,Tính toán dựa trên tuần,[NGUỒN: docs/nhan_su_luong/models/hr_payslip_contribution_line.md – dòng 197]
+Tháng,Tính toán dựa trị trên tuần,[NGUỒN: docs/nhan_su_luong/models/hr_payslip_contribution_line.md – dòng 198]

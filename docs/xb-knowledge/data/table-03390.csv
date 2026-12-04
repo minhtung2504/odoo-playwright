@@ -1,0 +1,8 @@
+id,name,view_mode,domain,context,module,source
+action_document_transfer_view_only,Document transfer view,form,[],"{'readonly_type': 1, 'create': False}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 481]
+action_document_transfer_request,Document Request,"tree,form","[('type', '=', 'request')]","{'default_type': 'request', 'readonly_type': 1}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 482]
+action_document_transfer_receive,Document Receive,"tree,form","[('type', '=', 'receive')]","{'default_type': 'receive', 'readonly_type': 1}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 483]
+action_document_transfer_transfer,Transfer,"tree,form","[('type','=','transfer')]","{'only_transfer': 1, 'default_type': 'transfer', 'readonly_type': 1}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 484]
+action_document_transfer_lend,Lend,"tree,form","[('type','=','lend')]","{'only_lend_return': 1, 'default_type':'lend', 'readonly_type': 1}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 485]
+action_document_transfer_return,Return,"tree,form","[('type','=','return')]","{'only_lend_return': 1, 'default_type':'return', 'readonly_type': 1, 'create': 1}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 486]
+action_document_transfer_destroy,Destroy,"tree,form","[('type','=','destroy')]","{'only_destroy': 1, 'default_type': 'destroy', 'readonly_type': 1}",xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 487]

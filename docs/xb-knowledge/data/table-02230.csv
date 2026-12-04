@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:1859,Không,-,-,-,-,1,-,"gọi _append_report_transcript_post_flow_milestones,_archive_step_phase_key,_build_report_assignee_change_row,_get_report_confirm_sign_phase_body,_get_report_line_datetime,_get_report_phase_assignee_ch",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 240]
+2,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:770,Có,0/1,-,-,-,-,-,gọi _merge_report_return_events_preserving_order,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 241]
+3,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request.py:65,Có,0/1,-,-,-,-,-,gọi _xb_report_fold_assignee_changes_into_milestones,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 242]

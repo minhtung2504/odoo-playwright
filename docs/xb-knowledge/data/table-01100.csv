@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu,"""You cannot delete an attendance linked to a manual attendance. Please cancel manual attendance instead.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_attendance.md – dòng 399]
+Lưu,"""This attendance record is linked to a validated working entry. You can't delete it.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_attendance.md – dòng 400]
+"Lưu thay đổi Đăng nhập, Đăng xuất","""""Check Out"" time cannot be earlier than ""Check In"" time.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_attendance.md – dòng 401]

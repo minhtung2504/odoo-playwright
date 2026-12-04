@@ -1,0 +1,6 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,source
+Tên nhân viên,Employee Name,`name`,Tên của nhân viên,Lấy từ trường Tên nhân viên,Tên của nhân viên (`hr.employee.name`),[NGUỒN: docs/nhan_su_luong/reports/bang_luong_pdf.md – dòng 92]
+Mã nhân viên,Employee ID,`employee_id`,Mã định danh nhân viên,Lấy từ trường Mã nhân viên,Mã nhân viên (`hr.employee.id`),[NGUỒN: docs/nhan_su_luong/reports/bang_luong_pdf.md – dòng 93]
+Số lương cơ bản,Basic Salary,`basic_amount`,Số tiền lương cơ bản,Lấy từ trường Số lương cơ bản,Số lương cơ bản (`hr.payslip.basic_amount`),[NGUỒN: docs/nhan_su_luong/reports/bang_luong_pdf.md – dòng 94]
+Phụ cấp,Allowance,`allowance_amount`,Số tiền phụ cấp,Lấy từ trường Phụ cấp,Phụ cấp (`hr.payslip.allowance_amount`),[NGUỒN: docs/nhan_su_luong/reports/bang_luong_pdf.md – dòng 95]
+Tổng cộng,Total,`total_amount`,Tổng số tiền lương,Tổng của Số lương cơ bản và Phụ cấp,Tổng cộng (`hr.payslip.total_amount`),[NGUỒN: docs/nhan_su_luong/reports/bang_luong_pdf.md – dòng 96]

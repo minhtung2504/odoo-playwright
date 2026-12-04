@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:750,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1044]
+2,xb_hr_payroll_account,Tùy chỉnh Xboss,models/res_company.py:57,Có,1/2,journal_id,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1045]

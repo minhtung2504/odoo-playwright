@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:393,Không,-,-,-,-,-,"These orders are not subscriptions or already are upsell orders, and cannot be upsold:  %s; The subscription %s is outdated!",-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2153]

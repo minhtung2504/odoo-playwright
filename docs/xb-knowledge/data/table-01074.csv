@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Máy chấm công,Device Id,Chọn máy chấm công.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 119]
+Tiêu đề xác nhận,Title of confirmation,Nhập tiêu đề xác nhận.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 120]
+Xác nhận,Confirmation content,Nhập nội dung xác nhận.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 121]
+Trạng thái an toàn đã được xác nhận,Safety To Confirm,Đánh dấu trạng thái an toàn đã được xác nhận.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 122]
+Trạng thái an toàn đã được kiểm tra,Safe Checked,Đánh dấu trạng thái an toàn đã được kiểm tra.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/device_confirm_wizard.md – dòng 123]

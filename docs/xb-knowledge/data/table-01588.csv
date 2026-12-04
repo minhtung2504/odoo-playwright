@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:837,Có,1/0,-,-,-,-,You cannot change the pricelist of a confirmed order !,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 693]
+2,sale_stock,Chuẩn Odoo,models/sale_order.py:102,Có,3/2,-,-,-,1,-,activity_schedule; gọi _log_decrease_ordered_quantity,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 694]
+3,sale_project,Chuẩn Odoo,models/sale_order.py:260,Có,1/0,-,-,-,1,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 695]

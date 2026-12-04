@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Nhập tên của đối tượng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_violation_type.md – dòng 113]
+Mô tả,Description,Nhập mô tả chi tiết cho đối tượng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_violation_type.md – dòng 114]
+Tích cực,Active,Đánh dấu trạng thái hoạt động của đối tượng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_violation_type.md – dòng 115]

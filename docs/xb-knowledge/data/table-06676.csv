@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`account.group_account_invoice`,RWCD,ipc_interim_payment_certificates_odoo,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1322]
+`project.group_project_user`,RWCD,ipc_interim_payment_certificates_odoo,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1323]
+`base.group_portal`,R---,ipc_interim_payment_certificates_portal,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1324]

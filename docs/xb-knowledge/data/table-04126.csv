@@ -1,0 +1,7 @@
+id,name,view_mode,domain,context,module,source
+action_resource_calendar_leave_tree,Resource Time Off,"tree,form,calendar",-,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 308]
+resource_calendar_leaves_action_from_calendar,Resource Time Off,"tree,form,calendar",-,"{             'default_calendar_id': active_id,             'search_default_calendar_id': active_id}",resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 309]
+resource_calendar_closing_days,Closing Days,"calendar,tree,form","[('calendar_id','=',active_id), ('resource_id','=',False)]",{'default_calendar_id': active_id},resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 310]
+resource_calendar_resources_leaves,Resources Time Off,"calendar,tree,form","[('calendar_id','=',active_id), ('resource_id','!=',False)]",{'default_calendar_id': active_id},resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 311]
+resource_calendar_global_leaves_action_from_calendar,Resource Time Off,tree,"['&', ('resource_id', '=', False), ('calendar_id', 'in', (active_id, False))]","{             'default_calendar_id': active_id,             'search_default_filter_date': True}",hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 312]
+open_view_public_holiday,Public Holidays,"tree,form","[('resource_id', '=', False)]",{             'search_default_filter_date': True},hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 313]

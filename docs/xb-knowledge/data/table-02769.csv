@@ -1,0 +1,2 @@
+id,name,interval,active,code,module,source
+sign_reminder_cron,Sign: Send mail reminder,1 hours,-,model._cron_reminder(),xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 571]

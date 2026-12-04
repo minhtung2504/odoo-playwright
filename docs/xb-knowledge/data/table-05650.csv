@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 82]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 83]
+`hr.group_hr_user`,Officer: Manage all employees,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 84]
+`hr_recruitment.base.group_user`,-,hr_recruitment.group_applicant_cv_display,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 85]

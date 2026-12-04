@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên kỹ năng.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 99]
+Tiến độ,Progress,Theo dõi tiến độ học tập từ 0% đến 100%.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 100]
+Trình độ mặc định,Default Level,Chọn làm cấp độ mặc định khi chọn kỹ năng này.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 101]
+Mã,Code,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 102]
+Cấp độ kỹ năng,Level,Xác định cấp độ của kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_skill_level.md – dòng 103]

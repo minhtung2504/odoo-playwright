@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`date`,field_default,fields.Date.today,xb_hr_employee_advance,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 33]
+`employee_domain_ids`,compute,"['journal_id', 'date']",xb_hr_employee_advance,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 34]
+`journal_id`,field_default,_default_journal_id,xb_hr_employee_advance,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 35]

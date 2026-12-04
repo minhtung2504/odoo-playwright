@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 70]
+`currency_id`,field_default,lambda self: self.env.user.company_id.currency_id.id,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 71]
+`department_id`,onchange,['employee_id'],xb_business_trip_management onchange_employee,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 72]
+`request_date`,field_default,lambda self: fields.Date.today(),xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 73]
+`state`,field_default,draft,xb_business_trip_management,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 74]

@@ -1,0 +1,3 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`employee_id`,`_compute_employee_id`,Có,"device_user_id, device_user_id.employee_id",xb_attendance_device/models/finger_template.py:44,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 52]
+`active`,`_compute_active`,Có,"device_id, device_id.active, employee_id, employee_id.active",xb_attendance_device/models/finger_template.py:36,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 53]

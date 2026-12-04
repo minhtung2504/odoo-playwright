@@ -1,0 +1,9 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Đội hỗ trợ,Helpdesk Team,`team_id`,Đội hỗ trợ xử lý yêu cầu.,Lấy từ trường team_id của bảng helpdesk_ticket.,Đội hỗ trợ (team_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 54]
+Yêu cầu Hỗ trợ,Ticket Id,`ticket_id`,Định danh yêu cầu hỗ trợ.,Lấy từ trường ticket_id của bảng helpdesk_ticket.,Yêu cầu Hỗ trợ (ticket_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 55]
+Chính sách SLA,SLA Policies,`sla_id`,Chính sách SLA áp dụng cho yêu cầu.,Lấy từ trường sla_id của bảng helpdesk_sla_line.,Chính sách SLA (sla_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 56]
+Đạt được SLA,SLA Reached,`sla_reached`,Số lượng yêu cầu đạt chuẩn SLA.,Đếm số dòng có trạng thái reached trong bảng helpdesk_sla_line.,Đạt được SLA (sla_reached),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 57]
+Đang diễn ra SLA,SLA Ongoing,`sla_ongoing`,Số lượng yêu cầu hỗ trợ đang trong thời hạn cam kết mức độ dịch vụ,Tính dựa trên trường Đang diễn ra SLA,Số lượng yêu cầu hỗ trợ đang trong thời hạn cam kết mức độ dịch vụ (Đang diễn ra SLA),[?],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 58]
+Thất bại SLA,SLA Failed,`sla_failed`,[?],Đếm số lượng dòng SLA có trạng thái failed.,Số lượng Thất bại SLA (sla_failed),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 59]
+Ngày tạo,Create Date,`create_date`,[?],Lấy từ trường ngày tạo của phiếu hỗ trợ.,Ngày tạo (create_date),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 60]
+Công ty,Company,`company_id`,[?],Lấy từ trường công ty của phiếu hỗ trợ.,Công ty (company_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_sla.md – dòng 61]

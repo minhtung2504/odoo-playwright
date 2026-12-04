@@ -1,0 +1,10 @@
+Nhóm trường,Trạng thái,Khả năng chỉnh sửa,source
+Tên,Đã xác nhận,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 363]
+Nhân viên,Khác Nháp,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 364]
+Từ,Khác Nháp hoặc luôn khóa trên một số màn hình,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 365]
+Đến,Khác Nháp hoặc luôn khóa trên một số màn hình,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 366]
+Thời hạn,Khác Nháp hoặc luôn khóa trên một số màn hình,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 367]
+Loại công việc,Đã xác nhận,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 368]
+Màu sắc,Không sửa tay (tự tính hoặc tự lấy),-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 369]
+Trạng thái,Luôn khóa trên một số màn hình hoặc luôn khóa trên một số màn hình,Khóa,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 370]
+Công ty,Không sửa tay,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 371]

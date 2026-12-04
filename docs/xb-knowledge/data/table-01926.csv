@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:195,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 880]
+2,xb_hr_overtime_payroll,Tùy chỉnh Xboss,models/res_company.py:24,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 881]
+3,xb_hr_payroll_meal,Tùy chỉnh Xboss,models/res_company.py:17,Có,0/2,-,-,-,-,-,gọi _get_salary_rule_categ,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 882]
+4,xb_hr_timesheet_payroll,Tùy chỉnh Xboss,models/res_company.py:21,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 883]
+5,xb_hr_expense_payroll,Tùy chỉnh Xboss,models/res_company.py:20,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 884]

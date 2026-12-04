@@ -1,0 +1,2 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hotfix_max_betong_dashboard,Tùy chỉnh Xboss,extend,models/mrp_production.py:3,[NGUỒN: docs/_tech/kho_san_xuat/mrp_production.md – dòng 16]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:354,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 259]
+2,xb_account_asset_mpr,Tùy chỉnh Xboss,models/material_purchase_requisition.py:28,Không,-,-,-,-,-,-,**ghi đè không super**; gọi _check_have_product_before_state_stock,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 260]

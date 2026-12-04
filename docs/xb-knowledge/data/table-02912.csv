@@ -1,0 +1,8 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state != 'draft',-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 88]
+Approve,`action_approve`,object,True,-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 89]
+Reject,`action_reject`,object,True,-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 90]
+Generate Lend,`action_make_new_request_transfer`,object,not can_adjust_access or not need_transfer or state != 'approved',-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 91]
+Generate Access,`action_make_new_request_access`,object,not can_adjust_access or not need_access or state != 'approved',-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 92]
+-,`action_view_request_transfers`,object,not need_transfer,-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 93]
+-,`action_view_request_users_access`,object,not need_access,-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 94]

@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_payslip_personal_income_tax_analysis,Personal Income Tax Analysis,-,base.group_user,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 71]

@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`level_progress`,related,skill_level_id.level_progress,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 36]
+`name`,compute,"['skill_type_id.name', 'skill_id.name', 'skill_level_id.name']",xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 37]
+`skill_id`,onchange,['skill_type_id'],xb_hr_skill_framework _onchange_skill,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 38]
+`skill_level_id`,onchange,['skill_type_id'],xb_hr_skill_framework _onchange_skill,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description_abstract.md – dòng 39]

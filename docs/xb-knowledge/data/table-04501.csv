@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal,Tùy chỉnh Xboss,wizard/request_appraisal.py:19,Có,0/3,"appraisal_id, employee_id, recipient_ids, template_id",-,-,-,-,"ref xb_hr_appraisal.mail_template_appraisal_request,xb_hr_appraisal.mail_template_appraisal_request_from_employee,xb_hr_appraisal.mail_template_appraisal_request; gọi _get_recipients",[NGUỒN: docs/_tech/nhan_su_luong/request_appraisal.md – dòng 96]

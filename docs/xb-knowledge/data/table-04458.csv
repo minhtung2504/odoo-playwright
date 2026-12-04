@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_hcm,Tùy chỉnh Xboss,wizard/hr_departure_wizard.py:50,Không,-,employee_id,-,-,-,-,gọi action_register_departure,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 97]

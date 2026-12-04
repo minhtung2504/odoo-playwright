@@ -1,0 +1,9 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Cuộc hẹn,-,Người dùng: Chỉ thấy tài liệu của mình,40,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 202]
+Báo cáo,Báo cáo,Phân tích cuộc hẹn,không,50,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 203]
+Cuộc hẹn,Cuộc hẹn,Cuộc hẹn,không,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 204]
+Cấu hình,Cấu hình,-,Quản trị viên,90,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 205]
+Cấu hình → Thiết lập,Thiết lập,Thiết lập,base.group_system,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 206]
+Cấu hình → Thẻ,Thẻ,Thẻ,không,30,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 207]
+Cấu hình → Đội/Nhóm,Đội/Nhóm,Đội/Nhóm,không,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 208]
+Loại Cuộc hẹn,Loại Cuộc hẹn,Loại Cuộc hẹn,không,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 209]

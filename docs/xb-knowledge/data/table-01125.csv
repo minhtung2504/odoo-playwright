@@ -1,0 +1,3 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Nháp,Đã xác nhận,Approve Time Off,-,Trạng thái khác Xung đột hoặc không Ngày nghỉ hoặc Trạng thái là validate,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 104]
+Nháp,Xung đột,Refuse Time Off,-,Trạng thái khác Xung đột hoặc không Ngày nghỉ,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 105]

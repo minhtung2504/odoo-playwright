@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 131]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 132]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 133]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 134]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 135]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 136]

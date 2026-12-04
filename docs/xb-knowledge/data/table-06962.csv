@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`active`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,project_role:17,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 24]
+-,`parent_path`,Char,Tùy chỉnh Xboss,-,-,-,-,-,project_role:20,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 25]
+Parent Role,`parent_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,project.role,project_role:21,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 26]
+Child Roles,`child_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,project.role,project_role:27,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 27]
+-,`complete_name`,Char,Tùy chỉnh Xboss,-,-,-,compute `_compute_complete_name` (lưu),-,project_role:33,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 28]
+-,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,project_role:36,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 29]
+-,`description`,Html,Tùy chỉnh Xboss,-,-,-,-,-,project_role:40,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 30]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,lambda self: self.env.company,-,res.company,project_role:43,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 31]

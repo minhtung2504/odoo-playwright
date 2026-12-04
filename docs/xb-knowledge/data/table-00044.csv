@@ -1,0 +1,11 @@
+Báo cáo,Loại,Module,Menu,Lớp ghi đè đã cài chưa đăng ký,Tài liệu,source
+[CC1-KDVT-01-BM06] Others And Steel Material Quotation (Trading - PDF),In chứng từ,cc1_sale_report,-,-,[Nháp Ollama](../ban_hang/reports/cc1_kdvt_01_bm06_others_and_steel_material_quotation_trading_pdf.md),[NGUỒN: docs/_registry/reports.md – dòng 209]
+[CC1-KDVT-01-BM06] Others And Steel Material Quotation (Trading),In chứng từ,cc1_sale_report,-,-,[Nháp Ollama](../ban_hang/reports/cc1_kdvt_01_bm06_others_and_steel_material_quotation_trading.md),[NGUỒN: docs/_registry/reports.md – dòng 210]
+[CC1-KDVT-01-BM06] Steel Material Quotation,In chứng từ,cc1_sale_report,-,-,[Nháp Ollama](../ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation.md),[NGUỒN: docs/_registry/reports.md – dòng 211]
+[CC1-KDVT-01-BM06] Steel Material Quotation (Trading - PDF),In chứng từ,cc1_sale_report,-,-,[Nháp Ollama](../ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading_pdf.md),[NGUỒN: docs/_registry/reports.md – dòng 212]
+[CC1-KDVT-01-BM06] Steel Material Quotation (Trading),In chứng từ,cc1_sale_report,-,-,[Nháp](../ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md),[NGUỒN: docs/_registry/reports.md – dòng 213]
+[CC1-KDVT-01-BM08] Other Material Quotation,In chứng từ,cc1_sale_report,-,-,[Nháp Ollama](../ban_hang/reports/cc1_kdvt_01_bm08_other_material_quotation.md),[NGUỒN: docs/_registry/reports.md – dòng 214]
+Blanket Order,In chứng từ,sale_blanket_order,-,-,[Nháp Ollama](../ban_hang/reports/blanket_order.md),[NGUỒN: docs/_registry/reports.md – dòng 215]
+Contract Amendment,In chứng từ,xb_sale_amendment,-,-,[Nháp Ollama](../ban_hang/reports/contract_amendment.md),[NGUỒN: docs/_registry/reports.md – dòng 216]
+Phân tích MRR thuê bao,Phân tích (SQL view),xb_sale_subscription,Thuê bao → Báo cáo → MRR,-,[Nháp Ollama](../ban_hang/reports/phan_tich_mrr_thue_bao.md),[NGUỒN: docs/_registry/reports.md – dòng 217]
+Phân tích MRR tỷ lệ giữ chân/rời bỏ,Phân tích (SQL view),xb_sale_subscription,Thuê bao → Báo cáo → Tỷ lệ duy trì → Tỷ lệ doanh thu duy trì,-,[Nháp Ollama](../ban_hang/reports/phan_tich_mrr_ty_le_giu_chan_roi_bo.md),[NGUỒN: docs/_registry/reports.md – dòng 218]

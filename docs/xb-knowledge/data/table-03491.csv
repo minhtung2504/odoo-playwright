@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_office:13,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary_type.md – dòng 24]
+-,`sequence_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,ir.sequence,xb_office:14,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary_type.md – dòng 25]
+-,`company_id`,Many2one,Tùy chỉnh Xboss,True,-,lambda self: self.env.company,-,res.company,xb_office:15,-,[NGUỒN: docs/_tech/hanh_chinh/office_documentary_type.md – dòng 26]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_employee_birthday,Tùy chỉnh Xboss,models/hr_employee_public.py:40,Không,-,-,-,-,1,-,gọi _get_domain_public_birthday_employees,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 199]

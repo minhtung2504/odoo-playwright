@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1075,Có,0/5,-,-,-,-,-,"gọi _extract_icon_from_name,_get_no_icon_placeholder",[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 548]

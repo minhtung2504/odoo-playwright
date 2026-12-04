@@ -1,0 +1,4 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+cc1_project,models/project_task.py:45,`Task`,`default_get`,`default_get`,project.task,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2972]
+hrr4_documentary,models/project_task.py:36,`Task`,`default_get`,`default_get`,project.task,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2973]
+xb_job_costing_management,models/project_task.py:116,`odoo_job_costing_management_ProjectTask`,`create`,`create`,project.task,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2974]

@@ -1,0 +1,4 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-033,...,...,Thấp,...,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/loan_lend_interest_line.md#trường),...,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 124]
+HT-KT-034,Trường Hóa đơn không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến nghiệp vụ vì trường này không được hiển thị.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/loan_lend_interest_line.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 125]
+HT-KT-035,Trường Số tiền đã lập hóa đơn hiện chưa có trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc nhập liệu cho trường này trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/loan_lend_interest_line.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho các mục đích kỹ thuật hoặc tính toán nội bộ.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 126]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_equipment_allocation,Tùy chỉnh Xboss,models/equipment_allocation.py:141,Không,-,-,-,-,-,-,mở equipment.allocation.cancel,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 130]

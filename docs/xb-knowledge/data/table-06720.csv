@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_audit_dashboard,Tùy chỉnh Xboss,models/project_audit_plan.py:460,Không,-,-,-,-,-,-,"gọi _dashboard_company_domain,_ncr_bucket_for,_ncr_build_stacked,_ncr_named_rows,_ncr_stage_bucket_map,_ncr_status_rows",[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 203]

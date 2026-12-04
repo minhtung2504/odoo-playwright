@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,job_costing_contracting_document,Tùy chỉnh Xboss,models/job_costsheet.py:15,Không,-,doc_count,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 380]

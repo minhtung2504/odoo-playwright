@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_advantage_template_comp_rule,HR Advantage Template multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 147]

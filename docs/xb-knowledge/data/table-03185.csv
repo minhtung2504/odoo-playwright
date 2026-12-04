@@ -1,0 +1,12 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`owner_user_id`,`_compute_owner`,Có,"employee_id, department_id, equipment_assign_to",hr_maintenance/models/equipment.py:22,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 104]
+`serial_no`,`_compute_serial_no`,Có,lot_id,xb_stock_equipment/models/maintenance_equipment.py:39,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 105]
+`assign_date`,`_compute_equipment_assign`,Có,equipment_assign_to,hr_maintenance/models/equipment.py:31,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 106]
+`employee_id`,`_compute_equipment_assign`,Có,equipment_assign_to,hr_maintenance/models/equipment.py:31,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 107]
+`department_id`,`_compute_equipment_assign`,Có,equipment_assign_to,hr_maintenance/models/equipment.py:31,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 108]
+`status`,`_compute_status`,Có,"scrap_date, employee_id, department_id",xb_hr_maintenance/models/equipment.py:30,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 109]
+`returnable`,`_compute_returnable`,Không,"equipment_assign_to, employee_id, department_id",xb_hr_maintenance/models/equipment.py:40,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 110]
+`last_allocate_id`,`_compute_last_allocate_id`,Có,"allocation_ids, allocation_ids.request_status",xb_equipment_allocation/models/maintenance_equipment.py:37,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 111]
+`allocation_count`,`_compute_allocation_count`,Không,allocation_ids,xb_equipment_allocation/models/maintenance_equipment.py:31,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 112]
+`current_stock_location_id`,`_compute_current_stock_location_id`,Có,"lot_id, lot_id.quant_ids.quantity",xb_stock_equipment/models/maintenance_equipment.py:47,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 113]
+`history_count`,`_compute_history_count`,Không,stock_move_lines,xb_stock_equipment/models/maintenance_equipment.py:34,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 114]

@@ -1,0 +1,7 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Dự thảo,Đã nộp,Submit,-,Tình trạng khác Dự thảo,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 112]
+Đã nộp,Đã duyệt,Approve,-,Tình trạng khác Đã nộp,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 113]
+Đã nộp,Đã từ chối,Refuse,-,Tình trạng khác Đã nộp,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 114]
+Dự thảo,Dự thảo,Set to Draft,-,"Tình trạng không thuộc [Đã hủy, Đã từ chối]",[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 115]
+Dự thảo,Đã hủy,Cancel,-,"Tình trạng không thuộc [Đã nộp, Đã duyệt]",[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 116]
+Đã duyệt,Hoàn thành,Done,hr manager,Tình trạng khác Đã duyệt,[NGUỒN: docs/nhan_su_luong/models/employee_resignation.md – dòng 117]

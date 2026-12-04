@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_dashboard,Tùy chỉnh Xboss,models/workflow_config.py:12,Không,-,-,-,-,-,-,"gọi _get_dashboard_subordinate_data,_get_dashboard_workflow_data",[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 431]

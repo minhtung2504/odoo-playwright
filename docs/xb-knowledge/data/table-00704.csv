@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Đánh giá,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 107]
+Tên,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 108]
+Dòng KPI,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 109]
+Từ ngày,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 110]
+Đến ngày,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 111]
+Tổng điểm,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 112]
+Điểm tự đánh giá,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 113]
+Trạng thái,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 114]
+Trọng số,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/kpi_result.md – dòng 115]

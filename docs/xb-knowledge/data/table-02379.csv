@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/report_pdf_preview.py:193,Không,-,-,-,-,1,-,"nuốt lỗi; gọi _get_report_document_seamless_band_geometry,_get_report_preview_raster_scale,_get_report_preview_render_dpi,_get_report_source_attachment,_xb_bytes_look_like_pdf,_xb_pdf_preview_payload_",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1182]

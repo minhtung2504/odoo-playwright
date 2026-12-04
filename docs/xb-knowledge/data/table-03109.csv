@@ -1,0 +1,5 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_reset_values`,apply_for_model,"has_amount, has_count, has_date, has_location, has_number, has_partner, has_payment_method, has_period, has_product, has_quantity, has_reference, has_to_location, requirer_description, requirer_docume",xb_approvals_configuration/models/multi_approval_type.py:208,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 158]
+`_onchange_type_maintenance`,type,requirer_description,xb_maintenance_approval/models/approval_request_type.py:10,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 159]
+`_onchange_type_equipment_allocation`,type,requirer_description,xb_equipment_allocation_approval/models/approval_request_type.py:11,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 160]
+`_onchange_type_material_requisition`,type,"has_product, has_quantity",xb_material_requisition_approval/models/approval_request_type.py:10,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 161]

@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+work_packages_project_manager,Project Manager - Work Packages,"[(1, '=', 1)]",['project.group_project_manager'],-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 157]
+work_packages_project_user,Project User - Work Packages,"[('user_id', '=', user.id)]",['project.group_project_user'],-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 158]
+job_costing_work_multi_comp_rule,Job Costing Work multi-company,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]",-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 159]

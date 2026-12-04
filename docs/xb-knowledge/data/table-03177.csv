@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+approval_type_comp_rule,Approval Type Multi-company rule,"[('company_id', 'in', company_ids)]",-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 642]
+id_multi_approval_type_on_unlink_rule,Rule on Multi Approval Type: Delete Unconfigued Type Only,"[('is_configured','=', False)]",-,"{'read': '0', 'write': '0', 'create': '0', 'unlink': '1'}",xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 643]
+approval_request_type_rule_group_user,Timesheet Type Cannot Read,"[('type', '!=', 'timesheets')]",['base.group_user'],"{'read': '1', 'write': '0', 'create': '0', 'unlink': '0'}",xb_hr_timesheet_approval,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 644]
+approval_request_type_rule_group_hr_timesheet_user,See Owner Timesheet - Timesheet Type,"[(1, '=', 1)]",['hr_timesheet.group_hr_timesheet_user'],"{'read': '1', 'write': '0', 'create': '0', 'unlink': '0'}",xb_hr_timesheet_approval,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 645]

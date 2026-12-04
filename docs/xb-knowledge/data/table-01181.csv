@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên hoạt động điểm danh,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_activity.md – dòng 122]
+Trạng thái vào/ra,Attendance Status,Các trạng thái vào/ra của hoạt động này,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_activity.md – dòng 123]
+SL trạng thái,Status Count,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_activity.md – dòng 124]

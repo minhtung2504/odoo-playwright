@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đánh giá,Appraisal Id,Chọn đánh giá cho nội dung này.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/request_appraisal.md – dòng 139]
+Nội dung người dùng,User Contents,Nhập nội dung đánh giá chi tiết.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/request_appraisal.md – dòng 140]
+Tác giả,Author,Chọn tác giả viết nội dung.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/request_appraisal.md – dòng 141]
+Nhân viên đánh giá,Appraisal Employee,Nhân viên đánh giá được chọn.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/request_appraisal.md – dòng 142]
+Người nhận,Recipients,Chọn danh sách người nhận.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/request_appraisal.md – dòng 143]

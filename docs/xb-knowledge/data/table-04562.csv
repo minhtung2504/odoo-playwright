@@ -1,0 +1,13 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 56]
+`associated_leaves_count`,compute,-,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 57]
+`attendance_ids`,default_get,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 58]
+`attendance_ids`,compute,['company_id'],resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 59]
+`company_id`,field_default,lambda self: self.env.company,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 60]
+`contracts_count`,compute,-,hr_contract,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 61]
+`global_leave_ids`,compute,['company_id'],resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 62]
+`hours_per_day`,compute,"['attendance_ids', 'attendance_ids.hour_from', 'attendance_ids.hour_to', 'two_weeks_calendar']",resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 63]
+`name`,default_get,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 64]
+`two_weeks_explanation`,compute,['two_weeks_calendar'],resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 65]
+`tz`,field_default,lambda self: self._context.get('tz') or self.env.user.tz or self.env.ref('base.user_admin').tz or 'UTC',resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 66]
+`tz_offset`,compute,['tz'],resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 67]

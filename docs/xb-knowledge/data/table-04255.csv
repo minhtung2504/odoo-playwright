@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_contest,Tùy chỉnh Xboss,models/contest.py:305,Không,-,-,-,-,-,The contest is still open for submissions. You can view the entries after the submission deadline.,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 283]

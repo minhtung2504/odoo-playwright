@@ -1,0 +1,8 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Generate,`action_generate_lines`,object,state!='draft',-,-,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 72]
+Refresh,`action_refresh_lines`,object,not line_ids,-,-,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 73]
+Generate Sample,`action_generate_sample`,object,state!='draft',base.group_no_one,-,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 74]
+unlink lines,`action_unlink_lines`,object,state!='draft',base.group_no_one,-,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 75]
+Confirm,`action_confirm`,object,state != 'draft',-,-,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 76]
+Reset to Draft,`action_reset_draft`,object,state != 'confirm',-,-,deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 77]
+Cancel Plan,`action_cancel`,object,state == 'cancel',-,-,hotfix_deliverable_payment_plan_01,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 78]

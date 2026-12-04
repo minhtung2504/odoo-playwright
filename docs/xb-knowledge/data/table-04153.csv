@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+hr_resume_line_type_menu,Line Types,hr_skills.menu_human_resources_configuration_resume,base.group_no_one,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 77]

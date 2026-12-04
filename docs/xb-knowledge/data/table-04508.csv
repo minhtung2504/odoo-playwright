@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+action_survey_category,Survey Category,"tree,form",[],{},xb_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 49]
+action_survey_sop_category,Survey Category,"tree,form","[('is_survey_sop', '=', True)]",{'default_is_survey_sop': True},cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 50]

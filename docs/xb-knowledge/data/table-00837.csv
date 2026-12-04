@@ -1,0 +1,6 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Cần trình,Cần duyệt,Confirm,-,theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 140]
+Cần duyệt,Đã duyệt,Validate,Officer,Trạng thái khác Cần duyệt,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 141]
+Cần duyệt,Đã từ chối,Refuse,-,"không Có thể duyệt hoặc Trạng thái không thuộc (Cần duyệt, validate1, Đã duyệt)",[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 142]
+"Cần trình, Đã từ chối",Cần trình,Mark as Draft,-,"không Có thể đặt lại hoặc Trạng thái không thuộc [Cần duyệt, Đã từ chối]",[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 143]
+"Cần trình, Cần duyệt, Đã duyệt, Đã từ chối, Đã hủy",Cần trình,Cancel,-,không Có thể hủy hoặc Trạng thái là Đã hủy,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 144]

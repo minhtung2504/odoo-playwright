@@ -1,0 +1,8 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Period,`start_datetime`,Datetime,Tùy chỉnh Xboss,True,-,-,-,-,xb_planning:20,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 24]
+Stop Date,`end_datetime`,Datetime,Tùy chỉnh Xboss,True,-,-,-,-,xb_planning:21,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 25]
+Include Open Shifts,`include_unassigned`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_planning:22,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 26]
+Extra Message,`note`,Text,Tùy chỉnh Xboss,-,-,-,-,-,xb_planning:23,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 27]
+Resources,`employee_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,compute `_compute_slots_data` (lưu),hr.employee,xb_planning:24,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 28]
+-,`slot_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,compute `_compute_slots_data` (lưu),planning.slot,xb_planning:27,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 29]
+Employees without email,`employees_no_email`,Many2many,Tùy chỉnh Xboss,-,-,-,compute `_compute_employees_no_email`,hr.employee,xb_planning:28,-,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 30]

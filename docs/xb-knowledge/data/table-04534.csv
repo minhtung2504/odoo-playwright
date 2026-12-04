@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,report/report_contribution_register.py:12,Không,-,line.register_id.id,-,1,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/report_xb_hr_payroll_report_contributionregister.md – dòng 38]

@@ -1,0 +1,10 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`allocate_to`,field_default,employee,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 49]
+`allocation_type`,field_default,on-demand,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 50]
+`company_id`,field_default,lambda self: self.env.company,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 51]
+`department_id`,compute,['allocate_to'],xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 52]
+`employee_id`,compute,['allocate_to'],xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 53]
+`equipment_id`,action_context,active_id,xb_equipment_allocation hr_equipment_allocation_request_action_from_equipment,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 54]
+`request_owner_id`,field_default,lambda self: self.env.uid,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 55]
+`request_status`,field_default,new,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 56]
+`scheduled_date`,field_default,fields.Date.context_today,xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 57]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:715,Không,-,active,tạo ?; tạo ?; tạo ?,-,-,-,"gọi _get_input_output_locations,_get_inter_warehouse_route_values,_get_supply_pull_rules_values,_get_transit_locations",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 481]

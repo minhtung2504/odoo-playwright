@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_issue,Tùy chỉnh Xboss,models/project_task.py:26,Không,-,count_project_issues,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 925]
+2,cc1_project,Tùy chỉnh Xboss,models/project_task.py:287,Có,0/1,count_done_issues,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 926]

@@ -1,0 +1,6 @@
+Loại,Nguồn,Xử lý,Token,source
+Module hạng A có model nghiệp vụ,`work_queue.json`,Viết file theo model,"Cao: trích bằng `digest.py`, đọc có chọn lọc",[NGUỒN: docs/_plan/chien_luoc_tai_lieu.md – dòng 13]
+Module hạng B chỉ mở rộng (108 module),`rest_extract.json`,"Không viết file riêng. Ghi module vào mục ""Các thành phần liên quan"" của model cha","Thấp: không đọc mã, chỉ tra tên model cha",[NGUỒN: docs/_plan/chien_luoc_tai_lieu.md – dòng 14]
+Module hạng B có model mới (71 module),`rest_extract.json`,"Gom vào model cha nếu có, không thì ghi provenance",Trung bình,[NGUỒN: docs/_plan/chien_luoc_tai_lieu.md – dòng 15]
+Hạng C và X,`modules.json`,Chỉ ghi registry. Module không có mã nguồn bị bỏ qua theo yêu cầu,Gần 0,[NGUỒN: docs/_plan/chien_luoc_tai_lieu.md – dòng 16]
+Module Odoo gốc (201 module có mã trong Odoo 17 community),`inventory.json`,"Sinh tài liệu tham chiếu bằng script (`render_ref.py`), không viết văn xuôi",Thấp: không có bước đọc tay,[NGUỒN: docs/_plan/chien_luoc_tai_lieu.md – dòng 17]

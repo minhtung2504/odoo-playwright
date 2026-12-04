@@ -1,0 +1,2 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Date,`date`,Date,Tùy chỉnh Xboss,True,-,fields.Date.today(),-,-,xb_hr_payroll:10,-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_payroll_contrib_act.md – dòng 24]

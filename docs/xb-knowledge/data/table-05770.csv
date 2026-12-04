@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_task.py:288,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 867]
+2,hr_timesheet,Chuẩn Odoo,models/project_task.py:52,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 868]
+3,job_order_subcontracting,Tùy chỉnh Xboss,models/project_task.py:56,Có,0/0,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 869]
+4,sale_project,Chuẩn Odoo,models/project.py:903,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 870]
+5,sale_timesheet,Chuẩn Odoo,models/project.py:563,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 871]

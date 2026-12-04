@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr,Chuẩn Odoo,models/hr_department.py:116,Không,-,parent_id,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 190]
+2,cc1_hr_department,Tùy chỉnh Xboss,models/hr_department.py:37,Có,0/3,parent_id,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 191]

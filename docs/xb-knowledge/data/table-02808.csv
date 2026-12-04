@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/approval_request.py:160,Không,-,department_id,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 506]

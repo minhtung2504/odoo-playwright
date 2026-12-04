@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Create,`create_purchase_requistion`,object,-,-,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_wizard.md – dòng 35]

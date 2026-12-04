@@ -1,0 +1,7 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Dự thảo,Chờ phê duyệt,Submit to Manager,Người dùng,Tình trạng không thuộc [Dự thảo],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 100]
+Chờ phê duyệt,Đã phê duyệt,Approve,Quản trị viên,Tình trạng không thuộc [Chờ phê duyệt],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 101]
+"Chờ phê duyệt, Đã phê duyệt",Bị từ chối,Refuse,Quản trị viên,"Tình trạng không thuộc [Chờ phê duyệt, Đã phê duyệt]",[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 102]
+"Chờ phê duyệt, Bị từ chối",Dự thảo,Set to Draft,Chưa xác định [?],"Tình trạng không thuộc [Chờ phê duyệt, Bị từ chối]",[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 103]
+Đã phê duyệt,Đang tuyển dụng,Start Recruitment,Nhân viên: Quản lý tất cả ứng viên,Tình trạng không thuộc [Đã phê duyệt],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 104]
+Đang tuyển dụng,Hoàn thành,Set to Done,"Nhân viên: Quản lý tất cả ứng viên, Quản trị viên",Tình trạng không thuộc [Đang tuyển dụng],[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 105]

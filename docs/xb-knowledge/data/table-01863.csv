@@ -1,0 +1,10 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_saleorder,Quotation / Order,qweb-pdf,sale.report_saleorder,-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2484]
+action_report_pro_forma_invoice,PRO-FORMA Invoice,qweb-pdf,sale.report_saleorder_pro_forma,-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2485]
+timesheet_report_sale_order,Timesheets,qweb-pdf,sale_timesheet.report_timesheet_sale_order,-,sale_timesheet,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2486]
+report_cc1_sale_quotation,[CC1-KDVT-01-BM08] Other Material Quotation,controller,cc1_sale_order_quotation,-,cc1_sale_report,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2487]
+act_report_cc1_bao_gia_vat_tu_thep,[CC1-KDVT-01-BM06] Steel Material Quotation,controller,cc1_bao_gia_vat_tu_thep,-,cc1_sale_report,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2488]
+act_report_bao_gia_vat_tu_thep_trading,[CC1-KDVT-01-BM06] Steel Material Quotation (Trading),controller,bao_gia_vat_tu_thep_trading,-,cc1_sale_report,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2489]
+act_report_bao_gia_vat_tu_thep_trading_pdf,[CC1-KDVT-01-BM06] Steel Material Quotation (Trading - PDF),controller,bao_gia_vat_tu_thep_trading_pdf,-,cc1_sale_report,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2490]
+act_report_cc1_bao_gia_vat_tu_thep_va_khac_trading,[CC1-KDVT-01-BM06] Others And Steel Material Quotation (Trading),controller,cc1_bao_gia_vat_tu_thep_va_khac_trading,-,cc1_sale_report,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2491]
+act_report_cc1_bao_gia_vat_tu_thep_va_khac_trading_pdf,[CC1-KDVT-01-BM06] Others And Steel Material Quotation (Trading - PDF),controller,cc1_bao_gia_vat_tu_thep_va_khac_trading_pdf,-,cc1_sale_report,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2492]

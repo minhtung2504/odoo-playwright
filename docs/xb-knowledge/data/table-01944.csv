@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_base,Tùy chỉnh Xboss,models/res_company.py:29,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1016]
+2,l10n_vn_xb,Tùy chỉnh Xboss,models/res_company.py:133,Có,0/2,"account_default_pos_receivable_account_id, account_journal_early_pay_discount_gain_account_id, account_journal_early_pay_discount_loss_account_id, advance_account_id, currency_conversion_diff_expense_",-,-,-,-,gọi _filter_vietnam_coa,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1017]

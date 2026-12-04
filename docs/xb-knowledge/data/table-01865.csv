@@ -1,0 +1,4 @@
+id,name,state,binding,module,source
+model_sale_order_action_quotation_sent,Mark Quotation as Sent,code,sale.model_sale_order,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2509]
+model_sale_order_action_share,Share,code,sale.model_sale_order,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2510]
+action_shorten_urls_in_name,Shorten URLs in Line's Description,code,sale.model_sale_order,xb_sale_desc_short_link,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2511]

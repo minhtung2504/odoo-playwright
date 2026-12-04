@@ -1,0 +1,4 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Theo nhân viên,Tính theo cá nhân,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 355]
+Theo công ty,Tính theo tổ chức,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 356]
+Theo phòng ban,Tính theo đơn vị,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 357]

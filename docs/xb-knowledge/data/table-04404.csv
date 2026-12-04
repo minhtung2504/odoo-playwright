@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_attendance_device/models/attendance_device.py:1884,Trường attendance_state_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 98]
+field_not_on_view,Thấp,xb_attendance_device/models/attendance_device.py:1885,Trường device_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 99]
+field_not_on_view,Thấp,xb_attendance_device/models/attendance_device.py:1886,Trường code không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 100]
+field_not_on_view,Thấp,xb_attendance_device/models/attendance_device.py:1887,Trường type không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 101]
+field_not_on_view,Thấp,xb_attendance_device/models/attendance_device.py:1888,Trường activity_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_state_line.md – dòng 102]

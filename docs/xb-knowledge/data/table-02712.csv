@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:510,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 204]
+2,cc1_hcm_payslip_report_mysign,Tùy chỉnh Xboss,models/sign_request.py:42,Có,1/2,"employee, net_salary, payslip_month",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 205]

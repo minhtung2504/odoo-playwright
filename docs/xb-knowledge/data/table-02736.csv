@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:603,Không,-,-,-,-,-,ERROR: Invalid PDF file!; There was an issue downloading your document. Please contact an administrator.; There was an issue downloading your document. Please contact an administrator.; There was an i,"gọi _get_displayed_text,_get_font,_get_normal_font_size,get_page_size",[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 364]

@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm Amendment,ẩn khi theo điều kiện trên màn hình,-,-,có,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 184]
+Cancel,ẩn khi theo điều kiện trên màn hình,-,-,có,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 185]
+Reset to Draft,ẩn khi theo điều kiện trên màn hình,-,-,có,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 186]
+Import lines,ẩn khi theo điều kiện trên màn hình,-,-,có,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 187]
+🖨️ Print Amendment,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 188]
+action_view_pickings,ẩn khi theo điều kiện trên màn hình,-,-,có,[NGUỒN: docs/ban_hang/models/sale_amendment.md – dòng 189]

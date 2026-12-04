@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `date_from_after_day_to`,CHECK(start_date <= end_date),The start date must be anterior than the end date.,hr_holidays/models/hr_leave_mandatory_day.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 44]

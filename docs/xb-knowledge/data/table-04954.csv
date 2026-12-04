@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Reconcile,`reconcile_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,employee.advance.reconcile,xb_hr_employee_advance:8,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 24]
+Description,`name`,Char,Tùy chỉnh Xboss,True,True,-,-,-,xb_hr_employee_advance:10,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 25]
+Journal Item,`move_line_id`,Many2one,Tùy chỉnh Xboss,True,True,-,-,account.move.line,xb_hr_employee_advance:11,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 26]
+Account,`account_id`,Many2one,Tùy chỉnh Xboss,True,True,-,-,account.account,xb_hr_employee_advance:13,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 27]
+Date,`date`,Date,Tùy chỉnh Xboss,True,True,-,-,-,xb_hr_employee_advance:15,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 28]
+Amount,`amount`,Float,Tùy chỉnh Xboss,True,True,-,-,-,xb_hr_employee_advance:16,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 29]
+Type,`type`,Selection,Tùy chỉnh Xboss,True,True,-,-,`db` = Debit; `cr` = Credit,xb_hr_employee_advance:17,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 30]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `reconcile_id.company_id`,res.company,xb_hr_employee_advance:21,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_line.md – dòng 31]

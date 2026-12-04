@@ -1,0 +1,6 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`(mọi người)`,----,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 951]
+`base.group_portal`,RWC-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 952]
+`base.group_user`,RWC-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 953]
+`base.group_system`,RWCD,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 954]
+`base.group_public`,R---,xb_website_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 955]

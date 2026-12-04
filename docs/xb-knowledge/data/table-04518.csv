@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_employee_documents,Tùy chỉnh Xboss,models/employee_document_type.py:34,Không,-,return_upon_termination,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 74]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_task.py:1783,Không,-,-,-,-,-,-,ref project.action_view_my_task; mở ir.actions.act_url,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2627]

@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-MH-001,Trường Tiền tệ không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ vì trường này chỉ dùng để phục vụ tính toán và lưu trữ dữ liệu.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/mua_hang/purchase_requisition_line.md#trường),Giữ nguyên vì trường này được thiết lập để tự động cập nhật từ yêu cầu mua hàng.,[NGUỒN: docs/assessment/mua_hang.md – dòng 14]

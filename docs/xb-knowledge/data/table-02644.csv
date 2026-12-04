@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_department_id`,department_id,owner_id,oi_risk_management/models/risk.py:135,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 89]
+`_onchange_responsible_id`,responsible_id,owner_id,xb_risk_management/models/risk.py:34,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 90]
+`_onchange_responsible_department_id`,department_id,responsible_id,xb_risk_management/models/risk.py:39,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 91]

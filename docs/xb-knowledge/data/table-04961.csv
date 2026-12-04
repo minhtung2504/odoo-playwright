@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 39]
+`currency_id`,related,company_id.currency_id,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 40]
+`lower_bound`,compute,"['currency_id', 'amount']",xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 41]
+`upper_bound`,compute,"['currency_id', 'amount']",xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 42]

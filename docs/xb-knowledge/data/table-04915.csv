@@ -1,0 +1,3 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`date_start`,field_default,fields.Date.today,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_edit_date_start.md – dòng 31]
+`payroll_contribution_history_id`,action_context,active_id,xb_hr_payroll hr_payroll_contrib_action_edit_date_start_action,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_edit_date_start.md – dòng 32]

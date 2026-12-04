@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 37]
+`company_id`,field_default,lambda self: self.env.company,project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 38]
+`complete_name`,compute,"['name', 'parent_id.complete_name']",project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 39]

@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:1261,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 668]
+2,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:666,Có,0/6,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 669]
+3,xb_stock_picking_invoice,Tùy chỉnh Xboss,models/sale_order.py:24,Có,0/5,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 670]

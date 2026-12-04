@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `name_unique`,UNIQUE(name),The code must be unique,xb_hr_overtime/models/hr_overtime_rule_code.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 40]

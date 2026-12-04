@@ -1,0 +1,9 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Dự thảo,Đã xác nhận,Confirm,Officer,Tình trạng khác Dự thảo [Code],[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 112]
+Dự thảo,Dự thảo,Reset to draft,Officer,Tình trạng khác Đã huỷ,[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 113]
+Tạm dừng,Tái tham gia,Resume,Officer,"Tình trạng không thuộc [Đã đóng, Tạm dừng]",[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 114]
+Dự thảo,Dự thảo,Change Computation Base,Officer,"Tình trạng không thuộc [Đã xác nhận, Tái tham gia]",[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 115]
+Dự thảo,Dự thảo,Change Rates,Officer,"Tình trạng không thuộc [Đã xác nhận, Tái tham gia]",[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 116]
+Dự thảo,Tạm dừng,Suspend,Officer,"Tình trạng không thuộc [Đã xác nhận, Tái tham gia]",[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 117]
+Dự thảo,Đã đóng,Close,Officer,"Tình trạng không thuộc [Đã xác nhận, Tạm dừng, Tái tham gia]",[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 118]
+Dự thảo,Đã huỷ,Cancel,Officer,"Tình trạng không thuộc [Đã đóng, Đã xác nhận, Tái tham gia]",[NGUỒN: docs/nhan_su_luong/models/hr_contribution_register.md – dòng 119]

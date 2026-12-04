@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Lý do nghỉ việc,Departure Reason Id,Chọn lý do nghỉ việc của nhân viên.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 155]
+Thông tin bổ sung,Additional Information,Nhập thông tin bổ sung về việc nghỉ việc.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 156]
+Ngày khỏi hành,Departure Date,Chọn ngày nhân viên chính thức khỏi hành.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 157]
+Nhân viên,Employee,Chọn nhân viên liên quan.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 158]
+Set Contract End Date,Set Contract End Date,Xác định ngày kết thúc hợp đồng hiện tại.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 159]
+Hủy đơn nghỉ phép trong tương lai,Cancel Future Time Off,Hủy bỏ các đơn nghỉ phép sau ngày này.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 160]
+Lưu trữ phân bổ của nhân viên,Archive Employee Allocations,Remove employee from existing accrual plans.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 161]
+Hủy đánh giá trong tương lai,Cancel Future Appraisals,Huyết bỏ các đánh giá sau ngày kết thúc hợp đồng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 162]
+Mẫu mail hủy kế hoạch nhận việc,Cancel Onboarding,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 163]
+Mẫu mail hủy kế hoạch nhận việc,Mail Template Cancel Onboarding,Mẫu mail hủy kế hoạch nhận việc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 164]
+Các nhân viên,Employees,Chọn danh sách nhân viên liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 165]
+Lưu trữ người dùng,Archive User,L.ưu trữ người dùng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 166]

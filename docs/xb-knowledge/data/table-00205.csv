@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-DA-036,Trường Công ty không xuất hiện trên bất kỳ giao diện nào.,-,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/du_an_thi_cong/job_cost_group.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho lọc dữ liệu hoặc xử lý nội bộ.,[NGUỒN: docs/assessment/du_an_thi_cong.md – dòng 186]

@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,xb_hr_manual_attendance/wizard/hr_manual_attendance_cancel_views.xml hr_manual_attendance_cancel_manual_form,Nút Delete Attendance (action_cancel_manual) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_manual_attendance_cancel.md – dòng 92]

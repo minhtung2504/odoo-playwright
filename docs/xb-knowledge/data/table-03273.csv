@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`xb_document_base.document_group_user`,RWC-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 564]
+`base.group_user`,RWC-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 565]
+`xb_document_base.document_group_manager`,RWCD,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 566]

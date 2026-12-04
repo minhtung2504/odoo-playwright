@@ -1,0 +1,6 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_timesheet,Chuẩn Odoo,define,report/timesheets_analysis_report.py:8,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 18]
+xb_hr_timesheet_timer,Tùy chỉnh Xboss,extend,report/timesheets_analysis_report.py:4,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 19]
+xb_hr_timesheet_approval,Tùy chỉnh Xboss,extend,report/timesheets_analysis_report.py:5,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 20]
+xb_project_timesheet_leave,Tùy chỉnh Xboss,extend,report/timesheets_analysis_report.py:4,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 21]
+xb_hr_payroll_timesheet_wfh,Tùy chỉnh Xboss,extend,report/timesheets_analysis_report.py:4,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 22]

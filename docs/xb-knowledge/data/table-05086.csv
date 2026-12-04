@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal,Tùy chỉnh Xboss,models/hr_appraisal.py:295,Có,10/3,"date_close, employee_feedback_published, last_appraisal_date, last_appraisal_id, manager_feedback_published",-,-,1,-,"activity_feedback,activity_unlink,message_notify,message_post; gọi _appraisal_plan_post,_check_access,_sync_meeting_attendees,mapped",[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 338]
+2,xb_hr_appraisal_skills,Tùy chỉnh Xboss,models/hr_skills.py:12,Có,2/1,-,tạo hr.employee.skill,-,2,-,message_post,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 339]
+3,cc1_pa,Tùy chỉnh Xboss,models/hr_appraisal.py:229,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 340]

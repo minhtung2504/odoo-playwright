@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+equipment_allocation_owner_rule,Equipment Allocation Request: request owner rule,"[('request_owner_id','=', user.id)]",['base.group_user'],"{'read': '1', 'write': '0', 'create': '0', 'unlink': '0'}",xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 196]
+equipment_allocation_write_request_owner_rule,Equipment Allocation Request: Request Owner create/edit To Submit,"[('request_owner_id','=', user.id), ('request_status', '=', 'new')]",['base.group_user'],"{'read': '0', 'write': '1', 'create': '1', 'unlink': '0'}",xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 197]
+equipment_allocation_manager,Equipment Allocation: manager,"[(1, '=', 1)]",['maintenance.group_equipment_manager'],"{'read': '1', 'write': '1', 'create': '1', 'unlink': '1'}",xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 198]

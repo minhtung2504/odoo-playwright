@@ -1,0 +1,4 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_rank_ids`,rank_ids,You should select only one rank for the same role. A rank that requires less skills is preferred.,xb_hr_rank/models/hr_job.py:33,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 189]
+SQL `name_company_uniq`,"unique(name, company_id, department_id)",The name of the job position must be unique per department in company!,hr/models/hr_job.py:8,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 190]
+SQL `no_of_recruitment_positive`,CHECK(no_of_recruitment >= 0),The expected number of new employees must be positive.,hr/models/hr_job.py:8,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 191]

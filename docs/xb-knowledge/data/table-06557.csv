@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_customer_vendor_ipc,Tùy chỉnh Xboss,models/ipc.py:189,Không,-,domain,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 549]
+2,xb_account_ipc,Tùy chỉnh Xboss,models/construction_ipc.py:750,Có,1/3,"context, domain",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 550]

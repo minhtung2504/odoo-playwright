@@ -1,0 +1,7 @@
+Tên sản phẩm,Số cây/cuộn,Chiều dài (m),Barem(Kg/cây),Khối lượng tạm tính (Kg),Đơn giá (đ/kg),Thành tiền,source
+Thép D10,100,"11,7","7,21",721,15.000,10.815.000,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 99]
+Thép D16,100,"11,7","18,48",1.848,14.800,27.350.400,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 100]
+Thép cuộn D6,(trống),(trống),-,500,15.200,7.600.000,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 101]
+Tổng Cộng (Chưa VAT),200,,,3.069,,45.765.400,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 102]
+Thuế VAT,,,,,,4.576.540,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 103]
+Tổng Cộng (Bao gồm VAT),,,,,,50.341.940,[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 104]

@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+db_backup_configure_action,Database Backup,"tree,form",-,{'search_default_all': 1},auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 278]

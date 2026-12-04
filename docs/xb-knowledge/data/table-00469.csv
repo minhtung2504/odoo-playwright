@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-CNTT-001,Hệ thống sử dụng quyền hệ thống để tính toán số lượng bản ghi liên quan cho cấu hình quy trình làm việc.,-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/he_thong_cntt/workflow_config.md#chuỗi-hàm-và-ghi-đè),cần hỏi khách,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 672]

@@ -1,0 +1,2 @@
+id,name,interval,active,code,module,source
+ir_cron_rating_ticket,Ticket: Send rating,None days,-,model._cron_send_rating_ticket(),xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 436]

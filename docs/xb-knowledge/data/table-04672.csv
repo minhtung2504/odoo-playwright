@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_overtime_payroll,Tùy chỉnh Xboss,models/hr_payslip_run.py:15,Không,-,overtime_plan_lines_count,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 305]

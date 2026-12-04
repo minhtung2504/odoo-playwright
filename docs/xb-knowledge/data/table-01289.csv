@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Đến ngày,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 146]
+Từ ngày,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 147]
+Đăng ký Đóng góp từ Lương,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 148]
+Kiểu Đăng ký Đóng góp từ Lương,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 149]
+Đóng góp bởi Nhân viên,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 150]
+Công ty Đóng góp,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 151]
+Nhân viên,Hệ thống điền,-,-,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 152]
+Trạng thái,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 153]

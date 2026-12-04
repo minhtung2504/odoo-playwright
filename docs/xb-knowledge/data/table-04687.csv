@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll_account_entry_analytic,Tùy chỉnh Xboss,models/hr_payslip_run.py:52,Không,-,-,-,-,2,Payable account was not configured for the company '%s'. Please do it in Accounting/Payroll Settings; Payable account was not configured for the company '%s'. Please do it in Accounting/Payroll Settin,gọi _get_accounting_date,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 397]

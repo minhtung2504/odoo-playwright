@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+action_survey_form,Surveys,"kanban,tree,form,activity",-,-,survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 757]
+survey_survey_action_appraisal,360 Feedback,"kanban,tree,activity,form","[('survey_type', '=', 'appraisal')]",{'default_survey_type': 'appraisal'},xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 758]
+action_survey_sop_form,Surveys,"kanban,tree,form","[('is_survey_sop', '=', True)]",{'create': False},cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 759]

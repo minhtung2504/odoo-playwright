@@ -1,0 +1,4 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`conditional`,`_compute_conditional`,Không,domain,xb_web_approval/models/web_approval.py:254,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 59]
+`can_validate`,`_compute_can_validate`,Không,"group_id, uid",xb_web_approval/models/web_approval.py:248,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 60]
+`entries_count`,`_compute_entries_count`,Không,entry_ids,xb_web_approval/models/web_approval.py:259,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 61]

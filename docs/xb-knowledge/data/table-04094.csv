@@ -1,0 +1,4 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`check_dates`,"date_from, date_to",The start date of the time off must be earlier than the end date.,resource/models/resource_calendar_leaves.py:74,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 81]
+`_check_compare_dates`,"date_from, date_to, calendar_id",Two public holidays cannot overlap each other for the same working hours.,hr_holidays/models/resource.py:15,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 82]
+`_unlink_if_has_payslips`,-,Could not remove the resource leave related to the time off '%s' while it is still referred by the payslip '%s'. Please cancel the payslip first.,xb_hr_payroll/models/resource_calendar_leave.py:9,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 83]

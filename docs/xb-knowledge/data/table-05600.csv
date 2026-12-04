@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+hr_resume_rule_employee,Resume: employee: read all,"[(1, '=', 1)]",['base.group_user'],"{'write': 'False', 'create': 'False', 'unlink': 'False'}",hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 154]
+hr_resume_rule_employee_hr_user,Resume: HR user: all,"[(1, '=', 1)]",['hr.group_hr_user'],-,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 155]
+hr_skills_rule_employee_update,Resume: employee: create/write/unlink own,"[('employee_id.user_id','=',user.id)]",['base.group_user'],{'read': 'False'},hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 156]
+hr_resume_line_comp_rule,Resume Line - Multi Company Rule,"[('company_id', 'in', company_ids + [False])]",-,-,cc1_hcm,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 157]

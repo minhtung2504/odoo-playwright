@@ -1,0 +1,5 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`owner_user_id`,`_compute_owner`,Có,employee_id,hr_maintenance/models/equipment.py:92,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 110]
+`user_id`,`_compute_user_id`,Có,"company_id, equipment_id",maintenance/models/maintenance.py:295,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 111]
+`maintenance_team_id`,`_compute_maintenance_team_id`,Có,"company_id, equipment_id",maintenance/models/maintenance.py:287,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 112]
+`recurring_maintenance`,`_compute_recurring_maintenance`,Có,maintenance_type,maintenance/models/maintenance.py:303,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 113]

@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 146]
+Mô tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 147]
+Tích cực,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 148]
+Trừ lương,Người dùng nhập,mặc định none,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 149]
+Tùy chọn,Người dùng nhập,mặc định fix_amount,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 150]
+Ngày,Người dùng nhập,-,Khi Tùy chọn là salary_day,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 151]
+Số tiền,Người dùng nhập,-,Khi Tùy chọn là fix_amount,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 152]
+Dựa trên,Người dùng nhập,-,Khi Tùy chọn là salary_day,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 153]
+Hành động,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 154]

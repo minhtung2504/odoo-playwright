@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 156]
+Cấu trúc lương,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 157]
+Công ty,Tự lấy,lấy từ Cấu trúc lương,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 158]
+Mã,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 159]
+Trình tự,Người dùng nhập,mặc định 5,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 160]
+Số lượng,Người dùng nhập,mặc định 1.0,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 161]
+Nhóm,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 162]
+Hiệu lực,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 163]
+Xuất hiện trong Phiếu lương,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 164]
+Ghi nhận đóng góp,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 165]
+Nhóm Ghi nhận đóng góp,Tự lấy,lấy từ Ghi nhận đóng góp,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 166]
+Miêu tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 167]

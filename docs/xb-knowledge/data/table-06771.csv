@@ -1,0 +1,8 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Purchase Order,`order_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,purchase.order,xb_account_ipc:9,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 25]
+Currency,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `order_id.currency_id`,-,xb_account_ipc:10,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 26]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `order_id.company_id`,-,xb_account_ipc:11,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 27]
+Journal Entries,`move_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,compute `_compute_move_ids` (lưu),account.move,xb_account_ipc:12,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 28]
+-,`amount_total`,Monetary,Tùy chỉnh Xboss,-,-,-,compute `_compute_amount_total` (lưu),-,xb_account_ipc:15,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 29]
+-,`actual_amount`,Monetary,Tùy chỉnh Xboss,-,-,-,compute `_compute_actual_amount` (lưu),-,xb_account_ipc:16,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 30]
+-,`amount_paid`,Monetary,Tùy chỉnh Xboss,-,-,-,compute `_compute_amount_paid` (lưu),-,xb_account_ipc:17,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_retention.md – dòng 31]

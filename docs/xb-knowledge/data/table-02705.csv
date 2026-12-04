@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign_extend,Tùy chỉnh Xboss,models/sign_request.py:50,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 152]
+2,cc1_hcm_payslip_report_mysign,Tùy chỉnh Xboss,models/sign_request.py:15,Có,0/2,-,-,-,-,Employee not found,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 153]
+3,xb_hr_contract_mysign,Tùy chỉnh Xboss,models/sign_request.py:46,Có,0/2,-,-,-,-,Employee not found,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 154]

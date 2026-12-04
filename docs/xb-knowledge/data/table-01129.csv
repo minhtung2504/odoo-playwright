@@ -1,0 +1,3 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Refuse Time Off,ẩn khi Trạng thái khác Xung đột hoặc không Ngày nghỉ,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 270]
+Approve Time Off,ẩn khi Trạng thái khác Xung đột hoặc không Ngày nghỉ hoặc Trạng thái là validate,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 271]

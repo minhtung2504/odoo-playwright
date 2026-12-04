@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Extract state,Người dùng nhập,mặc định No extract requested,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 132]
+Extract status,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 133]
+Can show the  send button,Tự tính,"tự tính từ Is In Extractable State, Extract state, Message main attachment id",-,Luôn sửa được,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 134]
+Is In Extractable State,Tự tính,tự tính (có lưu),-,Luôn sửa được,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 135]
+Extract State Processed,Tự tính,tự tính từ Extract state (có lưu),-,Luôn sửa được,[NGUỒN: docs/he_thong_cntt/models/extract_mixin.md – dòng 136]

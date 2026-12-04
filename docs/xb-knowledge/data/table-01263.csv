@@ -1,0 +1,5 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 487]
+Officer: Manage all requests,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 488]
+user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 489]
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 490]

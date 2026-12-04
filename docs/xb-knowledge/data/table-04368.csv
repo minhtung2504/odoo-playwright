@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+admin_region_payroll_contrib_comp_rule,Administrative Region Payroll Contribution,"[('company_id', 'in', company_ids + [False])]",-,-,xb_hr_payroll_administrative_region,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 127]

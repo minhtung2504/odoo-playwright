@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đến ngày,Date To,Chọn ngày kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 133]
+Từ ngày,Date From,Chọn ngày bắt đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 134]
+Đăng ký Đóng góp từ Lương,Payroll Contribution Register,Chọn đăng ký đóng góp từ lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 135]
+Kiểu Đăng ký Đóng góp từ Lương,Payroll Contribution Register Type,Chọn loại đóng góp từ lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 136]
+Đóng góp bởi Nhân viên,Employee Contribution,Chọn bản ghi đóng góp của nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 137]
+Công ty Đóng góp,Company Contribution,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 138]
+Nhân viên,Employee,Chọn nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 139]
+Trạng thái,State,Xem trạng thái bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contribution_analysis.md – dòng 140]

@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_company_consistency`,company_id,Rule %s belongs to %s while the route belongs to %s.,stock/models/stock_rule.py:111,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 95]

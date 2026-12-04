@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_xb_approval_request,Approval Requests,"kanban,tree,form",-,"{'create': 0, 'search_default_my_requests': 1}",xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2726]

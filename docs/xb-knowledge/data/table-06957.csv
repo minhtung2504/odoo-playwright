@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,odoo_job_costing_management,Tùy chỉnh Xboss,wizard/purchase_order.py:63,Không,-,-,tạo ?; tạo ?,-,2,-,gọi _prepare_purchase_order,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_wizard.md – dòng 51]

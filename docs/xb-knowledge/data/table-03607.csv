@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,mail,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 225]
+`base.group_system`,RWCD,mail,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 226]
+`project.group_project_manager`,RWCD,project,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 227]

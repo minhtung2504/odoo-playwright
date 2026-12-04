@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1711,Không,-,article_member_ids,-,-,2,You have to be editor on %(article_name)s to modify members permissions.; Only internal users are allowed to alter memberships.,"gọi _add_members,_desync_access_from_parents_values",[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 669]

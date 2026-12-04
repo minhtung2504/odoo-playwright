@@ -1,0 +1,4 @@
+key_or_index,json_value,source
+paused_at,"""2026-11-30T08:15:45""",[NGUỒN: docs/_plan/paused_model_tasks.json – root]
+ids,"[924, 923, 922, 921, 920, 919, 918, 917, 916, 915, 914, 913, 912, 911, 910, 909, 908, 907, 906, 905, 904, 903, 902, 901, 900, 899, 898, 897, 896, 895, 894]",[NGUỒN: docs/_plan/paused_model_tasks.json – root]
+note,"""Tạm dừng task viết doc model để ưu tiên báo cáo. Chạy tiếp: POST /api/retry {\""id\"": <id>} cho từng id.""",[NGUỒN: docs/_plan/paused_model_tasks.json – root]

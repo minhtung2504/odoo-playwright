@@ -1,0 +1,2 @@
+Mã,Phát hiện (lời nghiệp vụ),Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-SALE-01,Nút Xem dòng sản phẩm không hiển thị khi số lượng dòng sản phẩm bằng 0,Không có,Thấp,[Code],Không có,Giữ nguyên,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 385]

@@ -1,0 +1,6 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Trạng thái,"""Please validate the work entry with a work log""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 349]
+Lưu,"""You cannot change the work entry that has been verified by a work log""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 350]
+Lưu (ràng buộc cơ sở dữ liệu),"""Work entry must end. Please define an end date or a duration.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 351]
+Lưu (ràng buộc cơ sở dữ liệu),"""Starting time should be before end time.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 352]
+Lưu (ràng buộc cơ sở dữ liệu),"""Validated work entries cannot overlap""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_work_entry.md – dòng 353]

@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_kept_by`,kept_by,return_upon_termination,xb_employee_documents/models/employee_document.py:83,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 70]
+`_onchange_issued_by`,issued_by,place_of_issue,xb_employee_documents/models/employee_document.py:88,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 71]
+`_onchage_type_id`,type_id,"days_to_notify, kept_by, return_upon_termination",xb_employee_documents/models/employee_document.py:101,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 72]

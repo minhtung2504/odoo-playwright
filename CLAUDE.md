@@ -84,6 +84,13 @@ python -m odoo_playwright.ai_testgen serve                                    # 
 
 **MCP server.** `mcp_server.py`, run as `odoo-playwright-mcp`. `write_test` may only write `tests/**/test_*.py`, and `run_tests` only accepts variables in `ALLOWED_ENV_KEYS`. `mcp` is imported lazily so the helpers can be tested without it.
 
+## Business knowledge (docs/xb-knowledge/)
+
+- Start with `SKILL.md` and `AUDIT.md`. Search `data/model-index.csv` for the model, then read only that file under `sources/docs/`. Never load the whole folder.
+- `sources/docs/quy_trinh/` has end-to-end processes; `sources/docs/_tech/` has field names and constraints. If `sources/` is missing, the copy is incomplete: extract it again from the export ZIP.
+- Most files are unapproved drafts. Cite the source path and section for each expected result. Keep contradictions marked; do not pick a side.
+- What the app does today is an observation, not the expected result. Record the two separately.
+
 ## Gotchas
 
 - `ui.page` is the Playwright page and hides the `page(name)` method. Use `OdooPage(ui, "Sales")` or `AsyncOdooPage`.

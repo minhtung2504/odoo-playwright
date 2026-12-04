@@ -1,0 +1,12 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 42]
+`currency_id`,related,company_id.currency_id,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 43]
+`date_from`,default_get,-,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 44]
+`date_from`,onchange,['date_from'],xb_stock_costprice onchange_date_from,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 45]
+`date_from`,onchange,['date_to'],xb_stock_costprice onchange_date_to,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 46]
+`date_to`,default_get,-,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 47]
+`date_to`,onchange,['date_from'],xb_stock_costprice onchange_date_from,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 48]
+`date_to`,onchange,['date_to'],xb_stock_costprice onchange_date_to,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 49]
+`mode`,field_default,all,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 50]
+`period`,field_default,lambda self: self.env.user.company_id.period,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 51]
+`warehouse_ids`,onchange,['company_id'],xb_stock_costprice onchange_company_id,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 52]

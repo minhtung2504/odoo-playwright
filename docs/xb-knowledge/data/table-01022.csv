@@ -1,0 +1,11 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Nhập tên của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 147]
+Năm,Year,Chọn năm của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 148]
+Tháng,Month,Chọn tháng của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 149]
+Chu kỳ,Period,Chọn chu kỳ của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 150]
+Tiền tệ,Currency Id,Chọn loại tiền tệ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 151]
+Công ty,Company,Chọn công ty quản lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 152]
+Kiểu cấu trúc lương,Salary Structure Type,Chọn kiểu cấu trúc lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 153]
+Cấu trúc lương,Salary Structure,Chọn cấu trúc lương áp dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 154]
+Lương nhập ngoài,Input Salary,Chọn quy tắc tính lương nhập ngoài.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 155]
+Dòng,Lines,Nhập các dòng dữ liệu chi tiết.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 156]

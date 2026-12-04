@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Nháp,Chứng từ đang trong quá trình soạn thảo.,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 243]
+Đã chốt,-,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 244]
+Đã xác thực,Chứng từ đã được hệ thống hoặc người dùng xác thực.,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 245]
+Đã hủy,<tool_response/>{,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 246]

@@ -1,0 +1,6 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 546]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 547]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 548]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 549]
+`xb_document_storage.group_document_storage_user`,Storage User,xb_document_storage.group_document_storage_dest_location,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 550]

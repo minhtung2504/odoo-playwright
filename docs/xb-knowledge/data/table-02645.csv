@@ -1,0 +1,11 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`snapshots_count`,`_compute_snapshots_count`,Không,snapshot_ids,oi_risk_management/models/risk.py:76,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 97]
+`description`,`_compute_description`,Không,"name, main_cause, consequences",oi_risk_management/models/risk.py:89,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 98]
+`severity_line_id`,`_compute_severity_line_id`,Có,risk_evaluation_line_ids,oi_risk_management/models/risk.py:173,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 99]
+`likelihood_line_id`,`_compute_likelihood_line_id`,Có,risk_evaluation_line_ids,oi_risk_management/models/risk.py:178,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 100]
+`control_effectiveness_risk_criteria_ids`,`_compute_control_effectiveness_risk_criteria_ids`,Không,-,oi_risk_management/models/risk.py:141,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 101]
+`inherent_risk_total_score`,`_compute_inherent_risk_total_score`,Có,risk_evaluation_line_ids.inherent_risk,oi_risk_management/models/risk.py:200,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 102]
+`current_risk_total_score`,`_compute_current_risk_total_score`,Có,risk_evaluation_line_ids.current_risk,oi_risk_management/models/risk.py:204,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 103]
+`residual_risk_total_score`,`_compute_residual_risk_total_score`,Có,risk_evaluation_line_ids.residual_risk,oi_risk_management/models/risk.py:208,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 104]
+`main_risk_total_score`,`_compute_main_risk_total_score`,Có,"risk_evaluation_line_ids.inherent_risk, risk_evaluation_line_ids.current_risk, risk_evaluation_line_ids.residual_risk",oi_risk_management/models/risk.py:213,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 105]
+`is_assessment_complete`,`_compute_is_assessment_complete`,Không,"severity_line_id.inherent_risk, severity_line_id.current_risk, severity_line_id.residual_risk, likelihood_line_id.inherent_risk, likelihood_line_id.current_risk, likelihood_line_id.residual_risk, cont",oi_risk_management/models/risk.py:151,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 106]

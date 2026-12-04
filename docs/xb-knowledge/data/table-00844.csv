@@ -1,0 +1,12 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Ngày bắt đầu, Ngày Kết thúc, Nhân viên","""An employee already created overtime plan which overlaps with this period:%s""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 513]
+"Lưu thay đổi Ngày bắt đầu, Ngày Kết thúc, Nhân viên","""You've already created overtime plan which overlaps with this period: %s """,[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 514]
+Lưu thay đổi Dòng Kế hoạch,"""This modification is not allowed in the current state.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 515]
+Bấm nút Validate,"""Overtime Plan must be confirmed in order to approve it.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 516]
+Bấm nút Refuse,"""Overtime Plan must be confirmed or validated in order to refuse it.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 517]
+Bấm nút Mark as Draft,"""Overtime Plan state must be ""Refused"" or ""To Approve"" in order to be reset to draft.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 518]
+Lưu (ràng buộc cơ sở dữ liệu),"""The employee, department, company or employee category of this plan is missing. Please make sure that your user login is linked to an employee.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 519]
+Lưu (ràng buộc cơ sở dữ liệu),"""The Start Time must be anterior to the End Time.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 520]
+Lưu (ràng buộc cơ sở dữ liệu),"""The Start Time must be greater than or equal to 0 and less than 24.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 521]
+Lưu (ràng buộc cơ sở dữ liệu),"""The End Time must be greater than 0 and less than or equal to 24.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 522]
+Lưu (ràng buộc cơ sở dữ liệu),"""The Start Date must be anterior to the End Date.""",[?],[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 523]

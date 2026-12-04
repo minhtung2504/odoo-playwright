@@ -1,0 +1,12 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Nháp,Đã công bố,Publish & Send,Administrator,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 108]
+Nháp,Đã công bố,Send,Administrator,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 109]
+Nháp,Đã công bố,Send,Administrator,Nếu không có nhân viên hoặc nhân viên không có email công việc [Code],[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 110]
+Nháp,Nháp,Reset to Draft,Administrator,Trạng thái là Nháp hoặc Loại là material,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 111]
+-,-,I Take It,planning manager,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 112]
+-,-,Ask To Switch,planning manager,Không Có phải ca này được giao cho người dùng hiện tại hoặc Có phải ca này ở quá khứ không? hoặc Đã có yêu cầu đổi sang ca làm việc này chưa? hoặc Cho phép nhân viên tự bỏ phân ca,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 113]
+-,-,Cancel Switch,planning manager,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 114]
+-,-,I Am Unavailable,-,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 115]
+-,-,Auto Plan,Administrator,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 116]
+-,-,Xem các chỗ bị trùng,-,Các chỗ bị trùng là 0,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 117]
+-,-,Xóa,Administrator,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 118]

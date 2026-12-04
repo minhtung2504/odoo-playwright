@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_document.py:537,Không,-,is_primary,-,-,-,Primary document cannot be changed while the request is waiting for signature or completed.; Document not found on this request.,gọi _can_change_primary_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2601]

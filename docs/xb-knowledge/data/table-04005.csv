@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_rule.py:213,Không,-,-,-,-,3,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 126]
+2,xb_stock_inter_transfer,Tùy chỉnh Xboss,models/stock_rule.py:9,Có,0/2,res_origin_move_id,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 127]

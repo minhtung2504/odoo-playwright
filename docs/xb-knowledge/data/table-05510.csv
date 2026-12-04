@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+hr_discipline_action_open_view,Disciplines,"kanban,tree,pivot,graph,form","[('employee_id', '!=', False)]",-,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 216]

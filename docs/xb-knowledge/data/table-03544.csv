@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+my_tickets_menu,My Tickets,xb_helpdesk.ticket_menu,-,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 425]
+all_tickets_menu,All Tickets,xb_helpdesk.ticket_menu,xb_helpdesk.group_helpdesk_admin,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 426]

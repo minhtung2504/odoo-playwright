@@ -1,0 +1,9 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,related,payroll_contribution_type_id.company_id,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 39]
+`country_id`,related,administrative_region_id.country_id,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 40]
+`currency_id`,related,company_id.currency_id,-,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 41]
+`max_contribution_base`,field_default,-,xb_hr_payroll_administrative_region,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 42]
+`max_contribution_company`,field_default,-,xb_hr_payroll_administrative_region,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 43]
+`max_contribution_employee`,field_default,-,xb_hr_payroll_administrative_region,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 44]
+`min_contribution_base`,field_default,-,xb_hr_payroll_administrative_region,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 45]
+`min_contribution_base`,compute,['administrative_region_id.minimum_wage'],xb_hr_payroll_administrative_region,[NGUỒN: docs/_tech/nhan_su_luong/admin_region_payroll_contrib.md – dòng 46]

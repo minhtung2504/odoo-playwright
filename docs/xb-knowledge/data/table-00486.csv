@@ -1,0 +1,11 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+No.,No.,`t-out=line_index + 1`,Số thứ tự của dòng.,Lấy chỉ số của dòng trong vòng lặp cộng 1.,Số thứ tự (line_index),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 81]
+Employee,Employee,`t-field=line.employee_id ; t-out=line.employee_id.department_id.name`,Tên phòng ban của nhân viên.,Lấy tên phòng ban của nhân viên.,Tên phòng ban của nhân viên (employee_id.department_id.name),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 82]
+Paid by department,Paid by department,`t-field=line.department_id`,Phòng ban chi trả.,Lấy giá trị của trường Phòng ban chi trả.,Phòng ban chi trả (department_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 83]
+Method,Method,`t-field=line.trip_travel_method_id`,Phương thức di chuyển.,Lấy giá trị của trường Phương thức di chuyển.,Phương thức di chuyển (trip_travel_method_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 84]
+Stay,Stay,`t-field=line.trip_stay_method_id`,Cho biết phương thức lưu trú.,Lấy giá trị từ trường trip_stay_method_id.,Phương thức lưu trú (trip_stay_method_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 85]
+Travel / Return,Travel / Return,`t-field=line.date_from ; t-field=line.date_to`,[?],[?],[?],[?],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 86]
+Approved by(Director/Chief),Approved by(Director/Chief),-,[?],[?],[?],[?],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 87]
+Confirm expense-sharing(Department Manager),Confirm expense-sharing(Department Manager),-,[?],[?],[?],[?],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 88]
+Review by(Department Manager),Review by(Department Manager),-,Người duyệt cho biết thông tin người soát xét.,Lấy từ trường tên của người soát xét.,Người soát xét (department_manager_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 89]
+Requester,Requester,-,Người yêu cầu cho biết thông tin người yêu cầu.,Lấy từ trường tên của người yêu cầu.,Người yêu cầu (user_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/in_phieu_de_xuat_cong_tac.md – dòng 90]

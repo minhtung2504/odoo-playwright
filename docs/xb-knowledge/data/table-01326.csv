@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Lý do,Reason,Ghi lại lý do của yêu cầu.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 140]
+Công ty,Company,Xác định công ty quản lý.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 141]
+Giờ làm việc,Working Hours,Chọn khung giờ làm việc.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 142]
+Ngày bắt đầu,Start Date,Chọn ngày bắt đầu.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 143]
+Ngày kết thúc,End Date,Chọn ngày kết thúc.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 144]
+Tài nguyên,Resource,Chọn tài nguyên hoặc nhân sự.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 145]
+Ngày nghỉ lễ,Holiday,Đánh dấu là ngày nghỉ lễ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 146]
+Thời gian làm việc,Working Period?,Xác nhận thời gian làm việc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 147]
+Đơn nghỉ phép,Time Off Request,Chọn đơn nghỉ phép.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 148]
+Loại công việc,Work Entry Type,Chọn loại công việc.,Chuẩn Odoo,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 149]
+Ngày lễ,Public Holiday,Chọn ngày lễ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 150]

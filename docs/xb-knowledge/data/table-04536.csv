@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_hr_payroll/report/report_contribution_register.py:12 _get_payslip_lines,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/nhan_su_luong/report_xb_hr_payroll_report_contributionregister.md – dòng 89]

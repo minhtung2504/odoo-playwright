@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals_configuration,Tùy chỉnh Xboss,models/multi_approval.py:79,Không,-,-,-,-,1,-,"gọi finalize_related_document,get_next_move",[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 923]

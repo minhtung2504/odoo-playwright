@@ -1,0 +1,9 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 46]
+`can_validate`,compute,"['group_id', 'uid']",xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 47]
+`chart_id`,button_context,id,xb_web_approval %(action_approval_entry_action)d,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 48]
+`conditional`,compute,['domain'],xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 49]
+`entries_count`,compute,['entry_ids'],xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 50]
+`group_id`,field_default,lambda s: s._default_group_id(),xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 51]
+`model_name`,related,model_id.model,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 52]
+`notification_order`,field_default,1,xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 53]

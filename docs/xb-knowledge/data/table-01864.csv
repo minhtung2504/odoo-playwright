@@ -1,0 +1,3 @@
+id,name,interval,active,code,module,source
+cron_update_subscription_status,Subscription: Update Subscription Status,1 hours,True,model._cron_update_subscription_status(),xb_sale_subscription,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2498]
+cron_alert_before_close_subscription,Subscription: Alert Before Close Subscription,1 days,True,model._cron_alert_user_before_close_subscription(),xb_sale_subscription,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2499]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:257,Không,-,account_enabled_tax_country_ids,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1183]

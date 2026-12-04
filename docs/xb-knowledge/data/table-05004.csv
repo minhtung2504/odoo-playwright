@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 93]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 94]
+`xb_hr_discipline.group_hr_discipline_user`,Hr Discipline User,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 95]
+`xb_hr_discipline.group_hr_discipline_manager`,Hr Discipline Manager,xb_hr_discipline.group_hr_discipline_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 96]

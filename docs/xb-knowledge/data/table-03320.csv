@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_appointment,Tùy chỉnh Xboss,models/appointment_appointment.py:189,Không,-,-,-,-,-,-,"ref xb_appointment.mail_template_appointment_cancellation,xb_appointment.appointment_cancel_form_view; mở appointment.cancel",[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 321]

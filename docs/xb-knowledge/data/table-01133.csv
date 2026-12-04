@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Nhập tên của bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 132]
+Mô tả,Description,Nhập mô tả chi tiết cho bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 133]
+Tích cực,Active,Đánh dấu bản ghi đang hoạt động.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 134]
+Trừ lương,Salary Adjustment,Chọn loại hình trừ lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 135]
+Tùy chọn,Option,Chọn phương án điều chỉnh.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 136]
+Ngày,Days,Nhập số ngày trừ lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 137]
+Số tiền,Amount,Nhập số tiền trừ lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 138]
+Dựa trên,Based On,Chọn căn cứ để tính toán.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 139]
+Hành động,Action,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_corrective_action.md – dòng 140]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 93]
+`hr_holidays.group_hr_holidays_manager`,RWCD,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 94]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,populate/stock.py:82,Có,0/13,"location_id, storage_category_id, usage",-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 250]

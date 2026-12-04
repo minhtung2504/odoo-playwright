@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Chuẩn bị ghi đè,True,-,-,-,-,hr_skills:12,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 28]
+Skills,`skill_ids`,One2many,Chuẩn Odoo,-,-,-,-,hr.skill,hr_skills:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 29]
+Levels,`skill_level_ids`,One2many,Chuẩn Odoo,-,-,-,-,hr.skill.level,hr_skills:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 30]
+Description Entries,`hr_skill_description_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,hr.skill.description,xb_hr_skill_framework:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 31]
+Description Entries Count,`hr_skill_descriptions_count`,Integer,Tùy chỉnh Xboss,-,-,-,compute `_compute_hr_skill_descriptions_count`,-,xb_hr_skill_framework:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 32]
+Active,`active`,Boolean,Tùy chỉnh Xboss,-,-,True,-,-,xb_hr_skill_framework:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 33]
+Archived Skill Count,`archived_skill_count`,Integer,Tùy chỉnh Xboss,-,-,-,compute `_compute_archived_skill_count`,-,xb_hr_skill_framework:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 34]
+Group,`skill_type_group`,Selection,Tùy chỉnh Xboss,True,-,other,-,`computer` = Computer; `language` = Language; `other` = Other,cc1_hcm_recruitment:7,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 35]

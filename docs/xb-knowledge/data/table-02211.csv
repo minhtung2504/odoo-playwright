@@ -1,0 +1,3 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+cc1_account_accountant,models/res_company.py:52,`AccountResCompanyBase`,`_validate_fiscalyear_lock`,`_validate_fiscalyear_lock`,res.company,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2696]
+cc1_account_accountant,models/res_company.py:53,`AccountResCompanyBase`,`_get_user_fiscal_lock_date`,`_get_user_fiscal_lock_date`,res.company,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2697]

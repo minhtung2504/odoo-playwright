@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+material_purchase_requisition_comp_rule,Muterial Purchase Requisition multi-company,"['|',('company_id','=',False),('company_id','in', company_ids)]",-,-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 712]
+purchase_requisition_own_rule,Employee Material Purchase Requistion Own,"[('employee_id.user_id','=',user.id)]",['base.group_user'],-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 713]
+purchase_requisition_all_rule,Material Purcahse Requisitions All,"[(1,'=',1)]","['material_purchase_requisitions.group_purchase_requisition_user', 'purchase.group_purchase_user', 'material_purchase_requisitions.group_purchase_requisition_department']",-,material_purchase_requisitions,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 714]
+rule_mpr_portal_subcontractor,MPR Portal: Subcontractor,"[('subcontractor_id', 'child_of', [user.commercial_partner_id.id])]",['base.group_portal'],-,mpr_portal,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 715]

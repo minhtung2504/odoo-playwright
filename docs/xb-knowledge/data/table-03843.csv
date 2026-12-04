@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_stock_equipment/models/maintenance_request.py:7,Trường lot_id không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 373]
+field_not_on_view,Thấp,asset_mro_maintenance_management/models/maintenance_request.py:26,Trường joborder_id không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 374]
+field_not_on_view,Thấp,asset_mro_maintenance_management/models/maintenance_request.py:73,Trường picking_type_id không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 375]
+overrides_core,Thông tin,asset_mro_maintenance_management/models/maintenance_request.py:212 create,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 376]
+overrides_core,Thông tin,asset_mro_maintenance_management/models/maintenance_request.py:80 write,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 377]

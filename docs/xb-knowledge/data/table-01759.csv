@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_management,Chuẩn Odoo,models/sale_order.py:132,Không,-,-,-,-,-,-,gọi _onchange_sale_order_template_id,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 1832]

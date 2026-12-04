@@ -1,0 +1,3 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_hr_employee_advance/wizards/advance_approval_request.py:10 default_get,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/advance_approval_request.md – dòng 106]
+sudo,Trung bình,xb_hr_employee_advance/wizards/advance_approval_request.py:37 action_submit,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/advance_approval_request.md – dòng 107]

@@ -1,0 +1,6 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`employee_ids`,default_get,-,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 36]
+`employee_ids`,compute,"['start_datetime', 'end_datetime']",xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 37]
+`employees_no_email`,compute,['employee_ids'],xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 38]
+`include_unassigned`,field_default,True,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 39]
+`slot_ids`,compute,"['start_datetime', 'end_datetime']",xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 40]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_planning,Tùy chỉnh Xboss,wizard/planning_send.py:68,Không,-,-,-,-,-,-,ref xb_planning.employee_no_email_list_wizard; mở planning.send; gọi action_send,[NGUỒN: docs/_tech/nhan_su_luong/planning_send.md – dòng 98]

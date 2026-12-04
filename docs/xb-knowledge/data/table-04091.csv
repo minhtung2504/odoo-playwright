@@ -1,0 +1,11 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`calendar_id`,action_context,active_id,resource resource_calendar_leaves_action_from_calendar,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 52]
+`calendar_id`,action_context,active_id,resource resource_calendar_closing_days,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 53]
+`calendar_id`,action_context,active_id,resource resource_calendar_resources_leaves,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 54]
+`calendar_id`,action_context,active_id,hr_holidays resource_calendar_global_leaves_action_from_calendar,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 55]
+`calendar_id`,compute,['resource_id.calendar_id'],hr_contract,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 56]
+`company_id`,field_default,lambda self: self.env.company,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 57]
+`company_id`,compute,['calendar_id'],resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 58]
+`date_to`,compute,['date_from'],resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 59]
+`is_working_day`,field_default,-,xb_resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 60]
+`time_type`,field_default,leave,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 61]

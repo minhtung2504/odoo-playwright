@@ -1,0 +1,2 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+YẾU TỐ ĐÁNH GIÁ,-,`line[1] or ''`,Cho biết yếu tố đánh giá.,Lấy giá trị từ dòng dữ liệu.,Yếu tố đánh giá (line[1]),[Code],[NGUỒN: docs/nhan_su_luong/reports/phieu_danh_gia_phong_van.md – dòng 50]

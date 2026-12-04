@@ -1,0 +1,7 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 143]
+Quốc gia,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 144]
+Tỉnh,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 145]
+Quận/Huyện,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 146]
+Phường/Xã,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 147]
+Đường,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_hospital.md – dòng 148]

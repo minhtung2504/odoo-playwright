@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_equipment_allocation,Tùy chỉnh Xboss,models/equipment_allocation.py:162,Không,-,"request_status, assign_date, department_id, employee_id, equipment_assign_to",-,-,-,"This equipment is not available. If it already allocated somewhere else, please check the equipment allocation history and return the equipment first.",-,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 118]

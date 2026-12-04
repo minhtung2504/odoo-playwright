@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_dept_comp_rule,Department multi company rule,"[('company_id', 'in', company_ids + [False])]",-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 512]

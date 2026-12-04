@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_action_approval_rule,Action Approval Rules,base.next_id_2,base.group_system,xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 257]

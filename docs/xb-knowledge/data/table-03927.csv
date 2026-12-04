@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:575,Không,-,-,-,-,-,-,gọi _format_routename,[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 387]

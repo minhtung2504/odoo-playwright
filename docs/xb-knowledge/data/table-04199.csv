@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_recruitment_survey,Chuẩn Odoo,models/hr_job.py:18,Không,-,survey_id,tạo survey.survey,-,-,-,gọi write,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 457]

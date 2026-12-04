@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm,`action_confirm`,object,state != 'draft',-,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 100]
+Done,`action_done`,object,state != 'confirm',-,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 101]
+Reset to Draft,`action_draft`,object,state != 'cancel',xb_appointment.appointment_group_admin,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 102]
+Cancel,`action_wizard_cancel`,object,"state not in ('draft', 'confirm')",-,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 103]
+Reset to Draft,`action_draft`,object,"state not in ('done', 'confirm')",xb_appointment.appointment_group_admin,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 104]
+Meetings,`action_open_meeting`,object,-,-,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 105]

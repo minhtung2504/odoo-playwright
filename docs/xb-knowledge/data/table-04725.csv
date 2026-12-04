@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_employee_documents,Tùy chỉnh Xboss,define,models/employee_document.py:6,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 19]
+cc1_hcm_document,Tùy chỉnh Xboss,extend,models/employee_document.py:6,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 20]
+cc1_hcm_recruitment,Tùy chỉnh Xboss,extend,models/employee_document.py:5,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 21]

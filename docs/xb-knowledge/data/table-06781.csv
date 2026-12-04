@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+deliverable_payment_plan,Tùy chỉnh Xboss,define,models/payment_plan.py:74,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 16]
+hotfix_xb_website_cons_kpi_dashboard_04,Tùy chỉnh Xboss,extend,models/deliverable_payment_plan.py:4,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 17]
+hotfix_deliverable_payment_plan_01,Tùy chỉnh Xboss,extend,models/deliverable_payment_plan.py:4,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 18]

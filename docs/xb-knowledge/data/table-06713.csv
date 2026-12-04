@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_project_audit,Tùy chỉnh Xboss,models/project_audit_plan.py:271,Không,-,bod_representative_ids_domain,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 154]

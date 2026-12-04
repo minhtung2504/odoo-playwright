@@ -1,0 +1,4 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`partner_id`,`_compute_partner`,Có,"type, customer_contract_id.partner_id, subcontractor_contract_id.partner_id",deliverable_payment_plan/models/payment_plan.py:150,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 64]
+`total_project_amount`,`_compute_total_project_amount`,Có,"type, customer_contract_id.amount_total, subcontractor_contract_id.amount_total",deliverable_payment_plan/models/payment_plan.py:160,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 65]
+`currency_id`,`_compute_currency_id`,Có,"type, customer_contract_id.currency_id, subcontractor_contract_id.currency_id",deliverable_payment_plan/models/payment_plan.py:170,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 66]

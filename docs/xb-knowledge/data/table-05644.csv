@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_hr_payroll/report/payslip_personal_income_tax_analysis.py:83 init,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 119]
+field_not_on_view,Thấp,xb_hr_payroll/report/payslip_personal_income_tax_analysis.py:16,Trường upper_base không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 120]
+field_not_on_view,Thấp,xb_hr_payroll/report/payslip_personal_income_tax_analysis.py:17,Trường rate không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 121]
+field_not_on_view,Thấp,xb_hr_payroll/report/payslip_personal_income_tax_analysis.py:19,Trường gross_salary không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 122]
+field_not_on_view,Thấp,xb_hr_payroll/report/payslip_personal_income_tax_analysis.py:20,Trường personal_tax_rule_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 123]
+field_not_on_view,Thấp,xb_hr_payroll/report/payslip_personal_income_tax_analysis.py:22,Trường personal_tax_rule_escalation_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax_analysis.md – dòng 124]

@@ -1,0 +1,6 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+CMND/CCCD,Chứng minh nhân dân hoặc Căn cước công dân,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 168]
+Hộ chiếu,-,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 169]
+Hợp đồng Lao động,Hợp đồng lao động,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 170]
+Tài liệu xã hội,Tần tài liệu xã trị,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 171]
+Khác,Các loại tài liệu khác,[NGUỒN: docs/nhan_su_luong/models/employee_document_type.md – dòng 172]

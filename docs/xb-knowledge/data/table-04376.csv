@@ -1,0 +1,8 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Apply,`apply_employees`,object,-,-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 97]
+Generate Lines,`generate_lines`,object,state not in ['draft'],-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 98]
+Submit,`action_submit`,object,state not in ['draft'],-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 99]
+Confirm,`action_confirm`,object,state not in ['to_confirm'],-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 100]
+Approve,`action_approve`,object,state not in ['to_approve'],-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 101]
+Cancel,`action_cancel`,object,"state not in ['to_confirm','to_approve','validate']",-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 102]
+Set to Draft,`action_draft`,object,"state not in ['to_confirm','cancel']",-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 103]

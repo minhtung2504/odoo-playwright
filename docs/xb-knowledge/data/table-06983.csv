@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 103]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 104]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 105]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 106]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 107]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 108]

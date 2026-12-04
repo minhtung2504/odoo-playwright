@@ -1,0 +1,9 @@
+Thành phần,Quan hệ,Ghi chú,source
+Phòng ban cấp dưới,Danh sách dòng con của chứng từ,Bộ phận,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 433]
+Thành viên,Danh sách dòng con của chứng từ,Nhân viên,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 434]
+Tuyển dụng,Danh sách dòng con của chứng từ,Chức vụ,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 435]
+Kế hoạch,Danh sách dòng con của chứng từ,Kế hoạch hoạt động,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 436]
+Cấp bậc,Danh sách dòng con của chứng từ,Cấp bậc nhân viên,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 437]
+Vai trò,Danh sách dòng con của chứng từ,Vai trò NS,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 438]
+Chức danh,Danh sách dòng con của chứng từ,Chức danh NS,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 439]
+Đối tác đăng ký theo phòng ban,Danh sách dòng con của chứng từ,Khớp Phòng ban và Đối tác đăng ký đóng góp,[NGUỒN: docs/nhan_su_luong/models/nen_hr_department.md – dòng 440]

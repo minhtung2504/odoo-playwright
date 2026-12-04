@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 338]
+`group_equipment_manager`,RWCD,maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 339]

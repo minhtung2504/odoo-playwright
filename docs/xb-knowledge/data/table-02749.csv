@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:354,Không,-,state,-,-,1,This sign request cannot be refused,"activity_unlink; gọi _check_senders_validity,_send_refused_mail,write",[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 443]

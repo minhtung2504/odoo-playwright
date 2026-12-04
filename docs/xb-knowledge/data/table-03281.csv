@@ -1,0 +1,4 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:748,Trường mail_activity_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_request.md – dòng 91]
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:750,Trường rule_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_request.md – dòng 92]
+field_not_on_view,Thấp,xb_web_approval/models/web_approval.py:752,Trường res_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/action_approval_request.md – dòng 93]

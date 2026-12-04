@@ -1,0 +1,3 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_print_pa_progress_report,PA Progress Report,controller,pa_progress_report,-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 810]
+action_report_print_pa_result_summary,PA Result Summary,controller,pa_result_summary,-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 811]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_location.py:172,Không,-,-,-,-,-,"Another parent/sub replenish location %s exists, if you wish to change it, uncheck it first",-,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 158]

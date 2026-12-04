@@ -1,0 +1,3 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_goal_tag.md – dòng 113]
+Màu sắc,Người dùng nhập,mặc định _get_default_color,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal_goal_tag.md – dòng 114]

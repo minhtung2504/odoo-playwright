@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_linkedin_recruitment,Tùy chỉnh Xboss,models/hr_job.py:101,Không,-,"like_comment, post_commands, post_likes",tạo linkedin.comments,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 530]

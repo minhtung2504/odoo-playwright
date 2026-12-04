@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_cons_kpi_data,Tùy chỉnh Xboss,models/kpi_opening.py:96,Không,-,-,-,-,-,The opening month %(month)s/%(year)s is in the future. Select %(cur_month)s/%(cur_year)s or an earlier month.,-,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 96]

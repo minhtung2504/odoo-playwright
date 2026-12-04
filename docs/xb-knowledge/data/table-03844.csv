@@ -1,0 +1,11 @@
+Module,Nguồn,Kiểu,File:dòng,source
+stock,Chuẩn Odoo,define,models/stock_location.py:15,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 18]
+stock,Chuẩn Odoo,extend,populate/stock.py:76,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 19]
+stock_account,Chuẩn Odoo,extend,models/stock_location.py:7,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 20]
+stock_no_negative,Tùy chỉnh Xboss,extend,models/stock_location.py:8,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 21]
+xb_stock,Tùy chỉnh Xboss,extend,models/stock_location.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 22]
+xb_foreign_trade,Tùy chỉnh Xboss,extend,models/stock_location.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 23]
+xb_stock_asset,Tùy chỉnh Xboss,extend,models/stock_location.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 24]
+xb_account_asset_tool,Tùy chỉnh Xboss,extend,models/stock_location.py:5,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 25]
+xb_stock_account,Tùy chỉnh Xboss,extend,models/stock_location.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 26]
+xb_stock_costprice,Tùy chỉnh Xboss,extend,models/stock_location.py:7,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 27]

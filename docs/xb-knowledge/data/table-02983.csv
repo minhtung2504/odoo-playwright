@@ -1,0 +1,6 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_knowledge,Tùy chỉnh Xboss,define,models/knowledge_article.py:26,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 19]
+xb_knowledge,Tùy chỉnh Xboss,extend,populate/knowledge_article.py:10,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 20]
+ai_knowledge,Tùy chỉnh Xboss,extend,models/knowledge_article.py:4,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 21]
+xb_knowledge_multicompany,Tùy chỉnh Xboss,extend,models/knowledge_article.py:7,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 22]
+xb_website_knowledge,Tùy chỉnh Xboss,extend,models/knowledge_article.py:8,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 23]

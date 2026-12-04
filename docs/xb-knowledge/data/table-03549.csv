@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 477]
+`base.group_portal`,Portal,-,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 478]
+`base.base.group_portal`,-,-,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 479]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 480]
+`xb_helpdesk.group_helpdesk_user`,User,base.group_user,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 481]
+`xb_helpdesk.group_helpdesk_admin`,Administrator,group_helpdesk_user,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 482]

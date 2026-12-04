@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+res_company_rule_portal,company rule portal,"[('id','in', company_ids)]",['base.group_portal'],-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2752]
+res_company_rule_employee,company rule employee,"[('id','in', company_ids)]",['base.group_user'],-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2753]
+res_company_rule_public,company rule public,"[('id','in', company_ids)]",['base.group_public'],-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2754]
+res_company_rule_erp_manager,company rule erp manager,"[(1,'=',1)]",['base.group_erp_manager'],-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2755]

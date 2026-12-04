@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Create Sale Order,ẩn khi State khác Open,-,-,có,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 285]
+To Draft,"ẩn khi State không thuộc [Expired, Hoàn tất (tất toán)]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 286]
+Cancel,ẩn khi State khác Open,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 287]
+Confirm,ẩn khi State khác Draft,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 288]
+action_view_sale_orders,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 289]
+action_view_sale_blanket_order_line,ẩn khi không Sale Blanket Order Line count,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 290]

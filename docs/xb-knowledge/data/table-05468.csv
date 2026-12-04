@@ -1,0 +1,9 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,hr_work_entry,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 48]
+`color`,field_default,-,hr_work_entry,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 49]
+`is_leave`,field_default,-,hr_work_entry_contract,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 50]
+`is_night_shift`,field_default,-,xb_hr_work_entry_contract_planning,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 51]
+`is_overtime`,field_default,-,xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 52]
+`is_unpaid`,compute,['leave_type_ids'],xb_hr_work_entry_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 53]
+`rate`,field_default,1.0,xb_hr_work_entry,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 54]
+`sequence`,field_default,25,hr_work_entry,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 55]

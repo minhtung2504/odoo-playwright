@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_employee_advance,Tùy chỉnh Xboss,wizards/advance_approval_request.py:37,Không,-,approval_id,tạo viin.approval.request,-,1,All employee advances must belong to the same employee: %s; Cannot submit the Advance Request '%s' when it does not have any advance lines.; Cannot submit the Advance Request '%s' that has been linked,gọi _prepare_approval_request_vals,[NGUỒN: docs/_tech/nhan_su_luong/advance_approval_request.md – dòng 53]

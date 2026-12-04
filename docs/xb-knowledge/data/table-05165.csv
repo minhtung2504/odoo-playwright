@@ -1,0 +1,5 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Code,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_overtime:8,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 24]
+Pay Rate,`pay_rate`,Float,Tùy chỉnh Xboss,True,-,100.0,-,-,xb_hr_overtime:9,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 25]
+Holiday,`holiday`,Boolean,Tùy chỉnh Xboss,-,-,False,-,-,xb_hr_overtime:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 26]
+Work Entry Type,`work_entry_type_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,hr.work.entry.type,xb_hr_overtime:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 27]

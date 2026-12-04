@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-063,Trường Signature src không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/survey_user_input_line.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 309]
+HT-NS-064,Trường Địa chỉ không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/survey_user_input_line.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 310]

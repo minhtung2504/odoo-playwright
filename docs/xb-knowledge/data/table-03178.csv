@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 651]
+`group_approval_officer`,R---,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 652]
+`group_approval_admin`,RWCD,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 653]

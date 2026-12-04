@@ -1,0 +1,8 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`state`,`_compute_state`,Có,"stage_id, stage_id.related_state",xb_project_audit/models/project_audit_plan.py:254,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 86]
+`department_ids`,`_compute_department_ids`,Có,auditor_ids,xb_project_audit/models/project_audit_plan.py:266,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 87]
+`bod_representative_ids_domain`,`_compute_bod_representative_ids_domain`,Không,"project_id.user_id, project_id.members",xb_project_audit/models/project_audit_plan.py:271,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 88]
+`audit_start_date`,`_compute_audit_dates`,Có,"audit_ids.start_date, audit_ids.end_date",xb_project_audit/models/project_audit_plan.py:245,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 89]
+`audit_end_date`,`_compute_audit_dates`,Có,"audit_ids.start_date, audit_ids.end_date",xb_project_audit/models/project_audit_plan.py:245,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 90]
+`progress`,`_compute_progress_and_color`,Không,"start_date, end_date, audit_end_date",xb_project_audit/models/project_audit_plan.py:221,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 91]
+`progress_color`,`_compute_progress_and_color`,Không,"start_date, end_date, audit_end_date",xb_project_audit/models/project_audit_plan.py:221,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 92]

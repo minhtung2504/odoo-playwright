@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:419,Không,-,-,-,-,-,-,"gọi _find_or_create_global_route,_format_rulename,get_rules_dict",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 216]
+2,purchase_stock,Chuẩn Odoo,models/stock.py:23,Có,0/3,buy_pull_id,-,-,-,-,"gọi _find_or_create_global_route,_format_rulename",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 217]

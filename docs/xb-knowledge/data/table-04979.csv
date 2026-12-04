@@ -1,0 +1,3 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`color`,field_default,"lambda dummy: randint(1, 11)",hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 37]
+`company_id`,field_default,lambda self: self.env.company,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 38]

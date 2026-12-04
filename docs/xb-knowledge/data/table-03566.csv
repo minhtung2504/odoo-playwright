@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_web_approval,Tùy chỉnh Xboss,models/web_approval.py:651,Không,-,-,tạo mail.activity.type,-,1,-,ref xb_web_approval.mail_activity_data_approve,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 149]

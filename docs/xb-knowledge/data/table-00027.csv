@@ -1,0 +1,4 @@
+Module,Phiên bản,Ghi chú,source
+`cc1_approval_report`,17.0.0.0.18,"`_name` lặp lại chỉ với các hàm lấy dòng và sắp xếp dữ liệu cho báo cáo phê duyệt, không đổi trạng thái.",[NGUỒN: docs/_registry/hr_expense_sheet_modules.md – dòng 17]
+`xb_hr_expense`,17.0.0.4.26,"`_name` và `_inherit` cùng là `hr.expense.sheet`. Định nghĩa trường chính (người phụ trách, mã chứng từ, nhà cung cấp, nhật ký), hàm tạo bút toán và hàm tạo mã.",[NGUỒN: docs/_registry/hr_expense_sheet_modules.md – dòng 18]
+`xb_hr_expense_employee_advance_request`,17.0.0.3.53,"`_name` lặp lại với các trường luồng tạm ứng và loại luồng (`workflow_type`), hàm tính số tiền và tạo bút toán tạm ứng/hoàn ứng.",[NGUỒN: docs/_registry/hr_expense_sheet_modules.md – dòng 19]

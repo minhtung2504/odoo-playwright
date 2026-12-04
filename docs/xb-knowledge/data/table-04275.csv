@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 130]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 131]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 132]
+`xb_attendance_device.group_attendance_devices_manager`,Attendance Machine Manager,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 133]

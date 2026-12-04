@@ -1,0 +1,11 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 162]
+Năm,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 163]
+Tháng,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 164]
+Chu kỳ,Tự tính,"tự tính từ Năm, Tháng (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 165]
+Tiền tệ,Tự lấy,lấy từ Công ty,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 166]
+Công ty,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 167]
+Kiểu cấu trúc lương,Tự tính,tự tính từ Công ty (có lưu),Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 168]
+Cấu trúc lương,Tự tính,tự tính từ Kiểu cấu trúc lương (có lưu),Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 169]
+Lương nhập ngoài,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 170]
+Dòng,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_salary_structure.md – dòng 171]

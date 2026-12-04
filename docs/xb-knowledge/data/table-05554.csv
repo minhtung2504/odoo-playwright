@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/payslip_personal_income_tax.py:30,Không,-,tax_amount,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 73]

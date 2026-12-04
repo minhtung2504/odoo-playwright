@@ -1,0 +1,2 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`date`,field_default,fields.Date.today(),xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_payroll_contrib_act.md – dòng 30]

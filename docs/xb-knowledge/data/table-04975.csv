@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`xb_hr_payroll.group_hr_payroll_user`,RWCD,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 153]
+`hr.group_hr_user`,R---,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 154]

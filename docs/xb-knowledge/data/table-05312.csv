@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_employee_advance,Tùy chỉnh Xboss,wizards/employee_advance_reconcile_batch.py:53,Không,-,-,tạo employee.advance.reconcile,-,-,-,gọi _filter_employee_for_reconcile,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 76]

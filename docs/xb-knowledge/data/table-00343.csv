@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Bấm nút Create and View Order,"""An order can't be empty""",[?],[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 204]
+Bấm nút Create and View Order,"""Can not create Sale Order from Blanket Order lines with different currencies""",[?],[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 205]
+Bấm nút Create and View Order,"""You can't order more than the remaining quantities""",[?],[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 206]

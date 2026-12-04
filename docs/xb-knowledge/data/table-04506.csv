@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_survey:10,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 27]
+-,`sequence`,Integer,Tùy chỉnh Xboss,-,-,10,-,-,xb_survey:11,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 28]
+Performance Appraisal,`is_pa`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,cc1_appraisal_survey_base:7,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 29]
+Survey Feedback,`is_survey_feedback`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,cc1_survey:8,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 30]
+SOP Survey,`is_survey_sop`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,cc1_survey_sop:8,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 31]

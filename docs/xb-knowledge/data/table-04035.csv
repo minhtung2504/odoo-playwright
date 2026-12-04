@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,product,Chuẩn Odoo,models/product_catalog_mixin.py:15,Không,-,-,-,-,-,-,"ref product.product_view_kanban_catalog,product.product_view_search_catalog; mở product.product; gọi _get_action_add_from_catalog_extra_context,_get_product_catalog_domain",[NGUỒN: docs/_tech/kho_san_xuat/product_catalog_mixin.md – dòng 86]

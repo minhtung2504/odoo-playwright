@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_pms_report,Tùy chỉnh Xboss,models/job_costing.py:85,Không,-,-,-,-,2,-,gọi _get_default_signature_b64,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 354]
+2,hotfix_cc1_pms_report,Tùy chỉnh Xboss,models/job_costing.py:78,Không,-,-,-,-,3,-,**ghi đè không super**,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 355]

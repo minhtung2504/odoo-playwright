@@ -1,0 +1,8 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 40]
+`active`,compute,"['device_id', 'device_id.active', 'employee_id', 'employee_id.active']",xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 41]
+`device_id`,related,device_user_id.device_id,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 42]
+`employee_id`,compute,"['device_user_id', 'device_user_id.employee_id']",xb_attendance_device,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 43]
+`protocol`,related,device_id.protocol,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 44]
+`uid`,related,device_user_id.uid,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 45]
+`user_id`,related,device_user_id.user_id,-,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 46]

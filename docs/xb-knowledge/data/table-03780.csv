@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_picking.py:253,Không,-,use_existing_lots,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 283]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_contest,Tùy chỉnh Xboss,models/contest.py:264,Có,3/0,sequence_id,tạo ir.sequence,-,3,You cannot change the vote type after votes have been cast.,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 296]

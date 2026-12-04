@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3563,Không,-,"current_step_id, current_user_id, state, user_skipped",-,-,-,You do not have permission to skip steps.,"gọi _activate_next_step,_get_can_skip_in_preview,_is_admin,_log_action,_mark_step_activity_done",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2619]

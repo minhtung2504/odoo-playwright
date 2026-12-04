@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_timesheet_timer,Tùy chỉnh Xboss,models/project_task.py:194,Không,-,-,tạo account.analytic.line,-,-,It is not allowed to log timesheet on task in an archived project. Please have the project unarchived first.; It is not allowed to log timesheet on an archived task. Please have the task unarchived fi,"gọi _check_not_allow_log_multi_timesheet,_check_not_allow_timesheet",[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 2645]

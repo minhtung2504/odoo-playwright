@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_portal`,R-C-,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 471]
+`base.group_user`,RWCD,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 472]
+`xb_helpdesk.group_helpdesk_user`,RWCD,xb_helpdesk,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 473]

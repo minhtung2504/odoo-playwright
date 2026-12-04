@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1609,Không,-,"article_member_ids, internal_permission, is_desynchronized",-,-,1,You have to be editor on %(article_name)s to restore it.; Only internal users are allowed to restore the original article access information.,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 870]

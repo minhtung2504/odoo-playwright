@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`blanket_order_id`,Many2one,Tùy chỉnh Xboss,-,True,lambda self: self._default_order(),-,sale.blanket.order,sale_blanket_order:81,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 25]
+Purchase Order,`sale_order_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,sale.order,sale_blanket_order:86,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 26]
+Lines,`line_ids`,One2many,Tùy chỉnh Xboss,-,-,_default_lines,-,sale.blanket.order.wizard.line,sale_blanket_order:89,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 27]

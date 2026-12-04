@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_ipc,Tùy chỉnh Xboss,models/construction_ipc_recovery.py:52,Không,-,-,-,-,-,Default account is not set for journal %s; Account is not set for partner %s,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 98]

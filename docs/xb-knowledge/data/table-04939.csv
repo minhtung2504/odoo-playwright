@@ -1,0 +1,9 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 173]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 174]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 175]
+`hr.group_hr_user`,Officer: Manage all employees,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 176]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 177]
+`hr_recruitment.base.group_user`,-,hr_recruitment.group_applicant_cv_display,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 178]
+`xb_hr_recruitment_request.xb_hr_recruitment_request.group_user`,Recruitment Request Users,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 179]
+`xb_hr_skill_framework.group_skill_officer`,Officer Settings Skill Framework,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 180]

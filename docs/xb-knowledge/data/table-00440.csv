@@ -1,0 +1,10 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Backup Destination,"""The boto3 python library is not installed, Amazon S3 features won't be fully available.""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 478]
+Lưu thay đổi Backup Destination,"""The dropbox python library is not installed, Dropbox features won't be fully available.""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 479]
+Lưu thay đổi Backup Destination,"""The nextcloud python library is not installed, Next Cloud features won't be fully available.""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 480]
+Lưu thay đổi Backup Destination,"""The paramiko python library is not installed, SFTP features won't be fully available.""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 481]
+Lưu thay đổi Database Name,"""Invalid Database Name!""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 482]
+Lưu thay đổi Database Name,"""Invalid Master Password!""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 483]
+Bấm nút Test Connection,"""SFTP Exception: %s""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 484]
+Bấm nút Test Connection,"""FTP Exception: %s""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 485]
+Bấm nút Test Connection,"""Bucket not found. Please check the bucket name and try again.""",[?],[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 486]

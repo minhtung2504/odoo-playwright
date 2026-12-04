@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_picking.py:178,Có,3/0,"company_id, name, padding, prefix",-,-,2,"Changing the company of this record is forbidden at this point, you should rather archive it and create a new one.",-,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 398]

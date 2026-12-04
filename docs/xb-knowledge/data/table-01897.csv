@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`sales_team.group_sale_salesman`,User: Own Documents Only,base.group_user,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 167]
+`sales_team.group_sale_manager`,Administrator,"group_sale_salesman_all_leads, mail.group_mail_template_editor",[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 168]

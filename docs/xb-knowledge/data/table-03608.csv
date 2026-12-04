@@ -1,0 +1,9 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_system`,Settings,"group_erp_manager, group_sanitize_override",[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 231]
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 232]
+`mail.base.group_system`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 233]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 234]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 235]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 236]
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 237]
+`hr_timesheet.project.group_project_manager`,-,hr_timesheet.group_hr_timesheet_approver,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 238]

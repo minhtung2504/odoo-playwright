@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+equipment_rule_user,Users are allowed to access equipment they follow,"[('message_partner_ids', 'in', [user.partner_id.id])]",['base.group_user'],-,maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 330]
+equipment_rule_admin_user,Equipment administrator,"[(1, '=', 1)]",['group_equipment_manager'],-,maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 331]
+maintenance_equipment_comp_rule,Maintenance Equipment Multi-company rule,"[('company_id', 'in', company_ids + [False])]",-,-,maintenance,[NGUỒN: docs/_tech/hanh_chinh/maintenance_equipment.md – dòng 332]

@@ -1,0 +1,11 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Tăng ca,-,base.group_user,165,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 226]
+Báo cáo,Báo cáo,-,Cán bộ,50,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 227]
+Báo cáo → Phân tích Tăng ca,Phân tích Tăng ca,Phân tích Tăng ca Nhân viên,không,7,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 228]
+Cấu hình,Cấu hình,-,Master Data Config,100,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 229]
+Cấu hình → Lý do Tăng ca,Lý do Tăng ca,Lý do Tăng ca,Master Data Config,50,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 230]
+Cấu hình → Mã tăng ca,Mã tăng ca,Mã tăng ca,Master Data Config,11,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 231]
+Cấu hình → Quy tắc Tăng ca,Quy tắc Tăng ca,Quy tắc Tăng ca,Master Data Config,10,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 232]
+Cấu hình → Thiết lập,Thiết lập,Thiết lập,base.group_system,0,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 233]
+Lập kế hoạch,Lập kế hoạch,-,không,10,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 234]
+Lập kế hoạch → Lập kế hoạch,Lập kế hoạch,Kế hoạch Tăng ca,base.group_user,50,[NGUỒN: docs/nhan_su_luong/menus/nhan_su_luong.md – dòng 235]

@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Deduct from First Payment,Khấu trừ từ lần thanh toán đầu tiên.,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 686]
+Deduct Gradually % wise from Each Payment,Khấu trừ dần theo tỷ lệ phần trăm từ mỗi lần thanh toán.,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 687]
+Deduct from Last Payment,Khấu trừ từ lần thanh toán cuối cùng.,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 688]
+Deduct with any Payment,Khấu trừ với bất kỳ lần thanh toán nào.,[NGUỒN: docs/ban_hang/models/sale_order.md – dòng 689]

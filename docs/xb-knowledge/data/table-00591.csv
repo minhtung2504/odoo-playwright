@@ -1,0 +1,8 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm,ẩn khi Trạng thái khác Mới,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 314]
+Start,ẩn khi Trạng thái khác Đã xác nhận,Contest Organizer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 315]
+Done,ẩn khi Trạng thái khác Đang diễn ra,Contest Organizer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 316]
+Cancel,"ẩn khi Trạng thái không thuộc (Đã xác nhận, Đang diễn ra)",Contest Organizer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 317]
+Reset to New,ẩn khi Trạng thái khác Hủy,Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 318]
+action_view_entries,luôn hiện,Contest Organizer,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 319]
+%(hr_contest_winner_entry_action)d,"ẩn khi Trạng thái không thuộc (Đang diễn ra, Kết thúc)",-,-,có,[NGUỒN: docs/nhan_su_luong/models/hr_contest.md – dòng 320]

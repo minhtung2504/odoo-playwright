@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_picking_invoice,Tùy chỉnh Xboss,models/sale_order.py:44,Không,-,-,-,-,-,"Storable and consumable products are invoiced from their deliveries: use ""Create Invoice from Deliveries"".",gọi _get_invoiceable_lines,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 967]

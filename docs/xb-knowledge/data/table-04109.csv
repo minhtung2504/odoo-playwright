@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_work_entry_holidays,Tùy chỉnh Xboss,models/resource_calendar_leaves.py:71,Không,-,"date_from, date_to",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 202]

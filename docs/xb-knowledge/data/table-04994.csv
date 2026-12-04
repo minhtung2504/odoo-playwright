@@ -1,0 +1,2 @@
+id,name,interval,active,code,module,source
+ir_cron_scheduler_clean_old_attendance_qrcode_issue_log,QrCode Issue Log Cleaner,3 days,-,"model.search([('create_date', '<', datetime.datetime.now() - dateutil.relativedelta.relativedelta(days=60))]).unlink()",xb_attendance_device_qrcode_log,[NGUỒN: docs/_tech/nhan_su_luong/attendance_device_qrcode_issue_log.md – dòng 54]

@@ -1,0 +1,11 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên kỹ năng,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 134]
+Chức danh,Rank,Chức danh của người sở hữu kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 135]
+Mong đợi,Expectation,Mức độ mong đợi của kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 136]
+Mô tả Kỹ năng,Skill Description Id,Mô tả chi tiết về hành vi kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 137]
+Mô Tả,Description,Mô tả bổ sung cho kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 138]
+Cấp độ kỹ năng,Skill Level Id,Cấp độ đạt được của kỹ năng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 139]
+Chức danh,Job Ids,Danh sách chức danh liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 140]
+Cấp bậc,Grade Ids,Danh sách cấp bậc liên quan.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 141]
+Từ ngày,Date From,Ngày bắt đầu có hiệu lực.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 142]
+Đến ngày,Date To,Ngày kết thúc có hiệu lượng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_rank_skill_description.md – dòng 143]

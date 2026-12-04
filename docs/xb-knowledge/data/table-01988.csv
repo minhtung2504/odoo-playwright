@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_helpdesk,Tùy chỉnh Xboss,models/res_company.py:43,Không,-,default_helpdesk_team_id,tạo ?,-,1,-,gọi _prepare_helpdesk_team_vals,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1313]

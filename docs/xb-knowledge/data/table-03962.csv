@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_lot.py:92,Không,-,-,-,-,-,The combination of serial number and product must be unique across a company. Following combination contains duplicates:,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 141]

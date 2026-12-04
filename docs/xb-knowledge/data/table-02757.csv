@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:310,Không,-,-,-,-,-,You should select at least one document to download.,"mở ir.actions.act_url,ir.actions.act_url",[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 493]

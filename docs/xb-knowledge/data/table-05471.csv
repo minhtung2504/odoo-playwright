@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_work_entry_holidays,Tùy chỉnh Xboss,models/hr_work_entry_type.py:12,Không,-,is_unpaid,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 83]

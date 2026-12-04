@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`country_code`,related,country_id.code,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 40]
+`country_id`,field_default,lambda self: self.env.company.country_id,hr_contract,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 41]
+`default_resource_calendar_id`,field_default,lambda self: self.env.company.resource_calendar_id,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 42]

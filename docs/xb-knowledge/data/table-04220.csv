@@ -1,0 +1,7 @@
+id,name,view_mode,domain,context,module,source
+action_hr_job,Job Positions,"tree,form",-,"{""search_default_Current"":1}",hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 586]
+create_job_simple,Create a Job Position,form,-,{'dialog_size' : 'medium'},hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 587]
+action_hr_job_config,Job Positions,"tree,kanban,form",-,{'search_default_in_recruitment': 1},hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 588]
+action_hr_job,Job Positions,"kanban,tree,form",-,{},hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 589]
+action_hr_job_interviewer,Job Positions,"kanban,form","[             '|',                 ('interviewer_ids', 'in', uid),                 ('extended_interviewer_ids', 'in', uid),         ]",{'create': False},hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 590]
+action_hr_job_dashboard,Job Positions Dashboard,"kanban,form",-,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 591]

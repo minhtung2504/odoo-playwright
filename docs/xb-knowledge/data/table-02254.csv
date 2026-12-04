@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_workflow_mode.py:556,Không,-,"current_step_id, current_user_id, state",-,-,-,-,"gọi _log_action,_mark_all_approval_activities_done,_mark_steps_activities_done,_record_step_disagree_reason",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 410]
+2,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request_workflow_notify.py:141,Có,1/1,-,-,-,-,-,gọi _notify_workflow_cancel_email,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 411]

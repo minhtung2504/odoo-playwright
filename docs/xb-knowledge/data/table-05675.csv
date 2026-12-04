@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`set_department`,employee_id,"department_id, dest_location_id",material_purchase_requisitions/models/purchase_requisition.py:401,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 154]
+`onchange_project_task`,task_id,"analytic_account_id, project_id, task_user_id",odoo_job_costing_management/models/purchase_requistion.py:14,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 155]
+`_onchange_job_cost_sheet`,job_cost_sheet,project_id,xb_job_costing_management/models/material_purchase_requisition.py:104,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 156]

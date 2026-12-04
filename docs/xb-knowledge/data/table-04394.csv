@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+hr_decision_company_rule,Decision Multi Company Rule,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]",-,-,xb_hr_decision,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 241]

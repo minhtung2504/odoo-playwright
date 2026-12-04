@@ -1,0 +1,5 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:879,Không,-,-,-,-,-,-,gọi _get_items_from_aal,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 584]
+2,project_purchase,Chuẩn Odoo,models/project_project.py:139,Có,0/2,-,-,1,2,-,"gọi _get_already_included_profitability_invoice_line_ids,_get_costs_items_from_purchase,_get_profitability_sequence_per_invoice_type",[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 585]
+3,sale_project,Chuẩn Odoo,models/project.py:734,Có,0/9,-,-,-,1,-,"gọi _add_invoice_items,_add_purchase_items,_get_revenues_items_from_sol",[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 586]
+4,sale_timesheet,Chuẩn Odoo,models/project.py:534,Có,0/0,-,-,-,-,-,gọi _get_profitability_items_from_aal,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 587]

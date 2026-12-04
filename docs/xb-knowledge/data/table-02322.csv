@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request.py:480,Không,-,-,tạo ir.attachment,-,2,-,"ref report_ref; gọi _approval_summary_attachment_filename,_find_approval_summary_attachment",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 840]

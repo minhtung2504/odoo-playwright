@@ -1,0 +1,10 @@
+id,name,subject,email_to,partner_to,module,source
+mail_template_approval_your_turn,Approval: Your turn,Your turn: {{ object.name }}{{ ' (assignee changed)' if ctx.get('assignee_changed') else '' }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2759]
+mail_template_approval_sla_reminder,Approval: SLA reminder,SLA reminder: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2760]
+mail_template_approval_return_confirm_sign,Approval: Return from confirm/sign,Return from confirm/sign: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2761]
+mail_template_approval_return_running,Approval: Return during steps,Return during approval: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2762]
+mail_template_approval_comment,Approval: New comment,New comment: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2763]
+mail_template_approval_complete,Approval: Completed,Completed: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2764]
+mail_template_approval_agree,Approval: Agree / opinion,Agreed: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2765]
+mail_template_approval_return_requester,Approval: Returned to requester,Returned for rework: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2766]
+mail_template_approval_cancel,Approval: Cancelled (disagree),Cancelled: {{ object.name }},-,-,xb_approval_document_notify,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2767]

@@ -1,0 +1,6 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Bồi hoàn ở Phiếu lương, Tiền tệ, Công ty","""Could not set Reimbursed in Payslip for the expense '%s [%s]' while its currency differs from the corresponding company's currency. You may need to uncheck the Reimbursed in Payslip first.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 557]
+"Lưu thay đổi Là hợp đồng liên danh, Số tiền đã thanh toán, Tổng (nguyên tệ), Số tiền còn lại","""The remain amount cannot be negative.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 558]
+"Lưu thay đổi Là hợp đồng liên danh, Số tiền đã thanh toán, Tổng (nguyên tệ), Số tiền còn lại","""The paid amount cannot be greater than the total amount.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 559]
+Lưu,"""You cannot delete a posted or approved expense.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 560]
+Bấm nút Create Report,"""You are not authorized to edit this expense.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 561]

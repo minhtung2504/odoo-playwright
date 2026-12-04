@@ -1,0 +1,8 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,cc1_document/models/document_user_access_request.py:124 _generate_request_transfer,Chạy quyền hệ thống (2 chỗ),[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 315]
+sudo,Trung bình,cc1_document/models/document_user_access_request.py:143 _generate_request_access,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 316]
+sudo,Trung bình,cc1_document/models/document_user_access_request.py:235 _restore_or_rollback_approved_request,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 317]
+sensitive_button_no_group,Trung bình,cc1_document/views/document_user_access_request.xml document_user_access_request_view_form,Nút Approve (action_approve) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 318]
+field_not_on_view,Thấp,cc1_document/models/document_user_access_request.py:27,Trường supporter_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 319]
+field_not_on_view,Thấp,cc1_document/models/document_user_access_request.py:41,Trường document_transfer_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 320]
+field_not_on_view,Thấp,cc1_document/models/document_user_access_request.py:43,Trường document_user_access_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 321]

@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_view_compute_cost_price_wizard,Product Costing,form,-,-,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 229]

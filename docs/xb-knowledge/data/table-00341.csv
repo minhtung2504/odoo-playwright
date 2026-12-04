@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Blanket Order Id,Hệ thống điền,mặc định tính lúc tạo mới [Code],-,Không sửa tay,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 146]
+Đơn mua hàng (viết tắt: đơn mua),Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 147]
+Lines,Người dùng nhập,mặc định _default_lines,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard.md – dòng 148]

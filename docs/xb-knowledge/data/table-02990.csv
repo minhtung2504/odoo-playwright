@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:996,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 198]
+2,xb_website_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:47,Có,0/1,-,-,-,4,-,-,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 199]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale,Tùy chỉnh Xboss,models/sale_order.py:52,Không,-,amount_residual,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 1021]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`group_reclassify_manager`,RWCD,xb_hr_reclassify,[NGUỒN: docs/_tech/nhan_su_luong/hr_reclassify_reason.md – dòng 68]
+`group_reclassify_user`,RWC-,xb_hr_reclassify,[NGUỒN: docs/_tech/nhan_su_luong/hr_reclassify_reason.md – dòng 69]

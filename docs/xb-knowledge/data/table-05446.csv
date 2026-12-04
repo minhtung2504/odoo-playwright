@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Payroll Contribution Register,`payroll_contribution_reg_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,hr.payroll.contribution.register,xb_hr_payroll:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 25]
+Employee Contribution Rate (%),`employee_contrib_rate`,Float,Tùy chỉnh Xboss,-,False,-,compute `_compute_employee_contrib_rate` (lưu),-,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 26]
+Company Contribution Rate (%),`company_contrib_rate`,Float,Tùy chỉnh Xboss,-,False,-,compute `_compute_company_contrib_rate` (lưu),-,xb_hr_payroll:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 27]

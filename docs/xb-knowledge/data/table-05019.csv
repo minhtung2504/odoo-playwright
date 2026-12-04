@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_skills,Chuẩn Odoo,models/hr_employee_skill.py:34,Không,-,-,-,-,-,The skill level %(level)s is not valid for skill type: %(type)s,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 84]

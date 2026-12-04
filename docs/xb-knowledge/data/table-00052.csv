@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-006,Hệ thống sử dụng quyền hệ thống để lấy giá trị phân bổ phân tích cho tài sản cố định khi thực hiện sao chép dữ liệu.,Việc sử dụng quyền hệ thống đảm bảo dữ liệu phân bổ phân tích được sao chép chính xác từ bản ghi gốc.,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_asset_asset.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là xử lý logic nghiệp vụ cần thiết.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 34]

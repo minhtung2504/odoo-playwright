@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_ipc_summary_review,Tùy chỉnh Xboss,models/construction_ipc.py:360,Không,-,"is_current, name, ref, res_id, sequence",-,-,-,-,gọi _get_previous_ipcs,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 902]

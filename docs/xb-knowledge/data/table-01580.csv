@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:1104,Không,-,state,-,-,-,-,gọi write,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 623]
+2,sale_purchase,Chuẩn Odoo,models/sale_order.py:26,Có,0/2,-,-,-,1,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 624]
+3,sale_stock,Chuẩn Odoo,models/sale_order.py:193,Có,4/0,-,-,-,-,-,gọi _log_decrease_ordered_quantity,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 625]
+4,xb_inter_company_sale_purchase,Tùy chỉnh Xboss,models/sale_order.py:19,Có,1/0,-,-,-,1,-,ghi đè chuẩn; message_post,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 626]
+5,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:977,Có,1/4,-,-,-,-,-,ghi đè chuẩn; gọi _create_sale_order_logs,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 627]

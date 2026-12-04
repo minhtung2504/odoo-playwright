@@ -1,0 +1,4 @@
+Họ và tên Nhân viên,Ngày vào Công ty,Mã số Nhân viên,Chức danh,Ký hiệu cấp bậc,Phòng Ban,Lương cơ bản hiện tại (VNĐ),Khối,Kỳ lương,"(ô 13,1)",Số ngày công chuẩn,"(ô 15,7)","(ô 16,7)",Số ngày công tính trợ cấp tiền cơm,Số ngày phép đã sử dụng trong tháng,Lương cơ bản thực tế,source
+Nguyễn Văn A,01/01/2020,NV001,Nhân viên,A,Phòng Nhân sự,"10,000,000",Khối 1,01/2024,01/2024,22,22,22,22,0,"10,000,000",[NGUỒN: docs/nhan_su_luong/reports/phieu_luong_cc1_hcm_payslip_report.md – dòng 124]
+Trần Thị B,15/03/2021,NV002,Quản lý,B,Phòng Kinh doanh,"15,000,000",Khối 2,01/2024,01/2024,22,20,20,20,2,"15,000,000",[NGUỒN: docs/nhan_su_luong/reports/phieu_luong_cc1_hcm_payslip_report.md – dòng 125]
+Lê Văn C,10/05/2022,NV003,Nhân viên,A,Phòng Kỹ thuật,"8,000,000",Khối 3,01/2024,01/2024,22,22,22,22,5,"8,000,000",[NGUỒN: docs/nhan_su_luong/reports/phieu_luong_cc1_hcm_payslip_report.md – dòng 126]

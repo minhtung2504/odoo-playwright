@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_project_issue,Tùy chỉnh Xboss,models/project_issue.py:16,Không,-,-,-,-,-,-,ref cc1_project_issue.project_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 523]

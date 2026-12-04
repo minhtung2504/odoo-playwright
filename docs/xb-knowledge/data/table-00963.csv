@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Lý do nghỉ việc,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 172]
+Thông tin bổ sung,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 173]
+Ngày khỏi hành,Người dùng nhập,mặc định _get_default_departure_date,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 174]
+Nhân viên,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 175]
+Set Contract End Date,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 176]
+Hủy đơn nghỉ phép trong tương lai,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 177]
+Lưu trữ phân bổ của nhân viên,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 178]
+Hủy đánh giá trong tương lai,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 179]
+Mẫu mail hủy kế hoạch nhận việc,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 180]
+Mẫu mail hủy kế hoạch nhận việc,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 181]
+Các nhân viên,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 182]
+Lưu trữ người dùng,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_hr_departure_wizard.md – dòng 183]

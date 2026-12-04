@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Nghỉ,Time Off,Chọn loại nghỉ phép.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/adjustment_leave.md – dòng 104]
+Ngày bắt đầu,Date From,Chọn ngày bắt đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/adjustment_leave.md – dòng 105]
+Ngày kết thúc,Date To,Ngày kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/adjustment_leave.md – dòng 106]

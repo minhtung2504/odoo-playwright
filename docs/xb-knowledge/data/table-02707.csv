@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:376,Không,-,-,-,-,-,-,gọi _message_send_mail,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 168]
+2,xb_sign_extend,Tùy chỉnh Xboss,models/sign_request.py:46,Có,1/0,-,-,-,-,-,gọi _get_sign_request_mail_from,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 169]
+3,xb_sign_mysign,Tùy chỉnh Xboss,models/sign_request.py:38,Có,4/0,-,-,-,-,-,ref xb_sign_mysign.sign_item_role_mysign_employee,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 170]

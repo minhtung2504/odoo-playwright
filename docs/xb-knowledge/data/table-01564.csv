@@ -1,0 +1,2 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+(trường),-,`o.display_name`,Cho biết tên hiển thị của thiết bị.,Lấy từ trường hiển thị (display_name).,Tên hiển thị (display_name),[Code],[NGUỒN: docs/nhan_su_luong/reports/qr_code.md – dòng 61]

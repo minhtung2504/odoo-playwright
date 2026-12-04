@@ -1,0 +1,8 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`open_resource_record`,object,"not res_id and res_model in [False, 'document.document']",-,-,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 196]
+-,`action_unlink_record`,object,"not res_id or res_model in [False, 'document.document']",-,Do you really want to unlink this record?,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 197]
+-,`open_resource_record`,object,"not res_id or res_model in [False, 'document.document']",-,-,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 198]
+-,`action_put_to_private_document`,object,is_private,-,Are you sure?,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 199]
+-,`action_put_to_normal_document`,object,not is_private,-,Are you sure?,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 200]
+Regenerate Thumbnail,`action_regenerate_thumbnail`,object,not attachment_id,-,-,xb_document_thumbnail,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 201]
+-,`action_view_hash_qr_code`,object,-,-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 202]

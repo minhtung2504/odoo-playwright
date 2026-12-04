@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:884,Không,-,"active, location_src_id, procure_method",tạo ?,-,-,-,"gọi _find_global_route,_get_global_route_rules_values,_get_rule_values",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 265]

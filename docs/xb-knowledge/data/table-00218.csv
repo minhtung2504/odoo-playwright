@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-S-005,Trường Người phụ trách không xuất hiện trên giao diện người dùng.,Ảnh hưởng đến khả năng hiển thị và quản lý thông tin người phụ trách trên đơn hàng.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/SCM/sale_blanket_order_line.md#trường),Sửa hoặc bổ sung vào giao diện phù hợp.,[NGUỒN: docs/assessment/SCM.md – dòng 19]
+HT-S-006,Trường Điều khoản thanh toán không xuất hiện trên giao diện người dùng.,Người dùng không thể xem hoặc chọn Điều khoản thanh toán trực tiếp trên chứng từ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/SCM/sale_blanket_order_line.md#trường),Sửa hoặc bổ sung vào giao diện nếu cần thiết cho nghiệp vụ.,[NGUỒN: docs/assessment/SCM.md – dòng 20]

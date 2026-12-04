@@ -1,0 +1,10 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Revision,ẩn khi Phiên bản,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 441]
+action_open_workflow,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 442]
+action_apply_workflow,ẩn khi không Module ID hoặc Workflow là sai hoặc Áp dụng quy trình là đúng,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 443]
+action_cancel_workflow,ẩn khi không Module ID hoặc Workflow là sai hoặc Áp dụng quy trình là sai,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 444]
+action_open_workflow_revision,ẩn khi Số phiên bản là 0,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 445]
+action_open_workflow_requirement,luôn hiện,-,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 446]
+action_open_related_data,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 447]
+create_related_data,ẩn khi không Cho phép tạo,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 448]
+Preview Document,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/workflow_config.md – dòng 449]

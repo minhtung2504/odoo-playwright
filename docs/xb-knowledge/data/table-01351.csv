@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Tên,Name,Tên quy tắc lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 139]
+Cấu trúc lương,Salary Structure,Chọn cấu trúc lương áp dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 140]
+Công ty,Company Id,Chọn công ty quản lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 141]
+Mã,Code,Mã định danh quy tắc lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 142]
+Trình tự,Sequence,Thứ tự tính toán quy tắc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 143]
+Số lượng,Quantity,Số lượng dùng trong tính toán.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 144]
+Nhóm,Category,Chọn nhóm quy tắc lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 145]
+Hiệu lực,Active,Trạng thái kích hoạt quy tắc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 146]
+Xuất hiện trong Phiếu lương,Appears on Payslip,Hiển thị trên phiếu lương.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 147]
+Ghi nhận đóng góp,Contribution Register,Chọn đơn vị ghi nhận đóng góp.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 148]
+Nhóm Ghi nhận đóng góp,Contribution Register Category,Nhóm loại đóng góp.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 149]
+Miêu tả,Description,Ghi chú bổ sung cho quy tắc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/abstract_hr_salary_rule.md – dòng 150]

@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 334]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 335]
+`oi_risk_management.oi_risk_management.group_risk_user`,User,base.group_user,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 336]
+`oi_risk_management.oi_risk_management.group_risk_manager`,Manager,oi_risk_management.group_risk_user,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 337]

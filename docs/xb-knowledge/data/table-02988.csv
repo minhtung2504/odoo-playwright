@@ -1,0 +1,9 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Send to Trash,`action_send_to_trash`,object,-,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 173]
+,`action_toggle_favorite`,object,not is_user_favorite,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 174]
+,`action_toggle_favorite`,object,is_user_favorite,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 175]
+Restore,`action_unarchive`,object,-,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 176]
+,`action_toggle_favorite`,object,not is_user_favorite,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 177]
+,`action_toggle_favorite`,object,is_user_favorite,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 178]
+,`action_toggle_favorite`,object,not is_user_favorite,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 179]
+,`action_toggle_favorite`,object,is_user_favorite,-,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 180]

@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+sale_order_comp_rule,Sales Order multi-company,"[('company_id', 'in', company_ids)]",-,-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2531]
+sale_order_rule_portal,Portal Personal Quotations/Sales Orders,"[('message_partner_ids','child_of',[user.commercial_partner_id.id])]",['base.group_portal'],"{'read': 'True', 'write': 'True', 'create': 'False', 'unlink': 'True'}",sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2532]
+sale_order_personal_rule,Personal Orders,"['|',('user_id','=',user.id),('user_id','=',False)]",['sales_team.group_sale_salesman'],-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2533]
+sale_order_see_all,All Orders,"[(1,'=',1)]",['sales_team.group_sale_salesman_all_leads'],-,sale,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2534]

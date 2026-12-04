@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+action_allocation_requests,Allocation Requests,"tree,kanban,form",-,"{             'search_default_filter_active_requests': 1,         }",xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 162]
+hr_equipment_allocation_request_action_from_equipment,Allocation Requests,"tree,kanban,form","[('equipment_id', '=', active_id)]","{             'default_equipment_id': active_id,         }",xb_equipment_allocation,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 163]
+create_equipment_allocation_action,Create Equipment Allocation Request,form,-,-,xb_equipment_allocation_approval,[NGUỒN: docs/_tech/hanh_chinh/equipment_allocation.md – dòng 164]

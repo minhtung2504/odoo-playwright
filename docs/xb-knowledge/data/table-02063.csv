@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_hr_payroll_account_overtime,Tùy chỉnh Xboss,models/res_company.py:14,Không,-,code,-,-,1,-,gọi _get_account_334_code,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1773]

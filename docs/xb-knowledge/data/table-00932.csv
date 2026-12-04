@@ -1,0 +1,7 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+-,-,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 491]
+user,-,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 492]
+survey user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 493]
+survey manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 494]
+hr appraisal manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 495]
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 496]

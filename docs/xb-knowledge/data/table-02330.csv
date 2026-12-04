@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3086,Không,-,-,-,-,-,Invalid step source for submit.,"gọi _build_steps_from_custom,_build_steps_from_type,_generate_qr_code_image_value,_get_request_type_sudo,_log_action,_prepare_submit_validations",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 888]

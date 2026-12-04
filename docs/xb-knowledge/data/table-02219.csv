@@ -1,0 +1,5 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`group_erp_manager`,RWCD,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2761]
+`base.group_public`,R---,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2762]
+`base.group_portal`,R---,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2763]
+`base.group_user`,R---,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2764]

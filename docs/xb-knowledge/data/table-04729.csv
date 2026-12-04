@@ -1,0 +1,5 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`company_id`,`_compute_company_id`,Có,"employee_id, applicant_id, employee_id.company_id, applicant_id.company_id",cc1_hcm_recruitment/models/employee_document.py:31,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 78]
+`department_id`,`_compute_department_id`,Có,"employee_id, applicant_id, employee_id.department_id, applicant_id.department_id",cc1_hcm_recruitment/models/employee_document.py:36,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 79]
+`date_to_notify`,`_compute_date_to_notify`,Có,"expire_date, days_to_notify",xb_employee_documents/models/employee_document.py:114,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 80]
+`has_scanned_doc`,`_compute_has_scanned_doc`,Có,"pdf, image1, image2",xb_employee_documents/models/employee_document.py:109,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 81]

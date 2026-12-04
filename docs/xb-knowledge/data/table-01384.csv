@@ -1,0 +1,8 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Giai đoạn,Period,Xác định thời điểm bắt đầu của giai đoạn.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 176]
+Ngày dừng,Stop Date,Xác định thời điểm kết thúc của giai đoạn.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 177]
+Bao gồm các ca mở,Include Open Shifts,Chọn có bao gồm các ca làm việc chưa được phân bổ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 178]
+Thông điệp ngoài,Extra Message,Nội dung thông điệp bổ sung trong email gửi cho nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 179]
+Nhân viên,Resources,Danh sách nhân viên nhận kế hoạch làm việc qua email.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 180]
+Chỗ,Slot Ids,Danh sách các chỗ làm việc được chọn.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 181]
+Nhân viên không có email,Employees without email,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 182]

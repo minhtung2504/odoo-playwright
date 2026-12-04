@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+hr_job_stage_act,Recruitment / Applicants Stages,-,[],{},hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 97]
+hr_recruitment_stage_act,Stages,"tree,kanban,form",-,-,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 98]

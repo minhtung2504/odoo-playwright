@@ -1,0 +1,9 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_payroll:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 26]
+-,`amount`,Monetary,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 27]
+Lower Bound,`lower_bound`,Float,Tùy chỉnh Xboss,True,False,-,compute `_compute_bounds` (lưu),-,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 28]
+Upper Bound,`upper_bound`,Float,Tùy chỉnh Xboss,True,False,-,compute `_compute_bounds` (lưu),-,xb_hr_payroll:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 29]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,False,-,lambda self: self.env.company,-,res.company,xb_hr_payroll:19,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 30]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `company_id.currency_id`,-,xb_hr_payroll:22,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 31]
+Job Positions,`job_advantage_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,hr.job.advantage,xb_hr_payroll:23,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 32]
+Overtime Base Factor,`overtime_base_factor`,Boolean,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_overtime_payroll:7,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 33]

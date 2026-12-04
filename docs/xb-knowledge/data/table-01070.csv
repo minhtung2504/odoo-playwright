@@ -1,0 +1,9 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Ngày cấp, Ngày hết hạn","""Issue date must be before Expire date""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 274]
+"Lưu thay đổi Được giữ bởi, Trả lại sau khi chấm dứt","""Invalid action! This document %s cannot be returned to the owner while it is already being kept by the owner.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 275]
+Lưu,"""You cannot delete a document that is linked to a user or employee.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 276]
+"Lưu thay đổi Nhân viên, Ứng viên","""This document must be linked to at least one: an employee or an applicant.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 277]
+Bấm nút Return to owner,"""Invalid action. The document %s is already being kept by the employee""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 278]
+Bấm nút Return to owner,"""The document %s cannot be set to be kept by Employee as there is no need return back to the employee""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 279]
+Lưu (ràng buộc cơ sở dữ liệu),"""The document number must be unique per document type per employee!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 280]
+Lưu (ràng buộc cơ sở dữ liệu),"""The document number must be unique per document type per applicant!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 281]

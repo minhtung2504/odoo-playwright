@@ -1,0 +1,4 @@
+Code,Danh mục quy tắc lương,Tổng cộng,Code,Tên,Định mức hoặc tỷ lệ,Số tiền,Tổng cộng,source
+CL001,Lương cơ bản,"10,000,000",DC01,Bảo hiểm,0.08,"800,000","800,000",[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong.md – dòng 115]
+CL002,Phụ cấp,"2,000,000",DC02,Công đoàn,0.01,"100,000","100,000",[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong.md – dòng 116]
+CL003,Thưởng,"5,000,000",DC03,Giảm trừ,"1,000,000","1,000,000","1,000,000",[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_phieu_luong.md – dòng 117]

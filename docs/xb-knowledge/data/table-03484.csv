@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_document_document_qr_code,Document Report QR Code,qweb-html,xb_document_base.report_document_document_qr_code,-,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 733]

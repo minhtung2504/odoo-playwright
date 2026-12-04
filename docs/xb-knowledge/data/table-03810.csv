@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_repeat_interval`,repeat_interval,Repeat Interval cannot be less than 1.,maintenance/models/maintenance.py:281,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 119]

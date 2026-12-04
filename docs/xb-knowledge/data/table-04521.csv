@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 117]
+`hr.group_hr_user`,RWC-,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 118]
+`hr.group_hr_manager`,RWCD,xb_employee_documents,[NGUỒN: docs/_tech/nhan_su_luong/employee_document_type.md – dòng 119]

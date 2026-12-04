@@ -1,0 +1,8 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`action_id`,related,rule_id.action_id,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 39]
+`group_id`,related,rule_id.group_id,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 40]
+`method`,related,rule_id.method,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 41]
+`model`,related,rule_id.model_name,-,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 42]
+`name`,compute,"['user_id', 'model', 'res_id']",xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 43]
+`reference`,compute,"['model', 'res_id']",xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 44]
+`user_id`,field_default,lambda s: s._default_user_id(),xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_entry.md – dòng 45]

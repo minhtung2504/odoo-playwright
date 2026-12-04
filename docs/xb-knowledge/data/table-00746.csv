@@ -1,0 +1,3 @@
+Thành phần,Quan hệ,Ghi chú,source
+Chi tiết,Danh sách dòng con của chứng từ,Chi phí,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 528]
+Bảng chi phí đi lại của nhân viên,Danh sách dòng con của chứng từ,Báo cáo chi phí,[NGUỒN: docs/nhan_su_luong/models/business_trip_request.md – dòng 529]

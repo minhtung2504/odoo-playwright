@@ -1,0 +1,3 @@
+id,name,domain,groups,perms,module,source
+hr_job_comp_rule,Job multi company rule,"[('company_id', 'in', company_ids + [False])]",-,-,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 629]
+hr_job_user_rule,User: All Applicants,"[(1, '=', 1)]",['hr_recruitment.group_hr_recruitment_user'],-,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 630]

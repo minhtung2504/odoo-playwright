@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,RWCD,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 357]
+`base.group_system`,RWCD,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 358]
+`hr_holidays.group_hr_holidays_user`,RWCD,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 359]

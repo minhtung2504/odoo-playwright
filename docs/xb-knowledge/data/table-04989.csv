@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`xb_hr_reclassify.group_reclassify_user`,User,hr.group_hr_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_reclassify_reason.md – dòng 73]
+`xb_hr_reclassify.group_reclassify_manager`,Manager,group_reclassify_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_reclassify_reason.md – dòng 74]

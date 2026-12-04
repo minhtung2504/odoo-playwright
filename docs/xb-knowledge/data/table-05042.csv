@@ -1,0 +1,3 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`date_from`,field_default,datetime.now().strftime('%Y-%m-01'),xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/payslip_lines_contribution_register.md – dòng 31]
+`date_to`,field_default,"str(datetime.now() + relativedelta.relativedelta(months=+1, day=1, days=-1))[:10]",xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/payslip_lines_contribution_register.md – dòng 32]

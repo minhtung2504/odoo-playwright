@@ -1,0 +1,7 @@
+Module,Nguồn,Kiểu,File:dòng,source
+stock,Chuẩn Odoo,define,models/stock_rule.py:30,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 18]
+stock_analytic,Tùy chỉnh Xboss,extend,models/stock_rule.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 19]
+sale_stock,Chuẩn Odoo,extend,models/stock.py:82,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 20]
+xb_product_manufacturer,Tùy chỉnh Xboss,extend,models/stock.py:58,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 21]
+gt_secondary_uom,Tùy chỉnh Xboss,extend,models/stock.py:214,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 22]
+xb_stock_inter_transfer,Tùy chỉnh Xboss,extend,models/stock_rule.py:6,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 23]

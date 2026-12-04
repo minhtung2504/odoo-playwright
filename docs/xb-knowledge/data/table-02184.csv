@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:456,Không,-,account_opening_move_id,tạo account.move,-,-,-,gọi _get_default_opening_move_values,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2529]

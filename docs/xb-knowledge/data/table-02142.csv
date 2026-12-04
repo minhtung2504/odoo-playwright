@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_loan_management,Tùy chỉnh Xboss,models/res_company.py:72,Không,-,-,tạo ir.property; tạo ir.property,-,2,-,ref xb_loan_management.product_category_loan_interest; gọi _filter_vietnam_coa,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2259]

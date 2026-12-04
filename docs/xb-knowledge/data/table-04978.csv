@@ -1,0 +1,8 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+-,`name`,Char,Chuẩn bị ghi đè,True,-,-,-,-,hr_holidays:12,xb_hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 25]
+-,`company_id`,Many2one,Chuẩn Odoo,True,-,lambda self: self.env.company,-,res.company,hr_holidays:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 26]
+-,`start_date`,Date,Chuẩn Odoo,True,-,-,-,-,hr_holidays:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 27]
+-,`end_date`,Date,Chuẩn Odoo,True,-,-,-,-,hr_holidays:15,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 28]
+-,`color`,Integer,Chuẩn Odoo,-,-,"lambda dummy: randint(1, 11)",-,-,hr_holidays:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 29]
+Working Hours,`resource_calendar_id`,Many2one,Chuẩn Odoo,-,-,-,-,resource.calendar,hr_holidays:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 30]
+Departments,`department_ids`,Many2many,Chuẩn Odoo,-,-,-,-,hr.department,hr_holidays:20,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_mandatory_day.md – dòng 31]

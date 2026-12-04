@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`onchange_honour_action`,honour_action_id,"salary_adjustment, salary_adjustment_amount, salary_adjustment_based_on, salary_adjustment_days, salary_adjustment_option",xb_hr_award/models/hr_award.py:73,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 80]
+`change_company`,company_id,"department_id, employee_id, job_id",xb_hr_award/models/hr_award.py:269,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 81]
+`onchange_employee_id`,employee_id,"department_id, job_id, manager_id",xb_hr_award/models/hr_award.py:275,[NGUỒN: docs/_tech/nhan_su_luong/hr_award.md – dòng 82]

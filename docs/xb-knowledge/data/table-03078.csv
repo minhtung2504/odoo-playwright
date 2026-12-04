@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:2492,Không,-,"article_properties, article_properties_definition, body, cover_image_id, full_width, icon, name",tạo knowledge.article.stage; tạo knowledge.article,-,1,-,ref xml_id,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 762]

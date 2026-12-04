@@ -1,0 +1,5 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`group_hr_recruitment_interviewer`,R---,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 134]
+`group_hr_recruitment_user`,R---,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 135]
+`group_hr_recruitment_manager`,RWCD,hr_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 136]
+`xb_hr_recruitment_request.group_user`,R---,xb_hr_recruitment_request,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 137]

@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `unique_work_entry_code`,UNIQUE(code),The same code cannot be associated to multiple work entry types.,hr_work_entry/models/hr_work_entry.py:245,[NGUỒN: docs/_tech/nhan_su_luong/hr_work_entry_type.md – dòng 67]

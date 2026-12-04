@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:1241,Không,-,-,-,-,-,-,"gọi _phase_assignee_swapped,_phase_assignee_swapped_in_round",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1767]

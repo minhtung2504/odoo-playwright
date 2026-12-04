@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,product,Chuẩn Odoo,models/product_catalog_mixin.py:79,Không,-,-,-,-,-,-,"gọi _default_order_line_values,_get_product_catalog_order_data,_get_product_catalog_record_lines",[NGUỒN: docs/_tech/kho_san_xuat/product_catalog_mixin.md – dòng 62]

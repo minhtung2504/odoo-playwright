@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_recruitment_skills,Chuẩn Odoo,models/hr_applicant_skill.py:61,Không,-,skill_level_id,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 108]

@@ -1,0 +1,8 @@
+id,name,view_mode,domain,context,module,source
+approval_request_action_to_review_from_type,Approvals to review,"tree,form,kanban","[('approver_ids.user_id', '=', uid), ('state', '=', 'pending'), ('approval_type_id', '=', active_id)]","{ 				'default_approval_type_id': active_id, 			}",xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 967]
+approval_request_action_approved_from_type,Approvals to review,"tree,form,kanban","[('approver_ids.user_id', '=', uid), ('state', '=', 'approved'), ('approval_type_id', '=', active_id)]","{ 				'default_approval_type_id': active_id, 			}",xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 968]
+approval_request_action,My Requests,"kanban,tree,form","[('request_owner_id','=',uid)]",-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 969]
+approval_type_2_request_all_action,Approval Requests,"kanban,tree,form","[('approval_type_id', '=', active_id)]","{ 				'default_approval_type_id': active_id, 			}",xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 970]
+approval_request_action_to_review,Approvals to Review,"tree,form,kanban","['&',('approver_ids.user_id','=',uid),('state','=','pending')]",-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 971]
+approval_request_action_all,All Approvals,"tree,form,kanban",-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 972]
+action_view_recruitment_approval_from_job,Recruitment Approvals,"tree,form,kanban","[('job_id', '=', active_id)]",-,xb_hr_recruitment_approval,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 973]

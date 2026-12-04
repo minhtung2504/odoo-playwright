@@ -1,0 +1,3 @@
+id,name,interval,active,code,module,source
+ir_cron_xb_approval_timeout,XB Approval Timeout Auto Move,5 minutes,True,model.cron_auto_timeout_step(),xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2744]
+ir_cron_xb_approval_sla_reminder,XB Approval SLA Multi Reminder,10 minutes,True,model.cron_sla_multi_reminder(),xb_approval_document,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2745]

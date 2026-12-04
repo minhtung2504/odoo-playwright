@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:530,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 197]
+2,xb_sign_extend,Tùy chỉnh Xboss,models/sign_request.py:68,Có,0/1,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 198]

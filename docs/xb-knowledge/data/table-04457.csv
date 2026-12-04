@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr,Chuẩn Odoo,wizard/hr_departure_wizard.py:14,Không,-,-,-,-,-,-,gọi _get_employee_departure_date,[NGUỒN: docs/_tech/nhan_su_luong/hr_departure_wizard.md – dòng 91]

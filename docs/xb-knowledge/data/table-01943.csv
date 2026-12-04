@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,populate/res_company.py:19,Không,-,-,-,-,-,-,"ref base.USD,base.EUR",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1009]
+2,purchase,Chuẩn Odoo,populate/purchase.py:17,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1010]

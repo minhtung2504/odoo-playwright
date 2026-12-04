@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-CNTT-008,Trường Parameter không xuất hiện trên giao diện người dùng.,Không ảnh hưởng đến chức năng nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/he_thong_cntt/report_template_config.md#trường),Giữ nguyên vì trường này có thể được sử dụng cho các logic xử lý nội bộ.,[NGUỒN: docs/assessment/he_thong_cntt.md – dòng 36]
+HT-CNTT-009,Trường Style không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/he_thong_cntt/report_template_config.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/he_thong_cntt.md – dòng 37]

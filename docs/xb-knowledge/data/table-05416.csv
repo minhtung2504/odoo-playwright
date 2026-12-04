@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+planning_role_rule_multi_company,Planning Role multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_planning,[NGUỒN: docs/_tech/nhan_su_luong/planning_role.md – dòng 106]

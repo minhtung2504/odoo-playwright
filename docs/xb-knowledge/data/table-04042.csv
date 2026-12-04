@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_welfare_insurance,Tùy chỉnh Xboss,models/hr_welfare_insurance.py:34,Không,-,-,-,-,-,The Expired Date cannot be earlier than the Effective Date.,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_welfare_insurance.md – dòng 79]

@@ -1,0 +1,3 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_picking_type_label,Operation type (PDF),qweb-pdf,stock.report_picking_type_label,product.paperformat_label_sheet,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 427]
+label_picking_type,Operation type (ZPL),qweb-text,stock.label_picking_type_view,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 428]

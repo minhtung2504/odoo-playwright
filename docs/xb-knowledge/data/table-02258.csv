@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_document.py:648,Không,-,-,tạo ir.attachment,-,1,Cannot read file contents for %s.,"mở ir.actions.act_url; gọi _xb_document_zip_entry_name,_xb_safe_fs_basename",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 438]

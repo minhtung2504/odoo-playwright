@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`name`,`_compute_name`,Có,journal_id,xb_account_ipc/models/retention_mixin.py:29,[NGUỒN: docs/_tech/du_an_thi_cong/retention_mixin.md – dòng 52]

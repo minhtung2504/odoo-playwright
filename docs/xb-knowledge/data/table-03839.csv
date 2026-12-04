@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+asset_mro_maintenance_equipment_report,Print Maintenance Request,qweb-pdf,asset_mro_maintenance_management.print_maintenance_request,-,asset_mro_maintenance_management,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 327]

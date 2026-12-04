@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/approval_request.py:438,Không,-,state,-,-,2,-,gọi _ensure_can_approve,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 349]
+2,xb_business_trip_approval,Tùy chỉnh Xboss,models/approval_request.py:50,Có,0/2,-,-,-,-,-,gọi _validate_and_generate_business_trip_expense_sheet,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 350]

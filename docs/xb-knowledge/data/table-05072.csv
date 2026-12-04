@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,cc1_pa/models/hr_skill.py:8,Trường skill_type_group không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 143]

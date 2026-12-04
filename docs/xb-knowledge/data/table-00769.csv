@@ -1,0 +1,10 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Nháp,Trình,Submit,-,Trạng thái khác Nháp,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 126]
+Nháp,Nháp,Set to Draft,-,"Trạng thái không thuộc (Trình, Huỷ)",[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 127]
+Trình,Nháp,Set to Draft,-,"Trạng thái không thuộc (Trình, Huỷ)",[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 128]
+Đã xác nhận,Hết hiệu lực,Set to expired,-,Là kiêm nhiệm là sai hoặc Trạng thái khác Đã xác nhận,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 129]
+Đã xác nhận,Huỷ,Cancel,-,Trạng thái khác Đã xác nhận,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 130]
+Nháp,Nháp,Confirmed,-,"Trạng thái không thuộc (Nháp, Trình)",[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 131]
+-,-,toogle,-,luôn,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 132]
+-,-,Apply,-,luôn,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 133]
+-,-,Create Appendix,-,"Trạng thái không thuộc [Trình, Đã xác nhận] hoặc Loại khác reclassify",[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 134]

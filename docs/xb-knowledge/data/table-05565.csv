@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_hr_payroll_analysis,Payroll Analysis,"pivot,graph",-,"{'search_default_state_verify':1,'search_default_state_done':1,'search_default_no_misc_categ':1,'search_default_year':1}",xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_analysis.md – dòng 90]

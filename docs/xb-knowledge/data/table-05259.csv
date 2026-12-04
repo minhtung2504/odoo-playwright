@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_survey_sop,Tùy chỉnh Xboss,models/survey_survey.py:12,Không,-,-,-,-,2,"You cannot create an SOP survey, please contact the administrator for assistance!",ref cc1_survey_sop.survey_survey_sop_view_form; mở survey.survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 593]

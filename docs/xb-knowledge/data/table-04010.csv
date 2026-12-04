@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_rule.py:144,Không,-,-,-,-,-,-,gọi _get_message_values,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 160]

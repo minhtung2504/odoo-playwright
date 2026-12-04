@@ -1,0 +1,7 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,source
+Số thứ tự,`count`,`count`,Số thứ tự của dòng trong danh sách,Lấy từ biến đếm trong vòng lặp,Số thứ tự (`count`),[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 113]
+Tên tệp,`filename`,`line.filename`,Tên của tệp đính kèm,Lấy từ trường tên tệp của bản ghi,Tên tệp (`line.filename`),[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 114]
+Định dạng tệp,`dataformat`,`line.dataformat`,Định dạng của tệp,Lấy từ trường định dạng của bản ghi,Định dạng tệp (`line.dataformat`),[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 115]
+Người tạo,`create_uname`,`line.create_uname`,Tên người tạo bản ghi,Lấy từ trường người tạo của bản ghi,Người tạo (`line.create_uname`),[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 116]
+Ngày tạo,`create_date`,`line.create_date`,Ngày tạo bản ghi,Lấy từ trường ngày tạo của bản ghi,Ngày tạo (`line.create_date`),[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 117]
+Loại tệp,`type`,`line.type`,Loại của tệp,Lấy từ trường loại của bản ghi,Loại tệp (`line.type`),[NGUỒN: docs/he_thong_cntt/reports/bao_cao_danh_sach_tai_lieu_dinh_kem.md – dòng 118]

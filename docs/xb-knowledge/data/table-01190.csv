@@ -1,0 +1,6 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Chờ báo cáo,Để Trình,Create Report,-,Số lượng đính kèm ≤ 0 hoặc Báo cáo chi phí,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 131]
+Để Trình,Đã Trình,-,-,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 132]
+Đã Trình,Đã phê duyệt,-,-,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 133]
+Đã phê duyệt,Hoàn tất,-,-,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 134]
+Đã phê duyệt,Bị từ chối,-,-,Chưa xác định [?],[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 135]

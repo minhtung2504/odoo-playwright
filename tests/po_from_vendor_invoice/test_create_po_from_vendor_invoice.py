@@ -21,6 +21,7 @@ from datetime import date
 from pathlib import Path
 
 import pytest
+from playwright.async_api import TimeoutError as PlaywrightTimeoutError
 
 from odoo_playwright.configuration import Settings
 from odoo_playwright.testing.artifacts import screenshot_path
@@ -216,14 +217,21 @@ async def _pick_autocomplete(ui: AsyncOdooUI, input_locator, text: str, what: st
     except Exception:
         pass  # reported below with what the dropdown offered
 
-    texts = [" ".join(t.split()) for t in await items.all_inner_texts()]
     wanted = " ".join(text.split()).lower()
     # Only an exact name ("Name" or "[CODE] Name"): a wrong product is worse than a failure.
-    for idx, t in enumerate(texts):
-        if t.lower() == wanted or t.lower().endswith(f"] {wanted}"):
-            print(f"  {what}: {t!r}")
-            await items.nth(idx).click()
-            return t
+    # The list can still be loading or shrink, so retry and click by text, not by index.
+    for _ in range(20):
+        texts = [" ".join(t.split()) for t in await items.all_inner_texts()]
+        for t in texts:
+            if t.lower() == wanted or t.lower().endswith(f"] {wanted}"):
+                exact = items.filter(has_text=re.compile(rf"^\s*{re.escape(t)}\s*$"))
+                try:
+                    await exact.first.click(timeout=5000)
+                except PlaywrightTimeoutError:
+                    break
+                print(f"  {what}: {t!r}")
+                return t
+        await ui.page.wait_for_timeout(500)
     pytest.fail(f"{what} {text!r}: no record with exactly this name. Dropdown offered: {texts}")
 
 
@@ -743,9 +751,23 @@ async def _add_line(
     # Product selection may re-render the row; re-locate the cells afterwards.
     for name, value in (("product_qty", qty), ("price_unit", price)):
         cell = page.locator(f".o_data_row.o_selected_row td[name='{name}'] input").first
-        await cell.click()
-        await cell.press("Control+a")
-        await cell.fill(_typed_number(value, decimal_point))
+        # Odoo can re-render the row while we type ("2" then lands behind the default "1,000"),
+        # so read the cell back and type again until it holds the wanted number.
+        shown = ""
+        for _ in range(5):
+            await cell.click()
+            await cell.press("Control+a")
+            await cell.fill(_typed_number(value, decimal_point))
+            await cell.press("Tab")
+            await ui.wait.for_ajax()
+            await page.wait_for_timeout(500)
+            shown = await cell.input_value()
+            thousands = "." if decimal_point == "," else ","
+            plain = re.sub(r"[^0-9.-]", "", shown.replace(thousands, "").replace(decimal_point, "."))
+            if plain and abs(float(plain) - value) < TOLERANCE / 100:
+                break
+        else:
+            pytest.fail(f"line {index}: {name} shows {shown!r} after typing {value}")
     await ui.wait.for_ajax()
     if tax_rate is not None:
         await _set_tax(ui, tax_rate, product_label)

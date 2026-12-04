@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Máy chấm công,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_upload_wizard.md – dòng 103]
+Nhân viên để upload,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_upload_wizard.md – dòng 104]
+Chi tiết tải lên,Tự tính,"tự tính từ Nhân viên để upload, Máy chấm công (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/employee_upload_wizard.md – dòng 105]

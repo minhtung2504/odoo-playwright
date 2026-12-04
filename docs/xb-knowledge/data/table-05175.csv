@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`onchange_department_id`,department_id,staffing_planline_ids,job_staffing_plan_manpower/models/staffing_plan.py:165,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 73]
+`onchange_job_id`,staffing_planline_ids,job_ids,job_staffing_plan_manpower/models/staffing_plan.py:179,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 74]
+`onchange_year`,year,"from_date, to_date",job_staffing_plan_manpower/models/staffing_plan.py:191,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 75]

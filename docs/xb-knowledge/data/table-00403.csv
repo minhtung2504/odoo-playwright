@@ -1,0 +1,9 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),Kiến thức,-,không,17,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 215]
+Cấu hình,Cấu hình,-,base.group_no_one,99,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 216]
+Cấu hình → Danh sách yêu thích,Danh sách yêu thích,Danh sách yêu thích,base.group_system,2,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 217]
+Cấu hình → Giai đoạn,Giai đoạn,Giai đoạn,không,4,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 218]
+Cấu hình → Thành viên,Thành viên,Thành viên,base.group_system,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 219]
+Cấu hình → Đã chuyển vào thùng rác,Đã chuyển vào thùng rác,Thùng rác,base.group_system,3,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 220]
+Trang chủ,Trang chủ,Bài viết,không,1,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 221]
+Tìm kiếm,Tìm kiếm,Bài viết,không,2,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 222]

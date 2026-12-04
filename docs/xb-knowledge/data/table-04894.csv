@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_unlink_if_draft`,-,You may not be able to delete the employee resignation '%s' which is not in Draft state. You may need to set it to Draft first,xb_hr_employee_resign/models/hr_employee_resignation.py:130,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 55]

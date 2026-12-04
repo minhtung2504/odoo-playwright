@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,related,ipc_id.company_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 36]
+`cumulative_executed_value`,compute,"['previous_executed_value', 'current_executed_value']",xb_account_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 37]
+`currency_id`,related,ipc_id.currency_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_after_vat.md – dòng 38]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`project.group_project_user`,RWC-,xb_project_audit,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 443]
+`project.group_project_manager`,RWCD,xb_project_audit,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 444]

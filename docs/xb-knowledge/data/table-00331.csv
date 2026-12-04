@@ -1,0 +1,3 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Xóa khi trạng thái không phải Draft hoặc Expired,You can not delete an open blanket or with active sale orders! Try to cancel it before.,Chuyển trạng thái hợp đồng về Draft hoặc Expired trước khi xóa,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 481]
+Xóa khi có đơn hàng hoạt động (không phải Cancel),You can not delete an open blanket or with active sale orders! Try to cancel it before.,Hủy hoặc xóa các đơn hàng liên kết trước khi xóa hợp đồng,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 482]

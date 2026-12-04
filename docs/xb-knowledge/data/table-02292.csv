@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3271,Không,-,-,-,-,-,-,"gọi _draft_was_returned_to_requester,_last_return_to_requester_user",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 643]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals_configuration,Tùy chỉnh Xboss,models/multi_approval.py:111,Không,-,-,-,-,-,-,gọi update_source_obj,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 941]

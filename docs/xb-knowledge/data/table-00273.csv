@@ -1,0 +1,8 @@
+Loại,Cần làm lại,source
+"print (controller 68, qweb-pdf 40, qweb-html 10, fillpdf 19)",136 (118 nháp Ollama + 18 chưa có),[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 89]
+account_report_custom,42,[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 90]
+sql_view,26,[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 91]
+wizard,21,[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 92]
+account_report_formula,13,[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 93]
+web_page,4 (2 đã viết tay: KPI Board; 2 đã tạo task Ollama),[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 94]
+client_js,10 (đã tạo task Ollama 925–935),[NGUỒN: docs/_plan/prompt_hoan_thien_doc_bao_cao.md – dòng 95]

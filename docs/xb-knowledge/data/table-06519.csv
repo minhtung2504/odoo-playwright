@@ -1,0 +1,4 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Purchase Order,`order_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,purchase.order,xb_account_ipc:66,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_advance_line.md – dòng 25]
+Currency,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `order_id.currency_id`,-,xb_account_ipc:67,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_advance_line.md – dòng 26]
+Company,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `order_id.company_id`,-,xb_account_ipc:68,-,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_advance_line.md – dòng 27]

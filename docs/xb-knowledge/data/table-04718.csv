@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_hr_recruitment_request,Tùy chỉnh Xboss,define,models/recruitment_tag.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_tag.md – dòng 18]
+cc1_hr_site,Tùy chỉnh Xboss,extend,models/hr_recruitment_tag.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_tag.md – dòng 19]

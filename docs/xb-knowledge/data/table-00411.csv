@@ -1,0 +1,6 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+(gốc),My Dashboard (chưa có bản dịch),My Dashboard,không,-,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 302]
+Cấu hình,Cấu hình,-,Show Full Dashboard Features,100,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 303]
+Cấu hình → Dashboard Layouts,Dashboard Layouts (chưa có bản dịch),Bố cụ Dashboard,Show Full Dashboard Features,-,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 304]
+Cấu hình → Import Dashboards,Import Dashboards (chưa có bản dịch),Nhập liệu Dashboard,base.group_system,-,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 305]
+Cấu hình → Trang tổng quan,Trang tổng quan,Quản lý Dashboard,Show Full Dashboard Features,-,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 306]

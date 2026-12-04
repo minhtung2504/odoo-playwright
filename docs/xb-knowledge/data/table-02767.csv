@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+sign_request_documents,All documents,sign_request_menu,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 557]
+sign_request_waiting_for_me,Waiting for me,sign_request_menu,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 558]
+sign_request_my_requests,My requests,sign_request_menu,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 559]

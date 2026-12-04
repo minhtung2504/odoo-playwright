@@ -1,0 +1,2 @@
+id,name,subject,email_to,partner_to,module,source
+email_work_packages_templates_custom_new,Project Work Packages - Send by Email,Project Work Packages - {{object.number}} - {{object.name}},{{object.partner_id.email}},-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 151]

@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 87]
+`xb_hr_overtime.group_overtime_admin`,RWCD,xb_hr_overtime,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_rule_code.md – dòng 88]

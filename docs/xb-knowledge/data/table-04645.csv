@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,xb_hr_holidays/wizards/adjust_leave_views.xml adjustment_leave_view_form,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/adjustment_leave.md – dòng 93]

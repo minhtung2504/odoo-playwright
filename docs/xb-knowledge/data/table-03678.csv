@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_bill_tax_ids`,bill_tax_ids,Bill taxes %(first)s and %(second)s have the same rate for company %(company)s; keep only one so Get Bills knows which to use.,xb_account_approval_invoice_auto_fetch/models/workflow_config.py:26,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 183]

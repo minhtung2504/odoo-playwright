@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-099,"Hệ thống hiển thị danh sách hóa đơn khi có nhiều hóa đơn liên quan, và hiển thị hóa đơn đơn lẻ khi chỉ có một hóa đơn liên quan.",-,Trung bình,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/abstract_loan_interest.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì hành vi này giúp cải thiện trải nghiệm người dùng.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 583]

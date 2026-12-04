@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`survey.group_survey_user`,User,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 92]
+`survey.group_survey_manager`,Administrator,group_survey_user,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 93]
+`cc1_survey_sop.group_survey_sop_manager`,SOP Manager,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_category.md – dòng 94]

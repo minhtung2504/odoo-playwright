@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `name_uniq`,unique (name),Recruitment tag name must be unique,xb_hr_recruitment_request/models/recruitment_tag.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_tag.md – dòng 32]

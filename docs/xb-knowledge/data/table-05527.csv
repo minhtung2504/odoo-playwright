@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_business_trip_management,Tùy chỉnh Xboss,models/business_trip_request.py:171,Không,-,state,-,-,-,-,gọi write,[NGUỒN: docs/_tech/nhan_su_luong/employee_business_trip_request.md – dòng 137]

@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-054,...,...,Cao,...,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_report_line.md#chuỗi-hàm-và-ghi-đè),...,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 287]
+HT-KT-055,Hệ thống có chứa các dòng chú thích lập trình và lệnh in dữ liệu trong mã nguồn.,Không ảnh hưởng đến nghiệp vụ và dữ liệu kế toán.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_report_line.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là ghi chú của lập trình viên.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 288]

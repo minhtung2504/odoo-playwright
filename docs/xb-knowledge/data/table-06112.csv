@@ -1,0 +1,8 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:516,Có,9/4,"access_token, active, date, date_start, name, stage_id",tạo project.update; ghi project.task,-,-,-,gọi _change_privacy_visibility,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 531]
+2,hr_timesheet,Chuẩn Odoo,models/project_project.py:162,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 532]
+3,project_sequence,Tùy chỉnh Xboss,models/project_project.py:85,Có,0/3,-,-,-,-,-,ghi đè chuẩn; gọi _sync_analytic_account_name,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 533]
+4,xb_project_issue,Tùy chỉnh Xboss,models/project_project.py:36,Có,0/2,active,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 534]
+5,xb_hr_timesheet_timer,Tùy chỉnh Xboss,models/project.py:8,Có,1/0,-,-,-,1,The project '%s' can only be archived without having any working-in-progress (WIP) timesheet.  Please end all the WIP timesheets first.,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 535]
+6,sale_project,Chuẩn Odoo,models/project.py:166,Có,0/2,-,-,-,-,-,gọi _ensure_sale_order_linked,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 536]
+7,sale_timesheet,Chuẩn Odoo,models/project.py:221,Có,0/2,so_line,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 537]

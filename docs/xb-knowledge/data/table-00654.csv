@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Confirm,ẩn khi Trạng thái không thuộc Bản nháp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 283]
+Cancel,ẩn khi Trạng thái không thuộc Bản nháp,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 284]
+Approve,ẩn khi Trạng thái không thuộc Đã xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 285]
+Reject,ẩn khi Trạng thái không thuộc Đã xác nhận,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 286]
+Done,ẩn khi Trạng thái không thuộc Tán thành,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 287]
+Reset to Draft,ẩn khi Trạng thái không thuộc Đã hủy,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/staffing_plan.md – dòng 288]

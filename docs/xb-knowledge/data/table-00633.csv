@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 115]
+Mô tả,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 116]
+Kích hoạt,Người dùng nhập,mặc định True,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 117]
+Thêm lương,Người dùng nhập,mặc định none,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 118]
+Tùy chọn,Người dùng nhập,mặc định fix_amount,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 119]
+Ngày,Người dùng nhập,-,Khi Tùy chọn là salary_day,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 120]
+Số tiền,Người dùng nhập,-,Khi Tùy chọn là fix_amount,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 121]
+Dựa trên,Người dùng nhập,-,Khi Tùy chọn là salary_day,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 122]
+Hành động,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_honour_action.md – dòng 123]

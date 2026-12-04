@@ -1,0 +1,3 @@
+id,name,state,binding,module,source
+document_document_action_server_grant_access,Grant Access Permission,code,-,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 747]
+ir_actions_server_show_document,Show Document,code,-,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 748]

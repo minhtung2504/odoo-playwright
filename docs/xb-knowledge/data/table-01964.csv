@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/res_company.py:43,Không,-,-,-,-,1,The Internal Project of a company should be in that company.,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1148]

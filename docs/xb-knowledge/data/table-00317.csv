@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Wizard Id,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 105]
+Blanket Line Id,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 106]
+Phân bổ theo chiều phân tích,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 107]
+Product,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 108]
+Unit of Measure,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 109]
+Scheduled Date,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 110]
+Remaining Uom Qty,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 111]
+Quantity to Order,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 112]
+Price Unit,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 113]
+Currency Id,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 114]
+Nhà cung cấp,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 115]
+Taxes Id,Tự lấy,lấy từ Blanket Line Id,-,Luôn sửa được,[NGUỒN: docs/ban_hang/models/sale_blanket_order_wizard_line.md – dòng 116]

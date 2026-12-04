@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/res_company.py:62,Không,-,-,-,-,-,Could not allocate a unique approval numbering abbreviation. Set a company Code or try again.,"gọi _xb_collect_used_approval_abbrs,_xb_random_approval_abbr",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2377]

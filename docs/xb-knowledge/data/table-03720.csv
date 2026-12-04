@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+action_workflow_overview,Overview,kanban,"[('automatic', '=', False)]",{'search_default_grp_category': 1},xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 468]
+action_workflow_config,Workflow Config,"tree,form",-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 469]

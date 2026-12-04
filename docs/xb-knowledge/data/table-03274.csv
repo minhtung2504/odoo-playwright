@@ -1,0 +1,9 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 570]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 571]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 572]
+`xb_document_base.document_group_user`,Officer,base.group_user,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 573]
+`xb_document_base.document_group_manager`,Administrator,document_group_user,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 574]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 575]
+`xb_office.document_group_office_user`,Documentary Officer,xb_document_base.document_group_view_all_user,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 576]
+`xb_office.document_group_approval`,Documentary Approvals,document_group_office_user,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 577]

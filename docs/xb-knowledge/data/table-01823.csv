@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_picking_invoice,Tùy chỉnh Xboss,models/sale_order.py:10,Không,-,-,-,-,-,Invoices can only be created from confirmed sales orders.,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2225]

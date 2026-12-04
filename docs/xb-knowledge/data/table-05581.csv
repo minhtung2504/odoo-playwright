@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+menu_hr_activity_analysis,By Employee,-,hr_timesheet.group_hr_timesheet_approver,hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 124]
+timesheet_menu_report_timesheet_by_project,By Project,-,-,hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 125]
+timesheet_menu_report_timesheet_by_task,By Task,-,-,hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 126]

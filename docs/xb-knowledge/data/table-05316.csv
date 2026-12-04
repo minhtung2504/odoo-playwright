@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`account.group_account_user`,Show Full Accounting Features,"group_account_invoice, group_account_readonly",[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 124]
+`xb_account_accountant.account.group_account_user`,Accountant,account.group_account_readonly,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 125]
+`xb_hr_employee_advance.group_employee_advance_user`,User,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 126]

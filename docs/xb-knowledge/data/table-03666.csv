@@ -1,0 +1,4 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`extract_can_show_send_button`,`_compute_show_send_button`,Không,"is_in_extractable_state, extract_state, message_main_attachment_id",xb_extract/models/extract_mixin.py:46,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 44]
+`is_in_extractable_state`,`_compute_is_in_extractable_state`,Có,-,xb_extract/models/extract_mixin.py:36,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 45]
+`extract_state_processed`,`_compute_extract_state_processed`,Có,extract_state,xb_extract/models/extract_mixin.py:41,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 46]

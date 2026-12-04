@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_project.py:727,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 619]
+2,hr_timesheet,Chuẩn Odoo,models/project_project.py:295,Có,0/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 620]
+3,sale_project,Chuẩn Odoo,models/project.py:864,Có,0/2,"hide_partner, sale_show_partner_name",-,-,-,-,gọi _get_hide_partner,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 621]

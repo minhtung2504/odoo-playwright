@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_cons_kpi_data,Tùy chỉnh Xboss,models/kpi_opening.py:106,Không,-,-,-,-,1,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 88]
+2,hotfix_xb_website_cons_kpi_dashboard_06,Tùy chỉnh Xboss,models/kpi_opening.py:28,Không,-,-,-,-,-,-,**ghi đè không super**; gọi _confirmed_before_period,[NGUỒN: docs/_tech/du_an_thi_cong/xb_cons_kpi_opening.md – dòng 89]

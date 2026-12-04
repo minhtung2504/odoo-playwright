@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/project_project.py:78,Có,0/2,-,-,-,-,-,ref uom.product_uom_day,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 725]
+2,sale_timesheet,Chuẩn Odoo,models/project.py:73,Có,0/2,-,-,-,-,-,ref uom.product_uom_day,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 726]

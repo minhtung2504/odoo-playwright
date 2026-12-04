@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/material_purchase_requisition.py:263,Không,-,-,tạo ?; tạo ?,-,3,Please select some requisition lines to request transfer.; Please select some requisition lines to request transfer.; Select Source location under the picking details.; Select Picking Type under the p,gọi _prepare_pick_vals,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 615]

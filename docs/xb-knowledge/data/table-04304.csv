@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_account,Tùy chỉnh Xboss,models/hr_department.py:72,Không,-,analytic_account_id,tạo ?,-,1,-,"ref analytic.analytic_administratif,analytic.analytic_rd_department,analytic.analytic_commercial_marketing; gọi _prepare_analytic_account_vals,_prepare_existing_analytic_account_domain,write",[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 318]

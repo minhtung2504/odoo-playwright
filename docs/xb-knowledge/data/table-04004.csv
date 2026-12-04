@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_rule.py:295,Không,-,to_refund,-,-,-,-,gọi _get_custom_move_fields,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 118]
+2,xb_product_manufacturer,Tùy chỉnh Xboss,models/stock.py:61,Có,0/2,"manufacturere_id, secondary_qty",-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 119]
+3,gt_secondary_uom,Tùy chỉnh Xboss,models/stock.py:217,Có,0/2,"secondary_qty, secondary_uom",-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 120]

@@ -1,0 +1,5 @@
+Nhóm trường,Trạng thái,Khả năng chỉnh sửa,source
+Sections and Questions,Khóa khi luôn khóa trên một số màn hình,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_survey_survey.md – dòng 696]
+Phân trang,"Sẵn sàng, Đang thực hiện","Khóa khi Session State thuộc [Sẵn sàng, Đang thực hiện] hoặc Loại khảo sát là Phiên trực tiếp",[NGUỒN: docs/nhan_su_luong/models/nen_survey_survey.md – dòng 697]
+Access Mode,Phiên trực tiếp,Khóa khi Loại khảo sát là Phiên trực tiếp,[NGUỒN: docs/nhan_su_luong/models/nen_survey_survey.md – dòng 698]
+Phản hồi của người dùng,-,Không sửa tay,[NGUỒN: docs/nhan_su_luong/models/nen_survey_survey.md – dòng 699]

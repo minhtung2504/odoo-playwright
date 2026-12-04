@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 773]
+Officer: Manage attendances,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 774]
+User: Read his own attendances,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/manual_attendance.md – dòng 775]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3309,Không,-,-,-,-,-,-,"gọi _can_submit_by_user,_collect_preview_access_blockers,_collect_submit_blockers",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1092]

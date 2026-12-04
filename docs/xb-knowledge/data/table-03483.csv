@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+document_document_template_menu,Documents Template,xb_document_base.document_master_data_menu_root,xb_document_base.document_group_manager,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 726]
+document_document_menu,Documents,xb_document_base.document_menu_root,-,xb_document_base,[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 727]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_holidays,Tùy chỉnh Xboss,reports/hr_leave_detail.py:114,Không,-,-,-,1,-,-,"gọi _from,_group_by,_join,_select,_where",[NGUỒN: docs/_tech/nhan_su_luong/hr_leave_detail.md – dòng 79]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,construction_contracting_change_order_sign,Tùy chỉnh Xboss,models/construction_change_order.py:57,Không,-,-,-,-,-,-,mở mail.compose.message; gọi _find_mail_template,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 208]

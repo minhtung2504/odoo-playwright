@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`cumulative_executed_value`,`_compute_cumulative_executed_value`,Không,"previous_executed_value, current_executed_value",xb_account_ipc/models/executed_value_before_vat.py:22,[NGUỒN: docs/_tech/du_an_thi_cong/executed_value_before_vat.md – dòng 44]

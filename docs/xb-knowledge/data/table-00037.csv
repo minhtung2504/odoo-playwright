@@ -1,0 +1,11 @@
+Nhãn trên giao diện,Thuật ngữ nên dùng,Giải thích ngắn,Tránh dùng,source
+Work Log,Phiếu công,"Phiếu ghi nhận công làm việc, được gom thành đợt",work log,[NGUỒN: docs/_registry/glossary.md – dòng 90]
+Work Log Batch,Đợt phiếu công,Nhóm các phiếu công được xử lý cùng lúc,batch,[NGUỒN: docs/_registry/glossary.md – dòng 91]
+"WBS Number, WBS Code",Mã WBS,"Mã phân rã công việc của dự án, dùng để gắn chi phí và công việc vào đúng hạng mục",WBS,[NGUỒN: docs/_registry/glossary.md – dòng 92]
+Bảng công,Bảng công,"Bảng tổng hợp công của nhân viên, theo kỳ (xem nhãn trong bản dịch của module chấm công)",timesheet,[NGUỒN: docs/_registry/glossary.md – dòng 93]
+Ứng viên,Ứng viên,"Người nộp hồ sơ tuyển dụng, chưa là nhân viên",applicant,[NGUỒN: docs/_registry/glossary.md – dòng 94]
+Đăng ký văn phòng phẩm,Đăng ký văn phòng phẩm,"Đề nghị cấp văn phòng phẩm cho nhân viên hoặc bộ phận, có dòng đăng ký và cờ đã nhận",stationery request,[NGUỒN: docs/_registry/glossary.md – dòng 95]
+Period Costing Product,Kỳ giá vốn sản phẩm,"Kỳ tính giá vốn sản phẩm, có trạng thái Nháp, Đang chạy, Hoàn thành",period costing,[NGUỒN: docs/_registry/glossary.md – dòng 96]
+Decision,Quyết định,Chứng từ gom quyết định khen thưởng hoặc kỷ luật cho nhiều nhân viên,decision,[NGUỒN: docs/_registry/glossary.md – dòng 97]
+Submited,Đã nộp,"Trạng thái quyết định sau khi gửi, chờ người đánh giá",Submitted,[NGUỒN: docs/_registry/glossary.md – dòng 98]
+Confirmed,Đã xác nhận,Trạng thái quyết định sau khi người đánh giá xác nhận,Confirmed,[NGUỒN: docs/_registry/glossary.md – dòng 99]

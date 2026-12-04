@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_costprice,Tùy chỉnh Xboss,wizard/compute_cost_price_wizard.py:303,Không,-,-,-,-,-,-,"gọi _compute_and_update_avg_cost,_compute_and_update_avg_cost_multi_warehouse,_create_account_move_for_landed_cost,_get_list_product,_verify_data",[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 76]
+2,hotfix_xb_stock_costprice,Tùy chỉnh Xboss,wizard/compute_cost_price_wizard.py:15,Không,-,-,-,-,-,-,"**ghi đè không super**; gọi _compute_and_update_avg_cost,_compute_and_update_avg_cost_multi_warehouse,_get_list_product,_verify_data",[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 77]

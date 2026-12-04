@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/abstract_hr_salary_rule.py:36,Không,-,-,-,-,-,The contribution category '%s' requires a partner for its contribution registers. Please specify a partner for the contribution register '%s',-,[NGUỒN: docs/_tech/nhan_su_luong/abstract_hr_salary_rule.md – dòng 68]

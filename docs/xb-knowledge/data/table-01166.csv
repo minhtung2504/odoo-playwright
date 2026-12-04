@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Mã,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 138]
+Tỷ lệ chi trả,Người dùng nhập,mặc định 100.0,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 139]
+Nghỉ lễ,Người dùng nhập,mặc định False,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 140]
+Kiểu nhật ký công việc,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 141]

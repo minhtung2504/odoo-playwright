@@ -1,0 +1,2 @@
+id,name,interval,active,code,module,source
+ir_cron_auto_db_backup,Backup : Automatic Database Backup,1 days,False,model._schedule_auto_backup(),auto_database_backup,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 294]

@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_award_type.md – dòng 85]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_award_type.md – dòng 86]
+`xb_hr_award.group_hr_award_user`,Hr Award User,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_award_type.md – dòng 87]
+`xb_hr_award.group_hr_award_manager`,Hr Award Manager,xb_hr_award.group_hr_award_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_award_type.md – dòng 88]

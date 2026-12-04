@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Mã trạng thái,State Code,Chọn trạng thái vào hoặc ra của nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_state_line.md – dòng 115]
+Máy chấm công,Machine,Chọn máy chấm công được sử dụng.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_state_line.md – dòng 116]
+Mã số,Code Number,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_state_line.md – dòng 117]
+Kiểu hoạt động,Type,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/attendance_device_state_line.md – dòng 118]

@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_skill_requirement,Skill Requirements,menu_configuration,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 136]
+xb_hr_skill_framework.menu_skill_requirement,Skill Requirements,xb_hr_skill_framework.menu_skills,-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 137]

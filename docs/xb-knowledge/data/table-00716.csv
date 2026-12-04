@@ -1,0 +1,4 @@
+Thành phần,Quan hệ,Ghi chú,source
+Kỹ năng,Danh sách dòng con của chứng từ,Năng lực,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 302]
+Cấp độ,Danh sách dòng con của chứng từ,Cấp độ kỹ năng,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 303]
+Bản ghi mô tả,Danh sách dòng con của chứng từ,Hành vi,[NGUỒN: docs/nhan_su_luong/models/hr_skill_type.md – dòng 304]

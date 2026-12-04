@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_costprice,Tùy chỉnh Xboss,wizard/compute_cost_price_wizard.py:275,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 97]
+2,hotfix_xb_stock_costprice2,Tùy chỉnh Xboss,wizard/compute_cost_price_wizard.py:19,Không,-,-,-,-,-,-,**ghi đè không super**,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 98]

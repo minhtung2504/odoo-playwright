@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_skills,Chuẩn Odoo,define,models/hr_resume_line_type.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 18]
+xb_hr_employee_history,Tùy chỉnh Xboss,extend,models/hr_resume_line_type.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 19]
+cc1_hcm_recruitment,Tùy chỉnh Xboss,extend,models/hr_resume_line_type.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 20]

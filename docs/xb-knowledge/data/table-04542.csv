@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_payslip_contribution_line.py:177,Không,-,-,-,-,-,-,gọi _calculate_contribution,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 102]
+2,xb_hr_payroll_administrative_region,Tùy chỉnh Xboss,models/hr_payslip_contribution_line.py:16,Có,1/3,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 103]

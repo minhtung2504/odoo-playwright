@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4141,Không,-,-,tạo mail.activity,-,2,-,ref mail.mail_activity_data_todo,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 367]
+2,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request.py:605,Không,-,-,-,-,-,-,"**ghi đè không super**; gọi _create_your_turn_activity,_notify_your_turn_email,_unlink_user_your_turn_activities",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 368]

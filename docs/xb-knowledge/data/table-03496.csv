@@ -1,0 +1,3 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`xb_document_base.document_group_user`,Officer,base.group_user,[NGUỒN: docs/_tech/hanh_chinh/office_documentary_type.md – dòng 84]
+`xb_document_base.document_group_manager`,Administrator,document_group_user,[NGUỒN: docs/_tech/hanh_chinh/office_documentary_type.md – dòng 85]

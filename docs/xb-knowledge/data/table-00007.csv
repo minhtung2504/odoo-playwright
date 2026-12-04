@@ -1,0 +1,10 @@
+Vai trò nghiệp vụ,Nhóm quyền trong nguồn,Làm gì trong quy trình,source
+Nhân viên kinh doanh,"`User: Own Documents Only`, `User` (đơn bán)","Soạn và gửi báo giá, xác nhận đơn bán",[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 25]
+Người lập PAKD,"`job costing user`, `project manager` (nút Create Job Cost Sheet)","Tạo PAKD từ báo giá, xác nhận, duyệt",[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 26]
+Người đề nghị mua hàng,"`purchase requisition user` (nút Create PR), `user` (nút Confirm yêu cầu mua hàng)",Tạo và gửi yêu cầu mua hàng,[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 27]
+Quản lý bộ phận,`Material Purchase Requistion Department Manager` (đúng chính tả trong nguồn),Duyệt bước bộ phận,[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 28]
+"Người duyệt yêu cầu mua hàng, tạo PO",`Material Purchase Requisition User`,"Duyệt bước 2, bấm Create Picking and PO",[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 29]
+Nhân viên / quản lý mua hàng,"`purchase user`, `purchase manager`","RFQ, xác nhận PO (chi tiết xem tài liệu mẫu mua hàng, mục 1)",[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 30]
+Thủ kho,`User` nhóm kho,Xác nhận phiếu nhập kho và phiếu giao hàng (Validate),[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 31]
+Kế toán,"`Billing`, `account invoice`, ""Hiển thị đầy đủ tính năng kế toán""","Vào sổ hóa đơn mua và hóa đơn bán, thanh toán",[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 32]
+Người đề nghị / người duyệt đề nghị thanh toán,"`user`, `Team Approver`",Nhánh thanh toán nhà cung cấp (xem tài liệu mẫu mua hàng),[NGUỒN: docs/quy_trinh/cung_ung_cho_ban_hang.md – dòng 33]

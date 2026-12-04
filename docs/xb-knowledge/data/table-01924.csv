@@ -1,0 +1,9 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals,Tùy chỉnh Xboss,models/res_company.py:21,Không,-,-,-,-,1,-,gọi _prepare_approval_request_type_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 857]
+2,xb_maintenance_approval,Tùy chỉnh Xboss,models/res_company.py:21,Có,0/3,-,-,-,1,-,gọi prepare_maintanence_request_type_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 858]
+3,xb_vehicle_booking_approval,Tùy chỉnh Xboss,models/res_company.py:21,Có,0/3,-,-,-,1,-,gọi prepare_vehicle_request_type_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 859]
+4,xb_equipment_allocation_approval,Tùy chỉnh Xboss,models/res_company.py:21,Có,0/3,-,-,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 860]
+5,xb_material_requisition_approval,Tùy chỉnh Xboss,models/res_company.py:22,Có,0/3,-,-,-,1,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 861]
+6,xb_hr_recruitment_approval,Tùy chỉnh Xboss,models/res_company.py:25,Có,0/2,-,-,-,-,-,gọi _prepare_recruitment_approval_request_type_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 862]
+7,xb_hr_timesheet_approval,Tùy chỉnh Xboss,models/res_company.py:17,Có,0/3,-,-,-,1,-,gọi _prepare_timesheet_approval_request_type_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 863]
+8,xb_hr_manual_attendance_planning_approvals,Tùy chỉnh Xboss,models/res_company.py:30,Có,0/3,-,-,-,1,-,gọi _prepare_manual_attendance_planning_approval_request_type_data,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 864]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_vehicle_booking_approval,Tùy chỉnh Xboss,models/fleet_vehicle.py:24,Không,-,is_available,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 285]

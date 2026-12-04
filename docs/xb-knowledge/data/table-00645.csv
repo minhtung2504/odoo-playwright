@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Người dùng thiết bị,Người dùng nhập,-,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 117]
+Nhân viên,Tự tính,tự tính từ Người dùng thiết bị (có lưu),-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 118]
+UId,Tự lấy,lấy từ Người dùng thiết bị,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 119]
+Số ID,Tự lấy,lấy từ Người dùng thiết bị,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 120]
+Máy chấm công,Tự lấy,lấy từ Người dùng thiết bị,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 121]
+ID mẫu vân tay,Người dùng nhập,-,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 122]
+Hợp lệ,Người dùng nhập,-,-,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 123]
+Mẫu,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 124]
+Có hiệu lực,Tự tính,"mặc định True; tự tính từ Máy chấm công, Nhân viên (có lưu)",-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 125]
+Giao thức,Tự lấy,lấy từ Máy chấm công,-,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 126]
+Kích thước của vân tay,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/finger_template.md – dòng 127]

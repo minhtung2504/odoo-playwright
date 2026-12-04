@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+product_pulled_flow_comp_rule,product_pulled_flow multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_rule.md – dòng 245]

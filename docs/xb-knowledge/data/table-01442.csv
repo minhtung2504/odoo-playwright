@@ -1,0 +1,4 @@
+THÔNG TIN CÁ NHÂN / STT,Mã nhân viên,Họ và tên,Khối,Phòng Ban,Vị trí hiện tại,Tên cấp N,Tên cấp N+1,KPI,Năng lực chung,Kết quả thành tích chung,source
+1,NV001,Nguyễn Văn A,Khối Kinh doanh,Phòng Sale,Nhân viên kinh doanh,Trần Văn B,Lê Văn C,8.5,7.0,7.5,[NGUỒN: docs/nhan_su_luong/reports/bang_tong_hop_ket_qua_pa.md – dòng 203]
+2,NV002,Trần Thị B,Khối Kỹ thuật,Phòng IT,Lập trình viên,Lê Văn C,Nguyễn Văn D,9.0,8.0,8.5,[NGUỒN: docs/nhan_su_luong/reports/bang_tong_hop_ket_qua_pa.md – dòng 204]
+3,NV003,Lê Văn C,Khối Hành chính,Phòng Nhân sự,Chuyên viên,Nguyễn Văn D,Phạm Văn E,7.0,6.5,6.8,[NGUỒN: docs/nhan_su_luong/reports/bang_tong_hop_ket_qua_pa.md – dòng 205]

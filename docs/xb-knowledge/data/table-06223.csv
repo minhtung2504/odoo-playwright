@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_project,Chuẩn Odoo,models/project.py:336,Không,-,-,-,1,-,-,"gọi _fetch_sale_order_items,_get_sale_order_items_query",[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1317]

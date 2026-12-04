@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `combination_unique`,"UNIQUE(skill_type_id, skill_id, skill_level_id)",There must not be more than one skill description record of the same Skill Type and Skill and Skill Level!,xb_hr_skill_framework/models/hr_skill_description.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_description.md – dòng 44]

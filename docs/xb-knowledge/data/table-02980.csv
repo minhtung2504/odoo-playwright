@@ -1,0 +1,5 @@
+id,name,domain,groups,perms,module,source
+fleet_rule_vehicle_visibility_user,User can only see his/her vehicle,"[('driver_id','=',user.partner_id.id)]",['fleet_group_user'],"{'read': 'True', 'write': 'True', 'create': 'False', 'unlink': 'False'}",fleet,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 442]
+fleet_rule_vehicle_visibility_manager,Administrator has all rights on vehicle,-,['fleet_group_manager'],-,fleet,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 443]
+ir_rule_fleet_vehicle,Fleet vehicle: Multi Company,"[('company_id', 'in', company_ids + [False])]",-,-,fleet,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 444]
+hr_fleet_rule_vehicle_visibility_hr_officier,Hr Officer read rights on vehicle with employees assigned,"['|', ('driver_employee_id', '!=', False), ('future_driver_employee_id', '!=', False)]",['hr.group_hr_user'],"{'read': 'True', 'write': 'False', 'create': 'False', 'unlink': 'False'}",hr_fleet,[NGUỒN: docs/_tech/hanh_chinh/fleet_vehicle.md – dòng 445]

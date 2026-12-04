@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Số thẻ BHSK,Welfare No,Số thẻ BHSK dùng để định danh thẻ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 129]
+Đơn vị cung cấp,Welfare Vendor,Đơn vị cung cấp dùng để chọn nhà cung cấp.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 130]
+Số tiền,Amount,Số tiền dùng để ghi nhận giá trị thẻ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 131]
+Ngày hiệu lực,Effective Date,Ngày hiệu lực dùng để xác định thời điểm bắt đầu.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 132]
+Ngày hết hạn,Expired Date,Ngày hết hạn dùng để xác định thời điểm kết thúc.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 133]
+Người thụ hưởng,Beneficiary,Người thụ hưởng dùng để ghi nhận tên người nhận.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 134]
+Tình trạng,Status,Tình trạng dùng để theo dõi trạng thái thẻ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 135]
+Tiền tệ,Currency,Tiền tệ dùng để chọn loại tiền tệ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 136]
+Người dùng,User,Người dùng dùng để xác định người tạo/cửa.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 137]
+Nhân viên,Employee,Nhân viên dùng để liên kết với hồ sơ nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 138]
+Công ty,Company,Công ty dùng để xác định đơn vị quản lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 139]

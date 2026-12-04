@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,xb_hr_overtime/wizard/hr_overtime_plan_cancel_views.xml hr_overtime_plan_cancel_overtime_plan_form,Nút Delete Overtime Plan (action_cancel_overtime_plan) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_overtime_plan_cancel.md – dòng 85]

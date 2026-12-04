@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+mail_activity_type_action,Activity Types,"tree,form",-,-,mail,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 187]
+mail_activity_type_action_config_project_types,Activity Types,"tree,form","['|', ('res_model', '=', False), ('res_model', '=', 'project.task')]",{'default_res_model': 'project.task'},project,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 188]

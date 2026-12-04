@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_pa,Tùy chỉnh Xboss,models/hr_appraisal.py:223,Không,-,"employee_feedback_published, state",-,-,-,-,gọi write,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 653]

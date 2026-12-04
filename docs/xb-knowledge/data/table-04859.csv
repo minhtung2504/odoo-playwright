@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Merge Jobs,`action_merge`,object,state == 'finished',-,-,deltatech_merge_hr_job,[NGUỒN: docs/_tech/nhan_su_luong/merge_hr_job_wizard.md – dòng 32]

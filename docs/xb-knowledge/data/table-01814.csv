@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_backdate,Tùy chỉnh Xboss,models/sale_order.py:20,Không,-,-,-,-,-,-,ref xb_sale_backdate.wizard_confirm_sale_form_view,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2171]

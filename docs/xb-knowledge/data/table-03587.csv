@@ -1,0 +1,6 @@
+Module,Nguồn,Kiểu,File:dòng,source
+mail,Chuẩn Odoo,define,models/mail_activity_type.py:7,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 18]
+xb_web_approval,Tùy chỉnh Xboss,extend,models/mail_activity_type.py:4,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 19]
+xb_document_base,Tùy chỉnh Xboss,extend,models/mail_activity_type.py:4,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 20]
+xb_sign,Tùy chỉnh Xboss,extend,models/mail_activity_type.py:7,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 21]
+cc1_document,Tùy chỉnh Xboss,extend,models/mail_activity_type.py:4,[NGUỒN: docs/_tech/he_thong_cntt/mail_activity_type.md – dòng 22]

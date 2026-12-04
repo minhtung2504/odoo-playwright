@@ -1,0 +1,5 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+hr recruitment interviewer,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_stage.md – dòng 227]
+hr recruitment user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_stage.md – dòng 228]
+hr recruitment manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_stage.md – dòng 229]
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_stage.md – dòng 230]

@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+job_staffing_plan_manpower,Tùy chỉnh Xboss,define,models/staffing_plan.py:13,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 19]
+cc1_hcm_recruitment_staffing_plan,Tùy chỉnh Xboss,extend,models/staffing_plan_custom.py:4,[NGUỒN: docs/_tech/nhan_su_luong/staffing_plan_custom.md – dòng 20]

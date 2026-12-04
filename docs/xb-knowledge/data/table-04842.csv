@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_mpr_employee_advance/models/jsc_analytic_distribution_mixin.py:8 split_analytic_distribution_by_plan,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/nhan_su_luong/jsc_analytic_distribution_mixin.md – dòng 100]

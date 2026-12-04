@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_pa,Tùy chỉnh Xboss,models/hr_appraisal.py:376,Không,-,state,-,-,-,-,"activity_feedback; gọi _clear_appraisal_feedback,_reset_appraisal_feedback,_schedule_appraisal_activity,write",[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 622]

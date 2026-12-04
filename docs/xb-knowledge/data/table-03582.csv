@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_approval_rule_action,Action Approval Rules,"tree,form",-,{'active_test': False},xb_web_approval,[NGUỒN: docs/_tech/hanh_chinh/action_approval_rule.md – dòng 251]

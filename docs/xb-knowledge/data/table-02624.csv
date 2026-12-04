@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_document.py:776,Không,-,-,-,-,-,-,"gọi _get_can_open_document_registry_in_preview,_get_primary_preview_revision_token,_resolve_primary_preview_url,_serialize_preview_documents,_xb_sync_document_registry",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2677]

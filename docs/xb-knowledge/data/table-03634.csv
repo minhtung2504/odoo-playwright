@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,auto_database_backup,Tùy chỉnh Xboss,models/db_backup_configure.py:206,Không,-,-,-,-,-,"The boto3 python library is not installed, Amazon S3 features won't be fully available.; The dropbox python library is not installed, Dropbox features won't be fully available.; The nextcloud python l",-,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 139]

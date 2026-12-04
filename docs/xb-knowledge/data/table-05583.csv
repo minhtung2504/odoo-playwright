@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`hr_timesheet.group_timesheet_manager`,R---,hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 161]
+`hr_timesheet.group_hr_timesheet_user`,R---,hr_timesheet,[NGUỒN: docs/_tech/nhan_su_luong/timesheets_analysis_report.md – dòng 162]

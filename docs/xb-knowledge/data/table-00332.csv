@@ -1,0 +1,5 @@
+Nhóm trường,Trạng thái,Dòng chi tiết,Xóa được ở trạng thái nào,source
+Trạng thái,Draft,Có thể sửa,"Draft, Expired",[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 487]
+Trạng thái,Open,Không thể sửa,"Draft, Expired",[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 488]
+Trạng thái,Hoàn tất (tất toán),Không thể sửa,"Draft, Expired",[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 489]
+Trạng thái,Expired,Có thể sửa,"Draft, Expired",[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 490]

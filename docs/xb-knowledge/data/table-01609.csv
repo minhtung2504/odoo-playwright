@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:44,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 852]
+2,xb_sale_crm,Tùy chỉnh Xboss,models/sale_order.py:10,Có,0/0,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 853]

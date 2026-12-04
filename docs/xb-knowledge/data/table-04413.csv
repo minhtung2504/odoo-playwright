@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_manual_attendance,Tùy chỉnh Xboss,wizard/hr_manual_attendance_cancel.py:14,Không,-,-,-,-,-,-,mở ir.actions.client,[NGUỒN: docs/_tech/nhan_su_luong/hr_manual_attendance_cancel.md – dòng 41]

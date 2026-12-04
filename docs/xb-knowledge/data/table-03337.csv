@@ -1,0 +1,11 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state != 'draft',-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 126]
+Set In Process,`action_in_process`,object,"not can_process or type not in ('transfer', 'request') or state != 'submit'",-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 127]
+Done,`action_done`,object,"not can_done or state not in ('submit', 'process')",-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 128]
+Cancel,`action_cancel`,object,"state in ('cancel', 'draft', 'submit', 'done')",-,Confirm cancellation?,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 129]
+Create a lend,`action_make_or_open_lend_from_request`,object,type != 'request' or state != 'done' or request_lend_transfer_id != False,-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 130]
+Set to Draft,`action_set_to_draft`,object,state != 'submit',-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 131]
+Return Document,`action_create_return_transfer`,object,type != 'lend' or state != 'done' or all_returned,-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 132]
+-,`action_make_or_open_lend_from_request`,object,type != 'request' or state != 'done',-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 133]
+-,`action_open_transfer_request`,object,type != 'lend' or not request_transfer_id,-,-,xb_document_storage,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 134]
+-,`action_view_hash_qr_code`,object,-,-,-,cc1_document,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 135]

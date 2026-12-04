@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Đang diễn ra,Trạng thái đang trong quá trình tuyển dụng,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 696]
+Đã tuyển,Trạng thái đã được tuyển dụng,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 697]
+Bị từ chối,Trạng thái bị từ chối,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 698]
+Đã lưu trữ,Trạng thái đã được lưu trữ,[NGUỒN: docs/nhan_su_luong/models/hr_applicant.md – dòng 699]

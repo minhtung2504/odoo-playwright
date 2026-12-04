@@ -1,0 +1,2 @@
+Mã,Phát hiện (lời nghiệp vụ),Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-Mua-01,Hệ thống chặn xóa hợp đồng nếu có đơn hàng hoạt động,Trung bình,Trung bình,[Code],Mục Xóa,Giữ nguyên,[NGUỒN: docs/ban_hang/models/sale_blanket_order.md – dòng 501]

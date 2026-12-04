@@ -1,0 +1,4 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`base.group_user`,R---,project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 142]
+`project.group_project_user`,R---,project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 143]
+`base.group_system`,RWCD,project_role,[NGUỒN: docs/_tech/du_an_thi_cong/project_role.md – dòng 144]

@@ -1,0 +1,5 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+Báo cáo → Tổng hợp,Tổng hợp,Phân tích bán,không,1,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 19]
+Đơn hàng → Blanket Order Lines,Blanket Order Lines (chưa có bản dịch),Blanket Order Lines,Người dùng: Chỉ tài liệu của chính mình,21,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 20]
+Đơn hàng → Blanket Orders,Blanket Orders (chưa có bản dịch),Blanket Orders,Quản trị viên,20,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 21]
+Đơn hàng → Customer Contracts,Customer Contracts (chưa có bản dịch),Customer Contracts,Người dùng: Chỉ tài liệu của chính mình,20,[NGUỒN: docs/ban_hang/menus/ban_hang.md – dòng 22]

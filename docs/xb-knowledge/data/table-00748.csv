@@ -1,0 +1,4 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đồ thuật,Wizard Id,Chọn đồ thuật để thực hiện việc tải lên nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_upload_line.md – dòng 130]
+Máy chấm công,Device,Chọn máy chấm công để thực hiện việc tải lên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_upload_line.md – dòng 131]
+Nhân viên để upload,Employees to upload,Nhân viên để upload,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_upload_line.md – dòng 132]

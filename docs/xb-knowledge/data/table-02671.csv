@@ -1,0 +1,6 @@
+id,name,parent,groups,module,source
+oi_risk_management.risk_tree_menu,Risks,oi_risk_management.menu_root,oi_risk_management.group_risk_user,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 291]
+oi_risk_management.list_of_risks_board_approval_menu,Board Approval,oi_risk_management.list_of_risks_activity_menu,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 292]
+oi_risk_management.list_of_risks_all_menu,All,oi_risk_management.list_of_risks_activity_menu,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 293]
+oi_risk_management.list_of_risks_board_menu,Board,oi_risk_management.list_of_risks_activity_menu,oi_risk_management.group_risk_ceo,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 294]
+oi_risk_management.list_of_risks_exco_menu,Exco,oi_risk_management.list_of_risks_activity_menu,-,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 295]

@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-066,Trường Payslip không xuất hiện trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc tương tác với trường này trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_payslip_contribution_line.md#trường),Giữ nguyên vì trường này là trường bắt buộc và có liên kết với các trường khác.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 332]

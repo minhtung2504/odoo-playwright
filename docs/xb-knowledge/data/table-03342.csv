@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_document_storage,Tùy chỉnh Xboss,models/document_transfer.py:425,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 173]
+2,cc1_document,Tùy chỉnh Xboss,models/document_transfer.py:45,Không,-,-,-,-,-,-,**ghi đè không super**; activity_schedule,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 174]

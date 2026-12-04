@@ -1,0 +1,5 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Mã,Code,Mã dùng để tính toán lương làm thêm giờ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 129]
+Tỷ lệ chi trả,Pay Rate,Tỷ lệ chi trả tính trên lương cơ bản.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 130]
+Nghỉ lễ,Holiday,Đánh dấu quy tắc cho việc làm thêm giờ vào ngày nghỉ lễ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 131]
+Kiểu nhật ký công việc,Work Entry Type,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/hr_overtime_rule_code.md – dòng 132]

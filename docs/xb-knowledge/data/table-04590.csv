@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_overtime,Tùy chỉnh Xboss,models/resource_calendar.py:78,Không,-,"(utc_start, utc_end, global_leave)",-,-,-,-,"gọi _get_overtime_rule_domain,_overtime_interval_batch",[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar.md – dòng 260]

@@ -1,0 +1,6 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Phúc lợi,Advantage,Chọn mẫu phúc lợi cho nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/update_contract_advantage.md – dòng 149]
+Hợp đồng,Contracts,Chọn các hợp đồng nhân viên.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/update_contract_advantage.md – dòng 150]
+Số tiền,Amount,Nhập số tiền.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/update_contract_advantage.md – dòng 151]
+Tiền tệ,Currency Id,Chọn loại tiền tệ.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/update_contract_advantage.md – dòng 152]
+Công ty,Company,Chọn công ty quản lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/update_contract_advantage.md – dòng 153]

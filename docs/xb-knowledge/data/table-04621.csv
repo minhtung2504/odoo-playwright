@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `name_uniq`,unique (name),A tag with the same name already exists.,xb_hr_appraisal/models/hr_appraisal_goal_tag.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_goal_tag.md – dòng 37]

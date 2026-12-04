@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:5305,Không,-,"mimetype, res_id, res_model",tạo ?,-,2,Uploaded file not found.; Only PDF is allowed.; No approval type is available for your user. Please contact administrator.; You no longer have permission for the selected process.,gọi create,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2535]

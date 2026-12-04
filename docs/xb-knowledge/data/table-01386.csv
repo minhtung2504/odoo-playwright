@@ -1,0 +1,4 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Publish & Send,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 211]
+Discard,luôn hiện,-,-,có,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 212]
+Save & Send Schedule,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_send.md – dòng 213]

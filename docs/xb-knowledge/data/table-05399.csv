@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+ir_rule_hr_payroll_structure_type_multi_company,HR Payroll Structure Type: Multi Company,"['|', ('country_id', '=', False), ('country_id', 'in', user.env.companies.mapped('country_id').ids)]",-,-,hr_contract,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 96]

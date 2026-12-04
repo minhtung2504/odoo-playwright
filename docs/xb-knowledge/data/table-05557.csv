@@ -1,0 +1,10 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:12,Trường slip_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 125]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:13,Trường personal_tax_rule_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 126]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:14,Trường personal_tax_policy không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 127]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:15,Trường personal_tax_rule_escalation_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 128]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:16,Trường currency_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 129]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:17,Trường base không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 130]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:18,Trường upper_base không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 131]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:19,Trường rate không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 132]
+field_not_on_view,Thấp,xb_hr_payroll/models/payslip_personal_income_tax.py:20,Trường tax_amount không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 133]

@@ -1,0 +1,6 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`action_lot_open_transfers`,object,delivery_count == 0,-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 104]
+-,`action_lot_open_quants`,object,-,-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 105]
+-,`%(action_stock_report)d`,action,-,-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 106]
+-,`action_view_maintenances_history`,object,maintenance_history_count == 0,-,-,xb_stock_equipment,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 107]
+-,`action_view_po`,object,purchase_order_count == 0 or not display_complete,-,-,purchase_stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 108]

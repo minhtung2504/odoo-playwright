@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,construction_contracting_change_order,Tùy chỉnh Xboss,models/construction_change_order.py:294,Có,1/0,-,-,-,-,You can not delete change order.,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 280]

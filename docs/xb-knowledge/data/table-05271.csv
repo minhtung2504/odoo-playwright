@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_survey.py:1076,Không,-,"questions_layout, session_question_id, session_start_time, session_state",-,-,1,Only survey users can manage sessions.,gọi action_open_session_manager,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 669]

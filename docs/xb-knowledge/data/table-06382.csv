@@ -1,0 +1,7 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_partner_id`,partner_id,email_from,xb_project_issue/models/project_issue.py:164,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 179]
+`_onchange_project_id`,project_id,"email_from, partner_id, stage_id",xb_project_issue/models/project_issue.py:168,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 180]
+`_onchange_task_id`,task_id,user_id,cc1_project/models/project_issue.py:35,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 181]
+`_onchange_issue_project`,team_id,user_id,cc1_project_issue/models/project_issue.py:159,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 182]
+`_onchange_issue_user_approver`,user_id,resolve_approver_id,cc1_project_issue/models/project_issue.py:370,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 183]
+`_onchange_issue_creator_approver`,creator_id,approver_id,cc1_project_issue/models/project_issue.py:376,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 184]

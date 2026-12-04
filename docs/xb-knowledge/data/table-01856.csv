@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_inter_company_sale_purchase,Tùy chỉnh Xboss,models/sale_order.py:52,Không,-,"client_order_ref, inter_comp_purchase_order_line_id",tạo ?; tạo ?,-,5,Inter company user of company %s doesn't have enough access rights,gọi write,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 2425]

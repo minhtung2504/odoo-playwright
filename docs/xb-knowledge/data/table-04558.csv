@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 234]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 235]
+`xb_hr_payroll.group_hr_payroll_user`,Officer,"xb_hr_payroll.group_hr_payroll_team_leader, hr.group_hr_user, hr_contract.group_hr_contract_employee_manager",[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_contribution_line.md – dòng 236]

@@ -1,0 +1,10 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`appraisal_id`,field_default,"lambda self: self.env.context.get('active_id', None)",xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 39]
+`attachment_ids`,onchange,['template_id'],xb_hr_appraisal_survey _onchange_template_id,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 40]
+`author_id`,field_default,lambda self: self.env.user.partner_id.id,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 41]
+`deadline`,compute,['appraisal_id.date_close'],xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 42]
+`employee_id`,related,appraisal_id.employee_id,-,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 43]
+`employee_ids`,onchange,['appraisal_id'],xb_hr_appraisal_survey _onchange_appraisal_id,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 44]
+`employee_ids`,onchange,['employee_ids'],xb_hr_appraisal_survey _onchange_employee_ids,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 45]
+`survey_template_id`,default_get,-,xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 46]
+`template_id`,field_default,"lambda self: self.env.ref('xb_hr_appraisal_survey.mail_template_appraisal_ask_feedback', raise_if_not_found=False)",xb_hr_appraisal_survey,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 47]

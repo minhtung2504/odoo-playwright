@@ -1,0 +1,9 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_portal`,Portal,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1328]
+`base.base.group_portal`,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1329]
+`account.group_account_invoice`,Billing,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1330]
+`project.base.group_portal`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1331]
+`project.group_project_user`,User,base.group_user,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1332]
+`stock.base.group_portal`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1333]
+`website.base.group_portal`,-,website.website_page_controller_expose,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1334]
+`xb_account_accountant.account.group_account_invoice`,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1335]

@@ -1,0 +1,13 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hotfix_cc1_tender,Tùy chỉnh Xboss,extend,models/survey.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 19]
+survey,Chuẩn Odoo,define,models/survey_survey.py:17,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 20]
+survey,Chuẩn Odoo,extend,models/survey_survey_template.py:9,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 21]
+xb_survey,Tùy chỉnh Xboss,extend,models/survey_survey.py:5,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 22]
+xb_hr_appraisal_survey,Tùy chỉnh Xboss,extend,models/survey.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 23]
+xb_survey_jobtest,Tùy chỉnh Xboss,extend,models/jobtest_survey.py:8,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 24]
+cc1_appraisal_survey_base,Tùy chỉnh Xboss,extend,models/survey_survey.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 25]
+cc1_survey,Tùy chỉnh Xboss,extend,models/survey_survey.py:11,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 26]
+sh_survey_all_in_one,Tùy chỉnh Xboss,extend,sh_survmate_theme/models/survey.py:26,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 27]
+cc1_survey_sop,Tùy chỉnh Xboss,extend,models/survey_survey.py:5,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 28]
+project_request_for_information,Tùy chỉnh Xboss,extend,models/survey.py:7,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 29]
+cc1_hcm_recruitment_survey,Tùy chỉnh Xboss,extend,models/survey_survey.py:4,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 30]

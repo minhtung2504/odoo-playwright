@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal_survey,Tùy chỉnh Xboss,models/res_company.py:7,Không,-,-,-,-,-,-,ref xb_hr_appraisal_survey.appraisal_360_feedback_template,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1678]

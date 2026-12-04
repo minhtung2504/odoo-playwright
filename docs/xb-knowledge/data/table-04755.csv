@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,xb_employee_documents/models/employee_document.py:60 name_search,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 285]
+env_ref,Trung bình,xb_employee_documents/models/employee_document.py:126 action_send_expiry_notification,Tham chiếu cứng: xb_employee_documents.email_template_doc_expire_notif,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 286]
+field_not_on_view,Thấp,xb_employee_documents/models/employee_document.py:23,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 287]
+field_not_on_view,Thấp,xb_employee_documents/models/employee_document.py:24,Trường department_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 288]
+field_not_on_view,Thấp,xb_employee_documents/models/employee_document.py:45,Trường has_scanned_doc không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 289]
+cron,Thông tin,xb_employee_documents/data/scheduler_data.xml,Cron Post Notif. of Expire HR Docs (1 days),[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 290]

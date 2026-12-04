@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`group_hr_user`,RWCD,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 518]
+`base.group_user`,R---,hr,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 519]

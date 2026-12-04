@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+action_survey_question_form,Questions,"tree,form","[('is_page', '=', False)]","{'search_default_group_by_page': True, 'show_survey_field': True}",survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 564]

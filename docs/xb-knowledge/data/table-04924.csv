@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`description`,related,skill_description_id.description,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 41]
+`expectation`,field_default,required,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 42]
+`skill_description_id`,compute,"['skill_type_id', 'skill_id', 'skill_level_id']",xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_rank_skill_description.md – dòng 43]

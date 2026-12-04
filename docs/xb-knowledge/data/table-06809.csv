@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,hotfix_xb_website_cons_kpi_dashboard_04/models/deliverable_payment_plan.py:12 _get_kpi_cost_rates,"2 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 245]
+raw_sql,Cao,hotfix_deliverable_payment_plan_01/models/deliverable_payment_plan.py:29 init,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 246]
+sensitive_button_no_group,Trung bình,deliverable_payment_plan/views/payment_plan_views.xml view_payment_plan_form,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 247]
+sensitive_button_no_group,Trung bình,deliverable_payment_plan/views/payment_plan_views.xml view_payment_plan_form,Nút Reset to Draft (action_reset_draft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 248]
+sensitive_button_no_group,Trung bình,hotfix_deliverable_payment_plan_01/views/deliverable_payment_plan_views.xml view_payment_plan_form_lock,Nút Cancel Plan (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 249]

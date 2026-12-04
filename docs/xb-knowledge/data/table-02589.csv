@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3123,Không,-,"current_step_id, current_user_id, state",-,-,-,You do not have permission to cancel this request in its current state.,"gọi _get_user_can_cancel,_log_action",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2461]

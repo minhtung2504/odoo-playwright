@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_skills,Chuẩn Odoo,report/hr_employee_skill_report.py:22,Không,-,-,-,1,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 67]
+2,xb_hr_skill_framework,Tùy chỉnh Xboss,report/hr_employee_skill_report.py:239,Không,-,-,-,1,-,-,**ghi đè không super**; ghi đè chuẩn; gọi _query,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 68]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/document_document.py:76,Không,-,-,tạo document.location.history,-,-,-,"gọi _prepare_init_location_history_data,_update_storage_info_from_history",[NGUỒN: docs/_tech/hanh_chinh/document_document.md – dòng 567]

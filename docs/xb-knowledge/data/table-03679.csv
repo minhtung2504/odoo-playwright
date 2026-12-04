@@ -1,0 +1,10 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Revision,`action_create_revision`,object,child_ids,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 189]
+-,`action_open_workflow`,object,-,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 190]
+-,`action_apply_workflow`,object,not model_id or workflow_id == False or isActive == True,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 191]
+-,`action_cancel_workflow`,object,not model_id or workflow_id == False or isActive == False,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 192]
+-,`action_open_workflow_revision`,object,revision_count == 0,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 193]
+-,`action_open_workflow_requirement`,object,-,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 194]
+-,`action_open_related_data`,object,-,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 195]
+-,`create_related_data`,object,not allow_create,-,-,xb_workflow,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 196]
+Preview Document,`action_preview_document`,object,-,-,-,cc1_approval_report,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 197]

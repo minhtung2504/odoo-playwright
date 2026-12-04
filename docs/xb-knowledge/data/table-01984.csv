@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,base,Chuẩn Odoo,models/res_company.py:109,Không,-,"parent_ids, root_id",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1288]

@@ -1,0 +1,3 @@
+id,name,subject,email_to,partner_to,module,source
+mail_template_appointment_cancellation,Appointment: Appointment Cancellation,[{{ object.company_id.name }}] [Alert] Your Appointment {{ object.name }} is canceled,-,{{ object.partner_id.id }},xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 369]
+appointment_mail_template_confirmation,Appointment Creation,The appointment {{object.appointment_type_id.name}} has been successfully booked,-,{{object.partner_id.id}},xb_appointment_website,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 370]

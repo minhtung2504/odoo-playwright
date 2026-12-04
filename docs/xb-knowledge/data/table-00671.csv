@@ -1,0 +1,8 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Apply,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 295]
+Generate Lines,ẩn khi Các tiểu bang không thuộc [draft],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 296]
+Submit,ẩn khi Các tiểu bang không thuộc [draft],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 297]
+Confirm,ẩn khi Các tiểu bang không thuộc [to_confirm],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 298]
+Approve,ẩn khi Các tiểu bang không thuộc [to_approve],-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 299]
+Cancel,"ẩn khi Các tiểu bang không thuộc [to_confirm, to_approve, validate]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 300]
+Set to Draft,"ẩn khi Các tiểu bang không thuộc [to_confirm, cancel]",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/hr_decision.md – dòng 301]

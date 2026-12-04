@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`create_request`,object,-,-,-,xb_approvals,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 190]
+Configure,`action_configure`,object,not active or is_configured or not apply_for_model,-,-,xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 191]
+Configure,`action_configure`,object,not active or not apply_for_model,-,-,xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 192]
+Configure,`action_configure`,object,-,-,-,xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 193]
+-,`create_request`,-,-,-,-,xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 194]
+-,`create_request`,-,-,-,-,xb_approvals_configuration,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 195]

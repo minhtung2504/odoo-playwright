@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-175,Trường Công ty không xuất hiện trên các giao diện người dùng.,Không ảnh hưởng đến nghiệp vụ vì trường này được thiết lập để tự động cập nhật từ sổ nhật ký.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/loan_refund_payment.md#trường),Giữ nguyên vì trường này phục vụ việc lưu trữ dữ liệu nội bộ.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 989]

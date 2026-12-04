@@ -1,0 +1,3 @@
+id,name,subject,email_to,partner_to,module,source
+email_template_ipc_construction,IPC - Send by Email,Interim Payment Certificate IPC ({{ object.name }}),{{object.contractor_id.email}},-,ipc_interim_payment_certificates_odoo,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1301]
+email_template_construction_ipc_draft,Thông báo trả Hồ sơ thanh toán (IPC) về Nháp,"[HỒ SƠ THANH TOÁN IPC] Hồ sơ ""{{ object.name }}"" bị trả về kiểm tra lại.",{{ object.create_uid.email_formatted }},-,hrr4_pms,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1302]

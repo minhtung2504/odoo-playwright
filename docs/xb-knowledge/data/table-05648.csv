@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+hr_hospital_menu,Hospitals,hr.menu_config_employee,hr.group_hr_user,xb_hr_hospital,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 46]
+hr_hospital_recruitment_menu,Hospitals,hr_recruitment.menu_hr_recruitment_config_employees,hr.group_hr_user,xb_hr_hospital,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 47]

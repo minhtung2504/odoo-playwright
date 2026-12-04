@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1206,Không,-,-,-,-,-,The Article you are trying to access has been deleted,gọi _get_first_accessible_article,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 707]

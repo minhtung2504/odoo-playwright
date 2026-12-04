@@ -1,0 +1,10 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+Tên,Name,`name`,Tên của cuộc hẹn.,Lấy từ trường Tên (name).,Tên của cuộc hẹn (name),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 68]
+Thời gian Bắt đầu,Start Time,`start_time`,Thời gian bắt đầu của cuộc hẹn.,Lấy từ trường Thời gian Bắt đầu (start_time).,Thời gian Bắt đầu (start_time),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 69]
+Thời gian Kết thúc,End Time,`end_time`,Số liệu cho biết thời gian kết thúc của cuộc hẹn.,Lấy từ trường Thời gian Kết thúc (end_time).,Thời gian Kết thúc (end_time),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 70]
+Người dùng,User,`user_id`,Người dùng thực hiện cuộc hẹn.,Lấy từ trường Người dùng (user_id).,Người dùng (user_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 71]
+Đối tác,Partner,`partner_id`,Cho biết đối tác tham gia cuộc hẹn.,Lấy từ trường Đối tác (partner_id).,Đối tác (partner_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 72]
+Loại Cuộc hẹn,Appointment Type,`appointment_type_id`,Cho biết loại cuộc hẹn.,Lấy từ trường Loại Cuộc hẹn (appointment_type_id).,Loại Cuộc hẹn (appointment_type_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 73]
+Trạng thái,Status,`state`,Cho biết trạng thái của cuộc hẹn.,Lấy từ trường Trạng thái (state).,Trạng thái (state),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 74]
+Thời lượng(Giờ),Duration(Hour),`duration`,Cho biết thời lượng cuộc hẹn tính bằng giờ.,Lấy từ trường Thời lượng(Giờ) (duration).,Thời lượng(Giờ) (duration),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 75]
+Công ty,Company,`company_id`,Cho biết công ty quản lý cuộc hẹn.,Lấy từ trường Công ty (company_id).,Công ty (company_id),[Code],[NGUỒN: docs/he_thong_cntt/reports/bao_cao_phan_tich_cuoc_hen.md – dòng 76]

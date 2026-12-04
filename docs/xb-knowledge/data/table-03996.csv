@@ -1,0 +1,8 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,product_lot_sequence/models/stock_lot.py:13 _get_sequence_policy,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 380]
+field_not_on_view,Thấp,xb_stock_equipment/models/stock_lot.py:7,Trường equipment_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 381]
+field_not_on_view,Thấp,xb_stock_equipment/models/stock_lot.py:10,Trường equipment_id không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 382]
+field_not_on_view,Thấp,xb_stock_equipment/models/stock_lot.py:12,Trường maintenance_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 383]
+field_not_on_view,Thấp,xb_purchase_sale_stock_auto_create_lot/models/stock_lot.py:7,Trường invoice_description không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 384]
+overrides_core,Thông tin,product_lot_sequence/models/stock_lot.py:58 _get_next_serial,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 385]
+overrides_core,Thông tin,product_lot_sequence/models/stock_lot.py:38 create,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 386]

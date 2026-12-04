@@ -1,0 +1,2 @@
+Module,File:dòng,Đích,Hàm bị thay,Hàm mới,Model xác định,source
+xb_sign_extend,models/sign_request.py:19,`OriginalSignRequest`,`_message_send_mail`,`_message_send_mail`,sign.request,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 543]

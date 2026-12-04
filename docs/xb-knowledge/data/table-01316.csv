@@ -1,0 +1,7 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Nháp,Đã xác nhận,Confirm,-,Phải có ít nhất một ca trực,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 95]
+Đã xác nhận,Đã đăng,Publish and Send,Quản lý lập kế hoạch,-,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 96]
+Đã xác nhận,Đã hủy,Cancel,Administrator,"Trạng thái không thuộc (Đã xác nhận, Đã đăng)",[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 97]
+Đã hủy,Nháp,Draft,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 98]
+Nháp,-,Import,Trạng thái khác Nháp hoặc không Nhập,-,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 99]
+-,-,Mở ca trực,-,Luôn,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 100]

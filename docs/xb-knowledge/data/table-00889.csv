@@ -1,0 +1,5 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 593]
+Officer: Manage all applicants,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 594]
+Administrator,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 595]
+site candidate,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_recruitment_request.md – dòng 596]

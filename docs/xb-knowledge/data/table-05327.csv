@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_question.py:496,Không,-,-,-,-,-,-,gọi _are_valid_answers,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 251]
+2,sh_survey_all_in_one,Tùy chỉnh Xboss,sh_survey_extra_fields_adv/models/survey.py:124,Không,-,-,-,-,-,-,**ghi đè không super**; ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/survey_question.md – dòng 252]

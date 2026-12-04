@@ -1,0 +1,11 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,oi_risk_management/models/risk.py:46 create_snapshot,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 343]
+sudo,Trung bình,oi_risk_management/models/risk.py:213 _compute_main_risk_total_score,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 344]
+env_ref,Trung bình,oi_risk_management/models/risk.py:233 action_open_risk_form,Tham chiếu cứng: oi_risk_management.risk_form,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 345]
+env_ref,Trung bình,oi_risk_management/models/risk.py:243 action_open_versions,Tham chiếu cứng: oi_risk_management.list_of_risks_action,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 346]
+field_not_on_view,Thấp,oi_risk_management/models/risk.py:67,Trường snapshot_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 347]
+field_not_on_view,Thấp,oi_risk_management/models/risk.py:80,Trường active không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 348]
+field_not_on_view,Thấp,oi_risk_management/models/risk.py:85,Trường owner_employee_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 349]
+field_not_on_view,Thấp,oi_risk_management/models/risk.py:112,Trường severity_line_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 350]
+field_not_on_view,Thấp,oi_risk_management/models/risk.py:114,Trường likelihood_line_id không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 351]
+field_not_on_view,Thấp,oi_risk_management/models/risk.py:132,Trường is_assessment_complete không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 352]

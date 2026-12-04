@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,material_purchase_requisitions,Tùy chỉnh Xboss,models/purchase_requisition.py:401,Không,-,"department_id, dest_location_id",-,-,3,-,-,[NGUỒN: docs/_tech/PMS/material_purchase_requisition.md – dòng 634]

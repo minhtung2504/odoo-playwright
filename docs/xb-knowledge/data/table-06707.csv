@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Execute Audit,`action_execute_audit`,object,-,-,-,xb_project_audit,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 105]
+Open Audit,`action_open_audit`,object,-,-,-,xb_project_audit,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 106]

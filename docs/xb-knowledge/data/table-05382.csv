@@ -1,0 +1,3 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_recruitment,Chuẩn Odoo,define,models/hr_recruitment_stage.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 18]
+cc1_hcm_recruitment,Tùy chỉnh Xboss,extend,models/hr_recruitment_stage.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_recruitment_stage.md – dòng 19]

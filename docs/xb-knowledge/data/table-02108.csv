@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll_timesheet_wfh,Tùy chỉnh Xboss,models/res_company.py:7,Không,-,-,-,-,-,-,"gọi _get_contribution_register,_get_salary_rule_categ",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2050]

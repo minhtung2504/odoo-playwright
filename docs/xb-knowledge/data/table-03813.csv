@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,maintenance,Chuẩn Odoo,models/maintenance.py:324,Có,3/5,"close_date, kanban_state",-,-,-,-,"activity_feedback,activity_unlink; gọi _add_followers,_need_new_activity,activity_update",[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 149]
+2,hr_maintenance,Chuẩn Odoo,models/equipment.py:107,Có,1/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 150]
+3,asset_mro_maintenance_management,Tùy chỉnh Xboss,models/maintenance_request.py:80,Có,1/0,-,tạo maintenance.equipment.checklist; tạo maintenance.request.material,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 151]

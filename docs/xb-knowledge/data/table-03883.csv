@@ -1,0 +1,3 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,xb_stock_costprice/models/stock_location.py:10 _should_be_valued,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 379]
+overrides_core,Thông tin,xb_stock_costprice/models/stock_location.py:10 _should_be_valued,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 380]

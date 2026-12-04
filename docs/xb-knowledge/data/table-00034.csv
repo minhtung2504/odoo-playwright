@@ -1,0 +1,7 @@
+Nhãn trên giao diện,Thuật ngữ nên dùng,Giải thích ngắn,Tránh dùng,source
+Journal Entry,Bút toán,Chứng từ ghi sổ kế toán,"move, account.move",[NGUỒN: docs/_registry/glossary.md – dòng 52]
+Journal Items,Dòng bút toán,Các dòng ghi nợ/có trong bút toán,move line,[NGUỒN: docs/_registry/glossary.md – dòng 53]
+Invoice,Hóa đơn,Chứng từ bán hàng/dịch vụ,invoice record,[NGUỒN: docs/_registry/glossary.md – dòng 54]
+Payment,Thanh toán,Ghi nhận tiền thu/chi,payment record,[NGUỒN: docs/_registry/glossary.md – dòng 55]
+Reconciliation,Đối chiếu,Ghép bút toán với thanh toán,reconcile,[NGUỒN: docs/_registry/glossary.md – dòng 56]
+Analytic,Phân tích (theo dõi theo chiều phân tích),"Theo dõi chi phí/doanh thu theo dự án, bộ phận",analytic distribution,[NGUỒN: docs/_registry/glossary.md – dòng 57]

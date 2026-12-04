@@ -1,0 +1,4 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_account_ipc/models/advance_tracking_mixin.py:66,Trường order_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_advance_line.md – dòng 92]
+field_not_on_view,Thấp,xb_account_ipc/models/advance_tracking_mixin.py:67,Trường currency_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_advance_line.md – dòng 93]
+field_not_on_view,Thấp,xb_account_ipc/models/advance_tracking_mixin.py:68,Trường company_id không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_advance_line.md – dòng 94]

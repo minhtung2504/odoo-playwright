@@ -1,0 +1,6 @@
+id,name,view_mode,domain,context,module,source
+open_view_hr_appraisal_tree,Appraisals,"kanban,tree,gantt,calendar,form,activity",-,{},xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 794]
+open_view_hr_appraisal_tree2,Appraisal,"kanban,tree,form,activity",-,"{""search_default_employee_id"": [active_id], ""default_employee_id"": active_id}}",xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 795]
+hr_appraisal_action,Appraisal,"kanban,tree,form,activity","[('employee_id.user_id', '=', uid)]",{'search_default_my_appraisals': 1},xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 796]
+hr_appraisal_action_my,My Appraisals,"kanban,tree,form,activity",-,{'search_default_my_appraisals': 1},xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 797]
+hr_appraisal_action_from_department,Appraisal to start,"tree,form","[('state', 'in', ['new', 'pending'])]","{                 'searchpanel_default_department_id': active_id,                 'default_department_id': active_id,             }",xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 798]

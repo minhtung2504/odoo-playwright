@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`line_ids`,`_compute_line_ids`,Có,"employee_ids, device_ids",xb_attendance_device/wizard/employee_upload_wizard.py:73,[NGUỒN: docs/_tech/nhan_su_luong/employee_upload_wizard.md – dòng 39]

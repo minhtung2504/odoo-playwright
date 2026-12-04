@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+hr_employee_skill_report_menu,Skills,hr.hr_menu_hr_reports,-,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 87]
+menu_hr_employee_skill_report,Passed and Failed,menu_reporting,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill_report.md – dòng 88]

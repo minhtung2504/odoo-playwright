@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,product,Chuẩn Odoo,models/res_company.py:36,Không,-,"company_id, currency_id, name, sequence",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1722]

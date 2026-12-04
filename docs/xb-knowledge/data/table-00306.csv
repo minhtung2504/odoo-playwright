@@ -1,0 +1,10 @@
+Nhóm trường,Trạng thái,source
+Mã đơn hàng,Khóa khi luôn khóa trên một số màn hình,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 454]
+Sản phẩm,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 455]
+Đơn vị tính,Khóa khi Đơn vị tính sản phẩm chỉ đọc,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 456]
+Thuế,Khóa khi Số lượng đã lập hoá đơn > 0,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 457]
+Số lượng đã giao,Khóa khi Phương thức cập nhật số lượng đã giao khác Thủ công,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 458]
+Đã hoàn thành,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 459]
+Secondary UOM,Không sửa tay,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 460]
+Dòng đơn mua liên công ty,Không sửa tay,[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 461]
+Blanket Uom Id,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/ban_hang/models/sale_order_line.md – dòng 462]

@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Số thẻ BHSK,Người dùng nhập,-,Luôn bắt buộc trên màn hình,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 145]
+Đơn vị cung cấp,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 146]
+Số tiền,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 147]
+Ngày hiệu lực,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 148]
+Ngày hết hạn,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 149]
+Người thụ hưởng,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 150]
+Tình trạng,Người dùng nhập,mặc định Mới,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 151]
+Tiền tệ,Người dùng nhập,mặc định tính lúc tạo mới [Code],-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 152]
+Người dùng,Tự lấy,lấy từ Nhân viên,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 153]
+Nhân viên,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 154]
+Công ty,Tự tính,"tự tính từ Nhân viên, Người dùng (có lưu)",-,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 155]

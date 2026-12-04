@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,cc1_pa/wizard/hr_appraisal_report_wizard.py:19,Trường appraisal_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal_report_wizard.md – dòng 134]

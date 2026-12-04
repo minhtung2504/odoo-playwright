@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-S-008,Hệ thống thay thế hoàn toàn phương thức tạo hóa đơn từ đơn hàng mua vì hàng hóa bị bỏ qua khi lập hóa đơn theo từng dòng sản phẩm. Logic chuẩn của Odoo bị bỏ qua để thực hiện việc lập hóa đơn từ trình điều khiển chuyển hàng thay vì từ đơn hàng mua.,-,Cao,Code,[Hồ sơ kỹ thuật](../../_tech/mua_hang/purchase_order.md#chuỗi-hàm-và-ghi-đè),Giữ nguyên vì đây là thay đổi hành vi chuẩn có lý do rõ ràng.,[NGUỒN: docs/assessment/mua_hang.md – dòng 53]

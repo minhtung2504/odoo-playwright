@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_linkedin_recruitment,Tùy chỉnh Xboss,models/hr_job.py:52,Không,-,comments,-,-,-,LinkedIn Access Credentials are empty.! Please fill up in Auth Provider form.,ref hr_linkedin_recruitment.provider_linkedin; mở ir.actions.act_url; gọi _get_linkedin_post_redirect_uri,[NGUỒN: docs/_tech/nhan_su_luong/hr_job.md – dòng 542]

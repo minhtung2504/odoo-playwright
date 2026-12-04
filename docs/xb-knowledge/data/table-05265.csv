@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_appraisal_survey,Tùy chỉnh Xboss,models/survey.py:9,Không,-,-,-,-,-,-,mở ir.actions.act_url,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 633]

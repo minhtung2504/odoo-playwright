@@ -1,0 +1,6 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 712]
+Team Approver,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 713]
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 714]
+Officer,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 715]
+user,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_expense.md – dòng 716]

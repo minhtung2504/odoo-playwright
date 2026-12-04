@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:5251,Không,-,-,-,-,-,-,"ref xb_approval_document.view_xb_approval_request_tree,xb_approval_document.view_xb_approval_request_form,xb_approval_document.view_xb_approval_request_kanban,xb_approval_document.view_xb_approval_req",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2516]

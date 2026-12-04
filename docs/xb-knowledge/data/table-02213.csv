@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_action_res_company_form,-,base.menu_users,-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2709]
+menu_action_res_company_form,-,menu_orgchart_root,hr.group_hr_user,organization_chart,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2710]

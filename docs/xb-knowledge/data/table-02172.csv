@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,setu_cash_flow_forecasting,Tùy chỉnh Xboss,models/res_company.py:93,Không,-,-,-,-,-,-,ref setu_cash_flow_forecasting.form_create_update_cash_forecast; mở create.update.cash.forecast,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2447]

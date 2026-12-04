@@ -1,0 +1,7 @@
+Module,Nguồn,Kiểu,File:dòng,source
+stock,Chuẩn Odoo,define,models/stock_lot.py:23,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 19]
+product_lot_sequence,Tùy chỉnh Xboss,extend,models/stock_lot.py:7,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 20]
+xb_stock_equipment,Tùy chỉnh Xboss,extend,models/stock_lot.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 21]
+purchase_stock,Chuẩn Odoo,extend,models/stock.py:220,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 22]
+xb_purchase_sale_stock_auto_create_lot,Tùy chỉnh Xboss,extend,models/stock_lot.py:4,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 23]
+xb_purchase_receipt_lot,Tùy chỉnh Xboss,extend,models/stock_lot.py:7,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 24]

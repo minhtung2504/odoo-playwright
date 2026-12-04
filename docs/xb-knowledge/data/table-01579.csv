@@ -1,0 +1,7 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale,Chuẩn Odoo,models/sale_order.py:944,Không,-,-,-,-,-,The following orders are not in a state requiring confirmation: %s,"gọi _can_be_confirmed,_prepare_confirmation_values,_send_order_confirmation_mail,validate_taxes_on_sales_order,write",[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 612]
+2,sale_management,Chuẩn Odoo,models/sale_order.py:168,Có,0/3,-,-,-,-,-,gọi _send_order_notification_mail,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 613]
+3,sale_blanket_order,Tùy chỉnh Xboss,models/sale_orders.py:25,Có,0/2,-,-,-,-,Cannot confirm order %s as one of the lines refers to a blanket order that has no remaining quantity.,ghi đè chuẩn; gọi _check_exchausted_blanket_order_line,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 614]
+4,xb_inter_company_sale_purchase,Tùy chỉnh Xboss,models/sale_order.py:26,Có,0/2,-,-,-,-,-,ghi đè chuẩn; gọi create_if_not_exist_inter_company_purchase_order,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 615]
+5,xb_sale_backdate,Tùy chỉnh Xboss,models/sale_order.py:14,Có,2/0,-,-,-,-,-,ghi đè chuẩn; gọi action_confirmation_wizard,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 616]
+6,xb_sale_subscription,Tùy chỉnh Xboss,models/sale_order.py:374,Có,1/0,-,-,-,-,-,ghi đè chuẩn; gọi _validate_order_lines_in_subscription,[NGUỒN: docs/_tech/ban_hang/sale_order.md – dòng 617]

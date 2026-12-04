@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_survey.py:359,Không,-,"access_mode, certification, is_attempts_limited, is_time_limited, progression_mode, questions_layout, questions_selection, scoring_type, users_can_go_back",-,-,-,-,gọi write,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 269]
+2,xb_survey_jobtest,Tùy chỉnh Xboss,models/jobtest_survey.py:15,Không,-,"question_and_page_ids, questions_layout, scoring_type",-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 270]

@@ -1,0 +1,9 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_period`,"date_start, date_end",The start date must be earlier than the end date.,xb_approvals/models/approval_request.py:132,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 260]
+`_check_approver_ids`,approver_ids,You cannot assign the same approver multiple times on the same request.,xb_approvals/models/approval_request.py:312,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 261]
+`_unlink_if_new`,-,You can only delete records which are in new status.,xb_approvals/models/approval_request.py:554,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 262]
+`unlink_attachments`,-,-,xb_approvals/models/approval_request.py:560,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 263]
+`_check_existing_request`,"job_id, state",An existing request for this job position already exists,xb_hr_recruitment_approval/models/approval_request.py:137,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 264]
+`check_timesheet_type`,"approval_type_id, approval_request_line_ids",You can not create Timesheet Approval Request while type of Approval Type is not Timesheets,xb_hr_timesheet_approval/models/approval_request.py:9,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 265]
+`_check_timesheet_line_ids`,"approval_request_line_ids, approval_type_id",You can not create Timesheet Approval Request for multiple employees at a time!,xb_hr_timesheet_approval/models/approval_request.py:17,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 266]
+SQL `expected_employees_check`,CHECK(expected_employees > 0),Expected Employees must be greater than 0,xb_hr_recruitment_approval/models/approval_request.py:5,[NGUỒN: docs/_tech/hanh_chinh/approval_request.md – dòng 267]

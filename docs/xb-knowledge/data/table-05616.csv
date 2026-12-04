@@ -1,0 +1,10 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 155]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 156]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 157]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 158]
+`hr_recruitment.group_hr_recruitment_interviewer`,Interviewer,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 159]
+`hr_recruitment.group_hr_recruitment_user`,Officer: Manage all applicants,"hr.group_hr_user, group_hr_recruitment_interviewer",[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 160]
+`hr_recruitment.base.group_user`,-,hr_recruitment.group_applicant_cv_display,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 161]
+`xb_hr_recruitment_request.xb_hr_recruitment_request.group_user`,Recruitment Request Users,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 162]
+`xb_hr_recruitment_request.hr_recruitment.group_hr_recruitment_user`,-,xb_hr_recruitment_request.group_user,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 163]

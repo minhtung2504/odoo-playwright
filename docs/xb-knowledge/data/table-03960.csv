@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_lot.py:152,Có,2/0,-,tạo ?,-,-,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 127]
+2,product_lot_sequence,Tùy chỉnh Xboss,models/stock_lot.py:38,Có,2/0,-,tạo ?,-,-,-,ghi đè chuẩn; số CT stock.lot.serial; gọi _get_sequence_policy,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 128]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_pa,Tùy chỉnh Xboss,models/hr_appraisal.py:299,Không,-,technical_skill_ids,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 346]
+2,cc1_pa_survey,Tùy chỉnh Xboss,models/hr_appraisal.py:42,Có,0/0,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 347]

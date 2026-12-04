@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`oi_risk_management.group_risk_manager`,RWCD,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 329]
+`oi_risk_management.group_risk_user`,RW--,oi_risk_management,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 330]

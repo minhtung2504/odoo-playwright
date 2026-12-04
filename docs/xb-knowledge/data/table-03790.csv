@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_picking.py:151,Có,1/0,sequence_id,tạo ?; tạo ir.sequence; tạo ir.sequence,-,2,-,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 350]

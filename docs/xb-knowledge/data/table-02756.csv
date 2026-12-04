@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sign,Tùy chỉnh Xboss,models/sign_request.py:198,Có,0/4,"template_tags, res_id, res_model",tạo ?; tạo sign.log,-,1,A valid sign request needs at least one sign request item,-,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 487]

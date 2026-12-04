@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_jobtest,Tùy chỉnh Xboss,models/jobtest_package.py:157,Không,-,-,-,-,-,JobTest: ; Empty response from JobTest API; JobTest: ; JobTest: ; f'JobTest: {str(e)}'; Invalid response format from JobTest API; JobTest: ; JobTest:,"gọi get_jobtest_api_url,get_jobtest_headers",[NGUỒN: docs/_tech/nhan_su_luong/jobtest_package.md – dòng 47]

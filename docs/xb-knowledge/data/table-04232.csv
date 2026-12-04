@@ -1,0 +1,9 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Confirm,`action_confirm`,object,status != 'new',-,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 125]
+Start,`action_start`,object,status != 'confirm',xb_hr_contest.group_hr_contest_user,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 126]
+Done,`action_done`,object,status != 'progress',xb_hr_contest.group_hr_contest_user,Are you sure you want to mark this contest as done? This action is irreversible.,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 127]
+Cancel,`action_cancel`,object,"status not in ('confirm', 'progress')",xb_hr_contest.group_hr_contest_user,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 128]
+Cancel,`action_cancel`,object,status != 'done',xb_hr_contest.group_hr_contest_manager,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 129]
+Reset to New,`action_reset`,object,status != 'cancel',xb_hr_contest.group_hr_contest_manager,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 130]
+-,`action_view_entries`,object,-,xb_hr_contest.group_hr_contest_user,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 131]
+-,`%(hr_contest_winner_entry_action)d`,action,"status not in ('progress', 'done')",-,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 132]

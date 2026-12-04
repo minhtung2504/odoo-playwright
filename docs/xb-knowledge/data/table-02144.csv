@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:338,Không,-,-,-,-,-,-; -,"ref account.view_account_move_filter,account.view_move_tree,account.view_move_form; gọi _get_fiscalyear_lock_statement_lines_redirect_action",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2271]

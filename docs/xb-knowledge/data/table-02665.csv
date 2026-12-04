@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,oi_risk_management,Tùy chỉnh Xboss,models/risk.py:233,Không,-,-,-,-,-,-,ref oi_risk_management.risk_form; mở oi_risk_management.risk,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 249]

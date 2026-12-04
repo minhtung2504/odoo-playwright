@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_helpdesk,Tùy chỉnh Xboss,models/helpdesk_ticket.py:301,Có,3/2,"stage_id, user_id",tạo ?,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 157]
+2,cc1_helpdesk,Tùy chỉnh Xboss,models/helpdesk_ticket.py:18,Có,1/2,"department_id, phone",tạo ?,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 158]

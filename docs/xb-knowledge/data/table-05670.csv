@@ -1,0 +1,4 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 196]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 197]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/nhan_su_luong/appraisal_ask_feedback.md – dòng 198]

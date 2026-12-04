@@ -1,0 +1,4 @@
+key_or_index,json_value,source
+ke_toan_tai_chinh/security/accounting_loan.md,"{""xb_loan_management"": [""Loan Management / User"", ""Loan Management / Administrator""]}",[NGUỒN: docs/_registry/provenance.json – security]
+ke_toan_tai_chinh/security/accounting_spread.md,"{""account_spread_cost_revenue"": [""nhóm kế toán hóa đơn (xem)"", ""nhóm quản lý kế toán (toàn quyền)"", ""quy tắc đa công ty""]}",[NGUỒN: docs/_registry/provenance.json – security]
+merge_duplicate_accounts,"{""file"": null, ""sources"": {""base_account_merge"": [""nhóm 'Merge duplicate accounts' cấp quyền đọc/ghi/tạo/xóa cho hai wizard""]}}",[NGUỒN: docs/_registry/provenance.json – security]

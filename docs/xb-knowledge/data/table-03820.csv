@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,maintenance,Chuẩn Odoo,models/maintenance.py:208,Không,-,-,-,-,-,-,ref maintenance.mt_req_created,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 198]

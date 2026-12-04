@@ -1,0 +1,2 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Create and View Order,`create_sale_order`,object,-,-,-,sale_blanket_order,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 40]

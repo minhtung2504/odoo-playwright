@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3167,Không,-,-,-,-,-,This action is only available while the approval is in progress.; Your current step is not in progress.,"gọi _activate_next_step,_get_user_running_step,_is_approval_workflow,action_approve_step",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2589]

@@ -1,0 +1,8 @@
+key_or_index,json_value,source
+Kế toán,"{""account_report_formula"": 14, ""_doc_draft_ollama"": 129, ""account_report_custom"": 45, ""client_js"": 3, ""_doc_none"": 3, ""print"": 49, ""sql_view"": 6, ""_doc_draft"": 3, ""wizard"": 18}",[NGUỒN: docs/_registry/reports.json – counts]
+Dự án,"{""account_report_custom"": 1, ""_doc_draft_ollama"": 30, ""client_js"": 4, ""_doc_none"": 5, ""print"": 27, ""sql_view"": 2, ""web_page"": 3, ""_doc_draft"": 2}",[NGUỒN: docs/_registry/reports.json – counts]
+Mua hàng,"{""print"": 8, ""_doc_draft_ollama"": 10, ""sql_view"": 2}",[NGUỒN: docs/_registry/reports.json – counts]
+Bán hàng,"{""print"": 8, ""_doc_draft_ollama"": 9, ""_doc_draft"": 1, ""sql_view"": 2}",[NGUỒN: docs/_registry/reports.json – counts]
+HCNS,"{""print"": 27, ""_doc_draft_ollama"": 40, ""sql_view"": 10, ""web_page"": 1, ""_doc_none"": 1, ""wizard"": 3}",[NGUỒN: docs/_registry/reports.json – counts]
+Kho,"{""client_js"": 1, ""_doc_none"": 10, ""print"": 7, ""sql_view"": 1, ""wizard"": 1}",[NGUỒN: docs/_registry/reports.json – counts]
+Khác,"{""client_js"": 1, ""_doc_none"": 18, ""print"": 11, ""sql_view"": 5, ""wizard"": 1}",[NGUỒN: docs/_registry/reports.json – counts]

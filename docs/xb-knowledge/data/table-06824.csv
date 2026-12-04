@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/job_costing.py:164,Không,-,-,-,-,-,You cannot delete a Job Costing that has related Purchase Orders.; You cannot delete a Job Costing that has related Material Purchase Requisitions.; You cannot delete a Job Costing that has related In,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 347]
+2,xb_mpr_employee_advance,Tùy chỉnh Xboss,models/job_costing.py:11,Có,0/1,-,-,-,-,You cannot delete a Job Costing that has related Employee Advances.; You cannot delete a Job Costing that has related Expenses.,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 348]

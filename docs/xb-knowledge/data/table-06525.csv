@@ -1,0 +1,7 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Product,`product_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,product.product,odoo_job_costing_management:57,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 24]
+Description,`description`,Char,Tùy chỉnh Xboss,-,-,-,-,-,odoo_job_costing_management:61,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 25]
+Quantity,`product_uom_qty`,Integer,Tùy chỉnh Xboss,-,-,1.0,-,-,odoo_job_costing_management:64,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 26]
+Unit of Measure,`product_uom`,Many2one,Tùy chỉnh Xboss,-,-,-,-,uom.uom,odoo_job_costing_management:68,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 27]
+Consumed Material Plan Task,`consumed_task_material_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,project.task,odoo_job_costing_management:72,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 28]
+-,`company_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `consumed_task_material_id.company_id`,res.company,odoo_job_costing_management:76,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 29]

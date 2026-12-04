@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Mức tin cậy,source
+HT-NS-131,Hệ thống lấy dữ liệu báo cáo kết quả đánh giá bỏ qua quyền truy cập của người dùng.,Người dùng không có quyền vẫn có thể xem được dữ liệu đánh giá của người khác.,Cao,[Code],[NGUỒN: docs/nhan_su_luong/reports/appraisal_survey_results_appraisal_int_appraisal_id_results.md – dòng 246]

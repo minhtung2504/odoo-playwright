@@ -1,0 +1,12 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Resend,`send_signature_accesses`,object,-,-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 132]
+Download,`get_completed_document`,object,-,-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 133]
+Stop Sharing,`unlink`,object,state != 'shared',-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 134]
+Download,`get_completed_document`,object,state != 'signed',-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 135]
+sign,`go_to_signable_document`,object,not need_my_signature or state != 'sent',-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 136]
+Resend,`send_signature_accesses`,object,state != 'sent' or create_uid != uid,xb_sign.group_sign_user,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 137]
+Resend,`send_signature_accesses`,object,state != 'sent' or create_uid == uid,xb_sign.group_sign_manager,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 138]
+Preview,`go_to_document`,object,-,-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 139]
+Download Document,`get_completed_document`,object,state != 'signed',-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 140]
+Cancel,`cancel`,object,"state not in ('sent', 'signed')",-,"This will keep all the already completed signature of this request and disable every sent access, are you sure?",xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 141]
+Sign Now,`go_to_signable_document`,object,not share_link,-,-,xb_sign,[NGUỒN: docs/_tech/hanh_chinh/sign_request.md – dòng 142]

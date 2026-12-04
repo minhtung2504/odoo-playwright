@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Root Sale Order,`order_id`,Many2one,Tùy chỉnh Xboss,True,-,-,-,sale.order,xb_sale_amendment:17,-,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 25]
+Change Lines,`line_ids`,One2many,Tùy chỉnh Xboss,-,-,-,-,sale.amendment.line,xb_sale_amendment:24,-,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 26]
+Related stock transfers,`picking_ids`,Many2many,Tùy chỉnh Xboss,-,True,-,-,stock.picking,xb_sale_amendment:29,-,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 27]
+Currency,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `order_id.currency_id`,res.currency,xb_sale_amendment:38,-,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 28]
+Root Contract,`contract_ref_no`,Char,Tùy chỉnh Xboss,-,-,-,related `order_id.contract_ref_no`,-,xb_sale_amendment:43,-,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 29]

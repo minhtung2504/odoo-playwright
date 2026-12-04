@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3073,Không,-,-,-,-,-,-,mở xb.approval.wizard.submit.request; gọi _prepare_submit_validations,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2571]

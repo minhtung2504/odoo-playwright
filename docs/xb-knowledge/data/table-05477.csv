@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Payroll Contribution Register,`payroll_contribution_reg_ids`,Many2many,Tùy chỉnh Xboss,True,-,-,-,hr.payroll.contribution.register,xb_hr_payroll:11,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 25]
+-,`currency_id`,Many2one,Tùy chỉnh Xboss,-,-,-,related `payroll_contribution_reg_ids.currency_id`,-,xb_hr_payroll:13,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 26]
+Computation Base,`contribution_base`,Monetary,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 27]
+Employee Contribution Rate (%),`employee_contrib_rate`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 28]
+Company Contribution Rate (%),`company_contrib_rate`,Float,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_payroll:17,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_resume.md – dòng 29]

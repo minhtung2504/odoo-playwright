@@ -1,0 +1,5 @@
+Đường dẫn,Tên trên giao diện,Mở,Nhóm quyền,Thứ tự,source
+Cấu hình,Cấu hình,-,Quản trị viên,100,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 312]
+Cấu hình → Danh mục khảo sát,Danh mục khảo sát,Danh mục khảo sát,không,10,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 313]
+Cấu hình → Gói Jobtest,Gói Jobtest,Gói Jobtest,không,11,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 314]
+Giao diện,Giao diện,Giao diện,không,20,[NGUỒN: docs/he_thong_cntt/menus/tien_ich_va_cau_hinh.md – dòng 315]

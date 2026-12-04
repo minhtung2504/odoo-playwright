@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_hcm_payslip_report,Tùy chỉnh Xboss,models/hr_payslip_run.py:13,Không,-,-,-,-,-,-,ref cc1_hcm_payslip_report.mau_email_thong_bao_kiem_tra_phieu_luong,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 409]

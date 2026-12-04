@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_helpdesk,Tùy chỉnh Xboss,models/helpdesk_ticket.py:277,Không,-,-,-,-,-,"You do not have the right set to Cancelled for Ticket '%s', only the Team Leader can do this.",ref xb_helpdesk.helpdesk_stage_cancelled,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 171]

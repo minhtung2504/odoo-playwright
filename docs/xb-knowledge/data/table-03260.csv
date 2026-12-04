@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hrr4_documentary,Tùy chỉnh Xboss,models/office_documentary.py:261,Không,-,sent_date,-,-,-,-,ref hrr4_documentary.view_send_email_wizard_form; mở send.email.wizard,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 459]

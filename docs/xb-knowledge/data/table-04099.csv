@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_holidays,Chuẩn Odoo,models/resource.py:88,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 134]
+2,xb_hr_public_holiday,Tùy chỉnh Xboss,models/resource_calendar_leaves.py:19,Không,-,-,-,-,-,-,**ghi đè không super**; ghi đè chuẩn,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 135]

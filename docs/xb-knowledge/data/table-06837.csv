@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hrr4_pms,Tùy chỉnh Xboss,models/job_costing.py:15,Không,-,"purchase_order_count, subcontractor_contract_count",-,-,-,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 435]

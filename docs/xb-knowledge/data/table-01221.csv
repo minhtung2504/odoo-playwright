@@ -1,0 +1,13 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+Chờ xác nhận,Chờ thực hiện,Confirm,-,Theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 112]
+Chờ thực hiện,Hoàn tất,Mark as Done,-,Trạng thái khác Chờ thực hiện hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 113]
+Chờ thực hiện,Đã hủy,Cancel,-,Trạng thái khác Chờ thực hiện hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 114]
+Chờ thực hiện,Chờ xác nhận,Reopen,-,Trạng thái khác Hoàn tất và Trạng thái khác Đã hủy hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 115]
+Chờ xác nhận,-,Send by email,-,Trạng thái khác Chờ xác nhận,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 116]
+Chờ thực hiện,-,Ask Feedback,-,Trạng thái khác Chờ thực hiện,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 117]
+Chờ thực hiện,-,Start performance appraisal,-,Đang thực hiện là sai,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 118]
+Chờ xác nhận,-,Goals,-,Luôn,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 119]
+Chờ thực hiện,-,Employee Appraisals,hr user,Số đánh giá < 2 hoặc không Nhân viên,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 120]
+Chờ thực hiện,-,Calendar Event,-,Luôn,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 121]
+Chờ thực hiện,-,Survey Inputs,-,Không Đã yêu cầu phản hồi hoặc uid không thuộc Người dùng cấp quản lý và không Là quản lý,[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 122]
+Chờ xác nhận,-,Return,-,"Trạng thái không thuộc (Chờ N+1 xác nhận, Đã gửi đến N) hoặc (Trạng thái là Chờ N+1 xác nhận và không Là quản lý gián tiếp) hoặc (Trạng thái là Đã gửi đến N và không Là quản lý)",[NGUỒN: docs/nhan_su_luong/models/hr_appraisal.md – dòng 123]

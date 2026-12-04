@@ -1,0 +1,6 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Nháp,Chứng từ đang trong quá trình soạn thảo.,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 369]
+Trình,Chứng từ đang chờ phê duyệt.,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 370]
+Đã xác nhận,Chứng từ đã được phê duyệt.,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 371]
+Hết hiệu lực,Chứng từ đã hết thời hạn sử dụng.,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 372]
+Huỷ,Chứng từ đã bị hủy bỏ.,[NGUỒN: docs/nhan_su_luong/models/hr_reclassify_employee.md – dòng 373]

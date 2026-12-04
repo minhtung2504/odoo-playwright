@@ -1,0 +1,4 @@
+id,name,subject,email_to,partner_to,module,source
+mail_template_appraisal_confirm,HR: Appraisal Confirmation,{{ object.employee_id.name }}: Appraisal Confirmed,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 829]
+mail_template_appraisal_request,HR: Manager appraisal request,Appraisal Requested,-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 830]
+mail_template_appraisal_request_from_employee,HR: Employee Appraisal Request,"{{ hasattr(object, 'name') and object.name or '' }} requests an Appraisal",-,-,xb_hr_appraisal,[NGUỒN: docs/_tech/nhan_su_luong/hr_appraisal.md – dòng 831]

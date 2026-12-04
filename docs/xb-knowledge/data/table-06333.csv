@@ -1,0 +1,9 @@
+id,name,view_mode,domain,context,module,source
+open_create_project,Create a Project,form,-,"{""default_allow_billable"": 0}",project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1996]
+open_view_project_all,Projects,"kanban,tree,form",[],-,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1997]
+open_view_project_all_group_stage,Projects,"kanban,tree,form,calendar,activity",[],{},project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1998]
+open_view_project_all_config,Projects,"tree,kanban,form",[],{},project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 1999]
+open_view_project_all_config_group_stage,Projects,"tree,kanban,form,calendar,activity",[],{},project,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2000]
+open_view_project_job_all_config,Projects,"kanban,form",[],{},odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2001]
+job_cost_sheet_dashboard_action,Project Dashboard,"kanban,form",[],-,job_costing_dashboard,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2002]
+job_cost_sheet_dashboard_action,Project Dashboard,"kanban,form",[],-,job_costing_dashboard,[NGUỒN: docs/_tech/du_an_thi_cong/project_project.md – dòng 2003]

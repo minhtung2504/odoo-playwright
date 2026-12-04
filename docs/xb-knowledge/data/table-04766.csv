@@ -1,0 +1,8 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`is_manager`,`_compute_is_manager`,Không,"uid, parent_id",hr/models/hr_employee_public.py:56,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 103]
+`employee_id`,`_compute_employee_id`,Không,-,hr/models/hr_employee_public.py:79,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 104]
+`next_appraisal_date`,`_compute_manager_only_fields`,Không,uid,hr/models/hr_employee_public.py:65,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 105]
+`birthday`,`_compute_public_birthday`,Không,"user_id.is_public_birthday, birthday",xb_hr_employee_birthday/models/hr_employee_public.py:13,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 106]
+`dyob`,`_compute_public_birthday`,Không,"user_id.is_public_birthday, birthday",xb_hr_employee_birthday/models/hr_employee_public.py:13,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 107]
+`mob`,`_compute_public_birthday`,Không,"user_id.is_public_birthday, birthday",xb_hr_employee_birthday/models/hr_employee_public.py:13,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 108]
+`yob`,`_compute_public_birthday`,Không,"user_id.is_public_birthday, birthday",xb_hr_employee_birthday/models/hr_employee_public.py:13,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_public.md – dòng 109]

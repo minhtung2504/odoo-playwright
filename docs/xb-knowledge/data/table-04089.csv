@@ -1,0 +1,13 @@
+Module,Nguồn,Kiểu,File:dòng,source
+resource,Chuẩn Odoo,define,models/resource_calendar_leaves.py:11,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 18]
+xb_resource,Tùy chỉnh Xboss,extend,models/resource_calendar_leaves.py:4,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 19]
+hr_attendance,Chuẩn Odoo,extend,models/resource_calendar_leaves.py:9,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 20]
+hr_contract,Chuẩn Odoo,extend,models/resource_calendar_leaves.py:9,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 21]
+hr_holidays,Chuẩn Odoo,extend,models/resource.py:9,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 22]
+hr_work_entry,Chuẩn Odoo,extend,models/resource.py:23,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 23]
+xb_hr_holidays,Tùy chỉnh Xboss,extend,models/resource_calendar_leaves.py:5,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 24]
+xb_hr_public_holiday,Tùy chỉnh Xboss,extend,models/resource_calendar_leaves.py:7,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 25]
+xb_hr_attendance_validation,Tùy chỉnh Xboss,extend,models/resource_calendar_leaves.py:6,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 26]
+xb_planning_holidays,Tùy chỉnh Xboss,extend,models/resource_calendar_leave.py:9,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 27]
+xb_hr_work_entry_holidays,Tùy chỉnh Xboss,extend,models/resource_calendar_leaves.py:5,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 28]
+xb_hr_payroll,Tùy chỉnh Xboss,extend,models/resource_calendar_leave.py:5,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 29]

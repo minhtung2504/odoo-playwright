@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request.py:245,Không,-,-,-,-,-,-,gọi _xb_report_wizard_option,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 1326]

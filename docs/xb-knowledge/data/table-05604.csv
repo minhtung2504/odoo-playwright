@@ -1,0 +1,4 @@
+Module,Nguồn,Kiểu,File:dòng,source
+hr_recruitment_skills,Chuẩn Odoo,define,models/hr_applicant_skill.py:8,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 18]
+xb_hr_skill_framework_recruitment,Tùy chỉnh Xboss,extend,models/hr_applicant_skill.py:4,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 19]
+cc1_hcm_recruitment,Tùy chỉnh Xboss,extend,models/hr_applicant_skill.py:5,[NGUỒN: docs/_tech/nhan_su_luong/hr_applicant_skill.md – dòng 20]

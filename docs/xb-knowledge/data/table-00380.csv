@@ -1,0 +1,7 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,source
+Tên đơn hàng,Name,`name`,Tên của đơn hàng,Lấy từ trường Tên,Tên của đơn hàng (`name`),[NGUỒN: docs/ban_hang/reports/blanket_order.md – dòng 81]
+Số lượng,Quantity,`quantity`,Số lượng của đơn hàng,Lấy từ trường Số lượng,Số lượng của đơn hàng (`quantity`),[NGUỒN: docs/ban_hang/reports/blanket_order.md – dòng 82]
+Đơn giá,Unit Price,`price_unit`,Đơn giá của đơn hàng,Lấy từ trường Đơn giá,Đơn giá của đơn hàng (`price_unit`),[NGUỒN: docs/ban_hang/reports/blanket_order.md – dòng 83]
+Tổng cộng,Total,`amount_total`,Tổng giá trị đơn hàng,Lấy từ trường Tổng cộng,Tổng cộng của đơn hàng (`amount_total`),[NGUỒN: docs/ban_hang/reports/blanket_order.md – dòng 84]
+Ngày đặt hàng,Order Date,`order_date`,Ngày khách hàng đặt hàng,Lấy từ trường Ngày đặt hàng,Ngày đặt hàng (`order_date`),[NGUỒN: docs/ban_hang/reports/blanket_order.md – dòng 85]
+Trạng thái,Status,`state`,Trạng thái hiện tại của đơn hàng,Lấy từ trường Trạng thái,Trạng thái của đơn hàng (`state`),[NGUỒN: docs/ban_hang/reports/blanket_order.md – dòng 86]

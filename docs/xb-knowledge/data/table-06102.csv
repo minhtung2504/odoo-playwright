@@ -1,0 +1,10 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`project.group_project_user`,RWCD,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3101]
+`base.group_user`,R---,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3102]
+`base.group_portal`,R---,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3103]
+`project.group_project_user`,RWC-,bryntum_gantt,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3104]
+`base.group_user`,RWC-,asset_mro_maintenance_management,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3105]
+`project.group_project_user`,RW--,cc1_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3106]
+`project.group_project_manager`,RWCD,cc1_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3107]
+`cc1_project.group_project_supervisor`,RWC-,cc1_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3108]
+`cc1_project.group_project_administrator`,RWCD,cc1_project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3109]

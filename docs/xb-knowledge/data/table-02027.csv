@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll_timesheet_wfh,Tùy chỉnh Xboss,models/res_company.py:37,Không,-,-,tạo hr.salary.rule,-,2,-,gọi _prepare_pow_timesheet_salary_rule_vals_if_not_exist,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1551]

@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+act_project_project_2_project_issue_all,Issues,"kanban,tree,form,calendar,graph,pivot,activity",-,"{             'active_model': 'project.project',             'search_default_project_id': [active_id],             'default_project_id': active_id,         }",xb_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 714]
+action_view_issues,Issues,"kanban,tree,form,calendar,graph,activity",-,-,xb_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 715]
+project_issue_entry_act0,Issues,"kanban,tree,calendar,form,pivot,graph,activity",-,"{'search_default_my_issues': 1, 'create': False}",xb_project_issue,[NGUỒN: docs/_tech/du_an_thi_cong/project_issue.md – dòng 716]

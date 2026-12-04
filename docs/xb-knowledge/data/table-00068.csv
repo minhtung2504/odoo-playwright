@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-051,Trường Loại tài khoản nguồn không xuất hiện trên giao diện người dùng.,Người dùng không thể nhìn thấy hoặc tương tác với trường này trên giao diện.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_fiscal_position_account.md#trường),Giữ nguyên vì trường này được tính toán tự động và chỉ dùng để kiểm tra tính hợp lệ của dữ liệu.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 251]

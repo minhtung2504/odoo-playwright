@@ -1,0 +1,12 @@
+Nhãn trên giao diện,Thuật ngữ nên dùng,Giải thích ngắn,Tránh dùng,source
+IPC (Interim Payment Certificate),Phiếu giá IPC,"Chứng từ ghi khối lượng thi công đã thực hiện trong kỳ, làm căn cứ thanh toán. .po module gốc ghi ""Phiếu giá IPC""",Chứng nhận thanh toán thi công (chỉ dùng khi giải nghĩa lần đầu),[NGUỒN: docs/_registry/glossary.md – dòng 184]
+BOQ (Bill of Quantities),Dòng khối lượng (BOQ),"Danh sách hạng mục công việc kèm số lượng, đơn giá trong hợp đồng/phiếu giá","BOQ (trong câu văn, trừ khi viết tắt đã quen)",[NGUỒN: docs/_registry/glossary.md – dòng 185]
+Retention,Giữ lại bảo hành,"Phần giá trị giữ lại chưa thanh toán, trả sau khi hết hạn bảo hành công trình",Retention (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 186]
+Deduction,Khoản khấu trừ,"Số tiền trừ vào thanh toán, ví dụ khấu trừ tạm ứng, phạt vi phạm",Deduction (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 187]
+Advance Recovery,Thu hồi tạm ứng,Trừ dần phần đã tạm ứng trước đó vào các lần thanh toán sau,Advance Recovery (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 188]
+Executed Value,Giá trị thực hiện,"Giá trị khối lượng đã thực hiện, tách trước/sau thuế GTGT, dùng để đối chiếu lũy kế theo hợp đồng",Executed Value (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 189]
+Interim Payment,Thanh toán tạm ứng (Tạm ứng),"Thanh toán trước theo % giá trị hợp đồng, chưa gắn khối lượng cụ thể",Interim Payment (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 190]
+Progress Payment,Thanh toán theo tiến độ,"Thanh toán theo khối lượng thực hiện trong kỳ, loại phiếu giá thông thường",Progress Payment (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 191]
+Variation Payment,Thanh toán biến đổi khối lượng,Thanh toán phần phát sinh ngoài hợp đồng gốc,Variation (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 192]
+Subcontractor,Nhà thầu phụ,Đơn vị nhận thi công một phần công trình từ nhà thầu chính,Subcontractor (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 193]
+Contractor,Nhà thầu,"Bên thi công, có thể là nhà thầu phụ tùy theo vai trò hợp đồng",Contractor (trong câu văn),[NGUỒN: docs/_registry/glossary.md – dòng 194]

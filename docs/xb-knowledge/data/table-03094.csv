@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1036,Có,1/2,-,tạo ?,-,-,-,"gọi _extract_icon_from_name,create",[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 864]

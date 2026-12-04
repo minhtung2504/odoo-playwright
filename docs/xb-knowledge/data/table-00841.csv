@@ -1,0 +1,6 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Cần trình,Chưa được phê duyệt,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 343]
+Cần duyệt,Đang chờ duyệt,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 344]
+Đã từ chối,Từ chối yêu cầu,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 345]
+Đã duyệt,Đọn hành động phê duyệt,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 346]
+Đã hủy,Chứng từ bị hủy bỏ,[NGUỒN: docs/nhan_su_luong/models/overtime_plan.md – dòng 347]

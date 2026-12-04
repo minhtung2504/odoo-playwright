@@ -1,0 +1,5 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Date,`date`,Date,Tùy chỉnh Xboss,True,-,fields.Date.today,-,-,xb_hr_employee_advance:16,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 24]
+Employee Advance Journal,`journal_id`,Many2one,Tùy chỉnh Xboss,True,-,_default_journal_id,-,account.journal,xb_hr_employee_advance:17,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 25]
+Employee Domain,`employee_domain_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,compute `_compute_employee_domain_ids`,hr.employee,xb_hr_employee_advance:19,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 26]
+Employees,`employee_ids`,Many2many,Tùy chỉnh Xboss,-,-,-,-,hr.employee,xb_hr_employee_advance:21,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 27]

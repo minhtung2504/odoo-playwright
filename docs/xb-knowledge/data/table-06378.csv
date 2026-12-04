@@ -1,0 +1,6 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,construction_contracting_change_order/views/construction_change_order_view.xml construction_change_order_form_view,Nút Done (done_state) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 350]
+sensitive_button_no_group,Trung bình,construction_contracting_change_order/views/construction_change_order_view.xml construction_change_order_form_view,Nút Cancel (cancel_state) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 351]
+sensitive_button_no_group,Trung bình,construction_contracting_change_order/views/construction_change_order_view.xml construction_change_order_form_view,Nút Set To Draft (draft_state) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 352]
+field_not_on_view,Thấp,construction_contracting_change_order_sign/models/construction_change_order.py:30,Trường access_token không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 353]
+field_not_on_view,Thấp,sale_customer_contract_extend/models/change_order.py:15,Trường appendix_version không có trên view nào đã quét,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 354]

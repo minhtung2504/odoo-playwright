@@ -1,0 +1,5 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_project_audit,Tùy chỉnh Xboss,define,models/project_audit_plan.py:51,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 19]
+hotfix_xb_project_audit,Tùy chỉnh Xboss,extend,models/project_audit_plan.py:8,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 20]
+hotfix_xb_project_audit_edit_view,Tùy chỉnh Xboss,extend,models/project_audit_plan.py:4,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 21]
+xb_project_audit_dashboard,Tùy chỉnh Xboss,extend,models/project_audit_plan.py:64,[NGUỒN: docs/_tech/du_an_thi_cong/project_audit_plan.md – dòng 22]

@@ -1,0 +1,2 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_type_id_snapshot_multi_company`,type_id,"allow_company_ids, company_id",xb_approval_document/models/approval_request.py:462,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 166]

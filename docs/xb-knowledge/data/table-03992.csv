@@ -1,0 +1,3 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_lot_label,Lot/Serial Number (PDF),qweb-pdf,stock.report_lot_label,product.paperformat_label_sheet,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 337]
+label_lot_template,Lot/Serial Number (ZPL),qweb-text,stock.label_lot_template_view,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 338]

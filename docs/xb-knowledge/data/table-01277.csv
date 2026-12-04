@@ -1,0 +1,4 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Đăng ký Đóng góp từ Lương,"""You may not be able to modify registers of different types (%s) at the same time. Please filter for a single type first.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_rates.md – dòng 159]
+Lưu thay đổi Đăng ký Đóng góp từ Lương,"""The contribution registers of `%s` you selected have different employee contribution rates. You may want to filter for the registers of the same rate first. Details: %s""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_rates.md – dòng 160]
+Lưu thay đổi Đăng ký Đóng góp từ Lương,"""The contribution registers of `%s` you selected have different company contribution rates. You may want to filter for the registers of the same rate first. Details: %s""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_payroll_contrib_action_change_rates.md – dòng 161]

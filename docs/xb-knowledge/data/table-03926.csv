@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_warehouse.py:758,Không,-,-,-,-,-,Can't find any customer or supplier location.,"ref stock.stock_location_customers,stock.stock_location_suppliers",[NGUỒN: docs/_tech/kho_san_xuat/stock_warehouse.md – dòng 381]

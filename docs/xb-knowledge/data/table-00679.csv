@@ -1,0 +1,6 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu (ràng buộc cơ sở dữ liệu),"""Administrative Region Payroll Contribution must be unique per Administrative Region & Payroll Contribution Type.""",[?],[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 207]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max. Contribution Base must be greater than or equal Min. Contribution Base!""",[?],[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 208]
+Lưu (ràng buộc cơ sở dữ liệu),"""Min. Contribution Base must be greater than or equal 0!""",[?],[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 209]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max. Contribution by Employee must be greater than or equal 0!""",[?],[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 210]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max. Contribution by Company must be greater than or equal 0!""",[?],[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 211]

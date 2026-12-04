@@ -1,0 +1,10 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+"Lưu thay đổi Ngày bắt đầu tích lũy, Ngày kết thúc tích lũy","""Accrual Date Start must be smaller than Accrual Date End""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 382]
+"Lưu thay đổi Ngày bắt đầu, Ngày kết thúc","""Start Date must be smaller than End Date""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 383]
+"Lưu thay đổi Ngày bắt đầu, Ngày kết thúc","""The Start Date of the Validity Period must be anterior to the End Date.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 384]
+Lưu,"""You cannot delete an allocation request which is in %s state.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 385]
+Lưu,"""You cannot delete an allocation request which has some validated leaves.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 386]
+Bấm nút Refuse,"""Allocation request must be confirmed or validated in order to refuse it.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 387]
+Bấm nút action_refuse,"""Allocation request must be confirmed or validated in order to refuse it.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 388]
+Lưu (ràng buộc cơ sở dữ liệu),"""The employee, department, company or employee category of this request is missing. Please make sure that your user login is linked to an employee.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 389]
+Lưu (ràng buộc cơ sở dữ liệu),"""The duration must be greater than 0.""",[?],[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 390]

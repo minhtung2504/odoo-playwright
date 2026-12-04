@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Mức tin cậy,source
+HT-NS-125,Truy vấn SQL tạo view báo cáo không có điều kiện lọc theo công ty,Dữ liệu báo cáo hiển thị sai lệch giữa các công ty trong cùng hệ thống,Cao,[Code],[NGUỒN: docs/nhan_su_luong/reports/thong_ke_danh_gia.md – dòng 169]

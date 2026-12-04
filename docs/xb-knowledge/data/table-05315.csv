@@ -1,0 +1,3 @@
+Nhóm,"Quyền (Đọc, Ghi, Tạo, Xóa)",Module,source
+`group_employee_advance_user`,RWC-,xb_hr_employee_advance,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 119]
+`account.group_account_user`,RWC-,xb_hr_employee_advance,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 120]

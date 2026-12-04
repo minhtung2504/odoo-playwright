@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,xb_hr_contract_salary/models/hr_salary_structure_type.py:11,Trường salary_benefits_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_structure_type.md – dòng 113]

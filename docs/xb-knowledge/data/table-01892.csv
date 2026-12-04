@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_sale_amendment,Tùy chỉnh Xboss,models/sale_amendment.py:59,Không,-,-,-,-,-,-,ref xb_sale_amendment.action_report_sale_amendment,[NGUỒN: docs/_tech/ban_hang/sale_amendment.md – dòng 117]

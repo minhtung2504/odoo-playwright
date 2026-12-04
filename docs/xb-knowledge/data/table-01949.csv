@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:768,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1051]
+2,xb_account_accountant,Tùy chỉnh Xboss,models/res_company.py:10,Có,11/1,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1052]

@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:4184,Không,-,-,-,-,1,-,ref mail.mail_activity_data_todo,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 325]
+2,xb_approval_document_notify,Tùy chỉnh Xboss,models/approval_request.py:104,Không,-,-,-,-,-,-,"**ghi đè không super**; gọi _close_mention_guest_activities_for_step,_mark_user_approval_activities_done",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 326]

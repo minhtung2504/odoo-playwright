@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,account,Chuẩn Odoo,models/company.py:432,Không,-,-,-,-,-,Please install a chart of accounts or create a miscellaneous journal before proceeding.,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1716]

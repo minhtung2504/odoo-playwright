@@ -1,0 +1,7 @@
+id,name,domain,groups,perms,module,source
+appointment_appointment_comp_rule,Appointment multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 376]
+appointment_rule_portal,Portal Personal Appointment,"[('message_partner_ids','child_of',[user.commercial_partner_id.id])]",['base.group_portal'],"{'read': 'True', 'write': 'True', 'create': 'False', 'unlink': 'True'}",xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 377]
+appointment_personal_rule,Appointment Personal,"[('create_uid','=',user.id)]",['appointment_group_user_own'],-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 378]
+appointment_responsible_rule,Appointment Responsible,"[('user_id','=',user.id)]",['appointment_group_user_own'],"{'read': 'True', 'write': 'True', 'create': 'True', 'unlink': 'False'}",xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 379]
+appointment_follower_rule,Appointment Follower,"[('message_partner_ids','in',[user.partner_id.id])]",['appointment_group_user_own'],"{'read': 'True', 'write': 'False', 'create': 'False', 'unlink': 'False'}",xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 380]
+appointment_all_rule,Appointment All,"[(1,'=',1)]",['appointment_group_user_all'],-,xb_appointment,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 381]

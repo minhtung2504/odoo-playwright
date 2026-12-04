@@ -1,0 +1,4 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`company_id`,`_compute_company_id`,Có,calendar_id,resource/models/resource_calendar_leaves.py:59,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 73]
+`calendar_id`,`_compute_calendar_id`,Có,resource_id.calendar_id,hr_contract/models/resource_calendar_leaves.py:12,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 74]
+`date_to`,`_compute_date_to`,Có,date_from,resource/models/resource_calendar_leaves.py:64,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 75]

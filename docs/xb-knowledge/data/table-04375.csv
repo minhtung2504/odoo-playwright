@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`onchange_corrective_action`,corrective_action_id,"salary_adjustment, salary_adjustment_amount, salary_adjustment_based_on, salary_adjustment_days, salary_adjustment_option, server_action_id",xb_hr_decision/models/hr_decision.py:57,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 89]
+`onchange_honour_action`,honour_action_id,"salary_adjustment, salary_adjustment_amount, salary_adjustment_based_on, salary_adjustment_days, salary_adjustment_option, server_action_id",xb_hr_decision/models/hr_decision.py:66,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 90]
+`onchange_type`,"type, apply_for","award_ids, award_type_id, corrective_action_id, discipline_ids, employee_ids, honour_action_id, violation_type_id",xb_hr_decision/models/hr_decision.py:75,[NGUỒN: docs/_tech/nhan_su_luong/hr_decision.md – dòng 91]

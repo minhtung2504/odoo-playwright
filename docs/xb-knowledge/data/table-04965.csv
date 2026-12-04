@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_advantage_template.py:29,Không,-,-,-,-,-,The Lower Bound must be less than or equal to the Monthly Amount,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_advantage_template.md – dòng 73]

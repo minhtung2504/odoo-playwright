@@ -1,0 +1,7 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_assistant_selector_destination_location_id`,assistant_selector_destination_location_id,-,xb_document_storage/models/document_transfer.py:225,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 95]
+`_onchange_tag_ids`,tag_ids,expiry_date,xb_document_storage/models/document_transfer.py:231,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 96]
+`_onchange_type_default_sender_receiver`,type,"receiver_id, sender_id",xb_document_storage/models/document_transfer.py:240,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 97]
+`_set_default_locations`,type,-,xb_document_storage/models/document_transfer.py:252,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 98]
+`_get_default_return_documents`,"type, lend_transfer_id",line_ids,xb_document_storage/models/document_transfer.py:257,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 99]
+`_onchange_assistant_selector_document_ids`,assistant_selector_document_ids,"assistant_selector_document_ids, line_ids",xb_document_storage/models/document_transfer.py:268,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 100]

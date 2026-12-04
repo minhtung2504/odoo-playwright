@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-123,Trường Business Offsets không xuất hiện trên giao diện người dùng nhưng vẫn cần thiết cho logic xử lý dữ liệu.,Không ảnh hưởng đến chức năng nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_business_offset_type.md#trường),Giữ nguyên vì trường này phục vụ cho việc tính toán và kiểm tra điều kiện khóa dữ liệu.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 676]

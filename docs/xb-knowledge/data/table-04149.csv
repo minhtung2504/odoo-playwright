@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_model_id`,model_id,The resume line type for %s model already exists.,xb_hr_employee_history/models/hr_resume_line_type.py:18,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 42]

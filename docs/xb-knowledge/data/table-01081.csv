@@ -1,0 +1,9 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Đối soát,Reconcile,Liên kết với bản đối soát.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 122]
+Mô tả,Description,Nhập mô tả cho bản ghi.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 123]
+Định khoản,Journal Item,Chọn dòng bút toán.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 124]
+Tài khoản,Account,Chọn tài khoản kế toán.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 125]
+Ngày,Date,Nhập ngày giao dịch.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 126]
+Tổng tiền,Amount,Nhập tổng số tiền.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 127]
+Loại,Type,Chọn loại giao dịch.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 128]
+Công ty,Company,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/employee_advance_reconcile_line.md – dòng 129]

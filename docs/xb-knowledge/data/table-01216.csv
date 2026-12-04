@@ -1,0 +1,12 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Publish & Send,ẩn khi theo điều kiện trên màn hình,Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 402]
+Publish & Send,ẩn khi theo điều kiện trên màn hình,Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 403]
+I Take It,ẩn khi theo điều kiện trên màn hình,planning manager,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 404]
+Ask To Switch,ẩn khi không Có phải ca này được giao cho người dùng hiện tại hoặc Có phải ca này ở quá khứ không? hoặc Đã có yêu cầu đổi sang ca làm việc này chưa? hoặc Cho phép nhân viên tự bỏ phân ca,planning manager,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 405]
+Cancel Switch,ẩn khi theo điều kiện trên màn hình,planning manager,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 406]
+I Am Unavailable,ẩn khi theo điều kiện trên màn hình,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 407]
+Send,ẩn khi theo điều kiện trên màn hình,Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 408]
+Reset to Draft,ẩn khi Trạng thái là Nháp hoặc Loại là material,Administrator,Tùy chỉnh Xboss,có,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 409]
+Auto Plan,ẩn khi theo điều kiện trên màn hình,Administrator,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 410]
+action_see_overlaping_slots,ẩn khi Các chỗ bị trùng là 0,-,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 411]
+unlink,ẩn khi theo điều kiện trên màn hình,Administrator,Tùy chỉnh Xboss,chưa lập,[NGUỒN: docs/nhan_su_luong/models/planning_slot.md – dòng 412]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_timesheet_timer,Tùy chỉnh Xboss,models/project_task.py:147,Không,-,-,-,-,-,You cannot log timesheet on task %s because project %s is configured to not allow to do it. Please edit the project and tick on the 'timesheets' option in order to do timesheet log.,-,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1237]

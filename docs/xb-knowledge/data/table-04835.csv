@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_system`,Settings,"group_erp_manager, group_sanitize_override",[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 266]
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 267]
+`mail.base.group_system`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 268]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 269]
+`hr.group_hr_user`,Officer: Manage all employees,base.group_user,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 270]
+`hr.group_hr_manager`,Administrator,group_hr_user,[NGUỒN: docs/_tech/nhan_su_luong/resource_resource.md – dòng 271]

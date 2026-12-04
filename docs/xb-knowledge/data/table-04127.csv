@@ -1,0 +1,3 @@
+id,name,parent,groups,module,source
+menu_view_resource_calendar_leaves_search,-,menu_resource_config,-,resource,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 319]
+hr_holidays_public_time_off_menu_configuration,Public Holidays,menu_hr_holidays_configuration,hr_holidays.group_hr_holidays_manager,hr_holidays,[NGUỒN: docs/_tech/nhan_su_luong/resource_calendar_leaves.md – dòng 320]

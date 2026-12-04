@@ -1,0 +1,6 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`is_dropbox_token_generated`,`_compute_is_dropbox_token_generated`,Không,dropbox_refresh_token,auto_database_backup/models/db_backup_configure.py:329,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 103]
+`is_onedrive_token_generated`,`_compute_is_onedrive_token_generated`,Không,"onedrive_access_token, onedrive_refresh_token",auto_database_backup/models/db_backup_configure.py:322,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 104]
+`is_google_drive_token_generated`,`_compute_is_google_drive_token_generated`,Không,"gdrive_access_token, gdrive_refresh_token",auto_database_backup/models/db_backup_configure.py:335,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 105]
+`onedrive_redirect_uri`,`_compute_redirect_uri`,Không,"onedrive_redirect_uri, gdrive_redirect_uri",auto_database_backup/models/db_backup_configure.py:314,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 106]
+`gdrive_redirect_uri`,`_compute_redirect_uri`,Không,"onedrive_redirect_uri, gdrive_redirect_uri",auto_database_backup/models/db_backup_configure.py:314,[NGUỒN: docs/_tech/he_thong_cntt/db_backup_configure.md – dòng 107]

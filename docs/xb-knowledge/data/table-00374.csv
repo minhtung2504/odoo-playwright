@@ -1,0 +1,3 @@
+Cột (nhãn tiếng Việt),Nhãn tiếng Anh,Tên kỹ thuật,Ý nghĩa,Cách tính,Nguồn,Mức tin cậy,source
+"(cột trái, không nhãn)",-,`note_type_id.name`,"Loại điều khoản (ví dụ Thanh toán, Giao hàng)",Lấy tên loại ghi chú,Loại ghi chú báo giá (`sale.order.note.note_type_id`),[Code],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 79]
+"(cột phải, không nhãn)",-,`content`,Nội dung điều khoản,Chỉ in ghi chú có nội dung,Nội dung chi tiết (`sale.order.note.content`),[Code],[NGUỒN: docs/ban_hang/reports/cc1_kdvt_01_bm06_steel_material_quotation_trading.md – dòng 80]

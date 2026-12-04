@@ -1,0 +1,4 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_payslip_run.py:205,Không,-,state,-,-,-,-,gọi write,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 182]
+2,xb_hr_payroll_account,Tùy chỉnh Xboss,models/hr_payslip_run.py:146,Có,1/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 183]
+3,xb_hr_payroll_account_entry_analytic,Tùy chỉnh Xboss,models/hr_payslip_run.py:480,Có,1/2,-,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 184]

@@ -1,0 +1,2 @@
+id,name,interval,active,code,module,source
+ir_cron_generate_recurring_tasks,Project: Generate Recurring Tasks,1 days,-,model._cron_generate_recurring_tasks(),concept_recurring_task_gen,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3045]

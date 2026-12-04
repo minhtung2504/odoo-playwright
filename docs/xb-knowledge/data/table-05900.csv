@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_job_costing_management,Tùy chỉnh Xboss,models/project_task.py:200,Không,-,"is_created, product_qty, purchase_order_id, purchase_order_line_id",tạo purchase.order; tạo purchase.order.line,-,-,-,gọi write,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1778]

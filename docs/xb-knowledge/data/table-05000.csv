@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`active`,field_default,True,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 38]
+`salary_adjustment`,field_default,none,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 39]
+`salary_adjustment_option`,field_default,fix_amount,xb_hr_discipline,[NGUỒN: docs/_tech/nhan_su_luong/hr_corrective_action.md – dòng 40]

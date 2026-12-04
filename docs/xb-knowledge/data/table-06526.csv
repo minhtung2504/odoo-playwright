@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,related,consumed_task_material_id.company_id,-,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 35]
+`description`,onchange,['product_id'],odoo_job_costing_management onchange_product_id,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 36]
+`product_uom`,onchange,['product_id'],odoo_job_costing_management onchange_product_id,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 37]
+`product_uom_qty`,field_default,1.0,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/consumed_material.md – dòng 38]

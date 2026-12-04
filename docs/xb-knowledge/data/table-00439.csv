@@ -1,0 +1,7 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+action_get_dropbox_auth_code,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 354]
+action_get_gdrive_auth_code,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 355]
+action_get_onedrive_auth_code,luôn hiện,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 356]
+Test Connection,"ẩn khi Backup Destination không thuộc (FTP, SFTP)",-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 357]
+Test Connection,ẩn khi Backup Destination khác Next Cloud,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 358]
+Test Connection,ẩn khi Backup Destination khác Amazon S3,-,Tùy chỉnh Xboss,có,[NGUỒN: docs/he_thong_cntt/models/db_backup_configure.md – dòng 359]

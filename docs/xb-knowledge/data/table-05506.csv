@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_discipline,Tùy chỉnh Xboss,models/hr_discipline.py:89,Không,-,"salary_adjustment, salary_adjustment_amount, salary_adjustment_based_on, salary_adjustment_days, salary_adjustment_option",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_discipline.md – dòng 190]

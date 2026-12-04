@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_office,Tùy chỉnh Xboss,models/office_documentary.py:195,Không,-,"document_ids, res_id, res_model, tag_ids",-,-,1,-,message_post,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 232]
+2,cc1_document,Tùy chỉnh Xboss,models/office_documentary.py:213,Có,0/1,-,-,-,-,-,gọi _put_documents_to_storage_location,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 233]

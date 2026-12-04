@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_document_storage,Tùy chỉnh Xboss,models/document_transfer.py:385,Không,-,-,-,-,-,All document transfers must be in 'draft' state !,"gọi _action_submit,_ensure_valid_lend,_ensure_valid_return,_ensure_valid_transfer_lines,_fill_suggested_destination_location,validate_line_ids",[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 449]

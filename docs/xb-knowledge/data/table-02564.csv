@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/report_pdf_preview.py:883,Không,-,-,-,-,-,-,"gọi _xb_build_preview_image_entry,_xb_extend_strip_end_through_tail_margin,_xb_extend_whitespace_only_strip_end,_xb_pdf_next_seamless_strip_end_y,_xb_pdf_page_content_clip_rect,_xb_pdf_page_seamless_i",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2302]

@@ -1,0 +1,10 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:12,Trường appraisal_id không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 92]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:13,Trường name không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 93]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:14,Trường line_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 94]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:15,Trường date_from không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 95]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:16,Trường date_to không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 96]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:17,Trường total_score không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 97]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:18,Trường total_score_employee không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 98]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:19,Trường state không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 99]
+field_not_on_view,Thấp,cc1_pa/models/kpi_assessment.py:20,Trường weight không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/kpi_result.md – dòng 100]

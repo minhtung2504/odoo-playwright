@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,field_default,lambda self: self.env.company,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 34]
+`currency_id`,related,template_id.currency_id,-,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 35]
+`teamplate_id`,action_context,active_id,xb_hr_payroll update_contract_advantage_action,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 36]

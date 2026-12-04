@@ -1,0 +1,2 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`tax_amount`,compute,"['base', 'rate']",xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/payslip_personal_income_tax.md – dòng 38]

@@ -1,0 +1,5 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`base`,field_default,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 35]
+`country_id`,related,rule_id.country_id,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 36]
+`currency_id`,related,rule_id.currency_id,-,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 37]
+`rate`,field_default,-,xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/personal_tax_rule_escalation.md – dòng 38]

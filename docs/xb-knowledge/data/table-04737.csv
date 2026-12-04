@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_employee_documents,Tùy chỉnh Xboss,models/employee_document.py:114,Không,-,date_to_notify,-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/employee_document.md – dòng 145]

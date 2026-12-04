@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+-,`action_view_archive_skills`,object,-,-,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 57]
+-,`action_view_description_entries`,object,-,-,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill_type.md – dòng 58]

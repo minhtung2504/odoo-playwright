@@ -1,0 +1,12 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+override_without_super,Cao,xb_document_storage/models/document_transfer.py:366 name_get,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 556]
+override_without_super,Cao,cc1_document/models/document_transfer.py:45 _send_activity,Ghi đè không gọi super(): logic của các tầng trước bị bỏ qua,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 557]
+sudo,Trung bình,xb_document_storage/models/document_transfer.py:519 _action_cancel,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 558]
+env_ref,Trung bình,xb_document_storage/models/document_transfer.py:547 _action_create_return_transfer,"Tham chiếu cứng: xb_document_storage.view_document_transfer_form, xb_document_storage.action_document_transfer_return",[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 559]
+sensitive_button_no_group,Trung bình,xb_document_storage/views/document_transfer.xml view_document_transfer_form,Nút Done (action_done) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 560]
+sensitive_button_no_group,Trung bình,xb_document_storage/views/document_transfer.xml view_document_transfer_form,Nút Cancel (action_cancel) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 561]
+sensitive_button_no_group,Trung bình,xb_document_storage/views/document_transfer.xml view_document_transfer_form,Nút Set to Draft (action_set_to_draft) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 562]
+todo_debug,Thấp,xb_document_storage/models/document_transfer.py:435 action_in_process,Có TODO/FIXME hoặc lệnh print,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 563]
+field_not_on_view,Thấp,xb_document_storage/models/document_transfer.py:57,Trường request_lend_transfer_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 564]
+field_not_on_view,Thấp,xb_document_storage/models/document_transfer.py:62,Trường return_transfer_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 565]
+field_not_on_view,Thấp,xb_document_storage/models/document_transfer.py:66,Trường location_history_ids không có trên view nào đã quét,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 566]

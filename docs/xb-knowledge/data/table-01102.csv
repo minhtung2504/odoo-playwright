@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+hr attendance manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_attendance.md – dòng 485]
+hr attendance officer,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/nen_hr_attendance.md – dòng 486]
+hr attendance own reader,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_attendance.md – dòng 487]

@@ -1,0 +1,3 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Branches,`action_all_company_branches`,object,not all_child_ids,-,-,base,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 789]
+Apply,`action_save_onboarding_sale_tax`,object,-,-,-,account,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 790]

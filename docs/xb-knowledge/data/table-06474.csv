@@ -1,0 +1,3 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_ondelete_deduction`,-,You cannot delete this deduction because it has been inherited by another record.,xb_account_ipc/models/construction_ipc_deduction.py:32,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 64]
+SQL `product_id_deduction_uniq`,"unique(journal_id, ipc_id)",Journal must be unique per deduction,xb_account_ipc/models/construction_ipc_deduction.py:6,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_deduction.md – dòng 65]

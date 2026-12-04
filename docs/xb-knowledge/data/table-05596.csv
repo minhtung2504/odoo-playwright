@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+SQL `date_check`,CHECK ((date_start <= date_end OR date_end IS NULL)),The start date must be anterior to the end date.,hr_skills/models/hr_resume_line.py:7,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line.md – dòng 89]

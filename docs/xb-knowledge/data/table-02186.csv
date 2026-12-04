@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_account_auto_transfer,Tùy chỉnh Xboss,models/res_company.py:122,Không,-,-,tạo account.auto.transfer.model,-,1,-,"gọi _filter_vietnam_coa,_prepare_transfer_rules_data",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2542]

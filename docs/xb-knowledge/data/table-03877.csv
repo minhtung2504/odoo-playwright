@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+action_storage_category_locations,Locations,"tree,form","[('storage_category_id', '=', active_id)]",-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 310]
+action_location_form,Locations,"tree,form",-,{'search_default_in_location':1},stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 311]
+action_prod_inv_location_form,Locations,"tree,form",-,{'search_default_prod_inv_location': 1},stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 312]

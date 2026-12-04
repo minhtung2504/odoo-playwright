@@ -1,0 +1,3 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Jobs,Jobs,Chọn các công việc cần xử lý.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/merge_hr_job_wizard.md – dòng 108]
+Destination Job,Destination Job,Chọn công việc đích.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/merge_hr_job_wizard.md – dòng 109]

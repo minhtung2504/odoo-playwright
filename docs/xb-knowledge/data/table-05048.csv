@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+env_ref,Trung bình,xb_hr_payroll/wizard/hr_payroll_contribution_register_report.py:15 print_report,Tham chiếu cứng: xb_hr_payroll.action_contribution_register,[NGUỒN: docs/_tech/nhan_su_luong/payslip_lines_contribution_register.md – dòng 99]

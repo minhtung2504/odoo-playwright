@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_account_ipc,Tùy chỉnh Xboss,models/construction_ipc.py:170,Không,-,"customer_credit_note_count, vendor_credit_note_count",-,-,-,-,gọi _count_account_move,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 434]
+2,hotfix_xb_account_ipc_9,Tùy chỉnh Xboss,models/construction_ipc.py:10,Không,-,"customer_credit_note_count, vendor_credit_note_count",-,-,-,-,gọi _count_account_move,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 435]

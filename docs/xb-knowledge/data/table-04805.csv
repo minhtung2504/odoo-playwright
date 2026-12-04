@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 202]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 203]
+`survey.group_survey_user`,User,-,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 204]
+`survey.group_survey_manager`,Administrator,group_survey_user,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 205]

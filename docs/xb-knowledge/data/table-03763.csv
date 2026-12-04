@@ -1,0 +1,4 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_picking_code`,code,-,stock/models/stock_picking.py:294,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 143]
+`_onchange_sequence_code`,sequence_code,-,stock/models/stock_picking.py:320,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 144]
+`_onchange_code`,code,"auto_create_lot, use_create_lots, use_existing_lots",stock_picking_auto_create_lot/models/stock_picking_type.py:12,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 145]

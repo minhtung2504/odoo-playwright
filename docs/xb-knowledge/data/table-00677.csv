@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Nhãn tiếng Anh,Dùng để làm gì,Nguồn gốc,source
+Vùng hành chính,Administrative Region,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 136]
+Kiểu Đóng góp từ Lương,Payroll Contribution Type,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 137]
+Công ty,Company Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 138]
+Quốc gia,Country Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 139]
+Tiền tệ,Currency Id,-,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 140]
+Cơ sở đóng góp tối đa,Max. Contribution Base,The amount that is used to bound the maximum base for payroll contribution of the combination of the type and the administrative region specified here.                                   Leave it zero to disable this bound.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 141]
+Cơ sở đóng góp tối thiểu,Min. Contribution Base,The amount that is used to bound the minimum base for payroll contribution of the combination of the type and the administrative region specified here.                                   Leave it zero to disable this bound.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 142]
+Đóng góp tối đa bởi Nhân viên,Max. Contribution by Employee,The maximum amount per month that the employee has to contribute. Leave this zero to disable this limit.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 143]
+Đóng góp tối đa bởi Công ty,Max. Contribution by Company,The maximum amount per month that the company has to contribute. Leave this zero to disable this limit.,Tùy chỉnh Xboss,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 144]

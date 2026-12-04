@@ -1,0 +1,12 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Lý do,Người dùng nhập,-,Luôn bắt buộc trên màn hình,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 156]
+Công ty,Tự tính,mặc định tính lúc tạo mới [Code]; tự tính từ Giờ làm việc (có lưu),-,Không sửa tay (tự tính hoặc tự lấy),[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 157]
+Giờ làm việc,Tự tính,mặc định theo màn hình hoặc nút mở chứng từ; tự tính (có lưu),-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 158]
+Ngày bắt đầu,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 159]
+Ngày kết thúc,Tự tính,tự tính từ Ngày bắt đầu (có lưu),Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 160]
+Tài nguyên,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 161]
+Ngày nghỉ lễ,Người dùng nhập,-,-,Khóa khi Tài nguyên,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 162]
+Thời gian làm việc,Người dùng nhập,mặc định False,-,Khóa khi Tài nguyên,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 163]
+Đơn nghỉ phép,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 164]
+Loại công việc,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 165]
+Ngày lễ,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar_leaves.md – dòng 166]

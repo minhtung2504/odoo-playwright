@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+hr_payroll_contrib_action_suspend_action,Suspend Contribution Registers,form,-,{'default_payroll_contribution_reg_ids': active_ids},xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_suspend.md – dòng 66]

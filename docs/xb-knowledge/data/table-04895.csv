@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Submit,`action_submit`,object,state != 'draft',-,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 61]
+Approve,`action_approve`,object,state != 'submitted',-,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 62]
+Refuse,`action_refuse`,object,state != 'submitted',-,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 63]
+Set to Draft,`action_draft`,object,"state not in ['cancelled','refused']",-,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 64]
+Cancel,`action_cancel`,object,"state not in ['submitted','approved']",-,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 65]
+Done,`action_done`,object,state != 'approved',hr.group_hr_manager,-,xb_hr_employee_resign,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 66]

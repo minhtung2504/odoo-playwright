@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,survey,Chuẩn Odoo,models/survey_survey.py:1167,Không,-,-,tạo gamification.goal.definition; tạo gamification.challenge; tạo gamification.challenge.line,-,-,Certification Badge is not configured for the survey %(survey_name)s,"ref survey.model_survey_user_input,survey.field_survey_user_input__partner_id; gọi _prepare_challenge_category",[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 460]

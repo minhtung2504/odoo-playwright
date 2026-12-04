@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_holidays,Chuẩn Odoo,models/hr_department.py:23,Không,-,"absence_of_today, allocation_to_approve_count, leave_to_approve_count",-,-,-,-,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_department.md – dòng 252]

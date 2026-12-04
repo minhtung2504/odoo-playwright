@@ -1,0 +1,3 @@
+id,name,state,binding,module,source
+action_server_view_my_task,menu view My Tasks,code,-,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3055]
+action_server_convert_to_subtask,Convert to Task/Sub-Task,code,project.model_project_task,project,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3056]

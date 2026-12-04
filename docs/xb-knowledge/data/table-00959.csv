@@ -1,0 +1,4 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+Officer: Manage all employees,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 391]
+Administrator,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 392]
+user,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/work_entry_log.md – dòng 393]

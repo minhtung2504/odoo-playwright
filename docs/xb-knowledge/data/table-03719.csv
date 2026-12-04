@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_expense_employee_advance_request,Tùy chỉnh Xboss,models/workflow_config.py:72,Có,2/2,-,-,-,1,You cannot change the workflow mode to sequential because there are multiple expense sheets associated with this workflow.,-,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 461]

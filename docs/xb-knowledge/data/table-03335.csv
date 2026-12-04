@@ -1,0 +1,10 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`is_transfer_admin`,`_compute_is_transfer_admin`,Không,"uid, type",xb_document_storage/models/document_transfer.py:121,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 106]
+`can_done`,`_compute_can_done`,Không,"uid, type",xb_document_storage/models/document_transfer.py:112,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 107]
+`can_process`,`_compute_can_process`,Không,"uid, type",xb_document_storage/models/document_transfer.py:129,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 108]
+`request_lend_transfer_id`,`_compute_request_lend_transfer_id`,Không,request_lend_transfer_ids,xb_document_storage/models/document_transfer.py:220,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 109]
+`all_returned`,`_compute_all_returned`,Không,"line_ids, line_ids.document_id, line_ids.document_id.location_history_ids",xb_document_storage/models/document_transfer.py:192,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 110]
+`document_name`,`_compute_document_name`,Không,"line_ids, line_ids.document_id, line_ids.document_id.name",xb_document_storage/models/document_transfer.py:211,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 111]
+`document_domain`,`_compute_document_domain`,Không,"type, lend_transfer_id",xb_document_storage/models/document_transfer.py:198,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 112]
+`assistant_selector_documents_domain`,`_compute_assistant_selector_documents_domain`,Không,"type, line_ids.document_id",xb_document_storage/models/document_transfer.py:135,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 113]
+`is_owner`,`_compute_is_owner`,Không,"uid, owner_id",cc1_document/models/document_transfer.py:18,[NGUỒN: docs/_tech/hanh_chinh/document_transfer.md – dòng 114]

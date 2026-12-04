@@ -1,0 +1,4 @@
+id,name,parent,groups,module,source
+knowledge_menu_article,Search,knowledge_menu_root,-,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 909]
+knowledge_article_menu_trashed,Trashed,knowledge_menu_configuration,base.group_system,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 910]
+knowledge_article_template_menu,Templates,knowledge_menu_technical,base.group_system,xb_knowledge,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 911]

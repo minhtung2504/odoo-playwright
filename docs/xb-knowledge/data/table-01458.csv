@@ -1,0 +1,4 @@
+Tên nhân viên,Mã nhân viên,Ngày ký hợp đồng đầu tiên của nhân viên,Trạng thái thay đổi nhân sự,Cho biết loại hình thay đổi tình trạng nhân sự là điều chỉnh lương.,Tên phòng ban,Tên chức vụ,Mã cấp bậc,Lương đề xuất,source
+Nguyễn Văn A,NV001,01/01/2023,,,Phòng Nhân sự,Chuyên viên,L01,"10,000,000",[NGUỒN: docs/nhan_su_luong/reports/phieu_thay_doi_tinh_trang_nhan_su.md – dòng 125]
+Trần Thị B,NV002,15/02/2023,,,Phòng Kinh doanh,Nhân viên,L02,"8,000,000",[NGUỒN: docs/nhan_su_luong/reports/phieu_thay_doi_tinh_trang_nhan_su.md – dòng 126]
+Lê Văn C,NV003,10/03/2023,,,Phòng Kỹ thuật,Kỹ thuật viên,L01,"12,000,000",[NGUỒN: docs/nhan_su_luong/reports/phieu_thay_doi_tinh_trang_nhan_su.md – dòng 127]

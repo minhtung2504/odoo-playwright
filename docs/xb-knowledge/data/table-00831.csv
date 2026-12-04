@@ -1,0 +1,5 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Dự thảo,Chứng từ đang trong quá trình soạn thảo.,[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 320]
+Đã xác nhận,Chứng từ đã được phê duyệt và xác nhận.,[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 321]
+Ðóng,-,[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 322]
+Đã huỷ,Chứng từ không còn giá trị sử dụng.,[NGUỒN: docs/nhan_su_luong/models/hr_payslip.md – dòng 323]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,oi_risk_management,Tùy chỉnh Xboss,models/risk.py:243,Không,-,"active_test, button_edit_enabled, context, display_name, domain",-,-,-,-,ref oi_risk_management.list_of_risks_action,[NGUỒN: docs/_tech/hanh_chinh/oi_risk_management_risk.md – dòng 255]

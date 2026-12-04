@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+report_work_package,Work Package,qweb-pdf,job_costing_work_package.report_project_work_template,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 133]

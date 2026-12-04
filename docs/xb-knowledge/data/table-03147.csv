@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approvals_configuration,Tùy chỉnh Xboss,models/multi_approval_type.py:208,Không,-,"has_amount, has_count, has_date, has_location, has_number, has_partner, has_payment_method, has_period, has_product, has_quantity, has_reference, has_to_location, requirer_description, requirer_docume",-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 431]

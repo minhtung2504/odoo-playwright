@@ -1,0 +1,12 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 812]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 813]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 814]
+`hr_attendance.base.group_user`,-,hr_attendance.group_hr_attendance_own_reader,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 815]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 816]
+`project.group_project_manager`,Administrator,"group_project_user, mail.group_mail_template_editor",[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 817]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 818]
+`hr_timesheet.project.group_project_manager`,-,hr_timesheet.group_hr_timesheet_approver,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 819]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 820]
+`sale_management.base.group_user`,-,sale_management.group_sale_order_template,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 821]
+`sale_timesheet.base.group_user`,-,uom.group_uom,[NGUỒN: docs/_tech/du_an_thi_cong/job_costing.md – dòng 822]

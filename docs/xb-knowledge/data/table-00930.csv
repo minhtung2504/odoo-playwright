@@ -1,0 +1,11 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Is a page?,"""Question type should be empty for these pages: %s""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 448]
+Lưu,"""You cannot delete questions from surveys ""%(survey_names)s"" while live sessions are in progress.""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 449]
+Lưu (ràng buộc cơ sở dữ liệu),"""A length must be positive!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 450]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max length cannot be smaller than min length!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 451]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max value cannot be smaller than min value!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 452]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max date cannot be smaller than min date!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 453]
+Lưu (ràng buộc cơ sở dữ liệu),"""Max datetime cannot be smaller than min datetime!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 454]
+Lưu (ràng buộc cơ sở dữ liệu),"""An answer score for a non-multiple choice question cannot be negative!""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 455]
+Lưu (ràng buộc cơ sở dữ liệu),"""All ""Is a scored question = True"" and ""Question Type: Datetime"" questions need an answer""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 456]
+Lưu (ràng buộc cơ sở dữ liệu),"""All ""Is a scored question = True"" and ""Question Type: Date"" questions need an answer""",[?],[NGUỒN: docs/nhan_su_luong/models/nen_survey_question.md – dòng 457]

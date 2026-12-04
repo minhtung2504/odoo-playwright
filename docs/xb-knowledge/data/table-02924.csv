@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,cc1_document,Tùy chỉnh Xboss,models/document_user_access_request.py:235,Không,-,state,-,-,1,The document request has been locked either by lending or by approving access.,-,[NGUỒN: docs/_tech/hanh_chinh/document_user_access_request.md – dòng 177]

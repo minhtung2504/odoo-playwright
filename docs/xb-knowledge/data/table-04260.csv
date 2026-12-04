@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+contest_result_report,Print Contest Result,qweb-pdf,xb_hr_contest.contest_result,-,xb_hr_contest,[NGUỒN: docs/_tech/nhan_su_luong/hr_contest.md – dòng 315]

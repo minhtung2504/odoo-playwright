@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request_return.py:340,Không,-,-,tạo xb.approval.request.step,-,-,-,gọi _phase_assignee_snapshot_at_return,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 607]

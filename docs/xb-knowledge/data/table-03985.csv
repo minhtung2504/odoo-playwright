@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_purchase_receipt_lot,Tùy chỉnh Xboss,models/stock_lot.py:54,Không,-,-,-,-,-,-,gọi generate_lot_name_by_prefix,[NGUỒN: docs/_tech/kho_san_xuat/stock_lot.md – dòng 290]

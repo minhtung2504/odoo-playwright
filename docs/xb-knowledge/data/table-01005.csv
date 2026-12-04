@@ -1,0 +1,5 @@
+Nhóm,Xem,Sửa,Tạo,Xóa,source
+hr contract manager,có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 989]
+hr contract employee manager,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 990]
+Officer,có,-,-,-,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 991]
+TA(Talent Acquisition),có,có,có,có,[NGUỒN: docs/nhan_su_luong/models/hr_contract.md – dòng 992]

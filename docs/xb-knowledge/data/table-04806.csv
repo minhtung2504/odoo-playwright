@@ -1,0 +1,5 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+field_not_on_view,Thấp,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:627,Trường value_ans_sh_signature_src không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 211]
+field_not_on_view,Thấp,sh_survey_all_in_one/sh_survey_extra_fields/models/survey.py:639,Trường value_ans_sh_address không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 212]
+overrides_core,Thông tin,sh_survey_all_in_one/sh_survey_matrix_adv/models/survey.py:151 _check_answer_type_skipped,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 213]
+overrides_core,Thông tin,xb_survey/models/survey_user_input.py:158 _get_answer_score_values,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 214]

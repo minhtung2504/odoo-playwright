@@ -1,0 +1,3 @@
+Nhân viên,Phòng ban,Ngày bắt đầu,Ngày kết thúc,Ngày,Số ngày nghỉ,Số giờ nghỉ,Kiểu Nghỉ,Chế độ,Tình trạng,source
+NV01,Phòng Nhân sự,2023-10-01,2023-10-01,2023-10-01,1,8,Nghỉ phép,Nghỉ hưởng lương,Đã duyệt,[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 105]
+NV02,Phòng Kinh doanh,2023-10-02,2023-10-03,2023-10-02,2,16,Nghỉ không lương,Nghỉ không lương,Đã duyệt,[NGUỒN: docs/nhan_su_luong/reports/chi_tiet_nghi.md – dòng 106]

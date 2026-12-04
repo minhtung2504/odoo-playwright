@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_hr_payroll_account,Tùy chỉnh Xboss,models/res_company.py:80,Không,-,"CUEINS, EUEINS, code",-,-,1,-,"gọi _get_account_334_code,_salary_rules_vietnam_account_map",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1839]

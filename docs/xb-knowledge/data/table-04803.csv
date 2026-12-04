@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+survey_user_input_line_rule_survey_manager,Survey user input line: manager: all,"[(1, '=', 1)]",['group_survey_manager'],"{'read': '1', 'write': '1', 'create': '1', 'unlink': '1'}",survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 187]
+survey_user_input_line_rule_survey_user_read,Survey user input line: officer: read all,"[(1, '=', 1)]",['group_survey_user'],"{'read': '1', 'write': '0', 'create': '0', 'unlink': '0'}",survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 188]
+survey_user_input_line_rule_survey_user_cw,Survey user input line: officer: create/write/unlink linked to own survey only,"[('user_input_id.survey_id.create_uid', '=', user.id)]",['group_survey_user'],"{'read': '0', 'write': '1', 'create': '1', 'unlink': '1'}",survey,[NGUỒN: docs/_tech/nhan_su_luong/survey_user_input_line.md – dòng 189]

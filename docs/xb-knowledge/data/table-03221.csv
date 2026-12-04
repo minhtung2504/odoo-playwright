@@ -1,0 +1,2 @@
+Hàm / ràng buộc,Trường,Thông báo lỗi,Ở đâu,source
+`_check_unique_code`,"code, internal_code",Code %(documentary_code)s code already exists; Code %(documentary_code)s code already exists,xb_office/models/office_documentary.py:88,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 171]

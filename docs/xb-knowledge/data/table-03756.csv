@@ -1,0 +1,2 @@
+id,name,parent,groups,module,source
+menu_compute_cost_price,Product Costing,xb_stock_costprice.menu_stock_product_cost_avg,-,xb_stock_costprice,[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 235]

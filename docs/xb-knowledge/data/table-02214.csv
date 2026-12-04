@@ -1,0 +1,7 @@
+id,name,report_type,report_name,paperformat,module,source
+action_report_internalpreview,Preview Internal Report,qweb-pdf,web.preview_internalreport,-,web,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2716]
+action_report_externalpreview,Preview External Report,qweb-pdf,web.preview_externalreport,-,web,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2717]
+action_report_layout_preview,Report Layout Preview,qweb-pdf,web.preview_layout_report,-,web,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2718]
+action_report_account_hash_integrity,Hash integrity result PDF,qweb-pdf,account.report_hash_integrity,-,account,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2719]
+report_accounting_circular_external_preview_action,Preview Standard Vietnam Circular Accounting External Report,qweb-pdf,l10n_vn_xb.preview_accounting_circular_external_report_standard,-,l10n_vn_xb,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2720]
+report_accounting_external_preview_action,Preview Standard Vietnam Accounting External Report,qweb-pdf,l10n_vn_xb.preview_accounting_external_report_standard,-,l10n_vn_xb,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2721]

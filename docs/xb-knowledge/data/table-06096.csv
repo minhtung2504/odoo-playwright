@@ -1,0 +1,6 @@
+id,name,report_type,report_name,paperformat,module,source
+timesheet_report_task,Timesheets,qweb-pdf,hr_timesheet.report_project_task_timesheet,-,hr_timesheet,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3035]
+print_note_report,Notes,qweb-pdf,odoo_job_costing_management.note_report_id,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3036]
+task_report,Task Report,qweb-pdf,odoo_job_costing_management.task_report_id,-,odoo_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3037]
+joborder_report,Task Report,qweb-pdf,job_workorder_website_request.joborder_report_id,-,job_workorder_website_request,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3038]
+report_action_subcontractor_joborder,Subcontracting Job Order,qweb-pdf,job_order_subcontracting_extend.subcontractor_job_order_report_template_custom,-,job_order_subcontracting_extend,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 3039]

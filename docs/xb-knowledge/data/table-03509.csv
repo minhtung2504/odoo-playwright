@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_helpdesk,Tùy chỉnh Xboss,models/helpdesk_ticket.py:202,Không,-,assign_date,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 191]

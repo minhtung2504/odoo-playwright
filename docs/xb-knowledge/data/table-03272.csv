@@ -1,0 +1,4 @@
+id,name,domain,groups,perms,module,source
+office_documentary_rule_multi_company,Office Documentary: Multi-company,"[('company_id', 'in', company_ids + [False])]",-,-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 556]
+document_document_rule_user,Document Document: documentary user,"['|', '|', ('user_id', '=', user.id), ('create_user_id', '=', user.id), ('message_partner_ids', 'in', [user.partner_id.id])]",['base.group_user'],"{'read': 'True', 'write': 'True', 'create': 'True', 'unlink': 'True'}",xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 557]
+document_document_rule_officer,Document Document: documentary officer,"[(1, '=', 1)]","['xb_office.document_group_approval', 'xb_office.document_group_office_user']",-,xb_office,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 558]

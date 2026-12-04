@@ -1,0 +1,3 @@
+Hàm,Khi đổi,Điền trường,Ở đâu,source
+`_onchange_partner_id`,partner_id,email_from,xb_helpdesk/models/helpdesk_ticket.py:287,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 114]
+`_onchange_team_id`,team_id,"stage_id, user_id",xb_helpdesk/models/helpdesk_ticket.py:294,[NGUỒN: docs/_tech/hanh_chinh/helpdesk_ticket.md – dòng 115]

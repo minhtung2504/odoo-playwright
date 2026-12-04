@@ -1,0 +1,10 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Vùng hành chính,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 150]
+Kiểu Đóng góp từ Lương,Người dùng nhập,-,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 151]
+Công ty,Tự lấy,lấy từ Kiểu Đóng góp từ Lương,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 152]
+Quốc gia,Tự lấy,lấy từ Vùng hành chính,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 153]
+Tiền tệ,Tự lấy,lấy từ Công ty,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 154]
+Cơ sở đóng góp tối đa,Người dùng nhập,mặc định 0.0,Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 155]
+Cơ sở đóng góp tối thiểu,Tự tính,mặc định 0.0; tự tính (có lưu),Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 156]
+Đóng góp tối đa bởi Nhân viên,Người dùng nhập,mặc định 0.0,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 157]
+Đóng góp tối đa bởi Công ty,Người dùng nhập,mặc định 0.0,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/admin_region_payroll_contrib.md – dòng 158]

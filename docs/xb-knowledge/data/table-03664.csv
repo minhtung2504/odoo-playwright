@@ -1,0 +1,6 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Extract state,`extract_state`,Selection,Tùy chỉnh Xboss,True,-,no_extract_requested,-,`no_extract_requested` = No extract requested; `waiting_extraction` = Waiting extraction; `error_status` = An error occurred; `done` = Completed flow,xb_extract:23,-,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 25]
+Extract status,`extract_status`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_extract:30,-,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 26]
+Can show the  send button,`extract_can_show_send_button`,Boolean,Tùy chỉnh Xboss,-,-,-,compute `_compute_show_send_button`,-,xb_extract:31,-,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 27]
+-,`is_in_extractable_state`,Boolean,Tùy chỉnh Xboss,-,-,-,compute `_compute_is_in_extractable_state` (lưu),-,xb_extract:32,-,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 28]
+-,`extract_state_processed`,Boolean,Tùy chỉnh Xboss,-,-,-,compute `_compute_extract_state_processed` (lưu),-,xb_extract:33,-,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 29]

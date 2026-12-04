@@ -1,0 +1,6 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/res_company.py:58,Không,-,-,-,-,-,-,"ref xb_hr_payroll.hr_contribution_register_wage_allowance,xb_hr_payroll.hr_contribution_category_insurance,xb_hr_payroll.hr_contribution_category_labor_union",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 870]
+2,xb_hr_overtime_payroll,Tùy chỉnh Xboss,models/res_company.py:13,Có,0/3,-,-,-,-,-,ref xb_hr_payroll.hr_contribution_register_wage_allowance,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 871]
+3,xb_hr_payroll_meal,Tùy chỉnh Xboss,models/res_company.py:7,Có,0/2,-,-,-,-,-,ref xb_hr_payroll_meal.hr_contribution_category_deduction,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 872]
+4,xb_hr_timesheet_payroll,Tùy chỉnh Xboss,models/res_company.py:11,Có,0/2,-,-,-,-,-,ref xb_hr_timesheet_payroll.hr_contribution_category_timesheet,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 873]
+5,xb_hr_expense_payroll,Tùy chỉnh Xboss,models/res_company.py:7,Có,0/2,-,-,-,-,-,ref xb_hr_expense_payroll.hr_contribution_category_reimbursement,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 874]

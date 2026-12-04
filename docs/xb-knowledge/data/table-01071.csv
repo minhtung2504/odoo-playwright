@@ -1,0 +1,5 @@
+Nhóm trường,Trạng thái,source
+Được giữ bởi,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 291]
+Người quản lý tài liệu,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 292]
+Nhân viên,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 293]
+Ứng viên,Khóa khi theo điều kiện trên màn hình,[NGUỒN: docs/nhan_su_luong/models/nen_employee_document.md – dòng 294]

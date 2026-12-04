@@ -1,0 +1,3 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`line_type_group`,field_default,other,cc1_hcm_recruitment,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 35]
+`sequence`,field_default,10,hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_resume_line_type.md – dòng 36]

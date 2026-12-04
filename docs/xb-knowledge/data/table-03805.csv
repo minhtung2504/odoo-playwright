@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+monkey_patch,Cao,cc1_scm/models/stock_picking_type.py:46,"Gán thay hàm BasePickingType.write = write: thay toàn bộ hàm, không theo thứ tự kế thừa",[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 478]
+monkey_patch,Cao,hotfix_cc1_scm/models/stock_picking_type.py:46,"Gán thay hàm BasePickingType.write = write: thay toàn bộ hàm, không theo thứ tự kế thừa",[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 479]
+field_not_on_view,Thấp,xb_job_costing_management/models/stock_picking.py:88,Trường project_id không có trên view nào đã quét,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 480]
+overrides_core,Thông tin,xb_stock/models/stock_picking_type.py:7 _compute_display_name,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 481]
+overrides_core,Thông tin,xb_stock_inter_transfer/models/stock_picking_type.py:7 _get_action,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 482]
+overrides_core,Thông tin,xb_stock_asset/models/stock_picking_type.py:11 _compute_show_picking_type,Ghi đè hàm chuẩn Odoo,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 483]

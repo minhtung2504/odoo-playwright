@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:3402,Không,-,-,-,-,-,You can only add a step while the request is in progress or in confirmation.; This process does not allow adding steps in the current state.; You do not have permission to add steps.,mở xb.approval.wizard.add.end.step; gọi _can_add_end_step_by_user,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2503]

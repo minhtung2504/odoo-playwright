@@ -1,0 +1,5 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 96]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 97]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 98]
+`sale_management.base.group_user`,-,sale_management.group_sale_order_template,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard_line.md – dòng 99]

@@ -1,0 +1,2 @@
+id,name,domain,groups,perms,module,source
+rule_no_delete_confirmed_payment_plan,No delete confirmed payment plan,"[('state', '!=', 'confirm')]",['project.group_project_user'],"{'read': '0', 'write': '0', 'create': '0', 'unlink': '1'}",deliverable_payment_plan,[NGUỒN: docs/_tech/du_an_thi_cong/deliverable_payment_plan.md – dòng 229]

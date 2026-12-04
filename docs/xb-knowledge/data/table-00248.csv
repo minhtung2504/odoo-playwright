@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KHO-013,Trường Dự án không xuất hiện trên giao diện người dùng vì trường này chỉ được định nghĩa trong mã nguồn.,Việc thiếu trường trên giao diện không ảnh hưởng đến tính năng nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/kho_san_xuat/stock_picking_type.md#trường),Giữ nguyên vì trường này vẫn được sử dụng trong logic xử lý nội bộ.,[NGUỒN: docs/assessment/kho_san_xuat.md – dòng 32]

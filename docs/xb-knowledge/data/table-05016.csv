@@ -1,0 +1,8 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_id`,related,employee_id.company_id,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 46]
+`level_progress`,related,skill_level_id.level_progress,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 47]
+`skill_description`,compute,"['skill_type_id', 'skill_id', 'skill_level_id']",xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 48]
+`skill_id`,compute,['skill_type_id'],hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 49]
+`skill_level_id`,compute,['skill_id'],hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 50]
+`skill_type_group`,related,skill_type_id.skill_type_group,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 51]
+`skill_type_id`,field_default,"lambda self: self.env['hr.skill.type'].search([], limit=1)",hr_skills,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_skill.md – dòng 52]

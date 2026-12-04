@@ -1,0 +1,3 @@
+Khi làm,Hệ thống báo,Cách xử lý,source
+Lưu thay đổi Số tiền,"""Amount must be greater than 0 !""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 195]
+"Lưu thay đổi Ngày hiệu lực, Ngày hết hạn","""The Expired Date cannot be earlier than the Effective Date.""",[?],[NGUỒN: docs/nhan_su_luong/models/hr_welfare_insurance.md – dòng 196]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_stock_costprice,Tùy chỉnh Xboss,wizard/compute_cost_price_wizard.py:99,Không,-,"quantity, total_value, unit_cost",tạo stock.history.avg.cost,-,-,-,"gọi _get_basic_domain,_update_and_create_entry_cost",[NGUỒN: docs/_tech/kho_san_xuat/compute_cost_price.md – dòng 140]

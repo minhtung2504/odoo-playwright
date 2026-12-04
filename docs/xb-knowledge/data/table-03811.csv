@@ -1,0 +1,7 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Cancel,`archive_equipment_request`,object,archive,-,-,maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 125]
+Reopen Request,`reset_equipment_request`,object,not archive,-,-,maintenance,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 126]
+Create Job Order,`create_task`,object,is_task != False,-,-,asset_mro_maintenance_management,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 127]
+Create Material Requisition,`create_purchase_requisition`,object,is_requisition != False,-,-,asset_mro_maintenance_management,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 128]
+Job Order,`show_task`,object,is_task != True,-,-,asset_mro_maintenance_management,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 129]
+Material Requisition,`show_purchase_requisition`,object,is_requisition != True,-,-,asset_mro_maintenance_management,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 130]

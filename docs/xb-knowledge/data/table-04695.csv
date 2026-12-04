@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_payroll,Tùy chỉnh Xboss,models/hr_payslip_run.py:215,Không,-,"default_composition_mode, default_model, default_res_ids, default_template_id, default_use_template, mark_so_as_sent",-,-,-,-,mở mail.compose.message,[NGUỒN: docs/_tech/nhan_su_luong/hr_payslip_run.md – dòng 446]

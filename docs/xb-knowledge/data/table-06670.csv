@@ -1,0 +1,7 @@
+id,name,parent,groups,module,source
+menu_construction_ipc,Interim Payment Certificates,menu_construction_ipc_main,-,ipc_interim_payment_certificates_odoo,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1265]
+menu_construction_ipc_account,IPC,account.menu_finance_payables,-,ipc_interim_payment_certificates_odoo,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1266]
+menu_construction_ipc_customer,Customer IPC,ipc_interim_payment_certificates_odoo.menu_construction_ipc_main,-,odoo_customer_vendor_ipc,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1267]
+menu_construction_ipc_account,IPC,account.menu_finance_receivables,-,xb_job_costing_management,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1268]
+menu_vendor_price_approval,Preview Vendor IPC,ipc_interim_payment_certificates_odoo.menu_construction_ipc_main,-,cc1_ipc_summary_review,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1269]
+menu_customer_price_approval,Preview Customer IPC,ipc_interim_payment_certificates_odoo.menu_construction_ipc_main,-,cc1_ipc_summary_review,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc.md – dòng 1270]

@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_blanket_order,Tùy chỉnh Xboss,wizard/create_sale_orders.py:139,Không,-,-,tạo sale.order,-,-,An order can't be empty; Can not create Sale Order from Blanket Order lines with different currencies; You can't order more than the remaining quantities,"mở sale.order; gọi _check_consistency,_prepare_so_line_vals,_prepare_so_vals",[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 92]

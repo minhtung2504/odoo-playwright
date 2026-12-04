@@ -1,0 +1,10 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`isActive`,`_compute_isActive`,Có,"workflow_id, workflow_id.isActive",xb_workflow/models/workflow_config.py:70,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 169]
+`requirement_count`,`_compute_requirement_count`,Không,-,xb_workflow/models/workflow_config.py:65,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 170]
+`related_count`,`_compute_related_count`,Không,model_id,xb_hr_expense_employee_advance_request/models/workflow_config.py:54,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 171]
+`revision_count`,`_compute_revision_count`,Không,-,xb_workflow/models/workflow_config.py:57,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 172]
+`document_sign_ids`,`_compute_document_sign_ids_custom1`,Có,workflow_id,hotfix_xb_approval_38/models/workflow_config.py:11,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 173]
+`document_sample_id`,`_compute_document_sample_id`,Không,model_id,cc1_approval_report/models/workflow_config.py:34,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 174]
+`document_to_sign_id`,`_compute_document_to_sign_id`,Không,"requirement_template_ids, requirement_template_ids.is_signature",cc1_approval_report/models/workflow_config.py:28,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 175]
+`allow_direct_payable_payment`,`_compute_allow_direct_payable_payment`,Có,"type, paid_by, type, paid_by",hotfix_xb_hr_expense_emp_adv_request_2/model/workflow_config.py:11,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 176]
+`expense_has_invoice`,`_compute_expense_has_invoice`,Có,"type, paid_by, allow_direct_payable_payment",cc1_approval/models/workflow_config.py:30,[NGUỒN: docs/_tech/he_thong_cntt/workflow_config.md – dòng 177]

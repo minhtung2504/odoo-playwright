@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document_report,Tùy chỉnh Xboss,models/approval_request.py:180,Không,-,-,tạo xb.approval.summary.print.wizard,-,-,No primary document is set for this request. Open Documents and set a primary document before printing the summary PDF.,ref xb_approval_document_report.view_xb_approval_summary_print_wizard_form; gọi _xb_sync_document_registry,[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 2577]

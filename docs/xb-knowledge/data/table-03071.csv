@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,models/knowledge_article.py:1155,Không,-,"article_member_ids, internal_permission, parent_id",tạo ?,-,-,-,"gọi _get_common_copied_data,create",[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 720]

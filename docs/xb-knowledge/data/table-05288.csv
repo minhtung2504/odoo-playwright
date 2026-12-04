@@ -1,0 +1,2 @@
+id,name,state,binding,module,source
+action_create_survey_sop,Create survey SOP,code,-,cc1_survey_sop,[NGUỒN: docs/_tech/nhan_su_luong/survey_survey.md – dòng 787]

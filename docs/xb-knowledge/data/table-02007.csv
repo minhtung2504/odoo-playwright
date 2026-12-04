@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hr_timesheet,Chuẩn Odoo,models/res_company.py:12,Không,-,-,-,-,-,-,"ref uom.product_uom_hour,uom.uom_categ_wtime",[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 1429]

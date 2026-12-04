@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,project,Chuẩn Odoo,models/project_task.py:667,Có,7/5,"milestone_id, depend_on_ids, dependent_ids, state",-,-,-,-,gọi write,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1102]
+2,bryntum_gantt,Tùy chỉnh Xboss,models/project_task.py:292,Có,0/3,-,-,-,-,-,ghi đè chuẩn,[NGUỒN: docs/_tech/du_an_thi_cong/project_task.md – dòng 1103]

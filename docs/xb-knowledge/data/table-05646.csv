@@ -1,0 +1,7 @@
+Nhãn,Tên kỹ thuật,Kiểu,Nguồn,Bắt buộc,Chỉ đọc,Mặc định,Tính / liên kết,Giá trị chọn / model,Định nghĩa,Sửa bởi,source
+Name,`name`,Char,Tùy chỉnh Xboss,True,-,-,-,-,xb_hr_hospital:8,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 24]
+-,`country_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,res.country,xb_hr_hospital:9,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 25]
+-,`state_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,res.country.state,xb_hr_hospital:10,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 26]
+-,`district_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,res.country.district,xb_hr_hospital:12,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 27]
+-,`ward_id`,Many2one,Tùy chỉnh Xboss,-,-,-,-,res.country.ward,xb_hr_hospital:14,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 28]
+Street,`street`,Char,Tùy chỉnh Xboss,-,-,-,-,-,xb_hr_hospital:16,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_hospital.md – dòng 29]

@@ -1,0 +1,5 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+raw_sql,Cao,xb_attendance_device/models/finger_template.py:44 _compute_employee_id,"1 truy vấn SQL trực tiếp, bỏ qua phân quyền và record rule",[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 139]
+field_not_on_view,Thấp,xb_attendance_device/models/finger_template.py:25,Trường template không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 140]
+field_not_on_view,Thấp,xb_attendance_device/models/finger_template.py:29,Trường active không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 141]
+field_not_on_view,Thấp,xb_attendance_device/models/finger_template.py:33,Trường size không có trên view nào đã quét,[NGUỒN: docs/_tech/nhan_su_luong/finger_template.md – dòng 142]

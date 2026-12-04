@@ -1,0 +1,2 @@
+id,name,report_type,report_name,paperformat,module,source
+construction_contract_change_report,Print Change Order,qweb-pdf,construction_contracting_change_order.change_order_print,-,construction_contracting_change_order,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 305]

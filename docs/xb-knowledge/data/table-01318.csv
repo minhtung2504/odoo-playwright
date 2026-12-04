@@ -1,0 +1,13 @@
+Nhãn tiếng Việt,Ai nhập hay tự tính,Giá trị mặc định / tự lấy,Bắt buộc khi,Sửa được khi,source
+Tên,Tự tính,tự tính từ Ngày bắt đầu (có lưu),Luôn bắt buộc,Khóa khi Trạng thái khác Nháp,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 214]
+Trạng thái,Người dùng nhập,mặc định Nháp,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 215]
+Lên kế hoạch bởi,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Khóa khi luôn khóa trên một số màn hình hoặc Trạng thái khác Nháp,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 216]
+Ngày bắt đầu,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Khóa khi Trạng thái khác Nháp,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 217]
+Ngày kết thúc,Tự tính,tự tính từ Ngày bắt đầu (có lưu),Luôn bắt buộc,Khóa khi Trạng thái khác Nháp,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 218]
+Ca làm việc,Người dùng nhập,-,-,Khóa khi Nhập hoặc Trạng thái khác Nháp,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 219]
+Số lượng ca làm việc,Tự tính,tự tính từ Ca làm việc,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 220]
+Công ty,Người dùng nhập,mặc định tính lúc tạo mới [Code],Luôn bắt buộc,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 221]
+Lý do,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 222]
+Nhập,Người dùng nhập,mặc định False,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 223]
+Lịch sử đã phân ca,Người dùng nhập,-,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 224]
+Cảnh báo tính lại dữ liệu vào/ra,Tự tính,tự tính từ Trạng thái,-,Luôn sửa được,[NGUỒN: docs/nhan_su_luong/models/nen_planning_sheet.md – dòng 225]

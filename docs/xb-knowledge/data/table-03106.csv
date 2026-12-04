@@ -1,0 +1,11 @@
+Module,Nguồn,Kiểu,File:dòng,source
+xb_approvals,Tùy chỉnh Xboss,define,models/approval_request_type.py:26,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 19]
+xb_approvals_configuration,Tùy chỉnh Xboss,extend,models/multi_approval_type.py:21,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 20]
+xb_maintenance_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 21]
+xb_vehicle_booking_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 22]
+xb_equipment_allocation_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 23]
+xb_material_requisition_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 24]
+xb_business_trip_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 25]
+xb_hr_recruitment_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 26]
+xb_hr_timesheet_approval,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 27]
+xb_hr_manual_attendance_planning_approvals,Tùy chỉnh Xboss,extend,models/approval_request_type.py:4,[NGUỒN: docs/_tech/hanh_chinh/approval_request_type.md – dòng 28]

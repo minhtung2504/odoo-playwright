@@ -1,0 +1,26 @@
+# Hồ sơ kỹ thuật: Báo cáo Sản Lượng Kế Hoạch & Thực Tế Của Chủ Đầu Tư
+
+Sinh tự động bởi `xb_report.py` ngày 2026-11-30 từ `docs/_registry/reports.json` (md5 nguồn `23faafed44c82c3f0e5184f900248584`). Không chép code.
+
+- report_id: `deliverable_payment_plan:action_output_dashboard`; loại: Màn hình JS (client action); model/xmlid: `deliverable_payment_plan.action_output_dashboard`
+- Tài liệu người dùng: `du_an_thi_cong/reports/bao_cao_san_luong_ke_hoach_thuc_te_cua_chu_dau_tu.md`
+
+## 1. Các lớp ghi đè
+
+| Module | Đã cài | Đã đăng ký | Vị trí |
+|---|---|---|---|
+| `deliverable_payment_plan` | có | có | pms-scm-frm/deliverable_payment_plan/static/src/components/dashboard/dashboard.js |
+
+## 2. Điểm vào
+
+- Menu `deliverable_payment_plan.menu_payment_plan_dasboard`: Jobs → Đối tác → Báo cáo Sản Lượng Kế Hoạch & Thực Tế Của Chủ Đầu Tư (nhóm `project.group_project_user`)
+- actions: `deliverable_payment_plan.action_output_dashboard`
+
+## 5. Cờ rủi ro (script)
+
+`version_mismatch`
+
+## 6. File nguồn
+
+- `pms-scm-frm/deliverable_payment_plan/static/src/components/dashboard/dashboard.js`
+- `pms-scm-frm/deliverable_payment_plan/views/dashboard_menu.xml`

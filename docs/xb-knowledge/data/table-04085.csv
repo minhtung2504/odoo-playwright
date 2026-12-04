@@ -1,0 +1,2 @@
+id,name,view_mode,domain,context,module,source
+update_contract_advantage_action,Update Contract Advantage,form,-,{'default_teamplate_id': active_id},xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/update_contract_advantage.md – dòng 59]

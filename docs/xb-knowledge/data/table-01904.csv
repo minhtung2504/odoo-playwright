@@ -1,0 +1,3 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,sale_blanket_order,Tùy chỉnh Xboss,wizard/create_sale_orders.py:109,Không,-,-,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 57]
+2,xb_sale_blanket_order,Tùy chỉnh Xboss,wizard/create_sale_orders.py:16,Có,0/4,contract_project_id,-,-,-,-,-,[NGUỒN: docs/_tech/ban_hang/sale_blanket_order_wizard.md – dòng 58]

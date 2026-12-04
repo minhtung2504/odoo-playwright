@@ -1,0 +1,6 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_portal`,Portal,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 340]
+`base.base.group_portal`,-,-,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 341]
+`project.base.group_portal`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 342]
+`stock.base.group_portal`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 343]
+`website.base.group_portal`,-,website.website_page_controller_expose,[NGUỒN: docs/_tech/du_an_thi_cong/construction_change_order.md – dòng 344]

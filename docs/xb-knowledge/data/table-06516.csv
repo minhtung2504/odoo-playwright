@@ -1,0 +1,7 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_user`,-,group_no_one,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 153]
+`mail.base.group_user`,-,mail.group_mail_template_editor,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 154]
+`product.base.group_user`,-,product.group_product_variant,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 155]
+`project.base.group_user`,-,group_project_milestone,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 156]
+`stock.base.group_user`,-,stock.group_production_lot,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 157]
+`purchase.base.group_user`,-,purchase.group_send_reminder,[NGUỒN: docs/_tech/du_an_thi_cong/construction_ipc_recovery.md – dòng 158]

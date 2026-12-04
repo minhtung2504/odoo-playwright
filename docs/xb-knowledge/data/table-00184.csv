@@ -1,0 +1,2 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-NS-100,Trường Chế độ không xuất hiện trên bất kỳ giao diện nào.,Trường này không ảnh hưởng đến quy trình nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/nhan_su_luong/hr_leave_detail.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/nhan_su_luong.md – dòng 543]

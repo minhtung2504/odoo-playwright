@@ -1,0 +1,9 @@
+Nhãn,Hàm / action,Kiểu,Hiện khi (invisible/attrs/states),Nhóm,Xác nhận,Module,source
+Send by Email,`action_send`,object,"states=draft,confirm",-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 57]
+Confirm,`action_confirm`,object,states=draft,-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 58]
+Cancel,`action_cancel`,object,states=draft,-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 59]
+Reset to Draft,`action_draft`,object,"states=sent,confirm,cancel",-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 60]
+Send by Email,`action_send`,object,"state not in ('draft','confirm')",-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 61]
+Confirm,`action_confirm`,object,state not in 'draft',-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 62]
+Cancel,`action_cancel`,object,state not in 'draft',-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 63]
+Reset to Draft,`action_draft`,object,"state not in ('sent','confirm','cancel')",-,-,job_costing_work_package,[NGUỒN: docs/_tech/du_an_thi_cong/project_work_package.md – dòng 64]

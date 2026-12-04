@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,stock,Chuẩn Odoo,models/stock_location.py:186,Có,3/3,active,-,-,-,This location's usage cannot be changed to view as it contains products.; You cannot change the location type or its use as a scrap location as there are products reserved in this location. Please unr,-,[NGUỒN: docs/_tech/kho_san_xuat/stock_location.md – dòng 303]

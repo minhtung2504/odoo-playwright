@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_hr_employee_resign,Tùy chỉnh Xboss,models/hr_employee_resignation.py:130,Không,-,-,-,-,-,You may not be able to delete the employee resignation '%s' which is not in Draft state. You may need to set it to Draft first,-,[NGUỒN: docs/_tech/nhan_su_luong/hr_employee_resignation.md – dòng 84]

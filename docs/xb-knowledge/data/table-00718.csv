@@ -1,0 +1,7 @@
+Từ,Sang,Nút hoặc tự động,Ai,Điều kiện,source
+-,Lịch ở chế độ 2 tuần,Switch to 2 weeks calendar,-,Khi không ở chế độ Lịch ở chế độ 2 tuần,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 93]
+-,Lịch ở chế độ 1 tuần,Switch to 1 week calendar,-,Khi đang ở chế độ Lịch ở chế độ 2 tuần,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 94]
+-,-,Xem loại nghỉ phép,-,Luôn,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 95]
+-,-,Xem lịch nghỉ phép,Không ai,Luôn,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 96]
+-,-,Xem nguồn lực,Người dùng,Luôn,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 97]
+-,-,Xem hợp đồng,Quản lý hợp đồng nhân sự,Luôn,[NGUỒN: docs/nhan_su_luong/models/nen_resource_calendar.md – dòng 98]

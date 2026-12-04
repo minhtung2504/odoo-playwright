@@ -1,0 +1,6 @@
+Nhóm,Tên,Bao gồm nhóm,source
+`base.group_portal`,Portal,-,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 398]
+`base.base.group_portal`,-,-,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 399]
+`xb_appointment.appointment_group_user_own`,User: Own Documents Only,base.group_user,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 400]
+`xb_appointment.appointment_group_user_all`,User:  All Documents,appointment_group_user_own,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 401]
+`website.base.group_portal`,-,website.website_page_controller_expose,[NGUỒN: docs/_tech/hanh_chinh/appointment_appointment.md – dòng 402]

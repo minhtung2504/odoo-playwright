@@ -1,0 +1,3 @@
+id,name,view_mode,domain,context,module,source
+action_hr_skills,Skills,"tree,form",-,-,xb_hr_skill_framework,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 86]
+hr_skill_type_action,Skill,"list,form",-,-,cc1_pa,[NGUỒN: docs/_tech/nhan_su_luong/hr_skill.md – dòng 87]

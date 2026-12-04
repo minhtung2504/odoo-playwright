@@ -1,0 +1,4 @@
+id,name,view_mode,domain,context,module,source
+action_picking_type_list,Operations Types,"tree,form",-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 412]
+stock_picking_type_action,Inventory Overview,"kanban,form",-,-,stock,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 413]
+stock_picking_type_kanban_action,Operations,"kanban,form",-,"{             'form_view_initial_mode': 'edit',             'force_detailed_view': True,             }",xb_stock_barcode,[NGUỒN: docs/_tech/kho_san_xuat/stock_picking_type.md – dòng 414]

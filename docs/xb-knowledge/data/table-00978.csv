@@ -1,0 +1,6 @@
+Giá trị,Ý nghĩa nghiệp vụ,source
+Nhân viên,Kiểu nhân viên chính thức,[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 902]
+Học sinh,Kiểu nhân viên học viên,[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 903]
+Thực tập sinh,Kiểu nhân viên thực tập,[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 904]
+Người mua,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 905]
+Tự do,-,[NGUỒN: docs/nhan_su_luong/models/nen_hr_employee.md – dòng 906]

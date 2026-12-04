@@ -1,0 +1,7 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sudo,Trung bình,xb_extract/models/extract_mixin.py:71 _get_chatgpt_response,Chạy quyền hệ thống (1 chỗ),[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 132]
+field_not_on_view,Thấp,xb_extract/models/extract_mixin.py:23,Trường extract_state không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 133]
+field_not_on_view,Thấp,xb_extract/models/extract_mixin.py:30,Trường extract_status không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 134]
+field_not_on_view,Thấp,xb_extract/models/extract_mixin.py:31,Trường extract_can_show_send_button không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 135]
+field_not_on_view,Thấp,xb_extract/models/extract_mixin.py:32,Trường is_in_extractable_state không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 136]
+field_not_on_view,Thấp,xb_extract/models/extract_mixin.py:33,Trường extract_state_processed không có trên view nào đã quét,[NGUỒN: docs/_tech/he_thong_cntt/extract_mixin.md – dòng 137]

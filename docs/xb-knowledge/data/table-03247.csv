@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,hrr4_documentary,Tùy chỉnh Xboss,models/office_documentary.py:55,Không,-,"process, process_compute",-,-,1,-,gọi _compute_process_from_date,[NGUỒN: docs/_tech/hanh_chinh/office_documentary.md – dòng 377]

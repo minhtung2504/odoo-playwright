@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_knowledge,Tùy chỉnh Xboss,populate/knowledge_article.py:28,Có,1/0,-,tạo res.users,-,-,-,ref base.group_portal,[NGUỒN: docs/_tech/hanh_chinh/knowledge_article.md – dòng 560]

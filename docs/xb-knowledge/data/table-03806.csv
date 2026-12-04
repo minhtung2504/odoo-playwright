@@ -1,0 +1,8 @@
+Module,Nguồn,Kiểu,File:dòng,source
+maintenance,Chuẩn Odoo,define,models/maintenance.py:197,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 19]
+hr_maintenance,Chuẩn Odoo,extend,models/equipment.py:80,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 20]
+xb_maintenance_approval,Tùy chỉnh Xboss,extend,models/maintenance_request.py:4,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 21]
+xb_stock_equipment,Tùy chỉnh Xboss,extend,models/maintenance_request.py:4,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 22]
+asset_mro_maintenance_management,Tùy chỉnh Xboss,extend,models/maintenance_request.py:7,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 23]
+construction_maintenance_equipment,Tùy chỉnh Xboss,extend,models/maintenance_request.py:5,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 24]
+job_equipments_maintenance_request,Tùy chỉnh Xboss,extend,models/maintenance_request.py:6,[NGUỒN: docs/_tech/kho_san_xuat/maintenance_request.md – dòng 25]

@@ -1,0 +1,2 @@
+Loại,Mức gợi ý,Vị trí,Chi tiết,source
+sensitive_button_no_group,Trung bình,xb_hr_payroll/wizard/hr_payroll_contrib_action_edit_date_end_views.xml hr_payroll_contrib_action_edit_date_end_form_view,Nút Confirm (action_confirm) không giới hạn nhóm trên view,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_edit_date_end.md – dòng 99]

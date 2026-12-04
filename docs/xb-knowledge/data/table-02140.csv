@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,l10n_vn_xb_vat_counterpart,Tùy chỉnh Xboss,models/res_company.py:8,Không,-,vat_ctp_account_id,-,-,-,-,-,[NGUỒN: docs/_tech/hanh_chinh/res_company.md – dòng 2247]

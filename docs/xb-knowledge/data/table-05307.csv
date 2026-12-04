@@ -1,0 +1,2 @@
+Trường,Hàm,Lưu,Phụ thuộc,Ở đâu,source
+`employee_domain_ids`,`_compute_employee_domain_ids`,Không,"journal_id, date",xb_hr_employee_advance/wizards/employee_advance_reconcile_batch.py:24,[NGUỒN: docs/_tech/nhan_su_luong/employee_advance_reconcile_batch.md – dòng 41]

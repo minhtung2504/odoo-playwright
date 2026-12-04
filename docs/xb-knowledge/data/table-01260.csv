@@ -1,0 +1,5 @@
+Nút,Hiện khi,Nhóm quyền,Nguồn gốc,Phiếu,source
+Validate,ẩn khi Trạng thái là Đã phê duyệt,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 338]
+Refuse,"ẩn khi không Có thể phê duyệt hoặc Trạng thái không thuộc (Cần phê duyệt, Đã phê duyệt)",-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 339]
+action_validate,luôn hiện,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 340]
+action_refuse,luôn hiện,-,Chuẩn Odoo,có,[NGUỒN: docs/nhan_su_luong/models/leave_accrual_plan.md – dòng 341]

@@ -1,0 +1,4 @@
+Trường,Nguồn,Giá trị / điều kiện,Ở đâu,source
+`company_contrib_rate`,compute,['payroll_contribution_reg_ids.company_contrib_rate'],xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 33]
+`employee_contrib_rate`,compute,['payroll_contribution_reg_ids.employee_contrib_rate'],xb_hr_payroll,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 34]
+`payroll_contribution_reg_ids`,action_context,active_ids,xb_hr_payroll hr_payroll_contrib_action_change_rates_action,[NGUỒN: docs/_tech/nhan_su_luong/hr_payroll_contrib_action_change_rates.md – dòng 35]

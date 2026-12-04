@@ -1,0 +1,2 @@
+#,Module,Nguồn,File:dòng,super(),Trước/sau super,Ghi trường,Sinh / ghi model khác,SQL,sudo,Lỗi báo,Ghi chú,source
+1,xb_approval_document,Tùy chỉnh Xboss,models/approval_request.py:2284,Không,-,"kanban_lifecycle_round_number, kanban_prior_step_groups, kanban_prior_steps_expand, kanban_show_prior_rounds, kanban_step_items",-,-,-,-,"gọi _compute_kanban_step_items_approval,_get_step_pipeline_waves,_is_approval_workflow,_kanban_item_from_pipeline_raw",[NGUỒN: docs/_tech/hanh_chinh/xb_approval_request.md – dòng 722]

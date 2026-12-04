@@ -1,0 +1,2 @@
+Module,Nguồn,Kiểu,File:dòng,source
+odoo_job_costing_management,Tùy chỉnh Xboss,define,wizard/purchase_order.py:10,[NGUỒN: docs/_tech/du_an_thi_cong/purchase_order_wizard.md – dòng 16]

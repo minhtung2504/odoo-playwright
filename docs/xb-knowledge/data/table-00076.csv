@@ -1,0 +1,3 @@
+Mã,Phát hiện,Ảnh hưởng,Mức,Tin cậy,Bằng chứng,Đề xuất,source
+HT-KT-062,Trường Loại phân bổ không xuất hiện trên bất kỳ giao diện người dùng nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_spread.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 372]
+HT-KT-063,Trường Dòng hóa đơn không xuất hiện trên bất kỳ giao diện nào.,Không ảnh hưởng đến nghiệp vụ.,Thấp,Code,[Hồ sơ kỹ thuật](../../_tech/ke_toan_tai_chinh/account_spread.md#trường),Giữ nguyên.,[NGUỒN: docs/assessment/ke_toan_tai_chinh.md – dòng 373]
