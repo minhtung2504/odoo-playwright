@@ -4,81 +4,93 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-Install (editable, with dev tools; add `mcp` extra for the MCP server):
+Install, then reinstall whenever `pyproject.toml` changes. The fixtures come from a pytest plugin registered at install time, so a stale install gives missing fixtures or `No module named 'dotenv'`:
 
 ```bash
-pip install -e ".[dev]"
-pip install -e ".[mcp]"        # optional
+pip install -e ".[dev]"        # add ",mcp" for the MCP server
 playwright install chromium
 ```
 
-Tests need a **live Odoo instance**. Configure via environment variables, or put them in a repo-root `.env` (copy `.env.example`): `tests/conftest.py` loads it at import, and variables already set in the shell win over the file:
+On Windows, if `pytest` is not recognized, use `.\.venv\Scripts\python.exe -m pytest`.
+
+Run tests:
 
 ```bash
-export ODOO_URL=http://localhost:8069 ODOO_USER=admin ODOO_PASSWORD=admin ODOO_DB=test ODOO_VERSION=17
-export HEADLESS=true SLOW_MO=0
+pytest                                     # offline tests only; live tests are silently deselected
+pytest tests/unit tests/mcp_server         # fast checks, no Odoo
+pytest tests/sale_order --odoo-live        # one live flow
+pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live -vvs -x   # one live test
+python tests/sale_order/test_sale_order.py # watch one file run, using the separate ODOO_TEST_VENV environment
+./run_odoo17_tests.sh unit | smoke | functions | sale | purchase | po-invoice | live | all
 ```
 
-Running tests:
+Live tests create and delete data. Point `.env` at a test database, never production.
+
+Invoice test options: `--invoice <pdf or folder>` (repeatable), `--stop-at-po`, `--pay`.
+
+Check code:
 
 ```bash
-pytest                                                    # everything under tests/
-pytest tests/test_verify_odoo17_functions.py              # main UI suite
-pytest tests/test_verify_odoo17_functions.py::TestAsyncOdooUI_FormActions                # one class
-pytest tests/test_verify_odoo17_functions.py::TestAsyncOdooUI_FormActions::test_click_save  # one test
-pytest -vvs -x                                            # verbose, print output, stop on first failure
-pytest -m "not integration"                               # deselect markers defined in pytest.ini
-```
-
-Wrappers (both hardcode Odoo 17 test groups; `scripts/run_odoo17_tests.sh` is bash-only):
-
-```bash
-python scripts/test_runner.py list | all | <group>
-./scripts/run_odoo17_tests.sh quick | forms | list | modals | all
-```
-
-Lint / types (configured in `pyproject.toml`; the dev extras provide the tools):
-
-```bash
+python scripts/check_test.py tests/<flow>/test_<flow>.py   # check a test against the real API, without Odoo
 ruff check .
 mypy src
 ```
 
-Ruff: line-length 100, rules `E,F,I,N,W,UP`, `E501` ignored. Mypy targets Python 3.9.
+`ruff` and `mypy` already report many errors; check that a change adds no new ones. Ruff ignores `E501`. Mypy targets Python 3.9.
+
+## Settings
+
+All settings go through `Settings` in `configuration.py`; other modules should not read `os.environ`. Priority, highest first:
+
+1. Shell variables
+2. `.env` (private, gitignored; copy from `.env.example`)
+3. `common.env` (shared test data, committed; no passwords)
+4. Defaults in `Settings`
+
+`--odoo-live` requires `ODOO_URL`, `ODOO_USER`, `ODOO_PASSWORD` and `ODOO_DB`. Put comments on their own line in these files.
+
+App menus live in `menus/<name>.json`. To add an app, add a file.
 
 ## Architecture
 
-**Sync and async are parallel, hand-maintained implementations.** Almost every module has a twin:
+**UI library.** `OdooUI(page, base_url, version)` is the root object. Views such as `FormView(ui, "res.partner")` call back into it. Sync and async are separate, hand-written copies (`ui.py` / `ui_async.py`, same for `views` and `page`; `wait.py` and `testcase.py` hold both). Make each fix in both copies.
 
-| Sync | Async |
-|------|-------|
-| `ui.py` (`OdooUI`) | `ui_async.py` (`AsyncOdooUI`) |
-| `views.py` (`FormView`, `ListView`, `KanbanView`) | `views_async.py` (`AsyncFormView`, ...) |
-| `page.py` (`OdooPage`, `OdooSubMenu`) | `page_async.py` (`AsyncOdooPage`) |
-| `wait.py` (`WaitHelper`, `wait_for_*`) | same file, `AsyncWaitHelper`, `*_async` functions |
+**Selectors.** `selectors.py` has one dict per Odoo version, used through `self.selectors.get(...)`. Unknown versions fall back to 17. It also holds shared selectors and the rule for matching autocomplete options. Add selectors there instead of writing CSS in methods.
 
-A behavior change or selector fix usually has to be made in both halves. Check the twin before finishing an edit. `testcase.py` defines both `OdooTestCase` and `AsyncOdooTestCase`.
+**Pytest plugin.** `testing/plugin.py` provides the fixtures, not `tests/conftest.py`, which only adds the invoice options.
+- A test that uses `odoo_ui`, `async_odoo_ui` or `odoo_page` becomes an `integration` test automatically.
+- `odoo_ui` and `async_odoo_ui` log in, then stop if the database or user differs from the settings.
+- `odoo_data` (`OdooData` in `testing/support.py`) creates and reads records, and cleans up afterwards. Record names must include `odoo_data.token` (`PWTEST-...`) or they are not cleaned up.
+- Results go to `results/` beside the test file.
 
-**Object graph.** `OdooUI(page, base_url, version)` is the root. In `__init__` it stores the Playwright `Page`, a `selectors` object from `selectors.get_selectors(version)`, and a `WaitHelper`. Views take the UI object plus a model name, for example `FormView(ui, "res.partner")`, and call back into `ui` for shared actions.
+**Business-flow tests.** Each flow is `tests/<flow>/test_<flow>.py`. Use `tests/sale_order/test_sale_order.py` as the model:
+- The `KHAI BÁO DỮ LIỆU TEST` block at the top holds everything a tester may edit. Its rules are in `.claude/skills/odoo-test-case-writer/references/header-rules.md`.
+- `GuideSpec` / `GuideBook` (`testing/guide.py`) show a progress panel and write the Word guide. Step titles in `FLOWS` must match the `guide.step(...)` calls.
+- `testing/master_data.py` finds existing records over XML-RPC and is read-only.
 
-**Version-keyed selectors.** `selectors.py` holds one dict per Odoo version (`SELECTORS_V16`...`SELECTORS_V19`) keyed by logical names such as `BUTTON_SAVE` or `LIST_ROW`. `OdooSelectors.get()` falls back to the V17 dict for unknown versions. Look up selectors by key via `self.selectors.get(...)` rather than hardcoding CSS in methods. Several V17 selectors are marked in comments as unverified, and `scripts/test_runner.py` lists known-broken V17 tests (`click_delete`, `fill_many2one`, `close_modal`, `go_to_tab`).
+Folders in `tests/` named `Sprint ...` and `INTEGRATION` hold manual Excel/Word test cases. The `excel-testcase-to-playwright` skill converts them into tests.
 
-**Tests.** `tests/conftest.py` provides:
-- sync fixtures `odoo_ui` and async fixtures `async_odoo_ui`. Both log in before the test runs.
-- session-scoped browser, function-scoped context and page.
-- `screenshot_on_failure`, which relies on the `pytest_runtest_makereport` hook defined in the same file.
+**AI test generator.** `ai_testgen/` uses a local Ollama model (details: `docs/ai-testgen.md`):
 
-`tests/test_verify_odoo17_functions.py` is the main suite: one class per UI area, all async, using `pytest-asyncio` in auto mode. `tests/example/` and `test_create_*.py` / `test_sale_order.py` are standalone scenario tests. `tests/test_mcp_server.py` covers the MCP helper functions.
+```bash
+python -m odoo_playwright.ai_testgen draft --from <brief.md> --suite <name>   # writes testcases/<name>.md
+python -m odoo_playwright.ai_testgen build testcases/<name>.md                # generate, run, fix, repeat
+python -m odoo_playwright.ai_testgen serve                                    # web page on port 8790
+```
 
-**MCP server (`src/odoo_playwright/mcp_server.py`).** Exposed as the `odoo-playwright-mcp` console script. `build_server()` registers four tools: `get_test_config`, `create_test_template`, `write_test`, `run_tests`. Safety rules live in the helpers and are tested directly:
-- `write_test` only writes `tests/**/test_*.py` under the current working directory.
-- `run_tests` passes env overrides only from `ALLOWED_ENV_KEYS`.
-- The `mcp` library is imported lazily, so helper functions work without it.
+- Only a tester may change a case from `nháp` (draft) to `duyệt` (approved). `build` ignores drafts.
+- `checks.py` blocks fake passes such as swallowed errors, skips or missing asserts. Only `passed` counts.
+- It never overwrites a hand-written test file.
+
+**MCP server.** `mcp_server.py`, run as `odoo-playwright-mcp`. `write_test` may only write `tests/**/test_*.py`, and `run_tests` only accepts variables in `ALLOWED_ENV_KEYS`. `mcp` is imported lazily so the helpers can be tested without it.
 
 ## Gotchas
 
-- **`OdooUI.page` is an attribute, which shadows the `page(name)` method** (`ui.py`, and similarly `ui_async.py`). The attribute is set in `__init__`, so `ui.page` is the Playwright `Page` and `ui.page("Sales")` will not work. Build page objects with `OdooPage(ui, "Sales")` / `AsyncOdooPage` instead.
-- `pytest.ini` takes precedence over `[tool.pytest.ini_options]` in `pyproject.toml`. Edit `pytest.ini` for test settings. It also uses `--strict-markers`, so new markers must be registered there.
-- `docs/odoo17-testing/FIX_CHECKLIST.md` and `scripts/run_odoo17_tests.sh` refer to `ODOO17_FIXES_NEEDED.md`, which is not in the repo.
-- `.env` is gitignored and only loaded by `tests/conftest.py`, so it applies to pytest runs only. `scripts/run_odoo17_tests.sh` checks its variables before pytest starts, so it still expects `ODOO_URL`, `ODOO_USER`, and `ODOO_PASSWORD` in the environment.
-- `skills/playwright-mcp.skill` is not part of the package.
+- `ui.page` is the Playwright page and hides the `page(name)` method. Use `OdooPage(ui, "Sales")` or `AsyncOdooPage`.
+- Do not use `click_delete`, `close_modal` or `go_to_tab` in Odoo 17 tests. `check_test.py` suggests replacements.
+- `pytest.ini` overrides `pyproject.toml`. Declare new markers in `pytest.ini` and keep the two in sync.
+- Keep `testing/launcher.py` standard-library only, and keep imports in `odoo_playwright/__init__.py` lazy. The launcher runs before dependencies are available.
+- `legacy_tests/` is old code replaced by `tests/`. Do not edit it.
+- Outdated: `scripts/test_runner.py`, `scripts/run_odoo17_tests.sh` and parts of `README.md` use old test paths, and README's `[pdf]` extra no longer exists (`pdfplumber` is in `dev`). Use the root `run_odoo17_tests.sh`.
+- Mentioned but missing: `scripts/auth_setup.py`, `scripts/setup.ps1`, `ODOO17_FIXES_NEEDED.md`.
+- `docs/ai-testgen.md` says `ai_runs/` is gitignored, but it is not. Do not commit it.
