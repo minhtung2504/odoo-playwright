@@ -85,3 +85,6 @@ dmypy.json
 tests/**/results/
 .auth/
 .DS_Store
+
+# Personal session/context state
+SESSION_STATE.md

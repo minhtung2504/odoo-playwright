@@ -2,6 +2,19 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Session persistence
+
+`SESSION_STATE.md`, at the repo root (gitignored, personal working state), tracks the current goal, git branch, business/technical context, decisions, done/in-progress/pending work, files touched, test results and open blockers across sessions.
+
+1. Read `SESSION_STATE.md` at the start of a session, if it exists.
+2. Update it after each milestone or significant task.
+3. On "Save session", write the full current state into it.
+4. On "Resume session", read `SESSION_STATE.md`, check `git status`, and restore context from both.
+5. Before continuing work from it, verify its saved state against the actual source code — it is a point-in-time snapshot, not live state.
+6. Do not redo work it already marks done.
+7. Never write passwords, tokens, API keys or other secrets into it; those stay in `.env` (gitignored).
+8. Never overwrite or remove existing guidance elsewhere in this file when editing it.
+
 ## Commands
 
 Install, then reinstall whenever `pyproject.toml` changes. The fixtures come from a pytest plugin registered at install time, so a stale install gives missing fixtures or `No module named 'dotenv'`:
