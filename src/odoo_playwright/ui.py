@@ -72,7 +72,7 @@ class OdooUI:
             " || !!document.querySelector('.oe_login_form .alert-danger')"
             " || !document.querySelector('.oe_login_form')")
         if '/totp' in self.page.url:
-            raise RuntimeError('Odoo requires OTP. Run scripts/auth_setup.py to save an authenticated session.')
+            self._complete_totp_login()
         if self.page.locator('.oe_login_form .alert-danger').count():
             raise ValueError('Odoo rejected these credentials')
         if not self.page.locator('.o_web_client').count():
@@ -80,6 +80,31 @@ class OdooUI:
             self.page.goto(self.url('/web'))
         self.page.locator('.o_web_client').wait_for(state='visible')
         self.wait.for_all()
+
+    def _complete_totp_login(self, max_attempts: int = 5, type_timeout: float = 120.0) -> None:
+        """Wait for a human to type the 6-digit TOTP code (needs HEADLESS=false),
+        then submit, retrying while the code is rejected."""
+        code_input = self.page.locator(
+            "input[name='totp_token'], input[autocomplete='one-time-code']").first
+        submit_button = self.page.locator("form button[type=submit]").first
+        for _ in range(max_attempts):
+            code_input.wait_for(state='visible')
+            deadline = monotonic() + type_timeout
+            while len(re.sub(r'\D', '', code_input.input_value())) < 6:
+                if monotonic() > deadline:
+                    raise TimeoutError('Timed out waiting for a 6-digit TOTP code to be entered by hand')
+                self.page.wait_for_timeout(300)
+            submit_button.click()
+            self.page.wait_for_function(
+                "() => !!document.querySelector('.o_web_client')"
+                " || !!document.querySelector('.alert-danger')"
+                " || !document.querySelector('form')")
+            if '/totp' not in self.page.url:
+                return
+            if self.page.locator('.alert-danger').count():
+                code_input.fill('')
+                continue
+        raise RuntimeError('Too many rejected TOTP codes')
 
     def logout(self) -> None:
         self.page.locator(".o_user_menu, .oe_topbar_name").first.click()
