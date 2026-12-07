@@ -148,7 +148,7 @@ Cách làm: script Playwright đăng nhập bằng tài khoản test, mở bản
 | Hóa đơn mua | WF 57 | Ghi nhận hóa đơn nháp → (Trình duyệt) → CVKT → (Ghi sổ) → Đã ghi sổ |
 | Hóa đơn bán | WF 54 | Ghi nhận hóa đơn nháp → (Trình duyệt) → CVKT → (Ghi sổ) → Đã ghi sổ. Điểm dừng AS-IS là "Ghi nhận hóa đơn nháp" |
 
-Công ty 1 (công ty mặc định của tài khoản test, nơi đã chạy `tests/mua_hang_kho`) dùng quy trình khác: PAKD theo WF 40 (nút "Tạo YCMH" thay cho "Create PR"), PO và YCMH không bật WorkFollow. **Test SCM phải chạy trong công ty 7.**
+Công ty 1 (công ty mặc định của tài khoản test, nơi đã chạy `tests/mua_hang_kho`) dùng quy trình khác: PAKD theo WF 40 (nút "Tạo YCMH" thay cho "Create PR"), PO và YCMH không bật WorkFollow. ~~**Test SCM phải chạy trong công ty 7.**~~ **Cập nhật 07/12/2026: đã đổi quyết định, xem mục 9.6 — test SCM chạy trong công ty 1.**
 
 ### 9.2. Cập nhật các điểm V
 
@@ -200,3 +200,19 @@ Hệ quả: tài khoản test sẽ nhận các hoạt động "Việc cần xử
 | Phiếu nhập, phiếu xuất | Sẵn sàng | **Ghi nhận ngày thực tế**, [Hỗ Trợ] Hoàn Thành |
 
 Lưu ý: nút chuyển bước có `name="workflow_button_action"`, nút phụ có `name="workflow_buttons_action"`; phải chọn theo nhãn. ⚠ SO có nút **"Tạo PAKD"** của quy trình, khác nút "Create Job Cost Sheet" trong file SCM: cần xác định nút nào là đúng. Phiếu kho vẫn chưa thấy nút "Hoàn thành" của vai trò 449 (chỉ có nút "[Hỗ Trợ]"); có thể nút chỉ hiện sau "Ghi nhận ngày thực tế": cần bấm thử ở giai đoạn 3.
+
+### 9.6. Đổi quyết định: test SCM chạy trong công ty 1, không phải công ty 7 (07/12/2026)
+
+[META] Theo xác nhận của người dùng ngày 2026-12-04 (lưu trong memory phiên làm việc, không phải trong repo): **test SCM chạy trong công ty 1 "Tổng công ty xây dựng CC1 - CTCP"** — công ty mặc định của tài khoản test, nơi `tests/mua_hang_kho` đã chạy. Quyết định này ghi đè kết luận ở mục 9.1 ("Test SCM phải chạy trong công ty 7"), vốn được đưa ra trước khi hỏi người dùng.
+
+Dữ kiện công ty 1 đã quan sát được trong lần kiểm tra read-only 2026-12-04 (chưa chạy lại để xác minh thêm ở lần cập nhật này):
+
+- PAKD theo WF 40 — nút **"Tạo YCMH"** thay cho nút "Create PR" dùng ở công ty 7.
+- PO và YCMH **không** bật WorkFollow ở công ty 1 (khác công ty 7, nơi PO theo WF 52 và YCMH theo WF 31).
+- Công ty 7 (TRADING) vẫn giữ các quy trình "[Trading]" riêng ở mục 9.1–9.5; **không dùng công ty 7** cho test SCM trừ khi người dùng yêu cầu lại.
+
+Hệ quả cho việc đã làm ở mục 9.5: tài khoản test đã được thêm vào 7 vai trò WorkFollow của công ty 7 (335, 336, 181, 182, 332, 333, 449) để phục vụ phương án công ty 7 — phương án này không còn dùng. Việc có gỡ tài khoản khỏi 7 vai trò này hay không là một quyết định/việc riêng, **chưa thực hiện trong lần cập nhật tài liệu này**; xem lệnh gỡ ở mục 9.5.
+
+Việc cần làm tiếp (chưa làm ở đây, vì nằm ngoài phạm vi "chỉ cập nhật tài liệu"):
+- Kiểm tra lại (read-only) các nút/workflow của công ty 1 trên môi trường hiện tại (`hotfix.cc1.vn`) để xác nhận các dữ kiện trên vẫn đúng, vì lần kiểm tra 2026-12-04 chạy trên `integration.cc1.vn`.
+- Cập nhật các điểm V (mục 9.2) và chuỗi mẫu (mục 9.3) theo dữ liệu thật của công ty 1, hiện các mục này vẫn mô tả công ty 7.
