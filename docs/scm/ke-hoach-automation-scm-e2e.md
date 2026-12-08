@@ -23,7 +23,7 @@ Một nút có trong view chưa có nghĩa là bấm được: quyền, công ty
 | ID | Câu hỏi | Đã biết thêm | Còn phải làm |
 |---|---|---|---|
 | V01 | BO nằm ở đâu, xác nhận thế nào, tạo SO ra sao | [META] Model `sale.blanket.order`; menu `Sales/Orders/Blanket Orders`; nút **Confirm** chỉ hiện khi `draft`; trạng thái `draft → open → done / expired`; có 41 BO. [META] Dòng SO có field `blanket_order_line`, đã có SO thật nối với BO. [CODE] Có wizard `create_sale_orders` trong module `sale_blanket_order` | Chạy thử trên UI: tạo SO bằng wizard hay chọn dòng BO trên SO |
-| V02 | Confirm SO trước hay sau PAKD, YCMH | [META] Nút **Create Job Cost Sheet** chỉ ẩn khi SO đã có PAKD, không phụ thuộc trạng thái SO | Hỏi người vận hành thứ tự thực tế; thử cả hai trên UI |
+| V02 | Confirm SO trước hay sau PAKD, YCMH | [META] Nút **Create Job Cost Sheet** chỉ ẩn khi SO đã có PAKD, không phụ thuộc trạng thái SO. **[NGƯỜI VẬN HÀNH, 08/12/2026]** Bình thường: SO (ở Draft/Quotation) → PAKD → YCMH → PO → **nhập kho → hóa đơn mua (vendor bill) → sau đó mới Confirm SO**. Tức Confirm SO là một trong các bước **cuối**, sau khi đã xong phần mua hàng, không phải ngay sau khi lập | Đã có câu trả lời thật, không cần hỏi lại. Vẫn nên chạy thử trên UI để xác nhận nút/trạng thái đúng như mô tả |
 | V03 | Create PR khi PAKD ở Draft hay Approved | [CODE] View ghi `invisible="state != 'draft'"`, tức chỉ hiện ở Draft. [META] Phép quét view chưa tìm ra nút này theo tên, nên chưa khẳng định nó có trên môi trường test | Mở PAKD trên UI ở từng trạng thái, xem nút có hiện không |
 | V04 | Ai được Confirm, Approve PAKD | [META] **Confirm** hiện ở `draft`, **Approve** hiện ở `confirm`; trạng thái `draft → confirm → approve → done / cancel` | Tìm nhóm quyền của hai nút |
 | V05 | PO sinh từ YCMH hay nhập tay | [META] PO có field `custom_requisition_id`; YCMH có `purchase_order_ids` và `job_cost_sheet`. ⚠ YCMH có **hai cách duyệt**: theo trạng thái chuẩn (`draft → dept_confirm → ir_approve → approve → stock → receive`) và theo quy trình duyệt "WorkFollow" (nút Trình Duyệt, Duyệt, Hoàn Thành Cung Ứng, Tạo PO, tùy vai trò). [META] 5 YCMH mới nhất có PAKD đều không dùng WorkFollow | Chốt cách duyệt nào áp dụng cho luồng bán hàng thương mại |
@@ -84,6 +84,8 @@ Repo không có Page Object riêng cho từng chứng từ. Repo dùng các hàm
 | 12 | `test_12_doi_soat` | – | Tồn cuối = tồn đầu + nhập − xuất; ghi mã mọi chứng từ ra `results/ma_chung_tu.json` |
 
 **Số liệu.** Ví dụ trong file SCM là 60 tấn thép, mua 14 triệu/tấn, bán 15 triệu/tấn. Test nên dùng số nhỏ hơn, ví dụ 2 đơn vị, và cùng tỷ lệ giá (mua 14.000 đ, bán 15.000 đ). Kết quả mong đợi tính tay: PO 28.000 đ; hóa đơn bán nháp 30.000 đ; tồn cuối bằng tồn đầu.
+
+**⚠ Cập nhật thứ tự theo câu trả lời thật (V02, 08/12/2026):** bảng bước ở trên chưa có bước "Confirm SO" riêng — cần thêm. Theo người vận hành, SO ở trạng thái Quotation/Draft trong suốt các bước 3–9 (PAKD, YCMH, PO, nhập kho, hóa đơn mua); **Confirm SO chỉ làm sau khi hóa đơn mua (bước 9) xong, và phải trước khi xuất kho (bước 10)** vì xuất kho của SO cần SO đã Confirm. Khi viết code thật, cần chèn một bước `test_09b_confirm_so` (hoặc gộp vào đầu bước 10) giữa bước 9 và 10, assert SO chuyển từ Quotation sang trạng thái đã confirm đúng lúc này, không sớm hơn.
 
 **Nguyên tắc khi viết.**
 - Chọn nút theo `name=`, không theo nhãn (giao diện có nhãn tiếng Việt).
