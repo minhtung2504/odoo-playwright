@@ -3,6 +3,7 @@
   "path": "",
   "submenus": {
     "quotations": "Orders/Quotations",
-    "orders": "Orders/Orders"
+    "orders": "Orders/Orders",
+    "blanket_orders": "Orders/Blanket Orders"
   }
 }

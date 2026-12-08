@@ -293,3 +293,125 @@ Cả hai đều: Is Reverse ✓, Need calc approve ✓, Keep Event ✓, Trans Ty
 **Kết luận dùng cho test:** công ty 1 hiện đang test là loại hình **Trading** (Thương Mại) — mọi YCMH tạo trong test sẽ tự động đi theo nhánh ngắn "Thương Mại": `Lập YCVT → (Trình Duyệt) → CV Cung Ứng → Hoàn Thành Cung Ứng`, chỉ cần 1 cấp duyệt (vai trò CV Cung Ứng), khớp đúng với `EPR04416` quan sát được ở mục 9.7/9.8. Thiết kế test (bước 6, `test_06_duyet_ycmh`) nên viết theo đúng 3 bước này cho kịch bản Trading; nhánh Xây Lắp (4 cấp duyệt) chỉ cần viết nếu sau này có yêu cầu test loại hình Construction.
 
 **Kết luận dùng cho thiết kế test (mục 7, điểm 3):** công ty 1 có WorkFollow thật trên YCMH (và khả năng cao trên hóa đơn bán); thiết kế test nên viết theo kịch bản có bước duyệt WorkFollow cho 2 chứng từ này, không theo giả định "không có WorkFollow" của mục 9.6.
+
+### 9.10. Chạy thật một chuỗi BO → SO → PAKD → YCMH trên hotfix.cc1.vn (08/12/2026)
+
+**Nguồn:** thao tác thật (không chỉ đọc) qua Claude in Chrome (phiên đăng nhập có sẵn của người dùng trong Brave, công ty 1), tạo một chuỗi chứng từ thật dùng master data có sẵn (khách hàng `CÔNG TY CỔ PHẦN CC1 - HOLDINGS`, sản phẩm `[THEP000340] Thép thanh vằn D10 CB300-V`, dự án `CT Cao tốc Cần Thơ - Hậu Giang Gói thầu ITS 01`, sổ nhật ký `KDVT - Hóa đơn bán hàng`, loại đơn hàng `Hợp đồng mua bán vật liệu xây dựng`). Chứng từ tạo ra: **BO043** (id 138) → **S03668** (id 14551) → **COST-SHEET/02947** (id 7615) → **EPR04417** (id 9586). Ghi chú tên `number`/`name` của BO mang tiền tố `PWTEST-SCM-`.
+
+**BO (`sale.blanket.order`):**
+- Field thật (qua `fields_get`): `name`, `partner_id`, `line_ids` (dòng: `product_id`, `original_uom_qty`, `price_unit`, `product_uom`, `date_schedule`, `taxes_id`), `state`, `validity_date`, `start_date`, `signed_date`, `number`, `payment_term_id`, `project_id`, `currency_id`, `amount_untaxed/tax/total`, `note`.
+- **Bắt buộc trên form** (có dấu `*` đỏ, không thấy trong `fields_get` attributes nhưng chặn Save khi trống): `Validity Date`, `Start Date`, `Signed Date`, `Number`.
+- Nút: `action_confirm` ("Confirm") đưa Draft → **Open**. Sau khi Open, nút tiếp theo tên kỹ thuật lạ: **`button[name='2923']`** (nhãn "Create Sale Order") — tên là một số (id action), không phải method name chuẩn; cần kiểm tra lại nếu khác giữa các lần cài đặt/version. Các nút khác sau Confirm: `set_to_draft` ("To Draft"), `action_cancel` ("Cancel").
+- "Create Sale Order" mở wizard xác nhận số lượng rồi nút "Create and View Order" tạo 1 `sale.order` mới, gắn `blanket_order_id`.
+
+**SO (`sale.order`) sinh từ BO:**
+- WorkFollow stage thật: **"Lập YCBG › TP KDVT › Đã Duyệt"**.
+- **Bắt buộc trước khi thao tác tiếp** (dấu `*` đỏ): `Invoicing Journal` (chọn `KDVT - Hóa đơn bán hàng`), `Sale Order Type` (chọn `Hợp đồng mua bán vật liệu xây dựng`), `Customer Contract Project` (chọn `CT Cao tốc Cần Thơ - Hậu Giang Gói thầu ITS 01`).
+- Nút thật tên **"Tạo PAKD"** (tiếng Việt, không phải "Create Job Cost Sheet" như `tests/sale_order/test_bao_gia_vlxd_job_cost_sheet.py` giả định — cùng một method `action_create_job_cost_sheet` nhiều khả năng, chỉ khác nhãn hiển thị theo ngôn ngữ, **nhưng chưa xác minh tên `name=` thật qua DOM**, cần `check_test.py`/thăm dò lại trước khi tin tưởng 100%). Mở wizard, bấm xong sinh 1 bản ghi `job.costing`.
+
+**PAKD (`job.costing`):**
+- Có field `Business Type` = **Trading** (khớp đúng phạm vi test đã chọn).
+- WorkFollow stage thật: **"Lập PAKD › TP Kinh Doanh"**.
+- Tab "Materials" tự động có sẵn 1 dòng kéo từ SO (product, planned qty, cost/unit).
+- Nút thật: **"Tạo YCMH"** (orange, nổi bật), "Trình Duyệt", "Cập Nhật Cost/Unit", "[HỖ TRỢ] Hiệu Lực", "[HỖ TRỢ] Hủy".
+- Bấm "Tạo YCMH" mở wizard **"Material Purchase Requisition"**: `Employee` (tự điền), `Operation Type` (bắt buộc — 2 lựa chọn `Existing Requisition` / `Create a new Requisition`; **chọn bằng chuột không ăn, phải mở dropdown rồi dùng phím mũi tên xuống + không click mới set được giá trị hiển thị** — ghi chú kỹ thuật quan trọng cho code test dùng Playwright), bảng "Job Cost Lines" (bấm "Add a line" rồi chọn dòng vật tư có sẵn). Bấm "Create Requisition" sinh 1 bản ghi `material.purchase.requisition`.
+
+**YCMH (`material.purchase.requisition`):**
+- Có field `Business Type` = Trading (kế thừa từ PAKD/SO).
+- WorkFollow stage thật: **"Lập YCVT › CV Cung Ứng"** — khớp đúng mục 9.9.
+- **Bắt buộc trước khi Trình Duyệt** (dấu `*` đỏ): `Responsible` (chọn nhân viên), `Requisition Deadline` (ngày).
+- Nút thật: **"Trình Duyệt"**, "[HỖ TRỢ] Chuyển CV Cung Ứng".
+- **⚠ Phát hiện mới, chặn test tự động (chưa có cách vượt qua tự động)**: bấm "Trình Duyệt" (kể cả khi đã điền đủ Responsible + Requisition Deadline) bị Odoo từ chối với hộp thoại "Invalid Operation — KẾT QUẢ KIỂM TRA PR EPR04417: ❌ Chưa đính kèm file đề nghị / tờ trình. Anh/chị cần đính kèm file." Tức là **YCMH bắt buộc có file đính kèm (đề nghị/tờ trình) trong chatter trước khi trình duyệt** — một ràng buộc nghiệp vụ không có trong tài liệu trước đó. **Chưa thử đính kèm file thật** (cần `javascript_tool`/`file_upload` hoặc test tải lên 1 file PDF/ảnh giả qua chatter paperclip) — đánh dấu `@pytest.mark.assumption("V16")` trong code test và để người dùng xác nhận quy trình đính kèm file chuẩn (loại file, nội dung tối thiểu) trước khi hoàn thiện bước này.
+
+**Chưa thăm dò được trong phiên này** (do bị chặn ở bước đính kèm file): nút/API thật của CV Cung Ứng duyệt → "Hoàn Thành Cung Ứng" → "Tạo PO" → PO → nhập kho → hóa đơn mua → Confirm SO (muộn) → xuất kho → hóa đơn bán nháp → đối soát. Các bước này viết trong code test theo tên đã biết từ mục 9.6/9.9 (ví dụ `Hoàn Thành Cung Ứng`, `Tạo PO`, `Tạo Xuất Kho`, `Tạo Đề Nghị Tạm Ứng` — tên nút quan sát được trong mục 9.8) và đánh dấu `@pytest.mark.assumption` cho từng bước chưa chạy thật.
+
+### 9.11. Đọc read-only một YCMH/PO thật đã qua CV Cung Ứng — trả lời một phần V07, V08, V11 (08/12/2026)
+
+**Nguồn:** không thao tác (chỉ `search_read`/`read` qua RPC và mở form để chụp màn hình) trên `EPR04416` (id 9583, công ty 1, Trading — cùng bản ghi đã thăm dò ở mục 9.7/9.8) và PO `P04938` (id 32821) sinh ra từ nó. Không bấm nút nào trên 2 bản ghi này vì chatter của `EPR04416` đang có 2 hoạt động "workflow needs your approval! Trình Duyệt" thật, hạn 2 ngày, giao cho `ĐOÀN DUY THỊNH` và `Lê Đức Minh Tùng (Xboss)` — tức đây là việc thật của người khác trong hệ thống test, không phải dữ liệu rảnh để tự do bấm.
+
+**Xác nhận file đính kèm YCMH (trả lời thêm cho V16):** `EPR04416` có đúng 1 `ir.attachment`, tên file `1C26TDA_00000066_0301429113.pdf` (mimetype PDF). Theo đúng quy ước đặt tên số hóa đơn/ký hiệu đã thấy ở `BillData.serial` trong `po_completion.py` (ví dụ `1C26TTD`), nhiều khả năng đây là **file báo giá/hóa đơn của nhà cung cấp** đính kèm làm căn cứ xin mua, không phải một "tờ trình nội bộ" tự soạn. Cần hỏi người dùng: để qua được "Trình Duyệt" trong test tự động, có được phép đính kèm 1 file PDF giả (test tự sinh, không có nội dung thật) hay bắt buộc phải là file có nội dung hợp lệ?
+
+**YCMH ở stage "CV Cung Ứng" (sau khi đã qua Trình Duyệt thật):**
+- Nút thật trên thanh trạng thái: **"Hoàn Thành Cung Ứng"** (xanh dương), **"Hủy"**, **"Tạo Đề Nghị Tạm Ứng"** (cam), **"Tạo PO"** (cam), **"Tạo Xuất Kho"** (cam) — tất cả đều `name="workflow_buttons_action"`, chỉ phân biệt bằng nhãn.
+- Smart button "PO" đang = 1 (đã dùng "Tạo PO" một lần, sinh ra `P04938`); "Receipts" = 0, "Picking" = 0 (PO còn draft nên chưa có nhập kho).
+- **Kết luận quan trọng:** "Tạo PO" bấm được ngay khi đang ở stage CV Cung Ứng (không cần đợi "Hoàn Thành Cung Ứng" trước) — khác với cách đọc sơ đồ ở mục 9.9 (dễ hiểu nhầm "Hoàn Thành Cung Ứng" là bước bắt buộc trước khi có PO).
+
+**PO sinh từ "Tạo PO" (`purchase.order`, trả lời V07):**
+- **Phát hiện lớn, sửa lại giả định cũ:** PO sinh ra từ YCMH **cũng chạy qua WorkFollow riêng của chính nó**, KHÔNG phải cặp nút chuẩn Odoo `button_confirm`/`button_approve` như `tests/mua_hang_rfq_den_thanh_toan` giả định (`[Giả định M2]`/`[Giả định M3]` của file đó). Thanh trạng thái thật của `P04938`: **"Lập YCBG › Trưởng phòng › Đã Duyệt"** (khác tên vai trò so với SO — SO là "TP KDVT", PO là "Trưởng phòng" — nhưng cùng mô hình 3 bước). Nút thật ở stage "Lập YCBG": **"Trình Duyệt"** (`name=workflow_button_action`), **"Chuyển Về Duyệt"**, **"[HỖ TRỢ] Hủy"** (2 nút sau `name=workflow_buttons_action`).
+- PO được "Tạo PO" tự động điền sẵn: `partner_id` (Vendor, lấy từ Vendors trên YCMH), `journal_id` (Billing Journal = "Hóa đơn mua hàng - KDVT"), `date_order` (Order Deadline), `picking_type_id` (Deliver To = "102: Nhập kho CCDC - Dự Án"), `business_type` = Trading, `custom_requisition_id` trỏ ngược về YCMH, dòng `order_line` lấy từ dòng vật tư YCMH (sản phẩm, số lượng, đơn giá, Analytic Distribution). Trạng thái Odoo chuẩn (`state`) vẫn `"draft"` cho đến khi PO's WorkFollow riêng đi hết "Đã Duyệt" (chưa quan sát được bước này chuyển `state` sang gì — cần thăm dò thêm, có thể vẫn cần `button_confirm` sau khi WorkFollow duyệt xong, hoặc WorkFollow tự gọi `button_confirm`).
+- Field kỹ thuật xác nhận bằng `fields_get`: `journal_id` ("Billing Journal"), `date_order` ("Order Deadline"), `picking_type_id` ("Deliver To"), `custom_requisition_id` ("Requisitions", liên kết PO → YCMH), `business_type`.
+
+**Còn lại CHƯA thăm dò được** (vì không muốn bấm vào việc thật của đồng nghiệp): kết quả Trình Duyệt PO đi về đâu khi được duyệt hết (state chuyển ra sao, nút nào xuất hiện tiếp — nhập kho tự sinh lúc nào), "Hoàn Thành Cung Ứng" làm gì khác với việc chỉ tạo PO, "Tạo Xuất Kho" và "Tạo Đề Nghị Tạm Ứng" dùng khi nào. Cần tạo một YCMH/PO của riêng bộ test (không phải bản ghi đang có người chờ duyệt) để thăm dò tiếp — tức là phải giải quyết xong việc đính kèm file ở `EPR04417` trước.
+
+### 9.12. Đi hết EPR04417 thật: Trình Duyệt → CV Cung Ứng → Tạo PO → Duyệt PO → nhập kho → hóa đơn mua nháp (08/12/2026)
+
+**Nguồn:** thao tác thật (không chỉ đọc) trên chính `EPR04417` (id 9586) — bản ghi của bộ test, không phải của đồng nghiệp. Người dùng tự đính kèm 1 file (`Hóa đơn số 2847.pdf`) vào chatter của `EPR04417` thay vì để Claude tự tạo file giả; ngay sau đó "Trình Duyệt" chạy được bình thường — **trả lời dứt điểm V16**: chỉ cần ir.attachment đếm được ≥ 1 trên bản ghi, Odoo không kiểm tra nội dung file.
+
+**Kết quả từng bước, với id/tên thật để viết test:**
+
+1. **Trình Duyệt YCMH** → chuyển `Lập YCVT → CV Cung Ứng` (giống hệt `EPR04416`). Log ghi `New → Approved (State)`.
+2. **"Tạo PO"** bấm ngay ở stage CV Cung Ứng, mở wizard **"Request MPR Lines"** (model chưa tra tên kỹ thuật, nhưng cấu trúc: field `Vendors` bắt buộc — gõ tên rồi chọn từ dropdown gợi ý theo `product.supplierinfo` của sản phẩm (ví dụ `THEP000340` → NCC mặc định "CHI NHÁNH CÔNG TY TNHH MARUBENI–ITOCHU STEEL VIỆT NAM TẠI THÀNH PHỐ HỒ CHÍ MINH", lấy qua `product.product.seller_ids`/`product.supplierinfo`); bảng `MPR Lines` bấm "Add a line" → dialog "Add: MPR Lines" chọn đúng 1 dòng có sẵn (checkbox + "Select"); bấm **"Request"** → hiện hộp thoại "Confirmation" ("If you create purchase order, blanket order just apply to this purchase order has same vendor.") → bấm **"Ok"** → sinh 1 `purchase.order` mới (ở đây là **P04943**, id 32833), smart button "PO" trên YCMH tăng lên 1.
+3. **PO mới sinh còn thiếu 1 ô bắt buộc**: `Billing Journal` (trống, phải tự chọn — ở đây chọn "Hóa đơn mua hàng - KDVT"; khác với `P04938` cũ đã có sẵn field này, có thể do khác NCC/khác cấu hình journal theo NCC). Các ô khác tự điền sẵn: Vendor, Order Deadline, Deliver To, Business Type=Trading, dòng vật tư (copy từ YCMH, Unit Price = 0 vì `product.supplierinfo` không có giá ở đây).
+4. **"Trình Duyệt" trên PO** → mở wizard **"Assign Responsible"**: `Assign To` (bắt buộc, chọn 1 `res.users`), `Due Date` (mặc định hôm nay + 3 ngày), `Additional Note` → bấm **"Confirm"** → PO chuyển `Lập YCBG → Trưởng phòng`, nút đổi thành **"Duyệt"** / **"Trả Về"** / **"[HỖ TRỢ] Hủy"`.
+5. **"Duyệt"** (không wizard, không hộp thoại) → PO chuyển thẳng `Trưởng phòng → Đã Duyệt` **và tự động khoá luôn** (`RFQ → Locked` trong log; `state` qua RPC đọc được là **`"done"`**, không dừng ở `"purchase"` như Odoo chuẩn — WorkFollow tự gọi hết `button_confirm` + khoá đơn khi duyệt xong cấp cuối). Tiêu đề form đổi từ "Request for Quotation" sang "Purchase Order". Sinh ngay 1 `stock.picking` (nhập kho), smart button "Receipt" = 1.
+6. **Nút thật ở trạng thái PO "Đã Duyệt"**: **"Hoàn Thành"**, "Tạo Đề Nghị Tạm Ứng", **"Ghi Nhận Hóa Đơn (Dịch Vụ)"**, "[HỖ TRỢ] Trả về YCBG", "[HỖ TRỢ] Hủy", dropdown **"Nhập Hóa Đơn (OCR)"**, **"Ghi Nhận Hóa Đơn (Nhập Kho)"**.
+7. **Nhập kho**: mở Receipt (`102/IN/260129841`, id 67396) — đây là `stock.picking` **chuẩn Odoo, không qua WorkFollow** (statusbar Draft/Ready/Done thường, nút `Validate`/`Print`/`Print Labels`/`Cancel`). Bấm **Validate** → `Ready → Done` ngay, không hộp thoại nào chặn (không cần xác nhận ngày khác như `po_completion.receive()` có xử lý cho trường hợp khác).
+8. **Hóa đơn mua nháp**: quay lại PO, bấm **"Ghi Nhận Hóa Đơn (Nhập Kho)"** → wizard **"Create Invoices from Transfers"**: bắt buộc chọn **`Transfers`** (m2o/m2m trỏ đến phiếu nhập vừa Validate — bấm "Create Invoices" khi chưa chọn bị chặn bởi "Invalid Operation: Select at least one transfer or return."); chọn xong bấm **"Create Invoices"** → sinh 1 `account.move` (Draft Bill, ở đây id **579104**), state **`draft`**. Nút thật xác nhận qua DOM: **`action_post`** (nhãn "Confirm"), `button_cancel` (nhãn "Cancel") — **đây lại là luồng chuẩn Odoo, không phải WorkFollow** (khác hẳn SO/PAKD/YCMH/PO ở các bước trước). Theo đúng mô tả gốc của nhiệm vụ, bộ test **dừng ở đây, không bấm Confirm/action_post** — hóa đơn mua giữ nguyên trạng thái nháp.
+
+**Kết luận quan trọng cho thiết kế test (trả lời V06/V07/V08):**
+- PO và YCMH dùng WorkFollow riêng (tên nút theo nhãn hiển thị, không theo `name=` cố định — xem mục 9.11); nhưng **nhập kho (stock.picking) và hóa đơn mua (account.move) là luồng Odoo chuẩn**, dùng đúng các hàm có sẵn trong `testing/po_completion.py` (`receive`, `bill`, `_click_status_button`, `_wait_state`...) — không cần viết lại.
+- `"Tạo PO"` chỉ xong một nửa: PO sinh ra thiếu `journal_id`, bộ test phải tự kiểm tra và điền nếu trống (không được giả định luôn có sẵn như `P04938`).
+- Thứ tự thật đã chạy: Trình Duyệt YCMH → Tạo PO → (điền Billing Journal nếu thiếu) → Trình Duyệt PO (wizard Assign Responsible) → Duyệt PO (tự khoá, tự tạo receipt) → Validate receipt → Ghi Nhận Hóa Đơn (Nhập Kho) (wizard chọn Transfers) → dừng ở Draft Bill.
+
+**Bản ghi thật để lại trong database (công ty 1, Trading) sau phiên này**, dùng làm tham chiếu khi viết test: BO **BO043** (id 138, Open) → SO **S03668** (id 14551, vẫn draft theo V02) → PAKD **COST-SHEET/02947** (id 7615) → YCMH **EPR04417** (id 9586, CV Cung Ứng) → PO **P04943** (id 32833, done) → Receipt **102/IN/260129841** (id 67396, Done) → Vendor Bill nháp id **579104**.
+
+**Còn lại CHƯA thăm dò** (chuyển sang pha tiếp theo): Confirm SO muộn (V02), xuất kho (delivery), hóa đơn bán nháp (customer invoice, không ghi sổ), đối soát tồn kho.
+
+### 9.13. SO không có nút Confirm trực tiếp; PAKD có 4 cấp duyệt, tài khoản test kẹt ở cấp 3 (08/12/2026)
+
+**Nguồn:** thao tác thật trên `S03668` (id 14551) và `COST-SHEET/02947` (id 7615), vẫn là bản ghi của bộ test.
+
+**SO `S03668` không tự Confirm được ngay** (trả lời một phần V02): dù PO/nhập kho/hóa đơn mua đã xong, statusbar của SO **chỉ có 2 nút**: `workflow_buttons_action` nhãn **"Tạo PAKD"** (hiện khi `x_workflow_vstate` ∈ {435, 437}) và **"Xem Trước"** (chỉ mở link portal xem báo giá, không liên quan phê duyệt — đã bấm thử, vô hại). **Không có `action_confirm` nào trong DOM**, kể cả ẩn. Nghĩa là: trước khi có một "Confirm Order" thật, SO phải tự đi hết WorkFollow riêng của nó (`Lập YCBG → TP KDVT → Đã Duyệt`, xem mục 9.10) — hiện SO vẫn đứng yên ở `Lập YCBG` dù đã tạo xong PAKD/YCMH/PO/nhập kho/hóa đơn mua từ nó. Rất có thể nút Trình Duyệt thật của SO chỉ xuất hiện sau khi PAKD của nó đã được duyệt xong tới cấp cuối (xem phát hiện bên dưới) — **chưa xác minh được quan hệ nhân quả này, chỉ quan sát được hiện tượng**.
+
+**PAKD có 4 cấp duyệt thật, không phải 1 như mục 9.6 giả định**: `Lập PAKD → TP Kinh Doanh → Giám Đốc Cung Ứng & KDVT → Đã Hiệu Lực`. Đã bấm "Trình Duyệt" (wizard "Assign Responsible" giống PO) rồi "Duyệt" được 1 lần (`Lập PAKD → TP Kinh Doanh`, state `Draft → Confirmed`). Ở cấp "TP Kinh Doanh" bấm "Duyệt" lần nữa thì PAKD tự chuyển tiếp sang cấp **"Giám Đốc Cung Ứng & KDVT"** — nhưng **tài khoản test hiện tại không có vai trò này** (nút "Duyệt" biến mất, chỉ còn **"[HỖ TRỢ] Hiệu Lực"**, điều kiện ẩn đòi `x_wf_role_ids` chứa role 244 hoặc 274 mà tài khoản không có). Đây là **giới hạn phân quyền thật của tài khoản test**, không phải lỗi: cần tài khoản có vai trò "Giám Đốc Cung Ứng & KDVT" (hoặc dùng nút hỗ trợ dành cho IT/test, "[HỖ TRỢ] Hiệu Lực" — chưa thử vì không chắc tác dụng phụ của nút "HỖ TRỢ" này) để đi tiếp PAKD → "Đã Hiệu Lực", rồi mới biết SO có tự mở khoá "Trình Duyệt" hay không.
+
+**Việc cần quyết định trước khi viết test cho bước Confirm SO**: dùng tài khoản nào để duyệt hết 4 cấp PAKD (hỏi người dùng có tài khoản/role nào có đủ quyền "Giám Đốc Cung Ứng & KDVT" trên môi trường test không), hay bộ test chấp nhận dừng ở "Đã hết quyền duyệt tiếp" và coi bước Confirm SO là ngoài phạm vi tự động hoá (ghi assumption, có `pytest.skip` lý do rõ).
+
+### 9.14. Duyệt xong PAKD (đổi vai trò "[XL] Giám đốc CƯ") nhưng SO vẫn không mở khoá — nghi ngờ sai workflow áp dụng cho công ty 1 (08/12/2026)
+
+**Nguồn:** người dùng tự đổi vai trò widget `o_switch_profile_menu` sang **"[XL] Giám đốc CƯ"** (xem mục 9.6/250). Với vai trò này, PAKD `COST-SHEET/02947` hiện nút **"Duyệt"** ở cấp "Giám Đốc Cung Ứng & KDVT" → bấm xong, PAKD đi hết 4 cấp, về **"Đã Hiệu Lực"**, state `Confirmed → Approved`.
+
+**Nhưng mở lại SO `S03668` ngay sau đó: statusbar KHÔNG đổi** — vẫn chỉ "Tạo PAKD"/"Xem Trước", `x_workflow_vstate` vẫn `"435"` ("Lập YCBG"), `x_wf_role_ids` của bản ghi chỉ có `[268]`. Tức là **PAKD duyệt xong không tự mở khoá bước tiếp theo của SO** — trái với suy đoán ở mục 9.13.
+
+**Phát hiện đáng ngờ khi mở định nghĩa workflow của SO** (`workflow.base`, tìm bằng `model_id.model = sale.order`, ra 4 bản ghi: id 23 "Sales Contracts (Hợp đồng AB)", id 44 "[CC1-QT-CU-01] Lập Đơn bán hàng", id 45 "[CC1-QT-KSCPHĐ-05]...", id 53 "[Trading] Quy trình SO"): mở form `workflow.base` id **53** ("[Trading] Quy trình SO", tưởng là đúng cái đang áp cho SO này) thì ô **Domain** hiện **"Company is in (Inaccessible/missing record ID: 7) → 0 record(s)"** — nghĩa là domain của định nghĩa này đang giới hạn theo **công ty 7**, không phải công ty 1 (nơi `S03668` thuộc về, `cids=1`). Not match → **"[Trading] Quy trình SO" (id 53) nhiều khả năng KHÔNG phải workflow thật đang áp dụng cho SO công ty 1**, dù tên gọi trùng khớp hoàn hảo với ngữ cảnh Trading đang test.
+
+**Không đọc được 3 bản ghi `workflow.base` còn lại (id 23/44/45)** qua RPC khi đang ở `cids=1` — bị lỗi server (`ValueError`, có thể do chính các bản ghi đó thuộc công ty khác, không đọc được chéo công ty qua JSON-RPC thông thường). Cần người có quyền admin đa công ty mở trực tiếp 1 trong 3 bản ghi này (có thể phải chuyển `cids` sang công ty tương ứng) để tìm đúng workflow áp cho SO công ty 1, rồi mới xác định chính xác bước/role nào mở khoá `Lập YCBG → TP KDVT`.
+
+**Kết luận tạm thời — việc cần người dùng xác nhận trước khi viết test cho bước Confirm SO**: Hiện chưa biết chắc workflow nào thật sự đang áp cho SO công ty 1, nên chưa biết cách hợp lệ để mở khoá bước tiếp theo (có thể cần một role/wizard khác hẳn PAKD, không liên quan gì đến việc PAKD đã duyệt xong). Đề xuất: người dùng tự mở app WorkFollow, lọc theo `Model = sale.order` và xem bản ghi nào có domain khớp công ty 1 (CÔNG TY CỔ PHẦN XÂY DỰNG SỐ 1, id 1), hoặc cho biết trực tiếp tên/role đúng để Trình Duyệt SO — tránh việc bộ test tự đoán rồi viết sai.
+
+### 9.15. Giải pháp thật: đổi vai trò widget `o_switch_profile_menu` là đủ, không cần tra WorkFollow (08/12/2026)
+
+**Nguồn:** người dùng chỉ dẫn trực tiếp: không cần mở app WorkFollow, chỉ cần đổi vai trò ở góc trên bên phải (widget đã ghi ở mục 9.6/9.11) sang đúng vai trò cần duyệt ở từng bước. Đây là cách làm chuẩn, đơn giản hơn hẳn việc tra domain workflow.
+
+**Thứ tự vai trò đã dùng thành công cho toàn bộ chuỗi còn lại:**
+1. **"[XL] Giám đốc CƯ"**: duyệt nốt PAKD từ cấp "Giám Đốc Cung Ứng & KDVT" → "Đã Hiệu Lực" (bấm "Duyệt", không có wizard).
+2. **"[TM] CV Kinh Doanh"**: mở khoá nút **"Trình Duyệt"** trên SO (`S03668`) — SO lúc này mới hiện nút này, khác hẳn 2 vai trò dùng trước (khớp đúng tên "TP KDVT"/"Kinh Doanh" trong tên stage).
+
+**SO cần điền đủ "Phân bổ phân tích" (Analytic Distribution) 100% cho cả 4 plan bắt buộc của `sale_order` (business_domain, xem mục 9.14) trước khi Trình Duyệt được** — nút "Update Analytic" ở header KHÔNG tự áp xuống dòng; phải click trực tiếp vào ô Analytic Distribution của dòng `sale.order.line` rồi điền từng plan:
+   - Business Units: `[KD01] Kinh doanh: Vật tư xây dựng`
+   - Business Plans: `[KK99] Hoạt động khác` (không có mã nào khớp đúng nghiệp vụ Trading trong danh sách — toàn mã dự án Xây lắp; dùng "Hoạt động khác" làm giá trị catch-all tạm, **cần người dùng xác nhận đây có phải lựa chọn đúng cho báo giá Trading hay không**)
+   - Departments: `[100331310] PHÒNG CUNG ỨNG & KDVT`
+   - Revenue Items: `[DT201] Doanh thu bán Thép`
+
+**Sau khi điền đủ, Trình Duyệt → Duyệt (TP KDVT) → SO tự nhảy thẳng tới "Đã Duyệt", tự Lock, tự Confirm Order (Odoo `state` chuẩn), và tự sinh 1 Delivery (`stock.picking`, xuất kho)** — đúng mô hình giống PO ở mục 9.12 (WorkFollow tự gọi hành động Odoo chuẩn khi duyệt xong cấp cuối). Nút mới sau khi Confirm: **"Hoàn Thành"**, **"Tạo Hóa Đơn (Dịch Vụ)"**, **"Tạo PAKD"**, **"Tạo Hóa Đơn (Xuất Kho)"**.
+
+**Xuất kho (`stock.picking` 102/OUT/26014733, id 67397) — luồng Odoo chuẩn, không WorkFollow, nhưng vướng 2 lớp kiểm tra khác với nhập kho:**
+1. Validate thẳng bị chặn: *"You cannot validate a transfer if no quantities are reserved. To force the transfer, encode quantities."* → phải tự gõ tay cột **Quantity** = số lượng demand (không có nút ép buộc khác).
+2. Validate lần 2 bị chặn bởi **cùng lỗi "100% analytic distribution"** nhưng domain khác: `stock.picking`/dòng di chuyển dùng **business_domain = "general"**, đòi đủ **5 plan** (Revenue Items, Cost Items, Business Units, Business Plans, Departments — nhiều hơn SO 1 plan, có thêm **Cost Items**). Dòng demand tự có sẵn Departments (kéo từ Project), còn lại phải tự điền; **Cost Items không có mã nào hợp lý cho Trading** (toàn mã `[XL0xx]` của Xây lắp) — tạm dùng `KDTC - Ký quỹ` chỉ để vượt qua validate, **cần người dùng xác nhận mã Cost Items đúng cho giao dịch Trading, hoặc liệu plan "Cost Items" có nên bắt buộc với xuất kho Trading hay không (có thể là một lỗi cấu hình `account.analytic.applicability` cho business_domain=general, áp luôn cho mọi loại hình)**.
+3. Validate lần 3 bị chặn: **"You need to supply a Lot/Serial Number for product: [THEP000340]..."** vì sản phẩm này được theo dõi theo lô. Vào **"Detailed Operations"** (`stock.move.line`), ô **Lot/Serial Number** có sẵn gợi ý **đúng lô vừa nhập kho ở mục 9.12** (`P04943-260129841`, đặt tên theo PO đã nhập) — chọn lô này, Save, quay lại Validate.
+4. **Validate lần 4 bị chặn bởi lỗi tồn kho âm**: *"You cannot validate this stock operation because the stock level of the product '[THEP000340]...' would become negative (-10.0) on the stock location '102/Tồn kho hàng hóa' and negative stock is not allowed for this product and/or location."* — **Phát hiện quan trọng**: phiếu **nhập kho** ở mục 9.12 nhập hàng vào địa điểm **"102/Tồn kho CCDC - CNTT"** (lấy từ `Deliver To` của PO, một kho công cụ/dụng cụ theo dự án), trong khi phiếu **xuất kho** của SO lại lấy hàng từ **"102/Tồn kho hàng hóa"** (kho hàng hoá chung) — **hai địa điểm tồn kho khác nhau, không liên thông**, nên dù đã nhập đủ 10 Kg, kho "hàng hóa" vẫn hiển thị 0 và xuất kho bị chặn. **Chưa giải quyết được bước này trong phiên này** — cần người dùng xác nhận: có cần một phiếu chuyển kho nội bộ (internal transfer) từ "CCDC - CNTT" sang "hàng hóa" trước khi xuất bán không, hay đây là lỗi cấu hình `Deliver To` mặc định của PO (lẽ ra phải trỏ thẳng vào "Tồn kho hàng hóa" cho hàng hoá Trading mua về để bán lại, không phải kho CCDC).
+
+**Tổng kết các điểm còn treo, cần người dùng quyết định trước khi hoàn thiện test cho các bước Confirm SO/xuất kho:**
+- Business Plans `[KK99] Hoạt động khác` và Cost Items `KDTC - Ký quỹ` có phải giá trị đúng cho nghiệp vụ Trading, hay cần tạo thêm mã phân tích riêng cho Trading?
+- Địa điểm kho "CCDC - CNTT" (nhập từ PO) và "hàng hóa" (xuất bán) khác nhau — cần bước chuyển kho nào ở giữa, hay sửa `Deliver To` mặc định của PO?
+- Có nên coi việc "Cost Items" bắt buộc 100% trên `stock.picking` (business_domain=general) là đúng, hay đây là lỗi cấu hình cần báo cho đội vận hành Odoo?
