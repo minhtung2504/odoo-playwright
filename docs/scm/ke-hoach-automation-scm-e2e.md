@@ -214,5 +214,32 @@ Dữ kiện công ty 1 đã quan sát được trong lần kiểm tra read-only 
 Hệ quả cho việc đã làm ở mục 9.5: tài khoản test đã được thêm vào 7 vai trò WorkFollow của công ty 7 (335, 336, 181, 182, 332, 333, 449) để phục vụ phương án công ty 7 — phương án này không còn dùng. Việc có gỡ tài khoản khỏi 7 vai trò này hay không là một quyết định/việc riêng, **chưa thực hiện trong lần cập nhật tài liệu này**; xem lệnh gỡ ở mục 9.5.
 
 Việc cần làm tiếp (chưa làm ở đây, vì nằm ngoài phạm vi "chỉ cập nhật tài liệu"):
-- Kiểm tra lại (read-only) các nút/workflow của công ty 1 trên môi trường hiện tại (`hotfix.cc1.vn`) để xác nhận các dữ kiện trên vẫn đúng, vì lần kiểm tra 2026-12-04 chạy trên `integration.cc1.vn`.
-- Cập nhật các điểm V (mục 9.2) và chuỗi mẫu (mục 9.3) theo dữ liệu thật của công ty 1, hiện các mục này vẫn mô tả công ty 7.
+- ~~Kiểm tra lại (read-only) các nút/workflow của công ty 1 trên môi trường hiện tại (`hotfix.cc1.vn`)~~ — **[ĐÃ LÀM MỘT PHẦN 08/12/2026]**, xem mục 9.7.
+- Cập nhật các điểm V (mục 9.2) và chuỗi mẫu (mục 9.3) theo dữ liệu thật của công ty 1, hiện các mục này vẫn mô tả công ty 7. **Vẫn chưa làm** — mục 9.7 mới chỉ ghi nút quan sát được, chưa đối chiếu lại từng điểm V.
+
+### 9.7. Kết quả giai đoạn 2: khám phá công ty 1 qua action/menu trực tiếp trên `hotfix.cc1.vn` (08/12/2026)
+
+**Cách làm:** script Playwright đăng nhập một lần bằng tài khoản test (qua TOTP, mã do người dùng tự gõ), rồi vào thẳng từng menu bằng đúng `menu_id`/`action` đọc được từ HTML của sidebar (không đoán nhãn/menu), mở bản ghi đầu tiên trong mỗi danh sách, đọc nút đang hiện, **không bấm nút nghiệp vụ, không lưu**. Công ty đang active xác nhận là công ty 1 (logo "CC1" ở góc trên bên phải). Đây là [UI]: nút *hiện* với tài khoản test, chưa bấm thử.
+
+| Chứng từ | Menu (xmlid / action) | Bản ghi mở | Nút/thông tin quan sát được |
+|---|---|---|---|
+| SO (Quotations) | `sale.menu_sale_quotations`, action 2157 | — | [KỸ THUẬT] Bấm vào dòng đầu không mở được form (breadcrumb không đổi); chưa đọc được nút. Cần thử lại |
+| BO (Blanket Orders) | `sale_blanket_order.menu_blanket_order_config`, action 2924 | `BO010` | Nút: **Cancel**, **Create Sale Order**, **To Draft**; smart button Sale Orders (31), Lines (42). Không thấy Confirm ⇒ BO010 đang ở trạng thái Open, không phải Draft |
+| PAKD (Job Cost Sheet) | `odoo_job_costing_management.menu_sub_job_costing`, action 2180 | — | [KỸ THUẬT] Cùng lỗi như SO: bấm dòng đầu không mở form. Cần thử lại |
+| YCMH (qua menu Job Costing) | `odoo_job_costing_management.menu_job_cost_mat_req`, action 2187 | `EPR04416` | Nút: **Hoàn Thành Cung Ứng**, **Hủy**, **Tạo PO**, **Tạo Xuất Kho**, **Tạo Đề Nghị Tạm Ứng**, Update Line; smart button Picking (0), Receipts (0), Job Cost Lines (1), PO (1) |
+| YCMH (qua menu Purchase Requisitions) | `material_purchase_requisitions.menu_action_purchase_requisition`, action 2139 | `EPR04416` | **Cùng bản ghi `EPR04416`** như dòng trên — hai menu khác nhau dẫn tới cùng một model/record. Xác nhận `EPR04416` (thông báo WorkFollow đang chờ duyệt trong Inbox tài khoản test, xem mục 9.6 cũ / ghi chú SESSION_STATE) **thuộc công ty 1** |
+| PO (Purchase Orders) | `purchase.menu_purchase_form_action`, action 1924 | — | Danh sách rỗng — hiện không có PO nào trong công ty 1 theo action này (có thể do domain mặc định lọc theo trạng thái) |
+| Phiếu nhập kho | `stock.in_picking`, action 908 | `102/IN/260129829` | Nút chuẩn Odoo: **Mark As Todo**, **Validate**, Cancel, Print, Print Labels, Detailed Operations, Update Analytic |
+| Phiếu xuất kho | `stock.out_picking`, action 909 | `102/OUT/26014732` | Nút chuẩn Odoo: **Check Availability**, **Validate**, Cancel, Print, Print Labels, Put in Pack, Sign, Detailed Operations, Update Analytic |
+| Hóa đơn bán | `account.menu_action_move_out_invoice_type`, action 797 | "Draft Invoice (* 421155)" | Nút: **Trình Duyệt**, **Hủy Hóa Đơn**, Xem Hóa Đơn Điện Tử (Nháp), Update Analytic; smart button Job Cost Lines (0), Sale Orders (1) |
+| Hóa đơn mua (Vendor Bill) | `xb_purchase.menu_action_purchase_move_in_invoice_type`, action 2435 | — | Danh sách rỗng — hiện không có hóa đơn mua nào trong công ty 1 theo action này |
+
+**⚠ Mâu thuẫn chưa giải quyết, giữ nguyên cả hai, không tự chọn bên nào đúng:**
+- Mục 9.6 (dựa trên kiểm tra 2026-12-04 trên `integration.cc1.vn`) ghi: "PO và YCMH **không** bật WorkFollow ở công ty 1".
+- Quan sát mới ở bảng trên (2026-12-08, trên `hotfix.cc1.vn`): YCMH `EPR04416` **có** nút dạng quy trình duyệt (Hoàn Thành Cung Ứng, Tạo PO, Tạo Đề Nghị Tạm Ứng...), và hóa đơn bán có nút **"Trình Duyệt"** — đều là nút tiếng Việt kiểu WorkFollow, không phải nút chuẩn Draft/Confirm.
+- Có thể hai lần kiểm tra khác môi trường (`integration.cc1.vn` so với `hotfix.cc1.vn`) có cấu hình WorkFollow khác nhau, hoặc nhận định 2026-12-04 chưa chính xác. **Cần người vận hành xác nhận lại** trước khi chốt cách duyệt YCMH/hóa đơn cho công ty 1 trong thiết kế test (mục 7, điểm 3).
+
+**Còn thiếu, chưa làm:**
+- SO và PAKD: chưa đọc được nút do lỗi kỹ thuật khi mở bản ghi (xem bảng trên).
+- Chưa thử các trạng thái khác (Draft, Confirm, Approve...) của từng chứng từ — bảng trên chỉ là bản ghi có sẵn đầu tiên trong mỗi danh sách, trạng thái bất kỳ.
+- Chưa đối chiếu lại mục 9.2 (các điểm V) theo dữ liệu công ty 1.
