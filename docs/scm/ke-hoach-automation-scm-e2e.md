@@ -223,9 +223,9 @@ Việc cần làm tiếp (chưa làm ở đây, vì nằm ngoài phạm vi "ch�
 
 | Chứng từ | Menu (xmlid / action) | Bản ghi mở | Nút/thông tin quan sát được |
 |---|---|---|---|
-| SO (Quotations) | `sale.menu_sale_quotations`, action 2157 | — | [KỸ THUẬT] Bấm vào dòng đầu không mở được form (breadcrumb không đổi); chưa đọc được nút. Cần thử lại |
+| SO (Quotations) | `sale.menu_sale_quotations`, action 2157 | — | [KỸ THUẬT, đã thử lại 08/12/2026, vẫn chưa được] Danh sách mở đúng (2 dòng: `S03667` Sales Order, `S03666` Quotation). Click (kể cả double-click) vào dòng không mở được form: URL chỉ đổi thứ tự tham số, breadcrumb vẫn là "Quotations", không đọc được nút. Dừng thử tiếp bằng script, coi là giới hạn kỹ thuật đã biết |
 | BO (Blanket Orders) | `sale_blanket_order.menu_blanket_order_config`, action 2924 | `BO010` | Nút: **Cancel**, **Create Sale Order**, **To Draft**; smart button Sale Orders (31), Lines (42). Không thấy Confirm ⇒ BO010 đang ở trạng thái Open, không phải Draft |
-| PAKD (Job Cost Sheet) | `odoo_job_costing_management.menu_sub_job_costing`, action 2180 | — | [KỸ THUẬT] Cùng lỗi như SO: bấm dòng đầu không mở form. Cần thử lại |
+| PAKD (Job Cost Sheet) | `odoo_job_costing_management.menu_sub_job_costing`, action 2180 | — | [KỸ THUẬT, đã thử lại 08/12/2026, vẫn chưa được] Danh sách mở đúng (80/506 dòng). Cùng lỗi như SO: click/double-click vào dòng không mở được form (breadcrumb vẫn "Job Cost Sheets", nút rỗng). Dừng thử tiếp bằng script, coi là giới hạn kỹ thuật đã biết |
 | YCMH (qua menu Job Costing) | `odoo_job_costing_management.menu_job_cost_mat_req`, action 2187 | `EPR04416` | Nút: **Hoàn Thành Cung Ứng**, **Hủy**, **Tạo PO**, **Tạo Xuất Kho**, **Tạo Đề Nghị Tạm Ứng**, Update Line; smart button Picking (0), Receipts (0), Job Cost Lines (1), PO (1) |
 | YCMH (qua menu Purchase Requisitions) | `material_purchase_requisitions.menu_action_purchase_requisition`, action 2139 | `EPR04416` | **Cùng bản ghi `EPR04416`** như dòng trên — hai menu khác nhau dẫn tới cùng một model/record. Xác nhận `EPR04416` (thông báo WorkFollow đang chờ duyệt trong Inbox tài khoản test, xem mục 9.6 cũ / ghi chú SESSION_STATE) **thuộc công ty 1** |
 | PO (Purchase Orders) | `purchase.menu_purchase_form_action`, action 1924 | — | Danh sách rỗng — hiện không có PO nào trong công ty 1 theo action này (có thể do domain mặc định lọc theo trạng thái) |
@@ -240,6 +240,6 @@ Việc cần làm tiếp (chưa làm ở đây, vì nằm ngoài phạm vi "ch�
 - Có thể hai lần kiểm tra khác môi trường (`integration.cc1.vn` so với `hotfix.cc1.vn`) có cấu hình WorkFollow khác nhau, hoặc nhận định 2026-12-04 chưa chính xác. **Cần người vận hành xác nhận lại** trước khi chốt cách duyệt YCMH/hóa đơn cho công ty 1 trong thiết kế test (mục 7, điểm 3).
 
 **Còn thiếu, chưa làm:**
-- SO và PAKD: chưa đọc được nút do lỗi kỹ thuật khi mở bản ghi (xem bảng trên).
+- SO và PAKD: đã thử lại (double-click, đợi lâu hơn, reload khi danh sách rỗng) nhưng vẫn không mở được form bằng cách tự động hóa qua URL action trực tiếp — xem bảng trên. Người vận hành cần tự mở 1 bản ghi SO và 1 PAKD trên UI nếu cần biết nút của 2 chứng từ này.
 - Chưa thử các trạng thái khác (Draft, Confirm, Approve...) của từng chứng từ — bảng trên chỉ là bản ghi có sẵn đầu tiên trong mỗi danh sách, trạng thái bất kỳ.
 - Chưa đối chiếu lại mục 9.2 (các điểm V) theo dữ liệu công ty 1.
