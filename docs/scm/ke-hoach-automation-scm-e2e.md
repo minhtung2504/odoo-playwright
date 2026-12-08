@@ -26,7 +26,7 @@ Một nút có trong view chưa có nghĩa là bấm được: quyền, công ty
 | V02 | Confirm SO trước hay sau PAKD, YCMH | [META] Nút **Create Job Cost Sheet** chỉ ẩn khi SO đã có PAKD, không phụ thuộc trạng thái SO. **[NGƯỜI VẬN HÀNH, 08/12/2026]** Bình thường: SO (ở Draft/Quotation) → PAKD → YCMH → PO → **nhập kho → hóa đơn mua (vendor bill) → sau đó mới Confirm SO**. Tức Confirm SO là một trong các bước **cuối**, sau khi đã xong phần mua hàng, không phải ngay sau khi lập | Đã có câu trả lời thật, không cần hỏi lại. Vẫn nên chạy thử trên UI để xác nhận nút/trạng thái đúng như mô tả |
 | V03 | Create PR khi PAKD ở Draft hay Approved | [CODE] View ghi `invisible="state != 'draft'"`, tức chỉ hiện ở Draft. [META] Phép quét view chưa tìm ra nút này theo tên, nên chưa khẳng định nó có trên môi trường test | Mở PAKD trên UI ở từng trạng thái, xem nút có hiện không |
 | V04 | Ai được Confirm, Approve PAKD | [META] **Confirm** hiện ở `draft`, **Approve** hiện ở `confirm`; trạng thái `draft → confirm → approve → done / cancel` | Tìm nhóm quyền của hai nút |
-| V05 | PO sinh từ YCMH hay nhập tay | [META] PO có field `custom_requisition_id`; YCMH có `purchase_order_ids` và `job_cost_sheet`. ⚠ YCMH có **hai cách duyệt**: theo trạng thái chuẩn (`draft → dept_confirm → ir_approve → approve → stock → receive`) và theo quy trình duyệt "WorkFollow" (nút Trình Duyệt, Duyệt, Hoàn Thành Cung Ứng, Tạo PO, tùy vai trò). [META] 5 YCMH mới nhất có PAKD đều không dùng WorkFollow | Chốt cách duyệt nào áp dụng cho luồng bán hàng thương mại |
+| V05 | PO sinh từ YCMH hay nhập tay; YCMH duyệt theo cách nào | [META] PO có field `custom_requisition_id`; YCMH có `purchase_order_ids` và `job_cost_sheet`. **[ĐÃ CHỐT 08/12/2026, xem mục 9.9]** YCMH duyệt theo **WorkFollow**, workflow `[CC1-QT-CT-01] QT cung ứng vật tư thiết bị ERP* - Purchase Requisition` (id 42). Rẽ nhánh theo field `Business Type` ngay sau "Lập YCVT": nếu `!= Construction` (nhánh "Thương Mại", 330 bản ghi khớp) thì đi thẳng tới **CV Cung Ứng** rồi **Hoàn Thành Cung Ứng**, bỏ qua hết chuỗi duyệt xây lắp; nếu `= Construction` (nhánh "Xây Lắp", 1565 bản ghi khớp) thì đi qua CHT/GDDA → CV QLDA → TP QLDA → GDĐH Xây Lắp rồi mới tới CV Cung Ứng. Công ty 1 (Trading) đi theo nhánh Thương Mại — khớp đúng quan sát ở mục 9.7/9.8 (YCMH `EPR04416` nhảy thẳng "Lập YCVT → CV Cung Ứng") | Đã chốt bằng cấu hình thật, không cần hỏi thêm. Có thể chạy thử PO sinh từ YCMH trên UI để xác nhận nốt field `custom_requisition_id` |
 | V06 | Hóa đơn đầu vào trước hay sau nhập kho | [CODE] PO có nút **Create Bill from Receipts**, lập hóa đơn từ phiếu nhập đã xong. [ĐÃ CHẠY] Với hàng lưu kho, nút "Create Bill" thường bị chặn (luồng mua cũ) | Hỏi người vận hành "nhập hóa đơn đầu vào để nhập kho" nghĩa là gì |
 | V07 | Hóa đơn nào làm căn cứ giao dịch từng ngày | Chưa có | Người vận hành |
 | V08 | YCMH "Received" do ai bấm | [META] Nút **Received** có trên form | Chạy thử |
@@ -257,5 +257,37 @@ Cùng với đó, thanh trạng thái phía trên form hiển thị đúng chu�
 Khi chuyển qua 4 vai trò còn lại, `EPR04416` vẫn hiện **cùng một bộ nút**: Hoàn Thành Cung Ứng, Hủy, Tạo PO, Tạo Xuất Kho, Tạo Đề Nghị Tạm Ứng, Update Line (tức các nút này không ẩn/hiện theo vai trò đang chọn — có thể vì tài khoản test có quyền cao ở mọi vai trò, hoặc các nút này không bị WorkFollow chặn theo stage mà hiện theo state của chứng từ).
 
 Hóa đơn bán: ở vai trò `[XL] CV Cung Ứng` và `[XL] Giám đốc CƯ`, danh sách "All Customer Invoices" (5876 bản ghi) có cột riêng tên **"WorkFlow"** với nhiều nhãn trạng thái khác nhau theo từng dòng (`Ghi Nhận ...`, `Đã Hủy`, `CV Kế Toán`, `Đã Ghi Sổ`...) — xác nhận hóa đơn bán ở công ty 1 cũng được theo dõi qua WorkFollow, dù bản ghi đầu tiên script mở thử (dòng có số hóa đơn trống, ngày 2029) không mở được form để đọc nút cụ thể. Ở vai trò `[TM] CV Kinh Doanh` và `[XL] TP CƯ & KDVT`, danh sách YCMH/hóa đơn hiện rỗng (có thể do domain lọc theo phòng/nhóm của vai trò đó).
+
+### 9.9. Cấu hình thật của workflow YCMH — trả lời dứt điểm V05 (08/12/2026)
+
+**Nguồn:** người dùng tự mở app **WorkFollow** (menu WorkFollow Roles/Wizard Server Action Patches/Workflow Data/Configuration), xem trực tiếp sơ đồ (diagram) và chi tiết từng transition của workflow `[CC1-QT-CT-01] QT cung ứng vật tư thiết bị ERP* - Purchase Requisition` (model `workflow.base`, id 42, URL `/web#active_id=42&model=workflow.base&view_type=diagram_plus&id=42&cids=1&menu_id=1056`).
+
+**Sơ đồ đầy đủ (các node, theo đúng tên trong hệ thống):**
+
+```
+Mới ──Bắt Đầu──▶ Lập YCVT ──Trình Duyệt──▶ [Kiểm tra loại hình Doanh nghiệp]
+                                                   │
+                        ┌──────────────────────────┴───────────────────────────┐
+                        │ "Thương Mại"                                          │ "Xây Lắp"
+                        │ (Business Type != Construction, 330 bản ghi khớp)     │ (Business Type = Construction, 1565 bản ghi khớp)
+                        ▼                                                       ▼
+                  CV Cung Ứng ◀────────────────Duyệt──────────── GĐĐH Xây Lắp ◀─Duyệt─ TP QLDA ◀─Duyệt─ CV QLDA ◀─Duyệt─ CHT/GĐĐA
+                        │
+             ┌──────────┴──────────┐
+     Hoàn Thành Cung Ứng       Hủy ──▶ Đã Hủy ──Trả Về Lập YCVT──▶ Lập YCVT (quay lại đầu)
+```
+
+Mỗi mũi tên "Duyệt"/"Trả Về" ở nhánh Xây Lắp là một cặp transition hai chiều riêng giữa các node CHT/GĐĐA ↔ CV QLDA ↔ TP QLDA ↔ GĐĐH Xây Lắp ↔ CV Cung Ứng — nhánh Xây Lắp có 4 cấp duyệt tuần tự, nhánh Thương Mại chỉ có 1 cấp (CV Cung Ứng).
+
+**Chi tiết 2 transition rẽ nhánh (xem tab Actions, khung "CONDITION"):**
+
+| Transition | From Node | To Node | Condition Domain | Workflow Roles | Số bản ghi khớp |
+|---|---|---|---|---|---|
+| "Thương Mại" | Kiểm tra loại hình Doanh nghiệp | CV Cung Ứng | `Business Type != Construction` | CV Cung Ứng | 330 |
+| "Xây Lắp" | Kiểm tra loại hình Doanh nghiệp | CHT/GĐĐA | `Business Type = Construction` | GĐĐH/CHT | 1565 |
+
+Cả hai đều: Is Reverse ✓, Need calc approve ✓, Keep Event ✓, Trans Type = Auto process, Skip Condition Check Roles ✓ — tức việc rẽ nhánh là **tự động theo field `Business Type`** của YCMH, không phải do người duyệt chọn tay.
+
+**Kết luận dùng cho test:** công ty 1 hiện đang test là loại hình **Trading** (Thương Mại) — mọi YCMH tạo trong test sẽ tự động đi theo nhánh ngắn "Thương Mại": `Lập YCVT → (Trình Duyệt) → CV Cung Ứng → Hoàn Thành Cung Ứng`, chỉ cần 1 cấp duyệt (vai trò CV Cung Ứng), khớp đúng với `EPR04416` quan sát được ở mục 9.7/9.8. Thiết kế test (bước 6, `test_06_duyet_ycmh`) nên viết theo đúng 3 bước này cho kịch bản Trading; nhánh Xây Lắp (4 cấp duyệt) chỉ cần viết nếu sau này có yêu cầu test loại hình Construction.
 
 **Kết luận dùng cho thiết kế test (mục 7, điểm 3):** công ty 1 có WorkFollow thật trên YCMH (và khả năng cao trên hóa đơn bán); thiết kế test nên viết theo kịch bản có bước duyệt WorkFollow cho 2 chứng từ này, không theo giả định "không có WorkFollow" của mục 9.6.
