@@ -63,6 +63,8 @@ Repo không có Page Object riêng cho từng chứng từ. Repo dùng các hàm
 
 ## 4. Thiết kế test
 
+**Phạm vi (quyết định người dùng, 08/12/2026): chỉ test nhánh Thương Mại (Trading), chưa cần để tâm nhánh Xây Lắp (Construction).** Xem mục 9.9 — nhánh Xây Lắp có 4 cấp duyệt riêng, để sau nếu có yêu cầu.
+
 **Vị trí:** `tests/scm_e2e/test_scm_e2e.py`, cùng khuôn với file test mua hàng. Thêm `menus/blanket_orders.json` và `menus/requisitions.json` khi đã xác minh đường dẫn menu trên UI.
 
 **Một file, nhiều test nối nhau.** Mỗi bước là một test, chạy theo thứ tự và chia sẻ `FLOW`. Lỗi ở bước nào thì báo cáo chỉ đúng bước đó; các bước sau bỏ qua kèm lý do.
