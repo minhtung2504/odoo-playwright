@@ -52,7 +52,7 @@ class Knowledge:
         return bool(self.business or self.tech)
 
     def source_line(self, root: Path) -> str:
-        files = [str(f.relative_to(root.parent)) for f in (self.business_file, self.tech_file) if f]
+        files = [f.relative_to(root.parent).as_posix() for f in (self.business_file, self.tech_file) if f]
         extra = ", ".join(f"{k} {v}" for k, v in self.meta.items() if k in ("cap_nhat", "do_tin_cay"))
         return "Tài liệu nền: " + "; ".join(files) + (f" ({extra})" if extra else "")
 

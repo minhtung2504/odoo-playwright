@@ -164,11 +164,15 @@ def _uses(code: str, name: str) -> bool:
 def render_header(suite: Suite) -> tuple[str, str]:
     """(docstring + launcher, declaration block + scaffold). Imports go between the two."""
     title = (suite.title + (f" ({suite.model})" if suite.model else "")).replace('"', "'")
+    # Paths go into a non-raw docstring: on Windows a backslash such as "\U" in "C:\Users"
+    # starts an escape sequence and the generated file no longer parses.
+    test_file = str(suite.test_file).replace("\\", "/")
+    source = (suite.source or "(không rõ)").replace("\\", "/")
     doc = [f'"""{title}: {len(suite.cases)} test case sinh từ khai báo của tester.', "",
-           f"Run it directly to watch it in Edge:  python {suite.test_file}",
+           f"Run it directly to watch it in Edge:  python {test_file}",
            "Each step shows a progress panel in the browser; screenshots and the Word guide go to",
            f"tests/{suite.suite}/results/.", "",
-           f"Nguồn khai báo: {suite.source or '(không rõ)'}. File này do odoo_playwright.ai_testgen sinh:",
+           f"Nguồn khai báo: {source}. File này do odoo_playwright.ai_testgen sinh:",
            "muốn đổi dữ liệu hoặc bước thì sửa file khai báo rồi chạy lại generator.",
            '"""', GENERATED_MARK]
     top = "\n".join(doc) + "\n" + LAUNCHER
