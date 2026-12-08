@@ -234,12 +234,26 @@ Việc cần làm tiếp (chưa làm ở đây, vì nằm ngoài phạm vi "ch�
 | Hóa đơn bán | `account.menu_action_move_out_invoice_type`, action 797 | "Draft Invoice (* 421155)" | Nút: **Trình Duyệt**, **Hủy Hóa Đơn**, Xem Hóa Đơn Điện Tử (Nháp), Update Analytic; smart button Job Cost Lines (0), Sale Orders (1) |
 | Hóa đơn mua (Vendor Bill) | `xb_purchase.menu_action_purchase_move_in_invoice_type`, action 2435 | — | Danh sách rỗng — hiện không có hóa đơn mua nào trong công ty 1 theo action này |
 
-**⚠ Mâu thuẫn chưa giải quyết, giữ nguyên cả hai, không tự chọn bên nào đúng:**
-- Mục 9.6 (dựa trên kiểm tra 2026-12-04 trên `integration.cc1.vn`) ghi: "PO và YCMH **không** bật WorkFollow ở công ty 1".
-- Quan sát mới ở bảng trên (2026-12-08, trên `hotfix.cc1.vn`): YCMH `EPR04416` **có** nút dạng quy trình duyệt (Hoàn Thành Cung Ứng, Tạo PO, Tạo Đề Nghị Tạm Ứng...), và hóa đơn bán có nút **"Trình Duyệt"** — đều là nút tiếng Việt kiểu WorkFollow, không phải nút chuẩn Draft/Confirm.
-- Có thể hai lần kiểm tra khác môi trường (`integration.cc1.vn` so với `hotfix.cc1.vn`) có cấu hình WorkFollow khác nhau, hoặc nhận định 2026-12-04 chưa chính xác. **Cần người vận hành xác nhận lại** trước khi chốt cách duyệt YCMH/hóa đơn cho công ty 1 trong thiết kế test (mục 7, điểm 3).
+**✅ Mâu thuẫn trên đã giải quyết (08/12/2026) — xem mục 9.8.** Kết luận: công ty 1 **có** bật WorkFollow trên YCMH (và có dấu hiệu tương tự trên hóa đơn bán). Mục 9.6 (2026-12-04, trên `integration.cc1.vn`) không còn đúng cho môi trường/account kiểm tra ở đây; có thể do khác môi trường hoặc nhận định trước đó chưa chính xác — không sửa lại mục 9.6, chỉ đánh dấu đã có kết luận mới hơn.
 
 **Còn thiếu, chưa làm:**
 - SO và PAKD: đã thử lại (double-click, đợi lâu hơn, reload khi danh sách rỗng) nhưng vẫn không mở được form bằng cách tự động hóa qua URL action trực tiếp — xem bảng trên. Người vận hành cần tự mở 1 bản ghi SO và 1 PAKD trên UI nếu cần biết nút của 2 chứng từ này.
 - Chưa thử các trạng thái khác (Draft, Confirm, Approve...) của từng chứng từ — bảng trên chỉ là bản ghi có sẵn đầu tiên trong mỗi danh sách, trạng thái bất kỳ.
 - Chưa đối chiếu lại mục 9.2 (các điểm V) theo dữ liệu công ty 1.
+
+### 9.8. Xác nhận công ty 1 có bật WorkFollow trên YCMH và hóa đơn (08/12/2026)
+
+**Cách làm:** cùng tài khoản test (chính người dùng, tự xác nhận vì đây là môi trường test), dùng bộ chuyển vai trò WorkFollow ở góc trên bên phải màn hình (nút hiện tên phòng/vai trò, cạnh tên công ty "CC1") — đây là widget `o_switch_profile_menu` của Odoo, mỗi lựa chọn ứng với một `data-profile-id`. Tài khoản có 5 vai trò khả dụng: `[Special] Quản trị viên` (938), `[XL] CV Cung Ứng` (3596), `[TM] CV Kinh Doanh` (3836), `[XL] Giám đốc CƯ` (4376), `[XL] TP CƯ & KDVT` (6212). Script Playwright đăng nhập 1 lần, lần lượt chuyển qua từng vai trò rồi mở lại `EPR04416` (YCMH) và danh sách hóa đơn bán, đọc nút — không bấm nút nghiệp vụ, không lưu.
+
+**Bằng chứng quyết định:** mở `EPR04416` ở vai trò `[Special] Quản trị viên`, khung chat (chatter) của bản ghi ghi rõ:
+> Lê Đức Minh Tùng (Xboss) — 17 hours ago
+> • Lập YCVT → CV Cung Ứng **(WorkFollow Stage)**
+> • Lập YCVT → CV Cung Ứng **(WorkFollow State)**
+
+Cùng với đó, thanh trạng thái phía trên form hiển thị đúng chuỗi bước **"Lập YCVT ›  CV Cung Ứng"**, và panel "Planned Activities" có 2 hoạt động "Workflow approval notification" / "[EPR04416] workflow needs your approval! Trình Duyệt". Đây là tên trường/nhãn do chính hệ thống Odoo ghi ra (không phải suy đoán từ tên nút tiếng Việt như lần quan sát trước) — xác nhận chắc chắn record này đang chạy qua module WorkFollow.
+
+Khi chuyển qua 4 vai trò còn lại, `EPR04416` vẫn hiện **cùng một bộ nút**: Hoàn Thành Cung Ứng, Hủy, Tạo PO, Tạo Xuất Kho, Tạo Đề Nghị Tạm Ứng, Update Line (tức các nút này không ẩn/hiện theo vai trò đang chọn — có thể vì tài khoản test có quyền cao ở mọi vai trò, hoặc các nút này không bị WorkFollow chặn theo stage mà hiện theo state của chứng từ).
+
+Hóa đơn bán: ở vai trò `[XL] CV Cung Ứng` và `[XL] Giám đốc CƯ`, danh sách "All Customer Invoices" (5876 bản ghi) có cột riêng tên **"WorkFlow"** với nhiều nhãn trạng thái khác nhau theo từng dòng (`Ghi Nhận ...`, `Đã Hủy`, `CV Kế Toán`, `Đã Ghi Sổ`...) — xác nhận hóa đơn bán ở công ty 1 cũng được theo dõi qua WorkFollow, dù bản ghi đầu tiên script mở thử (dòng có số hóa đơn trống, ngày 2029) không mở được form để đọc nút cụ thể. Ở vai trò `[TM] CV Kinh Doanh` và `[XL] TP CƯ & KDVT`, danh sách YCMH/hóa đơn hiện rỗng (có thể do domain lọc theo phòng/nhóm của vai trò đó).
+
+**Kết luận dùng cho thiết kế test (mục 7, điểm 3):** công ty 1 có WorkFollow thật trên YCMH (và khả năng cao trên hóa đơn bán); thiết kế test nên viết theo kịch bản có bước duyệt WorkFollow cho 2 chứng từ này, không theo giả định "không có WorkFollow" của mục 9.6.
