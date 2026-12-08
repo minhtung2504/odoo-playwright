@@ -211,7 +211,7 @@ Dữ kiện công ty 1 đã quan sát được trong lần kiểm tra read-only 
 - PO và YCMH **không** bật WorkFollow ở công ty 1 (khác công ty 7, nơi PO theo WF 52 và YCMH theo WF 31).
 - Công ty 7 (TRADING) vẫn giữ các quy trình "[Trading]" riêng ở mục 9.1–9.5; **không dùng công ty 7** cho test SCM trừ khi người dùng yêu cầu lại.
 
-Hệ quả cho việc đã làm ở mục 9.5: tài khoản test đã được thêm vào 7 vai trò WorkFollow của công ty 7 (335, 336, 181, 182, 332, 333, 449) để phục vụ phương án công ty 7 — phương án này không còn dùng. Việc có gỡ tài khoản khỏi 7 vai trò này hay không là một quyết định/việc riêng, **chưa thực hiện trong lần cập nhật tài liệu này**; xem lệnh gỡ ở mục 9.5.
+Hệ quả cho việc đã làm ở mục 9.5: tài khoản test đã được thêm vào 7 vai trò WorkFollow của công ty 7 (335, 336, 181, 182, 332, 333, 449) để phục vụ phương án công ty 7 — phương án này không còn dùng. **Quyết định 08/12/2026 (người dùng xác nhận): giữ nguyên, không gỡ** — vì công ty 1 cũng có WorkFollow thật (xem mục 9.8), tài khoản test có thể vẫn cần giữ các vai trò này để đối chiếu. Lệnh gỡ vẫn để sẵn ở mục 9.5 nếu sau này cần dùng lại.
 
 Việc cần làm tiếp (chưa làm ở đây, vì nằm ngoài phạm vi "chỉ cập nhật tài liệu"):
 - ~~Kiểm tra lại (read-only) các nút/workflow của công ty 1 trên môi trường hiện tại (`hotfix.cc1.vn`)~~ — **[ĐÃ LÀM MỘT PHẦN 08/12/2026]**, xem mục 9.7.
