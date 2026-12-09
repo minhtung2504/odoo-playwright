@@ -454,6 +454,24 @@ async def get_stage(ui: AsyncOdooUI) -> str:
     return (await current.inner_text()).strip()
 
 
+async def wait_for_stage(ui: AsyncOdooUI, expected: str, timeout_s: int = 20) -> str:
+    """Poll get_stage() cho tới khi khớp `expected` hoặc hết timeout.
+
+    Xác nhận qua thực nghiệm (2026-12-09): 1 lần chuyển stage WorkFollow tạo thêm 3 planned
+    activity (thông báo cho người duyệt tiếp theo) — nghiệp vụ phía server đã xong và chatter
+    đã ghi đúng dòng chuyển stage, nhưng statusbar phía client đôi khi cập nhật CHẬM hơn 500ms
+    (_settle() đang chờ cố định). Đọc 1 lần ngay sau _settle() có thể bắt phải stage CŨ dù
+    nghiệp vụ đã thật sự thành công — poll thêm vài giây thay vì tin ngay kết quả đầu tiên.
+    """
+    stage = await get_stage(ui)
+    for _ in range(timeout_s):
+        if stage == expected:
+            return stage
+        await ui.page.wait_for_timeout(1000)
+        stage = await get_stage(ui)
+    return stage
+
+
 # Widget đổi vai trò o_switch_profile_menu ở góc trên bên phải, cạnh tên công ty "CC1" — đã
 # chạy thật và xác nhận hoạt động đúng (ngày 08/12/2026).
 async def switch_role(ui: AsyncOdooUI, role_label: str) -> None:
@@ -500,6 +518,38 @@ async def attach_dummy_file(ui: AsyncOdooUI) -> None:
     file_input = ui.page.locator(".o-mail-Chatter input[type=file], .o_Chatter input[type=file]").first
     await file_input.set_input_files(str(file_path))
     await _settle(ui)
+
+
+async def wait_for_manual_attachment(
+    ui: AsyncOdooUI, model: str, res_id: int, timeout_s: int = 600,
+) -> int:
+    """Chờ NGƯỜI DÙNG tự đính kèm 1 file thật qua đúng hộp thoại "Attach files" của Odoo
+    (biểu tượng kẹp giấy trên Chatter), thay vì để script tự nhét 1 file giả qua
+    set_input_files (xem attach_dummy_file ở trên).
+
+    Lý do không tự bấm hộ: cửa sổ Brave đang CDP-connect đã bật chặn hộp thoại chọn file của
+    hệ điều hành cho MỌI click Playwright gửi tới trang này — nếu script tự bấm nút kẹp giấy,
+    hộp thoại chọn file thật sẽ KHÔNG hiện ra cho người dùng thấy (Playwright nuốt mất sự kiện
+    đó), người dùng sẽ không chọn được gì. Do cửa sổ này là trình duyệt thật của người dùng
+    (không headless), họ tự bấm bằng chuột thật của mình thì hộp thoại chọn file của hệ điều
+    hành hiện bình thường, không bị Playwright can thiệp. Script ở đây chỉ polling qua RPC để
+    biết khi nào người dùng đã đính xong, không tự động hoá bước chọn file.
+    """
+    baseline = (await rpc(ui, "ir.attachment", "search_count",
+                          [[["res_model", "=", model], ["res_id", "=", res_id]]]))
+    print(f"  >> Vui lòng tự đính kèm 1 file qua Chatter (biểu tượng kẹp giấy) trên cửa sổ "
+          f"trình duyệt đang mở — script sẽ tự phát hiện trong tối đa {timeout_s}s.")
+    for i in range(timeout_s):
+        count = (await rpc(ui, "ir.attachment", "search_count",
+                           [[["res_model", "=", model], ["res_id", "=", res_id]]]))
+        if count > baseline:
+            print(f"  >> Đã phát hiện {count - baseline} file mới đính kèm, tiếp tục.")
+            return count
+        if i and i % 30 == 0:
+            print(f"  >> Vẫn đang chờ bạn đính kèm file... ({i}/{timeout_s}s)")
+        await ui.page.wait_for_timeout(1000)
+    raise AssertionError(
+        f"Hết {timeout_s}s mà không phát hiện file đính kèm mới trên {model} id={res_id}.")
 
 
 # Tên field kỹ thuật thật trong popup "Analytic" (xác nhận qua DOM thật ngày 08/12/2026):
@@ -726,8 +776,9 @@ async def test_ycmh_01_dinh_kem_va_trinh_duyet(ui, guide) -> None:
     case = CASE_DATA["test_ycmh_01_dinh_kem_va_trinh_duyet"]
     need("PAKD-01", "ycmh_id")
     ycmh_id = FLOW["ycmh_id"]
-    assumption("V16", "YCMH bắt buộc có ≥1 file đính kèm trước khi Trình Duyệt; Odoo chỉ đếm "
-               "ir.attachment, không kiểm tra nội dung — test đính kèm 1 file PDF giả.")
+    assumption("V16", "YCMH bắt buộc có ≥1 file đính kèm trước khi Trình Duyệt; người dùng tự "
+               "đính kèm file thật qua Chatter, script chỉ dò (poll) qua RPC để biết khi nào "
+               "xong, không tự bấm hộ nút kẹp giấy.")
 
     await guide.step(ui, "Điền Responsible và Requisition Deadline",
                      "Mở YCMH vừa sinh. Điền \"Responsible\" (responsible_ids, field m2m thật "
@@ -741,9 +792,15 @@ async def test_ycmh_01_dinh_kem_va_trinh_duyet(ui, guide) -> None:
     await guide.shot(ui)
 
     await guide.step(ui, "Đính kèm file",
-                     "Đính kèm 1 file bất kỳ qua chatter — Odoo chỉ kiểm tra có file, không "
-                     "kiểm tra nội dung [Giả định V16].")
-    await attach_dummy_file(ui)
+                     "Tự đính kèm 1 file thật qua Chatter (biểu tượng kẹp giấy) trên cửa sổ "
+                     "trình duyệt đang mở — script không tự bấm hộ, chỉ dò qua RPC khi nào có "
+                     "file mới [Giả định V16].")
+    # Không dùng attach_dummy_file() (set_input_files thẳng vào input ẩn): người dùng yêu cầu
+    # được tự chọn file thật qua đúng hộp thoại "Attach files" của Odoo. Nếu để Playwright tự
+    # bấm nút kẹp giấy, hộp thoại chọn file của hệ điều hành sẽ bị chính Playwright chặn mất
+    # (CDP can thiệp file chooser cho mọi click nó gửi), người dùng sẽ không thấy gì để chọn —
+    # nên ở đây để NGƯỜI DÙNG tự bấm bằng chuột thật của họ trên cửa sổ Brave thật đang mở.
+    await wait_for_manual_attachment(ui, "material.purchase.requisition", ycmh_id)
     await guide.shot(ui)
 
     await guide.step(ui, "Bấm Trình Duyệt",
@@ -751,7 +808,10 @@ async def test_ycmh_01_dinh_kem_va_trinh_duyet(ui, guide) -> None:
                      "\"CV Cung Ứng\" (nhánh Thương Mại, 1 cấp duyệt).")
     await ui.click_button("Trình Duyệt")
     await _settle(ui)
-    stage = await get_stage(ui)
+    # Xác nhận thực nghiệm 2026-12-09: Trình Duyệt tạo thêm 3 planned activity cho người duyệt
+    # tiếp theo, có thể khiến statusbar cập nhật chậm hơn 500ms của _settle() — poll thay vì
+    # đọc 1 lần (xem wait_for_stage()).
+    stage = await wait_for_stage(ui, case["expected_stage"])
     await guide.shot(ui)
     assert stage == case["expected_stage"], (
         f"Sau Trình Duyệt, YCMH ở stage {stage!r}, mong đợi {case['expected_stage']!r} "
@@ -1008,7 +1068,9 @@ async def test_pakd_02_duyet(ui, guide) -> None:
     await _settle(ui)
     await guide.shot(ui)
 
-    stage = await get_stage(ui)
+    # Poll ngắn (5s) thay vì đọc 1 lần: tránh nhầm "cần đổi vai trò" chỉ vì statusbar chưa kịp
+    # render sau _settle() (xem wait_for_stage()); đây chỉ là nhánh rẽ, không phải assert cuối.
+    stage = await wait_for_stage(ui, case["expected_stage"], timeout_s=5)
     if stage != case["expected_stage"]:
         await guide.step(ui, "Đổi vai trò", f"Đổi vai trò sang {ROLE_GIAM_DOC_CU!r} để duyệt cấp cuối.")
         await switch_role(ui, ROLE_GIAM_DOC_CU)
@@ -1019,7 +1081,7 @@ async def test_pakd_02_duyet(ui, guide) -> None:
         await ui.click_button("Duyệt")
         await _settle(ui)
         await guide.shot(ui)
-        stage = await get_stage(ui)
+        stage = await wait_for_stage(ui, case["expected_stage"])
 
     assert stage == case["expected_stage"], (
         f"Sau khi duyệt, PAKD ở stage {stage!r}, mong đợi {case['expected_stage']!r}")

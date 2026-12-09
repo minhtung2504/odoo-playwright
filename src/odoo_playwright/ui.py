@@ -390,7 +390,14 @@ class OdooUI:
             cell = row.locator("[name='" + column + "']") if column else None
             if cell is None or not cell.count():
                 cell = row.locator(".o_field_many2one").first
-            cell.locator("input").first.fill(account)
+            input_ = cell.locator("input").first
+            # Odoo có thể đã tự điền sẵn 1 plan (vd suy ra từ kho/sản phẩm) đúng bằng giá trị
+            # cần chọn — gõ lại y hệt giá trị đang chọn có thể không mở lại dropdown (widget
+            # coi là không đổi), khiến chờ dropdown bên dưới bị timeout. Bỏ qua ô đã đúng sẵn.
+            current = (input_.input_value()).strip()
+            if current and account.lower() in current.lower():
+                continue
+            input_.fill(account)
             dropdown = self.page.locator(AUTOCOMPLETE_MENU).last
             dropdown.wait_for(state="visible", timeout=timeout)
             self._pick_record_option(dropdown, column or field_name, account, timeout)
