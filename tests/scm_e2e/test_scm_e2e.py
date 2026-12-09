@@ -87,7 +87,12 @@ from odoo_playwright.ui_async import AsyncOdooUI
 
 CUSTOMER = "CÔNG TY CỔ PHẦN CC1 - HOLDINGS"  # res.partner
 PRODUCT = "Thép thanh vằn D10 CB300-V"  # product.product [THEP000340]
-PROJECT = "CT Cao tốc Cần Thơ - Hậu Giang Gói thầu ITS 01"  # project.project
+PROJECT = "KINH DOANH VẬT TƯ - CÁC DA NGOÀI"  # project.project — xác nhận với người dùng
+# 2026-12-09: với luồng Thương Mại (business_type=trading), "Customer Contract Project" phải là
+# dự án NÀY (id 1673), vì đây là project.project DUY NHẤT được gắn (project_ids) vào
+# stock.picking.type "KDVT0000 - Nhập kho hàng hóa" (PO_DELIVER_TO) — dùng dự án công trình
+# (vd "CT Cao tốc Cần Thơ...") khiến domain của "Deliver To" trên PO loại hẳn KDVT0000 ra khỏi
+# danh sách chọn được, kéo theo nhập kho/xuất kho đi sai kho mỗi lần.
 JOURNAL = "KDVT - Hóa đơn bán hàng"  # account.journal, ô "Invoicing Journal" (journal_id) của SO
 CONTRACT_TYPE = "Hợp đồng mua bán vật liệu xây dựng"  # sale.order.type, ô "Type" (contract_type_id)
 PO_BILLING_JOURNAL = "Hóa đơn mua hàng - KDVT"  # account.journal trên PO, nếu trống phải tự điền
@@ -226,7 +231,7 @@ FLOWS = {
     "test_so_03_xuat_kho": [
         "Gõ tay Quantity", "Điền phân bổ phân tích xuất kho", "Chọn Lot/Serial Number",
         "Validate"],
-    "test_so_04_hoa_don_ban": ["Bấm Tạo Hóa Đơn (Xuất Kho)"],
+    "test_so_04_hoa_don_ban": ["Bấm Tạo Hóa Đơn (Xuất Kho)", "Chọn Transfers", "Create Invoices"],
 }
 
 # =====================================================================================
@@ -455,10 +460,24 @@ async def switch_role(ui: AsyncOdooUI, role_label: str) -> None:
     """Đổi vai trò WorkFollow đang hoạt động, cần cho các cấp duyệt chỉ định riêng vai trò."""
     toggle = ui.page.locator(".o_switch_profile_menu, [class*='switch_profile']").first
     await toggle.click(timeout=10000)
-    await ui.page.get_by_text(role_label, exact=True).first.click(timeout=10000)
+    # Chữ của role_label có thể trùng với 1 mục khác hẳn ngoài dropdown (vd. mục sidebar
+    # "Recents"/breadcrumb nào đó tình cờ cùng chữ) — get_by_text(exact=True).first trên cả
+    # trang có thể bấm nhầm mục đó thay vì dòng dropdown thật. Giới hạn đúng trong dropdown
+    # ([role=menu][data-menu=profile]) để chắc chắn bấm đúng dòng.
+    dropdown = ui.page.locator("[role='menu'][data-menu='profile'], .o-dropdown--menu").last
+    await dropdown.wait_for(state="visible", timeout=10000)
+    await dropdown.get_by_text(role_label, exact=True).first.click(timeout=10000)
     # Không dùng wait_for_load_state("networkidle"): Odoo giữ long-polling nền liên tục (bus
     # service), nên "networkidle" không bao giờ đạt được — dùng _settle (đã quen quirk này).
     await _settle(ui)
+    # get_by_text(exact=True) có thể khớp nhầm 1 chữ "XBOSS HELPDESK"/"[TM] CV Kinh Doanh"
+    # khác ở nơi nào đó trên trang (không phải dòng chọn thật trong dropdown đổi vai trò),
+    # khiến click "thành công" nhưng KHÔNG đổi vai trò thật — xác nhận lại bằng cách đọc
+    # chữ hiển thị trên chính nút toggle sau khi đổi.
+    current = " ".join((await toggle.inner_text()).split())
+    assert role_label in current, (
+        f"Đổi vai trò không thành công: bấm {role_label!r} nhưng widget vẫn hiển thị "
+        f"{current!r} — có thể get_by_text khớp nhầm phần tử khác, không phải dòng dropdown thật.")
 
 
 async def click_button_force(ui: AsyncOdooUI, label: str) -> None:
@@ -776,9 +795,19 @@ async def test_ycmh_02_tao_po(ui, guide) -> None:
     # thay vì chờ ẩn.
     await _settle(ui)
     await wizard.locator(".o_data_row").first.wait_for(state="visible", timeout=10000)
-    if await ui.page.locator(DIALOG).count() > 1:
+    # `wizard` là locator lười (re-resolve mỗi lần dùng): nếu dialog con "Select" còn sót lại
+    # trong DOM (cùng hiện tượng dialog "ma"), `.last` có thể trỏ nhầm sang dialog đó thay vì
+    # wizard chính "Request MPR Lines" — ép còn đúng 1 dialog trước khi bấm Request, thay vì
+    # chỉ Escape 1 lần nếu thấy >1.
+    for _ in range(5):
+        if await ui.page.locator(DIALOG).count() <= 1:
+            break
         await ui.page.keyboard.press("Escape")
         await _settle(ui)
+    assert await ui.page.locator(DIALOG).count() == 1, (
+        "Vẫn còn nhiều hơn 1 dialog sau khi chọn dòng MPR — không rõ dialog nào là wizard "
+        "\"Request MPR Lines\" thật.")
+    wizard = ui.page.locator(DIALOG).last
     await guide.shot(ui)
 
     await guide.step(ui, "Bấm Request",
@@ -790,6 +819,14 @@ async def test_ycmh_02_tao_po(ui, guide) -> None:
     if await confirm.count() and await confirm.is_visible():
         await confirm.get_by_role("button", name="Ok", exact=True).click()
         await _settle(ui)
+    # Bắt lỗi toast NGAY (Odoo báo validation bằng o_notification, tự biến mất sau vài giây —
+    # đợi 30s ở _wait_records bên dưới rồi mới đọc sẽ luôn thấy rỗng dù lỗi thật đã xảy ra).
+    error_toast = ui.page.locator(
+        ".o_notification.bg-danger:visible, .o_notification.border-danger:visible, "
+        ".o_error_dialog:visible")
+    if await error_toast.count():
+        toast_text = " ".join((await error_toast.first.inner_text()).split())
+        raise AssertionError(f"Odoo báo lỗi ngay sau khi bấm Request: {toast_text}")
     # Không đợi wizard ẩn hẳn: cùng hiện tượng dialog "ma" còn trong DOM dù PO đã sinh xong
     # (xác nhận lại bằng RPC bên dưới thay vì chờ UI).
     ycmh = (await rpc(ui, "material.purchase.requisition", "read", [[ycmh_id]],
@@ -815,13 +852,38 @@ async def test_po_01_duyet(ui, guide) -> None:
 
     await guide.step(ui, "Điền Billing Journal và Deliver To nếu thiếu",
                      f"Mở PO vừa sinh. Nếu \"Billing Journal\" trống, điền {PO_BILLING_JOURNAL!r}. "
-                     f"Luôn đặt lại \"Deliver To\" = {PO_DELIVER_TO!r} (mặc định của wizard Tạo PO "
-                     "trỏ sai sang kho CCDC theo dự án).")
+                     "\"Deliver To\" chỉ cho chọn kho đã gắn đúng dự án (Subcontractor Contract "
+                     "Project) của PO — tự dò qua RPC thay vì gõ tên cố định.")
     await open_record(ui, "purchase.order", po_id)
     journal_value = await ui.get_field_value("journal_id")
     if not journal_value.strip():
         await ui.fill_many2one("journal_id", PO_BILLING_JOURNAL)
-    await ui.fill_many2one("picking_type_id", PO_DELIVER_TO)
+    # "Deliver To" (picking_type_id) trên PO có business_type=trading nhưng gắn 1 dự án cụ thể
+    # dùng domain động của chính view: project_ids chứa đúng contract_project_id của PO, code
+    # incoming, cùng company — KHÔNG phải luôn luôn "KDVT0000 - Nhập kho hàng hóa" như giả định
+    # ban đầu (xác nhận qua get_views: domain="[('project_ids','in',[contract_project_id]),
+    # ('code','=','incoming'), ...]"). Gõ 1 tên cố định có lúc khớp (khi project đó được gắn
+    # vào đúng kho KDVT0000) có lúc không (ValueError "No existing ... options: ['No records']").
+    # Dò đúng bằng RPC theo domain thật, ưu tiên kho cùng warehouse với PO_DELIVER_TO cũ
+    # (KDVT0000, warehouse "TỔNG CÔNG TY XÂY DỰNG SỐ 1") để khớp với vị trí tồn kho mà SO-03
+    # (xuất kho) sẽ tìm lô hàng, thay vì 1 kho dự án riêng biệt khác (vd "GCTH.ITS - Nhập kho
+    # NVL", warehouse khác hẳn) có thể không có lô hàng vừa nhập.
+    po_fields = (await rpc(ui, "purchase.order", "read", [[po_id]],
+                           fields=["contract_project_id", "company_id", "picking_type_id"]))[0]
+    deliver_to_value = await ui.get_field_value("picking_type_id")
+    project_id = po_fields["contract_project_id"] and po_fields["contract_project_id"][0]
+    if project_id and PO_DELIVER_TO not in deliver_to_value:
+        kdvt = (await rpc(ui, "stock.picking.type", "search_read",
+                          [[["project_ids", "in", [project_id]], ["code", "=", "incoming"],
+                            ["name", "=", PO_DELIVER_TO]]], fields=["id", "name"]))
+        candidates = kdvt or await rpc(
+            ui, "stock.picking.type", "search_read",
+            [[["project_ids", "in", [project_id]], ["code", "=", "incoming"]]],
+            fields=["id", "name"], order="id", limit=1)
+        assert candidates, (
+            f"Không tìm thấy stock.picking.type (Deliver To) hợp lệ nào gắn dự án id={project_id} "
+            "với code='incoming' — PO không có kho nhập hợp lệ để chọn.")
+        await ui.fill_many2one("picking_type_id", candidates[0]["name"])
     await ui.click_save()
     await guide.shot(ui)
 
@@ -869,7 +931,7 @@ async def test_po_02_nhap_kho(ui, guide) -> None:
     assert picking["state"] == case["expected_state"], (
         f"Sau Validate, phiếu nhập ở state {picking['state']!r}, mong đợi "
         f"{case['expected_state']!r} (hộp thoại nếu có: {await _dialog_texts(ui)})")
-    FLOW["receipt_done"] = True
+    FLOW.update(receipt_done=True, receipt_name=picking["name"])
     print(f"  PO-02: {picking['name']} -> {picking['state']!r}")
 
 
@@ -890,17 +952,27 @@ async def test_po_03_hoa_don_mua(ui, guide) -> None:
 
     await guide.step(ui, "Chọn Transfers",
                      "Bắt buộc chọn phiếu nhập vừa Validate ở ô \"Transfers\".")
-    await ui.fill_many2one("transfer_ids", FLOW["ycmh_name"], within=wizard, search_more=True)
+    # Tên field thật là "picking_ids" (many2many_tags, nhãn hiển thị "Transfers"), không phải
+    # "transfer_ids" như suy đoán ban đầu — xác nhận qua DOM thật:
+    # <div name="picking_ids" class="o_field_widget o_field_many2many_tags">. Giá trị phải là
+    # tên phiếu nhập kho (vd "102/IN/260129844"), không phải tên YCMH.
+    await ui.fill_many2one("picking_ids", FLOW["receipt_name"], within=wizard, search_more=True)
     await guide.shot(ui)
 
     await guide.step(ui, "Create Invoices",
                      "Bấm \"Create Invoices\"; sinh 1 hóa đơn mua nháp, không vào sổ.")
     await wizard.get_by_role("button", name="Create Invoices", exact=True).click()
-    await wizard.wait_for(state="hidden", timeout=30000)
-    await _settle(ui)
-    bills = await rpc(ui, "account.move", "search_read",
-                      [[["invoice_origin", "=", FLOW["po_name"]], ["move_type", "=", "in_invoice"]]],
-                      fields=["id", "name", "state"], order="id desc", limit=1)
+    # Không chờ wizard ẩn hẳn: nghiệp vụ tạo hoá đơn thành công ngay cả khi 1 dialog KHÁC xuất
+    # hiện sau đó ("Odoo Client Error", không liên quan tới nghiệp vụ — client-side, trang đã
+    # điều hướng sang đúng Vendor Bill vừa tạo) — wizard.wait_for("hidden") lúc đó chờ nhầm
+    # ngay dialog lỗi này (vì wizard = DIALOG.last, nay trỏ sang dialog lỗi) và không bao giờ
+    # đạt, treo tới timeout dù hoá đơn đã tạo xong. Xác nhận bằng RPC, rồi dọn dialog còn sót.
+    bills = await _wait_records(ui, "account.move",
+                                [["invoice_origin", "=", FLOW["po_name"]], ["move_type", "=", "in_invoice"]],
+                                fields=["id", "name", "state"], timeout_s=30)
+    if await ui.page.locator(DIALOG).count():
+        await ui.page.keyboard.press("Escape")
+        await _settle(ui)
     assert bills, f"Không tìm thấy hóa đơn mua nào sinh từ PO {FLOW['po_name']!r}"
     await guide.shot(ui)
     assert bills[0]["state"] == case["expected_state"], (
@@ -1036,48 +1108,111 @@ async def test_so_03_xuat_kho(ui, guide) -> None:
 
     await guide.step(ui, "Chọn Lot/Serial Number",
                      "Sản phẩm theo dõi theo lô: mở \"Detailed Operations\", chọn lô có sẵn đã "
-                     "nhập kho ở bước PO-02.")
-    # fill_analytic_distribution có thể để lại popover/overlay còn trong DOM dù nghiệp vụ đã
-    # xong (cùng hiện tượng dialog "ma" đã gặp ở nơi khác) — overlay này có thể mang
-    # aria-hidden trên phần còn lại của trang, khiến get_by_role (dựa trên accessibility tree)
-    # không thấy nút dù nút vẫn hiển thị bằng mắt. Đóng hẳn trước khi tìm nút, và dùng locator
-    # CSS thường (không qua role) để không phụ thuộc accessibility tree.
-    if await ui.page.locator(".analytic_distribution_popup, .o_popover, .modal.show, .modal.d-block").count():
-        await ui.page.keyboard.press("Escape")
-    await _settle(ui)
-    detailed_ops = ui.page.locator("button:visible", has_text="Detailed Operations").first
-    await detailed_ops.wait_for(state="visible", timeout=30000)
-    await detailed_ops.click(force=True, timeout=30000)
-    await _settle(ui)
-    lot_cell = ui.page.locator(".o_data_row").first.locator("[name=lot_id], [name=lot_name]").first
-    await lot_cell.click()
-    option = ui.page.locator(".o-autocomplete--dropdown-item:visible, .dropdown-item:visible").first
-    await option.wait_for(state="visible", timeout=10000)
-    await option.click()
-    await _settle(ui)
-    # "Detailed Operations" là 1 dialog riêng: nút lưu (nếu có) nằm trong modal-footer của
-    # chính nó, không phải trong .o_control_panel của form chính (nơi ui.click_save() tìm) —
-    # click_save() sẽ không bao giờ thấy gì và treo tới timeout nếu dùng ở đây.
-    dialog = ui.page.locator(DIALOG).last
-    if await dialog.count() and await dialog.is_visible():
-        save_in_dialog = dialog.get_by_role(
-            "button", name=re.compile(r"^(Save|Lưu|Confirm|Xác nhận)$"), exact=True)
-        if await save_in_dialog.count():
-            await save_in_dialog.first.click()
-        else:
+                     "nhập kho ở bước PO-02 (bỏ qua nếu Odoo đã tự reserve sẵn 1 lô đủ số lượng).")
+    move = (await rpc(ui, "stock.move", "search_read",
+                      [[["picking_id", "=", delivery_id]]],
+                      fields=["product_id", "product_uom_qty"], limit=1))[0]
+    move_line = (await rpc(ui, "stock.move.line", "search_read",
+                           [[["picking_id", "=", delivery_id]]],
+                           fields=["location_id", "lot_id", "quantity"], limit=1))[0]
+    # Nếu "Check Availability" của Odoo đã tự reserve sẵn move_line này vào đúng 1 lô đủ số
+    # lượng (lot_id đã có, quantity khớp demand) thì KHÔNG cần mở "Detailed Operations" nữa —
+    # xác nhận qua RPC thật: 1 lô mới nhập ở PO-02 cùng run có thể TỰ bị move_line của CHÍNH nó
+    # giữ reserved_quantity bằng đúng quantity, khiến phép tính "khả dụng = quantity -
+    # reserved_quantity" (dò lô thủ công bên dưới) ra 0 một cách SAI — đó là phần tự-reserve
+    # của chính move_line này, không phải bị phiếu khác chiếm, nên không nên tính là "hết hàng".
+    already_has_lot = bool(move_line["lot_id"]) and move_line["quantity"] >= move["product_uom_qty"]
+    if not already_has_lot:
+        # fill_analytic_distribution có thể để lại popover/overlay còn trong DOM dù nghiệp vụ đã
+        # xong (cùng hiện tượng dialog "ma" đã gặp ở nơi khác) — overlay này có thể mang
+        # aria-hidden trên phần còn lại của trang, khiến get_by_role (dựa trên accessibility
+        # tree) không thấy nút dù nút vẫn hiển thị bằng mắt. Đóng hẳn trước khi tìm nút, và dùng
+        # locator CSS thường (không qua role) để không phụ thuộc accessibility tree.
+        if await ui.page.locator(
+                ".analytic_distribution_popup, .o_popover, .modal.show, .modal.d-block").count():
             await ui.page.keyboard.press("Escape")
+        await _settle(ui)
+        detailed_ops = ui.page.locator("button:visible", has_text="Detailed Operations").first
+        await detailed_ops.wait_for(state="visible", timeout=30000)
+        await detailed_ops.click(force=True, timeout=30000)
+        # "Detailed Operations" không mở dialog: nó điều hướng sang 1 view list riêng
+        # (model=stock.move.line, breadcrumb con "Detailed Operations") — xác nhận qua DOM
+        # thật, không phải .modal. Chờ đúng tín hiệu đó, không chờ dialog (sẽ không bao giờ có).
+        await ui.page.wait_for_function(
+            "() => /model=stock\\.move\\.line/.test(location.href)", timeout=15000)
+        await _settle(ui)
+        # Nhiều phiếu xuất kho cũ (từ các lần chạy/test trước) có thể vẫn đang giữ
+        # reserved_quantity trên cùng lô hàng mà chưa Validate xong — lô bị gợi ý đầu tiên trong
+        # dropdown có thể đã hết khả dụng (quantity - reserved_quantity < 0) dù vẫn hiện trong
+        # danh sách chọn. Dò qua stock.quant để chọn đúng lô CÒN ĐỦ số lượng khả dụng, không
+        # lấy đại lô đầu tiên gợi ý. Lấy ngưỡng từ product_uom_qty của chính move (đơn vị kho
+        # thật, Kg) thay vì suy đoán hệ số quy đổi từ bo_qty (đơn vị khai báo ở BO có thể khác,
+        # vd Tấn) — xác nhận qua RPC: move thật có product_uom_qty=10 (Kg), không phải 10.000
+        # như suy đoán ban đầu.
+        quants = await rpc(ui, "stock.quant", "search_read",
+                           [[["product_id", "=", move["product_id"][0]],
+                             ["location_id", "=", move_line["location_id"][0]],
+                             ["lot_id", "!=", False]]],
+                           fields=["lot_id", "quantity", "reserved_quantity"])
+        usable = [q for q in quants
+                  if (q["quantity"] - q["reserved_quantity"]) >= move["product_uom_qty"]]
+        lot_name = usable[0]["lot_id"][1] if usable else None
+        assert lot_name, (
+            f"Không có lô nào của sản phẩm còn đủ số lượng khả dụng (cần >= "
+            f"{move['product_uom_qty']} Kg) tại location id={move_line['location_id'][0]} — mọi "
+            "lô hiện có đều đã bị giữ reservation hết bởi các phiếu xuất kho khác chưa Validate.")
+
+        lot_cell = ui.page.locator(".o_data_row").first.locator("[name=lot_id], [name=lot_name]").first
+        await lot_cell.click()
+        # 1 click vào ô <td> chỉ chọn ô (aria-expanded vẫn "false"), KHÔNG mở dropdown — phải
+        # click đúng <input> bên trong mới mở (xác nhận qua DOM thật). Dropdown thật nằm trong
+        # chính widget của ô này (".o-autocomplete.dropdown"); tìm page-wide bằng
+        # ".dropdown-item" từng khớp nhầm menu app ở sidebar (class trùng "dropdown-item"), có
+        # lần khớp trúng "Discuss" và nhảy cả trang sang app đó — luôn giới hạn (scope) vào
+        # đúng widget.
+        lot_input = lot_cell.locator("input.o-autocomplete--input").first
+        await lot_input.click()
+        await lot_input.wait_for(state="visible", timeout=5000)
+        widget = lot_cell.locator(".o-autocomplete.dropdown").first
+        # Gõ đúng tên lô còn đủ số lượng để lọc dropdown về đúng 1 lựa chọn, thay vì lấy đại
+        # lô đầu tiên gợi ý (có thể là lô cũ đã hết khả dụng).
+        await lot_input.fill(lot_name)
+        await _settle(ui)
+        option = widget.locator(".o-autocomplete--dropdown-item:not(.o_m2o_dropdown_option)").first
+        await option.wait_for(state="visible", timeout=10000)
+        await option.click()
+        await _settle(ui)
+        # Quay lại form chính bằng breadcrumb (Odoo tự lưu dòng vừa sửa khi rời view qua
+        # breadcrumb) — KHÔNG dùng Escape (từng khiến cả trang nhảy sang app Discuss) và KHÔNG
+        # tải lại trang cứng (open_record làm page.goto, sẽ mất hẳn lựa chọn Lot chưa lưu).
+        # Class container thật là "breadcrumb" (Bootstrap chuẩn), không phải "o_breadcrumb" —
+        # xác nhận qua DOM thật: <ol class="breadcrumb ..."><li class="breadcrumb-item ...
+        # o_back_button"><a ...>102/OUT/26014741</a></li></ol>. Chỉ cần quay lại nếu thực sự đã
+        # mở "Detailed Operations" ở trên (already_has_lot=False) — nếu bỏ qua bước đó thì
+        # trang vẫn đang ở đúng form chính, không có breadcrumb nào để bấm.
+        breadcrumb_picking = ui.page.locator("li.o_back_button a, ol.breadcrumb a").first
+        await breadcrumb_picking.click()
+        await ui.page.wait_for_function(
+            "() => /model=stock\\.picking/.test(location.href)", timeout=15000)
         await _settle(ui)
     await guide.shot(ui)
 
     await guide.step(ui, "Validate", "Bấm \"Validate\" để hoàn tất xuất kho.")
-    await ui.click_button("Validate")
+    for _ in range(5):
+        if await ui.page.locator(DIALOG).count() == 0:
+            break
+        await ui.page.keyboard.press("Escape")
+        await _settle(ui)
+    validate_btn = ui.page.locator("button:visible", has_text="Validate").first
+    await validate_btn.wait_for(state="visible", timeout=30000)
+    await validate_btn.click(force=True, timeout=30000)
     await _settle(ui)
     picking = (await rpc(ui, "stock.picking", "read", [[delivery_id]], fields=["name", "state"]))[0]
     await guide.shot(ui)
     assert picking["state"] == case["expected_state"], (
         f"Sau Validate, phiếu xuất ở state {picking['state']!r}, mong đợi "
         f"{case['expected_state']!r} (hộp thoại nếu có: {await _dialog_texts(ui)})")
-    FLOW["delivery_done"] = True
+    FLOW.update(delivery_done=True, delivery_name=picking["name"])
     print(f"  SO-03: {picking['name']} -> {picking['state']!r}")
 
 
@@ -1092,16 +1227,37 @@ async def test_so_04_hoa_don_ban(ui, guide) -> None:
                "nhất trong toàn bộ chuỗi, cần người dùng xác nhận lại khi chạy lần đầu.")
 
     await guide.step(ui, "Bấm Tạo Hóa Đơn (Xuất Kho)",
-                     "Mở lại SO, bấm \"Tạo Hóa Đơn (Xuất Kho)\" để sinh hóa đơn bán nháp.")
+                     "Mở lại SO, bấm \"Tạo Hóa Đơn (Xuất Kho)\" để mở wizard "
+                     "\"Create Invoices from Transfers\" (giống hệt wizard của PO-03).")
     await open_record(ui, "sale.order", so_id)
     await ui.click_button("Tạo Hóa Đơn (Xuất Kho)")
-    await _settle(ui)
+    wizard = ui.page.locator(DIALOG).last
+    await wizard.wait_for(state="visible", timeout=15000)
     await guide.shot(ui)
 
-    invoices = await rpc(ui, "account.move", "search_read",
-                         [[["invoice_origin", "=", FLOW["so_name"]], ["move_type", "=", "out_invoice"]]],
-                         fields=["id", "name", "state"], order="id desc", limit=1)
+    await guide.step(ui, "Chọn Transfers",
+                     "Bắt buộc chọn phiếu xuất vừa Validate ở SO-03 ở ô \"Transfers\" "
+                     "(field thật \"picking_ids\", giống PO-03).")
+    # Xác nhận qua ảnh chụp lúc lỗi (2026-12-09): nút "Tạo Hóa Đơn (Xuất Kho)" KHÔNG tự sinh hóa
+    # đơn ngay — nó mở ra cùng 1 wizard "Create Invoices from Transfers" như PO-03, ô "Transfers"
+    # mặc định để trống và bắt buộc phải chọn phiếu xuất kho rồi bấm "Create Invoices" bên trong
+    # wizard mới thực sự sinh hóa đơn bán.
+    await ui.fill_many2one("picking_ids", FLOW["delivery_name"], within=wizard, search_more=True)
+    await guide.shot(ui)
+
+    await guide.step(ui, "Create Invoices",
+                     "Bấm \"Create Invoices\"; sinh 1 hóa đơn bán nháp, không vào sổ.")
+    await wizard.get_by_role("button", name="Create Invoices", exact=True).click()
+    # Không chờ wizard ẩn hẳn — cùng kiểu "ghost dialog" đã gặp ở PO-03 (dialog lỗi không liên
+    # quan xuất hiện sau khi nghiệp vụ đã thành công); xác nhận bằng RPC, dọn dialog còn sót.
+    invoices = await _wait_records(ui, "account.move",
+                                   [["invoice_origin", "=", FLOW["so_name"]], ["move_type", "=", "out_invoice"]],
+                                   fields=["id", "name", "state"], timeout_s=30)
+    if await ui.page.locator(DIALOG).count():
+        await ui.page.keyboard.press("Escape")
+        await _settle(ui)
     assert invoices, f"Không tìm thấy hóa đơn bán nào sinh từ SO {FLOW['so_name']!r}"
+    await guide.shot(ui)
     assert invoices[0]["state"] == case["expected_state"], (
         f"Hóa đơn bán ở state {invoices[0]['state']!r}, mong đợi {case['expected_state']!r}")
     FLOW["invoice_id"] = invoices[0]["id"]
@@ -1124,10 +1280,14 @@ async def test_so_04_hoa_don_ban(ui, guide) -> None:
 #     sát bằng mắt, chưa soi DOM).
 #   - Phân bổ phân tích dùng thẳng ui.fill_analytic_distribution() có sẵn trong thư viện, điền
 #     theo tên field x_plan<N>_id (N = id của account.analytic.plan, xác nhận qua DOM thật).
-#   - test_ycmh_02_tao_po/test_po_03_hoa_don_mua: tên field thật của wizard "Request MPR
-#     Lines" ("partner_ids"?) và "Create Invoices from Transfers" ("transfer_ids"?) là suy đoán
-#     theo quy ước đặt tên Odoo, CHƯA xác minh qua fields_get của 2 model wizard này.
-#   - test_so_04_hoa_don_ban: toàn bộ bước này chưa từng thao tác tay, rủi ro cao nhất.
+#   - test_ycmh_02_tao_po: tên field thật của wizard "Request MPR Lines" ("partner_ids"?) vẫn
+#     là suy đoán theo quy ước đặt tên Odoo, CHƯA xác minh qua fields_get của model wizard này.
+#   - test_po_03_hoa_don_mua: field "Transfers" trên wizard "Create Invoices from Transfers"
+#     ĐÃ xác minh qua DOM thật (2026-12-09) là "picking_ids" (many2many_tags), không phải
+#     "transfer_ids" như suy đoán ban đầu — chỗ cũ này từng gây timeout 30s khi fill.
+#   - test_so_04_hoa_don_ban: ĐÃ xác minh qua ảnh chụp lúc lỗi thật (2026-12-09) — nút "Tạo Hóa
+#     Đơn (Xuất Kho)" mở cùng 1 wizard "Create Invoices from Transfers" như PO-03 (ô "Transfers"
+#     = "picking_ids", để trống mặc định), không tự sinh hóa đơn ngay như giả định ban đầu.
 #
 # Dọn dữ liệu: file này không tự xoá BO/SO/PAKD/YCMH/PO/phiếu kho/hóa đơn sau khi chạy (khác
 # với mua_hang_rfq_*, vốn xoá qua register_purchase_orders/register_sale_orders cho khách/NCC
