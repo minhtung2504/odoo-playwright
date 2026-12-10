@@ -47,12 +47,9 @@ odoo-playwright/
 │       ├── vendor_invoice_parser.py      đọc PDF hóa đơn (pdfplumber)
 │       └── launcher.py                   cho phép `python tests/<flow>/test_<flow>.py` chạy trực tiếp
 ├── tests/
-│   ├── conftest.py                   CHỈ khai báo option --invoice/--stop-at-po/--pay, không có fixture
 │   ├── unit/, mcp_server/            test nhanh, không cần Odoo
-│   ├── smoke/, odoo17_functions/     test giao diện/chức năng chung Odoo 17
-│   ├── sale_order/, purchase_order/, scm_e2e/, mua_hang_rfq_den_thanh_toan/...
-│   │                                 mỗi thư mục = 1 luồng nghiệp vụ, file test_<flow>.py + results/
-│   └── po_from_vendor_invoice/       PDF hóa đơn → PO → nhập kho → hóa đơn mua
+│   └── sale_order/, scm_e2e/, example/...
+│                                     mỗi thư mục = 1 luồng nghiệp vụ, file test_<flow>.py + results/
 ├── menus/                            một file <app>.json cho mỗi app Odoo (đường dẫn menu)
 ├── docs/
 │   ├── odoo17-testing/                hướng dẫn và checklist bộ test Odoo 17
@@ -62,7 +59,7 @@ odoo-playwright/
 ├── scripts/
 │   ├── check_test.py                  kiểm 1 file test so với API thật của thư viện, KHÔNG cần Odoo
 │   ├── setup.sh                       tạo venv riêng cho test + cài đặt (macOS/Linux)
-│   └── run_odoo17_tests.sh            chạy theo nhóm: unit|smoke|functions|sale|purchase|po-invoice|live|all
+│   └── run_odoo17_tests.sh            chạy theo nhóm: unit|sale|scm|live|all
 ├── .env.example                      mẫu cấu hình kết nối Odoo (chép thành .env)
 ├── common.env                        giá trị mặc định dùng chung, commit được (không chứa mật khẩu)
 └── pyproject.toml, pytest.ini, CLAUDE.md, LICENSE
@@ -194,7 +191,7 @@ pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live
 Chạy theo nhóm bằng script (bash; ghi kết quả vào `tests/<flow>/results/`):
 
 ```bash
-./run_odoo17_tests.sh unit | smoke | functions | sale | purchase | po-invoice | live | all
+./run_odoo17_tests.sh unit | sale | scm | live | all
 ```
 
 Xem một test chạy có giao diện, trực tiếp (không qua `pytest`):
@@ -231,54 +228,6 @@ Lệnh này bắt được phần lớn lỗi máy móc **mà không cần Odoo 
 App menu dùng trong test phải có trong `menus/<app>.json` (danh sách app hiện có: xem thư mục `menus/`) — thiếu app thì thêm 1 file JSON mới, không gõ cứng đường dẫn menu trong code.
 
 Nếu dùng Claude Code, có sẵn skill hướng dẫn quy trình này đầy đủ hơn (thăm dò trên trình duyệt thật, viết file, kiểm, chạy) — xem `CLAUDE.md` ở gốc repo.
-
-## Tạo đơn mua hàng từ hóa đơn PDF của nhà cung cấp
-
-`tests/po_from_vendor_invoice/test_create_po_from_vendor_invoice.py` đọc hóa đơn PDF của nhà cung cấp và tự làm trên giao diện Odoo 17: tạo RFQ → xác nhận thành PO → nhập kho → tạo hóa đơn mua hàng (và thanh toán nếu muốn).
-
-### Chuẩn bị
-
-1. `pdfplumber` đã có sẵn khi cài `.[dev]` hoặc `.[testing]` (không còn extra `[pdf]` riêng).
-2. Cấu hình kết nối Odoo (xem mục trên) và dùng **database test**: PO, phiếu nhập kho, hóa đơn tạo ra sẽ được giữ lại.
-3. **Nhà cung cấp và sản phẩm trên hóa đơn phải có sẵn trong Odoo** — test không tự tạo dữ liệu gốc, thiếu thì test báo lỗi.
-
-### Yêu cầu với file PDF
-
-- PDF dạng text (xuất từ phần mềm hóa đơn điện tử), không đọc được PDF scan/ảnh chụp.
-- Có nhãn nhà cung cấp ("Đơn vị bán", "Người bán", "Seller", "Vendor"...).
-- Có bảng hàng hóa với cột tên hàng, số lượng, đơn giá; cột "Thành tiền"/"Thuế suất" không bắt buộc.
-
-Trước khi mở Odoo, test tự đối chiếu số lượng × đơn giá với thành tiền từng dòng, và tổng các dòng với cộng tiền hàng (cho phép lệch 1đ); không khớp thì dừng và báo tên file — thường cần bổ sung từ khóa vào `VENDOR_LABELS`/`COLUMN_KEYWORDS` trong `odoo_playwright/testing/vendor_invoice_parser.py`.
-
-### Chạy
-
-4 cách chỉ định hóa đơn, theo thứ tự ưu tiên:
-
-```bash
-# 1. --invoice: một file, một folder, hoặc lặp lại nhiều lần
-pytest tests/po_from_vendor_invoice --odoo-live --invoice "D:\HoaDon\thang10"
-
-# 2. Biến môi trường VENDOR_INVOICE_PATH (nhiều đường dẫn cách nhau bằng ';')
-VENDOR_INVOICE_PATH="a.pdf;D:\HoaDon\thang10" pytest tests/po_from_vendor_invoice --odoo-live
-
-# 3. Không truyền gì: test hỏi đường dẫn trên terminal
-
-# 4. Không trả lời ở bước 3: dùng các file *.pdf trong tests/po_from_vendor_invoice/data/
-```
-
-| Tùy chọn | Ý nghĩa |
-|----------|---------|
-| `--stop-at-po` | Dừng sau khi xác nhận PO, không nhập kho, không tạo hóa đơn |
-| `--pay` | Thanh toán toàn bộ hóa đơn mua hàng sau khi vào sổ |
-| `-s` | Hiện log chi tiết từng bước |
-
-Khi folder có nhiều hóa đơn: các hóa đơn **cùng nhà cung cấp** (tên giống hệt, chỉ bỏ qua khác hoa/thường và khoảng trắng) gộp vào **1 PO**; trong 1 PO, xử lý theo **ngày hóa đơn, cũ nhất trước**; mỗi hóa đơn PDF ứng với 1 lần nhập kho (phần còn lại chuyển backorder) + 1 hóa đơn mua hàng vào sổ. Mỗi bước kiểm trạng thái thật qua JSON-RPC trước khi làm, nên chạy lại trên cùng PO sẽ tiếp tục từ chỗ dừng thay vì tạo trùng.
-
-### Khi test lỗi
-
-- Chạy với `-s` để xem log trạng thái tại thời điểm lỗi.
-- Ảnh chụp lúc lỗi lưu trong `tests/po_from_vendor_invoice/results/`.
-- Lỗi thường gặp: thiếu nhà cung cấp/sản phẩm trong Odoo; tên trên PDF không khớp tên trong Odoo; PDF có bố cục/nhãn lạ; Odoo từ chối lưu vì còn trường bắt buộc trống.
 
 ## Dùng thư viện trực tiếp (ngoài pytest)
 

@@ -34,12 +34,10 @@ pytest tests/unit tests/mcp_server         # fast checks, no Odoo
 pytest tests/sale_order --odoo-live        # one live flow
 pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live -vvs -x   # one live test
 python tests/sale_order/test_sale_order.py # watch one file run, using the separate ODOO_TEST_VENV environment
-./run_odoo17_tests.sh unit | smoke | functions | sale | purchase | po-invoice | live | all
+./run_odoo17_tests.sh unit | sale | scm | live | all
 ```
 
 Live tests create and delete data. Point `.env` at a test database, never production.
-
-Invoice test options: `--invoice <pdf or folder>` (repeatable), `--stop-at-po`, `--pay`.
 
 Check code:
 
@@ -70,7 +68,7 @@ App menus live in `menus/<name>.json`. To add an app, add a file.
 
 **Selectors.** `selectors.py` has one dict per Odoo version, used through `self.selectors.get(...)`. Unknown versions fall back to 17. It also holds shared selectors and the rule for matching autocomplete options. Add selectors there instead of writing CSS in methods.
 
-**Pytest plugin.** `testing/plugin.py` provides the fixtures, not `tests/conftest.py`, which only adds the invoice options.
+**Pytest plugin.** `testing/plugin.py` provides the fixtures, not a `tests/conftest.py` (there is none).
 - A test that uses `odoo_ui`, `async_odoo_ui` or `odoo_page` becomes an `integration` test automatically.
 - `odoo_ui` and `async_odoo_ui` log in, then stop if the database or user differs from the settings.
 - `odoo_data` (`OdooData` in `testing/support.py`) creates and reads records, and cleans up afterwards. Record names must include `odoo_data.token` (`PWTEST-...`) or they are not cleaned up.
