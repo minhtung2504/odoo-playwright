@@ -1,129 +1,160 @@
 # Odoo Playwright
 
-Bộ công cụ điều khiển giao diện Odoo bằng [Playwright](https://playwright.dev/python/), dùng để viết test tự động (E2E) cho Odoo 16, 17, 18 và 19.
+Bộ công cụ điều khiển giao diện Odoo bằng [Playwright](https://playwright.dev/python/), dùng để viết test tự động hoá (E2E) cho Odoo 16, 17, 18 và 19. Hướng dẫn này tập trung vào Odoo 17 (phiên bản được dùng và kiểm chứng nhiều nhất trong repo).
 
-Repo gồm 3 phần:
+Repo gồm 4 phần:
 
-1. **Thư viện `odoo_playwright`**: các lớp `OdooUI`, `FormView`, `ListView`, `KanbanView`, `OdooPage`. Mỗi lớp có bản sync và async, dùng selector riêng cho từng phiên bản Odoo.
-2. **Bộ test** trong `tests/`. Bộ chính kiểm tra giao diện Odoo 17. Ngoài ra có các test nghiệp vụ, nổi bật là **tạo PO từ hóa đơn PDF của nhà cung cấp → nhập kho → tạo hóa đơn mua hàng**.
-3. **MCP server** (`odoo-playwright-mcp`) để coding agent (Claude Code…) tự sinh và chạy test.
+1. **Thư viện `odoo_playwright`** (`src/odoo_playwright/`): các lớp `OdooUI`, `FormView`, `ListView`, `KanbanView`, `OdooPage` để thao tác giao diện Odoo — mỗi lớp có bản sync và async.
+2. **Plugin pytest** (`src/odoo_playwright/testing/`): cấp sẵn các fixture (`odoo_ui`, `async_odoo_ui`, `odoo_data`...), đăng nhập, dọn dữ liệu, bảng tiến trình và xuất file Word hướng dẫn khi test chạy có giao diện.
+3. **Bộ test nghiệp vụ** trong `tests/`: mỗi luồng nghiệp vụ Odoo 17 (bán hàng, mua hàng, SCM...) là một thư mục riêng.
+4. **MCP server** (`odoo-playwright-mcp`) và bộ sinh test bằng AI (`odoo_playwright.ai_testgen`), để coding agent tự viết và chạy test.
 
 ## Mục lục
 
 - [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+- [Yêu cầu hệ thống](#yêu-cầu-hệ-thống)
 - [Cài đặt](#cài-đặt)
 - [Cấu hình kết nối Odoo](#cấu-hình-kết-nối-odoo)
 - [Chạy test](#chạy-test)
-- [Tạo đơn mua hàng từ hóa đơn PDF](#tạo-đơn-mua-hàng-từ-hóa-đơn-pdf-của-nhà-cung-cấp)
-- [Dùng thư viện](#dùng-thư-viện)
-- [API Reference](#api-reference)
+- [Viết test mới cho một luồng nghiệp vụ](#viết-test-mới-cho-một-luồng-nghiệp-vụ)
+- [Tạo đơn mua hàng từ hóa đơn PDF của nhà cung cấp](#tạo-đơn-mua-hàng-từ-hóa-đơn-pdf-của-nhà-cung-cấp)
+- [Dùng thư viện trực tiếp (ngoài pytest)](#dùng-thư-viện-trực-tiếp-ngoài-pytest)
 - [MCP server cho coding agent](#mcp-server-cho-coding-agent)
 - [Phát triển](#phát-triển)
-- [Lưu ý](#lưu-ý)
+- [Lưu ý / vấn đề đã biết](#lưu-ý--vấn-đề-đã-biết)
 
 ## Cấu trúc thư mục
 
 ```
 odoo-playwright/
-├── src/odoo_playwright/          ← thư viện
-│   ├── ui.py / ui_async.py           OdooUI / AsyncOdooUI: đối tượng gốc
+├── src/odoo_playwright/
+│   ├── ui.py / ui_async.py           OdooUI / AsyncOdooUI: đối tượng gốc thao tác giao diện
 │   ├── views.py / views_async.py     FormView, ListView, KanbanView (+ bản Async)
 │   ├── page.py / page_async.py       OdooPage, OdooSubMenu (+ bản Async)
 │   ├── wait.py                       WaitHelper / AsyncWaitHelper
-│   ├── selectors.py                  selector theo phiên bản Odoo 16–19
-│   ├── testcase.py                   OdooTestCase, AsyncOdooTestCase, OdooConfig
-│   └── mcp_server.py                 MCP server
+│   ├── selectors.py                  selector theo từng phiên bản Odoo 16–19
+│   ├── configuration.py              Settings: đọc .env / common.env, không module nào khác đọc os.environ
+│   ├── authentication.py             phiên đăng nhập dùng lại (storage_state, trình duyệt CDP dùng chung)
+│   ├── menus.py                      đọc menus/*.json
+│   ├── mcp_server.py                 MCP server
+│   ├── ai_testgen/                   bộ sinh test bằng AI cục bộ (Ollama)
+│   └── testing/                      PLUGIN PYTEST — mọi fixture nằm ở đây, không phải tests/conftest.py
+│       ├── plugin.py                     fixture: odoo_ui, async_odoo_ui, odoo_data, odoo_config...
+│       ├── guide.py                      GuideBook/GuideSpec: bảng tiến trình + file Word hướng dẫn
+│       ├── support.py                    OdooData, add_order_line, displayed_amounts...
+│       ├── master_data.py                đọc dữ liệu có sẵn qua XML-RPC (chỉ đọc)
+│       ├── po_completion.py              xác nhận PO, nhập kho, tạo hóa đơn, thanh toán
+│       ├── vendor_invoice_parser.py      đọc PDF hóa đơn (pdfplumber)
+│       └── launcher.py                   cho phép `python tests/<flow>/test_<flow>.py` chạy trực tiếp
 ├── tests/
-│   ├── conftest.py                   fixture đăng nhập, tùy chọn --invoice / --pay / --stop-at-po
-│   ├── test_verify_odoo17_functions.py   bộ test giao diện Odoo 17 (theo class)
-│   ├── test_create_po_from_vendor_invoice.py   PDF hóa đơn → PO → nhập kho → hóa đơn
-│   ├── vendor_invoice_parser.py      đọc PDF hóa đơn (pdfplumber)
-│   ├── po_completion.py              xác nhận PO, nhập kho, tạo hóa đơn, thanh toán
-│   ├── test_create_partner.py, test_sale_order.py   test kịch bản
-│   ├── test_mcp_server.py            test MCP server (không cần Odoo)
-│   ├── data/vendor_invoices/         folder PDF hóa đơn mặc định
-│   └── example/                      ví dụ sync và async
+│   ├── conftest.py                   CHỈ khai báo option --invoice/--stop-at-po/--pay, không có fixture
+│   ├── unit/, mcp_server/            test nhanh, không cần Odoo
+│   ├── smoke/, odoo17_functions/     test giao diện/chức năng chung Odoo 17
+│   ├── sale_order/, purchase_order/, scm_e2e/, mua_hang_rfq_den_thanh_toan/...
+│   │                                 mỗi thư mục = 1 luồng nghiệp vụ, file test_<flow>.py + results/
+│   └── po_from_vendor_invoice/       PDF hóa đơn → PO → nhập kho → hóa đơn mua
+├── menus/                            một file <app>.json cho mỗi app Odoo (đường dẫn menu)
 ├── docs/
-│   ├── scm/                          nghiệp vụ cung ứng: quy trình, test case, OCR hóa đơn
-│   └── odoo17-testing/               hướng dẫn và checklist bộ test Odoo 17
-├── scripts/                          run_odoo17_tests.sh, test_runner.py
-├── skills/                           playwright-mcp.skill (không thuộc package)
-├── screenshots/                      ảnh chụp khi test lỗi (gitignored)
+│   ├── odoo17-testing/                hướng dẫn và checklist bộ test Odoo 17
+│   ├── scm/                            nghiệp vụ cung ứng: quy trình, test case
+│   ├── xb-knowledge/                   tài liệu nghiệp vụ Xboss (đọc qua SKILL.md, không load cả thư mục)
+│   └── ai-testgen.md                   hướng dẫn bộ sinh test bằng AI
+├── scripts/
+│   ├── check_test.py                  kiểm 1 file test so với API thật của thư viện, KHÔNG cần Odoo
+│   ├── setup.sh                       tạo venv riêng cho test + cài đặt (macOS/Linux)
+│   └── run_odoo17_tests.sh            chạy theo nhóm: unit|smoke|functions|sale|purchase|po-invoice|live|all
 ├── .env.example                      mẫu cấu hình kết nối Odoo (chép thành .env)
-└── pyproject.toml, pytest.ini, CLAUDE.md, LICENSE, MANIFEST.in
+├── common.env                        giá trị mặc định dùng chung, commit được (không chứa mật khẩu)
+└── pyproject.toml, pytest.ini, CLAUDE.md, LICENSE
 ```
 
-## Cài đặt
+## Yêu cầu hệ thống
 
-Yêu cầu Python ≥ 3.9. Cài từ source ở chế độ editable:
+- Python ≥ 3.9 (khuyến nghị 3.12).
+- Một Odoo 17 đang chạy mà bạn có tài khoản đăng nhập — **luôn trỏ vào database test, không bao giờ production**, vì các test tạo (và có khi xóa) dữ liệu thật.
+- Git.
+
+## Cài đặt
 
 ```bash
 git clone <repo-url> odoo-playwright
 cd odoo-playwright
 python -m venv .venv
-# Windows: .venv\Scripts\activate      Linux/macOS: source .venv/bin/activate
+# Windows:        .venv\Scripts\activate
+# Linux/macOS:    source .venv/bin/activate
 
-pip install -e ".[dev]"          # thư viện + pytest, ruff, mypy
-pip install -e ".[pdf]"          # thêm pdfplumber (test tạo PO từ hóa đơn PDF)
-pip install -e ".[mcp]"          # thêm MCP server (tùy chọn)
+pip install -e ".[dev]"      # thư viện + pytest, ruff, mypy, pdfplumber, python-docx, openpyxl
 playwright install chromium
 ```
 
-Có thể cài một lần: `pip install -e ".[dev,pdf,mcp]"`.
+Thêm tuỳ chọn, nếu cần:
+
+```bash
+pip install -e ".[mcp]"      # MCP server (odoo-playwright-mcp) cho coding agent
+```
+
+Có extra `testing` tương đương `dev` nhưng không kèm `ruff`/`mypy` (dùng khi chỉ cần chạy test, không sửa thư viện): `pip install -e ".[testing]"`.
+
+**Mỗi khi `pyproject.toml` đổi (thêm dependency mới), chạy lại `pip install -e ".[dev]"`** — fixture của plugin pytest chỉ nạp đúng khi gói được cài lại, nếu không sẽ gặp lỗi `fixture not found` hoặc `No module named 'dotenv'`.
+
+### Cách khác: dùng venv riêng cho test (khuyến nghị nếu máy có nhiều dự án Python)
+
+```bash
+./scripts/setup.sh      # macOS/Linux: tạo venv ở $TMPDIR/xboss-odoo-playwright-py312, cài xong, tạo .env
+```
+
+Venv này được `python tests/<flow>/test_<flow>.py` (chạy trực tiếp 1 file test để xem có giao diện) tự tìm và dùng lại, qua biến `ODOO_TEST_VENV` trong `.env`. Trên Windows chưa có script tương ứng — làm tay theo các bước ở mục "Cài đặt" phía trên.
 
 ### Lỗi `pytest is not recognized` trên Windows
 
-PowerShell báo `The term 'pytest' is not recognized...` khi `.venv` chưa được kích hoạt trong cửa sổ đang dùng. Có hai cách:
+PowerShell báo `The term 'pytest' is not recognized...` khi `.venv` chưa được kích hoạt trong cửa sổ đang dùng:
 
 ```powershell
 # Cách 1: gọi thẳng Python của .venv, không cần kích hoạt
-.\.venv\Scripts\python.exe -m pytest tests/test_create_po_from_vendor_invoice.py -vvs --invoice "C:\path\hoa-don.pdf"
+.\.venv\Scripts\python.exe -m pytest tests/sale_order --odoo-live -vs
 
-# Cách 2: kích hoạt .venv (làm lại mỗi khi mở cửa sổ PowerShell mới), sau đó gõ pytest bình thường
+# Cách 2: kích hoạt .venv (làm lại mỗi khi mở cửa sổ PowerShell mới)
 .\.venv\Scripts\Activate.ps1
-pytest tests/test_create_po_from_vendor_invoice.py -vvs --invoice "C:\path\hoa-don.pdf"
+pytest tests/sale_order --odoo-live -vs
 ```
 
-Nếu `Activate.ps1` báo *"running scripts is disabled on this system"*, chạy lệnh sau một lần rồi kích hoạt lại:
+Nếu `Activate.ps1` báo *"running scripts is disabled on this system"*, chạy 1 lần rồi kích hoạt lại:
 
 ```powershell
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 ```
 
-Biến đặt bằng `$env:...` chỉ có hiệu lực trong cửa sổ PowerShell hiện tại. Để khỏi khai báo lại mỗi lần, hãy dùng file `.env` ([xem bên dưới](#cấu-hình-kết-nối-odoo)).
-
 ## Cấu hình kết nối Odoo
 
-Mọi test UI cần **một Odoo đang chạy**. Thông tin kết nối được đọc từ biến môi trường.
+Mọi thiết lập đi qua `Settings` (`src/odoo_playwright/configuration.py`); không module nào khác đọc `os.environ` trực tiếp. Thứ tự ưu tiên, cao nhất trước:
 
-### Cách khuyên dùng: file `.env` (khai báo một lần)
+1. Biến môi trường của shell (`$env:...`, `export ...`)
+2. File `.env` ở gốc repo (riêng tư, đã nằm trong `.gitignore` — **không commit**)
+3. File `common.env` (dữ liệu test dùng chung, commit được — **không chứa mật khẩu**)
+4. Giá trị mặc định trong `Settings`
 
-Chép file mẫu rồi điền thông tin:
+### Bước đầu tiên: tạo `.env`
 
-```powershell
-Copy-Item .env.example .env      # PowerShell
-# cp .env.example .env           # bash
-notepad .env
+```bash
+cp .env.example .env      # bash
+Copy-Item .env.example .env   # PowerShell
 ```
 
+Mở `.env` và điền tối thiểu khối kết nối:
+
 ```ini
-ODOO_URL=https://integration.cc1.vn
+ODOO_URL=https://your-odoo.example.com
 ODOO_USER=ten-dang-nhap
 ODOO_PASSWORD=mat-khau
 ODOO_DB=ten-database
 ODOO_VERSION=17
-HEADLESS=false
 ```
 
-Mỗi lần chạy, `pytest` tự đọc file `.env` ở thư mục gốc repo (code nằm trong `tests/conftest.py`).
+Bốn biến `ODOO_URL`/`ODOO_USER`/`ODOO_PASSWORD`/`ODOO_DB` là **bắt buộc** để chạy `--odoo-live` (xem mục tiếp theo); mọi biến khác đã có giá trị mặc định hợp lý, chỉ khai khi muốn đổi.
 
-- File `.env` đã nằm trong `.gitignore`, nên mật khẩu không bị commit. **Đừng** ghi mật khẩu vào `.env.example`.
-- Biến đã đặt trong shell (`$env:`, `setx`, `export`) **được ưu tiên** hơn `.env`. Ví dụ, muốn chạy tạm trên database khác thì đặt `$env:ODOO_DB="db-khac"` cho cửa sổ đó.
-- Cú pháp file: mỗi dòng `TEN=gia-tri`, không cần dấu ngoặc kép (nếu có thì được bỏ đi). Dòng bắt đầu bằng `#` là ghi chú.
-- `.env` chỉ được đọc khi chạy qua `pytest`. Các lệnh không qua pytest vẫn cần biến môi trường của shell, ví dụ `scripts/run_odoo17_tests.sh` kiểm tra biến trước khi gọi pytest, hay script tự viết dùng `OdooConfig.from_env()`.
+Lưu ý khi sửa `.env`/`common.env`: mỗi dòng `TEN=gia-tri`; đặt ghi chú trên dòng riêng (`KEY=   # ghi chú` sẽ biến ghi chú thành một phần giá trị).
 
-### Các biến
-
+### Các biến hay dùng
 
 | Biến | Mặc định | Ý nghĩa |
 |------|----------|---------|
@@ -132,150 +163,124 @@ Mỗi lần chạy, `pytest` tự đọc file `.env` ở thư mục gốc repo (
 | `ODOO_PASSWORD` | `admin` | Mật khẩu |
 | `ODOO_DB` | `test` | Tên database |
 | `ODOO_VERSION` | `17` | Phiên bản Odoo (chọn bộ selector) |
-| `HEADLESS` | `true` | `false` để xem trình duyệt thao tác |
-| `SLOW_MO` | `0` | Làm chậm mỗi thao tác (ms), ví dụ `500` |
-| `VENDOR_INVOICE_PATH` | (trống) | Đường dẫn PDF hóa đơn cho test tạo PO |
+| `HEADLESS` | `true` | Đặt `false` để xem trình duyệt thao tác (bắt buộc nếu tài khoản có TOTP/2FA, xem bên dưới) |
+| `SLOW_MO` | (trống = 0) | Làm chậm mỗi thao tác (ms), ví dụ `500`, để dễ quan sát |
+| `ODOO_VIEWPORT` | (trống = auto) | Kích thước cửa sổ: trống, `screen`, hoặc `WIDTHxHEIGHT` |
+| `ODOO_TIMEOUT_MS` | `30000` | Timeout mặc định cho mỗi thao tác Playwright |
+| `ODOO_MENUS_DIR` | `menus` | Thư mục chứa các file `<app>.json` khai báo đường dẫn menu |
+| `VENDOR_INVOICE_PATH` | (trống) | Đường dẫn PDF hóa đơn cho test tạo PO từ hóa đơn (xem mục riêng bên dưới) |
 
-Đặt tạm cho cửa sổ terminal hiện tại, thay cho `.env` hoặc để ghi đè giá trị trong `.env`:
+Danh sách đầy đủ (gồm cả biến điều khiển bảng tiến trình khi chạy có giao diện: `TEST_STEP_PANEL`, `TEST_STEP_PAUSE_MS`...) nằm sẵn trong `.env.example`, kèm chú thích.
 
-```powershell
-# PowerShell
-$env:ODOO_URL="https://your-odoo"; $env:ODOO_USER="admin"; $env:ODOO_PASSWORD="..."
-$env:ODOO_DB="test"; $env:ODOO_VERSION="17"; $env:HEADLESS="false"
-```
+### Tài khoản có TOTP / 2FA
 
-```bash
-# bash
-export ODOO_URL=https://your-odoo ODOO_USER=admin ODOO_PASSWORD=... ODOO_DB=test ODOO_VERSION=17 HEADLESS=false
-```
+`login()` tự phát hiện khi Odoo chuyển sang trang `/totp` và **chờ người dùng tự gõ mã 6 số** trong cửa sổ trình duyệt (tối đa 120 giây mỗi lần thử, tối đa 5 lần) — thư viện không bao giờ tự đọc hay nhập mã OTP thay bạn. Điều kiện bắt buộc: `HEADLESS=false`, để bạn nhìn thấy và gõ được vào ô mã.
+
+### Dùng lại một trình duyệt thật đã đăng nhập sẵn (nâng cao, tuỳ chọn)
+
+Thư viện có cơ chế kết nối qua CDP vào một trình duyệt đang chạy sẵn (`ODOO_CDP_ENDPOINT`, mặc định `http://127.0.0.1:9223`) hoặc tái dùng phiên đăng nhập đã lưu (`ODOO_STORAGE_STATE`), để khỏi phải đăng nhập/nhập OTP lại mỗi lần chạy test. Cơ chế này cần một bước thiết lập ban đầu (mở trình duyệt ở chế độ debug, đăng nhập tay một lần) mà script hỗ trợ cho bước đó (`scripts/auth_setup.py`, được nhắc tới trong thông báo lỗi của `authentication.py`) **hiện chưa có trong repo** — nếu nhóm bạn chưa có quy trình riêng cho việc này, bỏ qua 2 biến trên và dùng cách đăng nhập thường (mục trên) là đủ.
 
 ## Chạy test
 
 ```bash
-pytest                                              # toàn bộ tests/
-pytest -m "not integration"                         # chỉ test không cần Odoo
-pytest tests/test_verify_odoo17_functions.py        # bộ test giao diện Odoo 17
-pytest tests/test_verify_odoo17_functions.py::TestAsyncOdooUI_FormActions                  # một class
-pytest tests/test_verify_odoo17_functions.py::TestAsyncOdooUI_FormActions::test_click_save # một test
-pytest -vvs -x                                      # log chi tiết, dừng ở lỗi đầu tiên
+pytest                                   # toàn bộ test KHÔNG cần Odoo (test cần Odoo tự bị loại, không báo lỗi)
+pytest tests/unit tests/mcp_server       # test nhanh nhất, không cần Odoo
+pytest tests/sale_order --odoo-live      # 1 luồng nghiệp vụ, cần Odoo thật
+pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live -vvs -x   # 1 test, dừng ở lỗi đầu
 ```
 
-Chạy theo nhóm bằng script (cả hai đều hardcode các nhóm test Odoo 17):
+Điểm quan trọng: **test cần Odoo chỉ chạy khi có cờ `--odoo-live`**; không truyền cờ này, `pytest` chạy xong vẫn báo "passed", các test đó chỉ bị loại ra êm chứ không fail — đây là hành vi cố ý (`pytest_collection_modifyitems` trong `plugin.py`), không phải lỗi.
+
+Chạy theo nhóm bằng script (bash; ghi kết quả vào `tests/<flow>/results/`):
 
 ```bash
-python scripts/test_runner.py list                  # liệt kê nhóm
-python scripts/test_runner.py all                   # chạy tất cả, có báo cáo test_report.json
-python scripts/test_runner.py Navigation            # một nhóm
-./scripts/run_odoo17_tests.sh quick | forms | list | modals | all   # chỉ chạy được trên bash
+./run_odoo17_tests.sh unit | smoke | functions | sale | purchase | po-invoice | live | all
 ```
 
-Trên terminal Windows, nếu `test_runner.py` lỗi `UnicodeEncodeError` khi in emoji, đặt `PYTHONIOENCODING=utf-8` trước khi chạy.
+Xem một test chạy có giao diện, trực tiếp (không qua `pytest`):
 
-Marker đăng ký trong `pytest.ini`: `integration`, `slow`, `smoke`, `async`, `fix_needed`. Repo dùng `--strict-markers`, nên marker mới phải được khai báo ở đó trước khi dùng.
+```bash
+python tests/sale_order/test_sale_order.py
+```
 
-Chi tiết về bộ test Odoo 17 nằm trong [`docs/odoo17-testing/`](docs/odoo17-testing/), bắt đầu từ `README_TEST_SUITE.md`.
+Cách này tự tìm venv test (biến `ODOO_TEST_VENV` trong `.env`, xem `scripts/setup.sh`) và hiện bảng tiến trình từng bước trên trình duyệt, cùng ảnh chụp + file Word hướng dẫn ghi vào `tests/sale_order/results/`.
+
+Trên Windows, nếu gặp `UnicodeEncodeError` khi script in ký tự có dấu, đặt `PYTHONIOENCODING=utf-8` trước khi chạy.
+
+Marker đăng ký trong `pytest.ini` (file này **luôn thắng** `[tool.pytest.ini_options]` trong `pyproject.toml`, nên marker mới phải khai ở `pytest.ini`): `integration`, `slow`, `smoke`, `permissions`, `fix_needed`, `case(code)`, `assumption(code)`.
+
+Chi tiết về bộ test giao diện Odoo 17 chung nằm trong [`docs/odoo17-testing/`](docs/odoo17-testing/).
+
+## Viết test mới cho một luồng nghiệp vụ
+
+Mỗi luồng nghiệp vụ là một file `tests/<flow>/test_<flow>.py`, theo khuôn của `tests/sale_order/test_sale_order.py` (file mẫu tốt nhất để đọc trước):
+
+- Khối **`KHAI BÁO DỮ LIỆU TEST`** ở đầu file là phần duy nhất một tester (không rành Python) cần sửa: master data, số liệu từng trường hợp, tiêu đề các bước.
+- `GuideSpec`/`GuideBook` (`odoo_playwright.testing.guide`) hiện bảng tiến trình khi chạy có giao diện và ghi ra file Word hướng dẫn nghiệp vụ — tiêu đề trong `FLOWS` phải khớp từng chữ với các lệnh gọi `guide.step(...)`.
+- `odoo_playwright.testing.master_data` đọc dữ liệu có sẵn qua XML-RPC (chỉ đọc, không tạo).
+- `odoo_playwright.testing.support` có sẵn `OdooData` (fixture `odoo_data`: tạo/dọn dữ liệu test, tên bản ghi phải chứa `odoo_data.token`, dạng `PWTEST-...`, để được tự dọn) cùng các hàm tiện ích (`add_order_line`, `displayed_amounts`...).
+
+Trước khi chạy `pytest --odoo-live` thật, luôn kiểm file bằng:
+
+```bash
+python scripts/check_test.py tests/<flow>/test_<flow>.py
+```
+
+Lệnh này bắt được phần lớn lỗi máy móc **mà không cần Odoo đang chạy**: fixture không tồn tại, gọi sai tên/sai số đối số của thư viện thật, thiếu `await`, menu không khai trong `menus/*.json`, khoá `CASE_DATA`/`CASES`/`FLOWS` lệch nhau... Phải ra "0 lỗi" rồi mới chạy `pytest --odoo-live`.
+
+App menu dùng trong test phải có trong `menus/<app>.json` (danh sách app hiện có: xem thư mục `menus/`) — thiếu app thì thêm 1 file JSON mới, không gõ cứng đường dẫn menu trong code.
+
+Nếu dùng Claude Code, có sẵn skill hướng dẫn quy trình này đầy đủ hơn (thăm dò trên trình duyệt thật, viết file, kiểm, chạy) — xem `CLAUDE.md` ở gốc repo.
 
 ## Tạo đơn mua hàng từ hóa đơn PDF của nhà cung cấp
 
-Test `tests/test_create_po_from_vendor_invoice.py` đọc hóa đơn PDF của nhà cung cấp và tự làm trên giao diện Odoo 17: tạo RFQ → xác nhận thành PO → nhập kho → tạo hóa đơn mua hàng (và thanh toán nếu muốn).
+`tests/po_from_vendor_invoice/test_create_po_from_vendor_invoice.py` đọc hóa đơn PDF của nhà cung cấp và tự làm trên giao diện Odoo 17: tạo RFQ → xác nhận thành PO → nhập kho → tạo hóa đơn mua hàng (và thanh toán nếu muốn).
 
 ### Chuẩn bị
 
-1. Cài `pdfplumber`: `pip install -e ".[pdf]"`.
-2. Đặt biến môi trường kết nối Odoo ([xem trên](#cấu-hình-kết-nối-odoo)).
-3. **Nhà cung cấp và sản phẩm trên hóa đơn phải có sẵn trong Odoo.** Test không tạo dữ liệu gốc. Thiếu nhà cung cấp hoặc sản phẩm thì test báo lỗi.
-4. Dùng **database test**: các PO, phiếu nhập kho và hóa đơn tạo ra sẽ được giữ lại trong database.
+1. `pdfplumber` đã có sẵn khi cài `.[dev]` hoặc `.[testing]` (không còn extra `[pdf]` riêng).
+2. Cấu hình kết nối Odoo (xem mục trên) và dùng **database test**: PO, phiếu nhập kho, hóa đơn tạo ra sẽ được giữ lại.
+3. **Nhà cung cấp và sản phẩm trên hóa đơn phải có sẵn trong Odoo** — test không tự tạo dữ liệu gốc, thiếu thì test báo lỗi.
 
 ### Yêu cầu với file PDF
 
-- Phải là PDF dạng text (xuất từ phần mềm hóa đơn điện tử). Test không đọc được PDF scan hay chụp ảnh.
-- Có nhãn nhà cung cấp, ví dụ "Đơn vị bán", "Người bán", "Seller" hoặc "Vendor".
-- Có bảng hàng hóa với cột tên hàng, số lượng và đơn giá ("Tên hàng", "Số lượng", "Đơn giá"…). Cột "Thành tiền" và "Thuế suất" là không bắt buộc.
-- Nên có số hóa đơn, ký hiệu, ngày ("Ngày 12 tháng 10 năm 2026" hoặc "12/10/2026"), thuế suất, cộng tiền hàng và tổng cộng.
+- PDF dạng text (xuất từ phần mềm hóa đơn điện tử), không đọc được PDF scan/ảnh chụp.
+- Có nhãn nhà cung cấp ("Đơn vị bán", "Người bán", "Seller", "Vendor"...).
+- Có bảng hàng hóa với cột tên hàng, số lượng, đơn giá; cột "Thành tiền"/"Thuế suất" không bắt buộc.
 
-Trước khi mở Odoo, test kiểm tra PDF đã được đọc đủ: số lượng × đơn giá phải bằng thành tiền của từng dòng, và tổng các dòng phải bằng cộng tiền hàng (cho phép lệch 1đ). Nếu không khớp, test dừng và báo tên file. Khi đó thường phải bổ sung từ khóa trong `VENDOR_LABELS` hoặc `COLUMN_KEYWORDS` ở `tests/vendor_invoice_parser.py`.
+Trước khi mở Odoo, test tự đối chiếu số lượng × đơn giá với thành tiền từng dòng, và tổng các dòng với cộng tiền hàng (cho phép lệch 1đ); không khớp thì dừng và báo tên file — thường cần bổ sung từ khóa vào `VENDOR_LABELS`/`COLUMN_KEYWORDS` trong `odoo_playwright/testing/vendor_invoice_parser.py`.
 
 ### Chạy
 
-Có 4 cách chỉ định hóa đơn, theo thứ tự ưu tiên:
+4 cách chỉ định hóa đơn, theo thứ tự ưu tiên:
 
 ```bash
-# 1. Tham số --invoice: một file, một folder, hoặc lặp lại nhiều lần
-pytest tests/test_create_po_from_vendor_invoice.py --invoice "D:\HoaDon\thang10"
-pytest tests/test_create_po_from_vendor_invoice.py --invoice a.pdf --invoice b.pdf
+# 1. --invoice: một file, một folder, hoặc lặp lại nhiều lần
+pytest tests/po_from_vendor_invoice --odoo-live --invoice "D:\HoaDon\thang10"
 
 # 2. Biến môi trường VENDOR_INVOICE_PATH (nhiều đường dẫn cách nhau bằng ';')
-VENDOR_INVOICE_PATH="a.pdf;D:\HoaDon\thang10" pytest tests/test_create_po_from_vendor_invoice.py
+VENDOR_INVOICE_PATH="a.pdf;D:\HoaDon\thang10" pytest tests/po_from_vendor_invoice --odoo-live
 
-# 3. Không truyền gì: test hỏi đường dẫn trên terminal (dán được đường dẫn có dấu ngoặc kép
-#    từ "Copy as path" của Windows; để trống rồi Enter để hủy)
-pytest tests/test_create_po_from_vendor_invoice.py
+# 3. Không truyền gì: test hỏi đường dẫn trên terminal
 
-# 4. Không trả lời ở bước 3: test dùng các file *.pdf trong tests/data/vendor_invoices/
+# 4. Không trả lời ở bước 3: dùng các file *.pdf trong tests/po_from_vendor_invoice/data/
 ```
 
 | Tùy chọn | Ý nghĩa |
 |----------|---------|
 | `--stop-at-po` | Dừng sau khi xác nhận PO, không nhập kho, không tạo hóa đơn |
 | `--pay` | Thanh toán toàn bộ hóa đơn mua hàng sau khi vào sổ |
-| `-s` | Hiện log chi tiết từng bước (PO, phiếu nhập kho, hóa đơn) |
+| `-s` | Hiện log chi tiết từng bước |
 
-Ví dụ: `pytest tests/test_create_po_from_vendor_invoice.py --invoice "D:\HoaDon" --pay -s`
-
-### Cách test xử lý một folder nhiều hóa đơn
-
-1. **Gom theo nhà cung cấp:** các hóa đơn cùng nhà cung cấp vào **1 PO**, nhà cung cấp khác thì tạo PO riêng. Tên nhà cung cấp phải giống hệt nhau giữa các PDF (chỉ bỏ qua khác biệt hoa/thường và khoảng trắng). Nếu tên viết khác đi, các hóa đơn sẽ bị tách thành nhiều PO.
-2. **Sắp xếp:** trong mỗi PO, hóa đơn được xử lý theo **ngày hóa đơn, cũ nhất trước**, vì Odoo không cho tạo hóa đơn có ngày trước ngày nhập kho. Hóa đơn không đọc được ngày xếp cuối.
-3. **Nhập kho và tạo hóa đơn theo từng PDF:** với mỗi hóa đơn PDF:
-   - nhập kho đúng số lượng của hóa đơn đó, ngày nhập kho bằng ngày hóa đơn; phần còn lại chuyển sang đơn hàng chờ (backorder) cho các hóa đơn sau;
-   - tạo hóa đơn mua hàng **chỉ từ phiếu nhập kho vừa tạo**, mang số hóa đơn, ký hiệu và ngày của PDF đó.
-4. **Đối chiếu:** mỗi hóa đơn trên Odoo phải ở trạng thái đã vào sổ, với tiền trước thuế và tổng tiền khớp PDF tương ứng.
-
-Folder chỉ có 1 hóa đơn thì test nhập kho toàn bộ rồi tạo 1 hóa đơn.
-
-```
-Folder: A1.pdf, A2.pdf (nhà cung cấp A), B.pdf (nhà cung cấp B)
-
-PO A: dòng của A1 + A2 → Nhập kho 1 + Hóa đơn A1 → Nhập kho 2 (backorder) + Hóa đơn A2
-PO B: dòng của B       → Nhập kho + Hóa đơn B
-```
-
-Mỗi bước trong `tests/po_completion.py` đều kiểm tra trạng thái thật của PO qua JSON-RPC trước khi làm, và bỏ qua phần đã xong. Vì vậy nếu chạy lại trên cùng một PO, test sẽ làm tiếp từ chỗ dừng thay vì tạo thêm phiếu nhập kho hay hóa đơn.
+Khi folder có nhiều hóa đơn: các hóa đơn **cùng nhà cung cấp** (tên giống hệt, chỉ bỏ qua khác hoa/thường và khoảng trắng) gộp vào **1 PO**; trong 1 PO, xử lý theo **ngày hóa đơn, cũ nhất trước**; mỗi hóa đơn PDF ứng với 1 lần nhập kho (phần còn lại chuyển backorder) + 1 hóa đơn mua hàng vào sổ. Mỗi bước kiểm trạng thái thật qua JSON-RPC trước khi làm, nên chạy lại trên cùng PO sẽ tiếp tục từ chỗ dừng thay vì tạo trùng.
 
 ### Khi test lỗi
 
-- Log in ra trạng thái trang tại thời điểm lỗi (chạy với `-s` để xem).
-- Ảnh chụp màn hình được lưu trong thư mục `screenshots/`.
-- Lỗi thường gặp:
-  - thiếu nhà cung cấp hoặc sản phẩm trong Odoo;
-  - tên trên PDF không khớp tên trong Odoo;
-  - PDF có bố cục hoặc nhãn lạ, nên không đọc được dòng hàng;
-  - Odoo từ chối lưu vì còn trường bắt buộc trống.
+- Chạy với `-s` để xem log trạng thái tại thời điểm lỗi.
+- Ảnh chụp lúc lỗi lưu trong `tests/po_from_vendor_invoice/results/`.
+- Lỗi thường gặp: thiếu nhà cung cấp/sản phẩm trong Odoo; tên trên PDF không khớp tên trong Odoo; PDF có bố cục/nhãn lạ; Odoo từ chối lưu vì còn trường bắt buộc trống.
 
-## Dùng thư viện
-
-### Sync
-
-```python
-from playwright.sync_api import sync_playwright
-from odoo_playwright import OdooUI
-
-with sync_playwright() as p:
-    browser = p.chromium.launch(headless=False)
-    page = browser.new_page()
-
-    ui = OdooUI(page, base_url="http://localhost:8069", version=17)
-    ui.login("admin", "admin", "mydb")
-
-    ui.go_to_app("Contacts")
-    ui.click_create()
-    ui.fill_field("name", "My New Partner")
-    ui.click_save()
-
-    browser.close()
-```
-
-### Async
+## Dùng thư viện trực tiếp (ngoài pytest)
 
 ```python
 from playwright.async_api import async_playwright
@@ -297,130 +302,48 @@ async def main():
         await browser.close()
 ```
 
-### Với pytest
-
-`tests/conftest.py` có sẵn các fixture. Fixture `odoo_ui` / `async_odoo_ui` đã đăng nhập trước khi test chạy.
-
-| Fixture | Mô tả |
-|---------|-------|
-| `odoo_ui` | `OdooUI` (sync) đã đăng nhập |
-| `async_odoo_ui` | `AsyncOdooUI` đã đăng nhập (pytest-asyncio, `asyncio_mode = auto`) |
-| `odoo_config` | `OdooConfig` đọc từ biến môi trường |
-| `odoo_page` | `OdooPage` từ `odoo_ui` |
-| `page`, `context`, `browser` | Đối tượng Playwright (browser dùng chung cả session) |
-| `screenshot_on_failure` | Tự chụp màn hình khi test lỗi |
-
-```python
-async def test_create_partner(async_odoo_ui):
-    await async_odoo_ui.go_to_app("Contacts")
-    await async_odoo_ui.click_create()
-    await async_odoo_ui.fill_field("name", "Test Partner")
-    await async_odoo_ui.click_save()
-
-    notification = await async_odoo_ui.wait_for_notification()
-    assert notification is None or notification["type"] == "success"
-```
-
-Có thể dùng class `OdooTestCase` / `AsyncOdooTestCase` (`odoo_playwright.testcase`) thay cho fixture. Ví dụ dùng fixture có trong `tests/example/` (`test_odoo_basic.py` cho sync, `test_odoo_async.py` cho async).
+Bản sync tương đương: `from odoo_playwright.ui import OdooUI`, cùng tên phương thức, không `await`.
 
 ### Page object và view
 
 ```python
-from odoo_playwright import OdooPage
-from odoo_playwright.views import FormView, KanbanView, ListView
+from odoo_playwright.page_async import AsyncOdooPage
+from odoo_playwright.views_async import AsyncFormView, AsyncListView, AsyncKanbanView
 
-# Trang ứng dụng + menu. Dùng OdooPage(ui, ...), không dùng ui.page(...): xem phần Lưu ý
-OdooPage(ui, "Sales").navigate().menu("Orders", "Quotations")
+# Dùng OdooPage(ui, ...), KHÔNG dùng ui.page(...) — xem mục "Lưu ý" bên dưới
+await AsyncOdooPage(ui, "Sales").navigate()
 
-# List view
-list_view = ListView(ui, "res.partner")
-list_view.search("My Partner")
-form = list_view.click_row_by_value("name", "My Partner")   # trả về FormView
-rows = list_view.get_values(["name", "email"])
-list_view.select_rows_by_value("name", "Test Partner")
-list_view.delete_selected()
-list_view.pager_next()
-info = list_view.get_pager_info()                            # {'from', 'to', 'total'}
+form = AsyncFormView(ui, "res.partner")
+await form.create(name="John Doe", email="john@example.com")
+await form.save()
 
-# Form view
-form = FormView(ui, "res.partner")
-form.create(name="John Doe", email="john@example.com")
-form.go_to_tab("Sales & Purchase")
-form.add_one2many_item("child_ids")
-form.upload_file("image_1920", "/path/to/image.png")
-form.save()
+list_view = AsyncListView(ui, "res.partner")
+await list_view.search("My Partner")
 
-# Kanban view
-kanban = KanbanView(ui, "project.task")
-kanban.get_card_count()
-kanban.open_card(0)
-kanban.quick_create(column_name="To Do", name="New Task")
-kanban.move_card_to_column("My Task", "In Progress")
+kanban = AsyncKanbanView(ui, "project.task")
+await kanban.open_card(0)
 ```
 
-Bản async có tên giống hệt: `AsyncFormView`, `AsyncListView`, `AsyncKanbanView` trong `odoo_playwright.views_async`, và `AsyncOdooPage` trong `odoo_playwright.page_async`.
+Bản sync cùng tên không có tiền tố `Async`: `OdooPage`, `FormView`, `ListView`, `KanbanView`.
 
 ### Chờ Odoo xử lý xong
 
-Odoo dùng AJAX và render bất đồng bộ, nên cần chờ trước khi đọc kết quả. `ui.wait` là `WaitHelper` (bản async là `AsyncWaitHelper`):
+Odoo dùng AJAX và render bất đồng bộ, nên luôn chờ trước khi đọc kết quả. `ui.wait` là `WaitHelper`/`AsyncWaitHelper`:
 
 ```python
-ui.wait.for_loading()        # chờ hết lớp phủ loading
-ui.wait.for_ajax()           # chờ hết request AJAX
-ui.wait.for_odoo_ready()     # chờ framework JS của Odoo sẵn sàng
-ui.wait.for_all()            # tất cả các bước trên
-ui.wait.for_selector(css)    # chờ phần tử xuất hiện (for_selector_hidden: chờ biến mất)
-ui.wait.for_text(text)       # chờ một đoạn chữ xuất hiện
-ui.wait.for_url(pattern)     # chờ URL khớp mẫu
-
-with ui.expect_ajax():       # context manager: chờ AJAX do thao tác bên trong gây ra
-    ui.click_button("action_confirm")
+await ui.wait.for_loading()       # chờ hết lớp phủ loading
+await ui.wait.for_ajax()          # chờ hết request AJAX
+await ui.wait.for_odoo_ready()    # chờ framework JS của Odoo sẵn sàng
+await ui.wait.for_all()           # cả 3 bước trên
 ```
 
 ### Selector theo phiên bản
 
-`selectors.py` có một dict cho mỗi phiên bản (`SELECTORS_V16` … `SELECTORS_V19`). Phiên bản không có trong danh sách sẽ dùng bộ V17. Hãy lấy selector qua key thay vì viết CSS cứng trong code:
-
-```python
-from odoo_playwright.selectors import OdooSelectors, get_selectors
-
-selectors = get_selectors(17)
-selectors.get(OdooSelectors.BUTTON_SAVE)
-selectors.get(OdooSelectors.LIST_ROW)
-# Trong OdooUI: self.selectors.get(...)
-```
-
-## API Reference
-
-### OdooUI / AsyncOdooUI
-
-| Nhóm | Phương thức |
-|------|-------------|
-| Điều hướng | `login(user, password, db)`, `logout()`, `navigate(path)`, `go_to_app(name)`, `go_to_menu(*path)`, `switch_view(type)`, `get_current_model()`, `get_current_view_type()`, `wait_for_url_contains(text)` |
-| Nút form | `click_create()`, `click_save()`, `click_edit()`, `click_discard()`, `click_delete(confirm)`, `click_action(name)`, `click_button(name, by_aria_label)` |
-| Trường | `get_field(name)`, `get_field_value(name)`, `fill_field(name, value)`, `fill_many2one(name, value)`, `clear_field(name)`, `go_to_tab(name)` |
-| Tìm kiếm | `search(query, clear_previous)`, `clear_search()`, `filter_by(name)`, `group_by(field)` |
-| List | `get_list_rows()`, `get_list_row_count()`, `get_list_values(columns)`, `click_list_row(i)`, `click_list_row_by_value(col, val)`, `select_list_rows(col, val)`, `select_all_rows()` |
-| Phân trang | `pager_next()`, `pager_previous()`, `pager_first()`, `pager_last()`, `get_pager_info()` |
-| Kanban | `get_kanban_cards()`, `get_kanban_card_count()`, `open_kanban_card(i)` |
-| Dialog & thông báo | `is_modal_open()`, `close_modal(save)`, `confirm_dialog()`, `cancel_dialog()`, `get_notification()`, `wait_for_notification(timeout)`, `dismiss_notification()` |
-| Tiện ích | `take_screenshot(path)`, `expect_ajax()`, `execute_js(script)`, `get_odoo_version()`, `install_module(name, upgrade)`, `view(model, type)` |
-
-### FormView
-
-`create(**fields)`, `fill(**fields)`, `edit()`, `save()`, `discard()`, `delete(confirm)`, `go_to_tab(name)`, `get_status()`, `set_status(name)`, `is_readonly()`, `is_dirty()`, `add_one2many_item(field)`, `remove_one2many_item(field, i)`, `get_one2many_values(field, columns)`, `upload_file(field, path)`, `clear_file(field)`, `open_translations(field)`
-
-### ListView
-
-`create(**fields)`, `get_row_count()`, `get_rows()`, `get_values(columns)`, `click_row(i)`, `click_row_by_value(col, val)`, `select_row(i)`, `select_rows_by_value(col, val)`, `select_all()`, `delete_selected()`, `pager_next()`, `pager_previous()`, `get_pager_info()`, `search(...)`, `filter_by(...)`, `group_by(...)`, `is_empty()`, `sort_by(column)`
-
-### KanbanView
-
-`create(**fields)`, `get_card_count()`, `get_cards()`, `open_card(i)`, `get_column_count()`, `get_column_cards(name)`, `move_card_to_column(card, column)`, `quick_create(column_name, **fields)`, `search(...)`, `filter_by(...)`, `group_by(...)`
+`selectors.py` có một dict cho mỗi phiên bản Odoo. Phiên bản không có trong danh sách dùng bộ V17. Lấy selector qua `self.selectors.get(...)` thay vì viết CSS cứng trong code.
 
 ## MCP server cho coding agent
 
-MCP server chạy cục bộ qua stdio, để agent vừa sửa tính năng Odoo có thể sinh và chạy ngay test hồi quy Playwright. Hãy chạy lệnh từ thư mục repo nơi test sẽ được tạo:
+Chạy cục bộ qua stdio, để agent (Claude Code...) tự sinh và chạy test hồi quy Playwright. Chạy lệnh từ thư mục repo nơi test sẽ được tạo:
 
 ```bash
 pip install -e ".[mcp]"
@@ -428,7 +351,7 @@ playwright install chromium
 odoo-playwright-mcp
 ```
 
-Ví dụ cấu hình MCP client:
+Cấu hình MCP client, ví dụ:
 
 ```json
 {
@@ -448,39 +371,33 @@ Ví dụ cấu hình MCP client:
 }
 ```
 
-| Tool | Chức năng |
-|------|-----------|
-| `get_test_config` | Hiện cấu hình môi trường test Odoo cần có |
-| `create_test_template` | Sinh khung test pytest dùng fixture `odoo_ui` |
-| `write_test` | Ghi file test; chỉ cho phép `tests/**/test_*.py` trong thư mục hiện tại |
-| `run_tests` | Chạy pytest không qua shell và trả về exit code cùng output. Chỉ nhận biến môi trường nằm trong danh sách cho phép (`ALLOWED_ENV_KEYS`) |
+`write_test` chỉ được ghi vào `tests/**/test_*.py`; `run_tests` chỉ nhận biến môi trường nằm trong danh sách cho phép (`ALLOWED_ENV_KEYS`), không chạy qua shell.
+
+Ngoài ra còn có bộ sinh test bằng AI cục bộ (Ollama), độc lập với MCP — xem `docs/ai-testgen.md`:
+
+```bash
+python -m odoo_playwright.ai_testgen draft --from <brief.md> --suite <name>   # viết testcases/<name>.md
+python -m odoo_playwright.ai_testgen build testcases/<name>.md                # sinh, chạy, tự sửa, lặp lại
+```
 
 ## Phát triển
 
 ```bash
-ruff check .        # lint (line-length 100, rules E,F,I,N,W,UP)
+ruff check .        # lint (line-length 100, rules E,F,I,N,W,UP; bỏ qua E501)
 mypy src            # kiểm tra kiểu (Python 3.9)
-pytest -m "not integration"   # test nhanh, không cần Odoo
+pytest tests/unit tests/mcp_server   # test nhanh, không cần Odoo
 ```
 
-- **Sync và async là hai bản viết tay song song** (`ui.py` ↔ `ui_async.py`, `views.py` ↔ `views_async.py`, `page.py` ↔ `page_async.py`, `WaitHelper` ↔ `AsyncWaitHelper`). Sửa hành vi hay selector ở một bản thì sửa cả bản còn lại.
-- Thiết lập test sửa trong `pytest.ini`, vì file này được ưu tiên hơn `[tool.pytest.ini_options]` trong `pyproject.toml`.
-- Hướng dẫn cho Claude Code nằm trong `CLAUDE.md`.
+- **Sync và async là hai bản viết tay song song** (`ui.py` ↔ `ui_async.py`, `views.py` ↔ `views_async.py`, `page.py` ↔ `page_async.py`, `wait.py` chứa cả `WaitHelper` và `AsyncWaitHelper`). Sửa hành vi hay selector ở một bản thì phải sửa cả bản còn lại.
+- Hướng dẫn chi tiết hơn cho Claude Code (kiến trúc, quy ước, các điểm hay nhầm) nằm trong `CLAUDE.md` ở gốc repo — đọc file đó trước khi sửa thư viện hoặc viết test mới, kể cả khi không dùng Claude Code.
 
-## Lưu ý
+## Lưu ý / vấn đề đã biết
 
-- **`ui.page` là đối tượng Playwright `Page`, không phải phương thức.** Thuộc tính `page` gán trong `__init__` ghi đè phương thức `page(name)`, nên `ui.page("Sales")` không chạy. Hãy dùng `OdooPage(ui, "Sales")` hoặc `AsyncOdooPage(ui, "Sales")`.
-- Một số selector V17 chưa được kiểm chứng. Các hàm sau đang biết là lỗi trên Odoo 17:
-
-  | Hàm | Lý do |
-  |-----|-------|
-  | `click_delete` | nút Xóa đã chuyển vào menu Action |
-  | `fill_many2one` | selector dropdown `.ui-autocomplete` đã cũ |
-  | `close_modal` | selector nút quá chung chung |
-  | `go_to_tab` | cấu trúc tab Bootstrap 5 |
-
-  Xem thêm `docs/odoo17-testing/FIX_CHECKLIST.md`.
-- Test nghiệp vụ (tạo PO từ hóa đơn…) được viết cho Odoo 17 tùy biến, nhãn tiếng Việt. Odoo khác có thể cần chỉnh nhãn và selector.
+- **`ui.page` là đối tượng Playwright `Page`, không phải phương thức.** Thuộc tính `page` gán trong `__init__` ghi đè phương thức `page(name)`, nên `ui.page("Sales")` không chạy — dùng `OdooPage(ui, "Sales")` / `AsyncOdooPage(ui, "Sales")`.
+- Các hàm sau biết là có lỗi trên Odoo 17, tránh dùng trong test mới (xem `CLAUDE.md` và `docs/odoo17-testing/FIX_CHECKLIST.md`): `click_delete`, `close_modal`, `go_to_tab`.
+- `scripts/test_runner.py`, `scripts/run_odoo17_tests.sh` (bản trong `scripts/`, khác bản ở gốc repo) và một phần `README.md` cũ dùng đường dẫn test cũ — dùng bản `run_odoo17_tests.sh` ở **gốc repo**, không phải bản trong `scripts/`.
+- `scripts/auth_setup.py` và `scripts/setup.ps1` được nhắc tới trong thông báo lỗi/comment của thư viện nhưng **hiện chưa có trong repo** — xem mục "Dùng lại một trình duyệt thật đã đăng nhập sẵn" ở trên.
+- Test nghiệp vụ được viết cho Odoo 17 tùy biến theo nghiệp vụ cụ thể của từng khách hàng, nhãn tiếng Việt — môi trường Odoo khác (chuẩn hoặc phiên bản khác) có thể cần chỉnh lại nhãn, selector và dữ liệu test.
 
 ## License
 
