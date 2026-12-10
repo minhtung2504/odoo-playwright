@@ -29,12 +29,11 @@ On Windows, if `pytest` is not recognized, use `.\.venv\Scripts\python.exe -m py
 Run tests:
 
 ```bash
-pytest                                     # offline tests only; live tests are silently deselected
-pytest tests/unit tests/mcp_server         # fast checks, no Odoo
-pytest tests/sale_order --odoo-live        # one live flow
-pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live -vvs -x   # one live test
-python tests/sale_order/test_sale_order.py # watch one file run, using the separate ODOO_TEST_VENV environment
-./run_odoo17_tests.sh unit | sale | scm | live | all
+pytest                                     # live tests are silently deselected without --odoo-live
+pytest tests/scm_e2e --odoo-live           # the one live flow
+pytest tests/scm_e2e/test_scm_e2e.py::test_bo_01_tao_va_xac_nhan_bo --odoo-live -vvs -x   # one live test
+python tests/scm_e2e/test_scm_e2e.py       # watch one file run, using the separate ODOO_TEST_VENV environment
+./run_odoo17_tests.sh scm | live | all
 ```
 
 Live tests create and delete data. Point `.env` at a test database, never production.
@@ -74,7 +73,7 @@ App menus live in `menus/<name>.json`. To add an app, add a file.
 - `odoo_data` (`OdooData` in `testing/support.py`) creates and reads records, and cleans up afterwards. Record names must include `odoo_data.token` (`PWTEST-...`) or they are not cleaned up.
 - Results go to `results/` beside the test file.
 
-**Business-flow tests.** Each flow is `tests/<flow>/test_<flow>.py`. Use `tests/sale_order/test_sale_order.py` as the model:
+**Business-flow tests.** Each flow is `tests/<flow>/test_<flow>.py`. Use `tests/scm_e2e/test_scm_e2e.py` as the model:
 - The `KHAI BÁO DỮ LIỆU TEST` block at the top holds everything a tester may edit. Its rules are in `.claude/skills/odoo-test-case-writer/references/header-rules.md`.
 - `GuideSpec` / `GuideBook` (`testing/guide.py`) show a progress panel and write the Word guide. Step titles in `FLOWS` must match the `guide.step(...)` calls.
 - `testing/master_data.py` finds existing records over XML-RPC and is read-only.
@@ -110,6 +109,5 @@ python -m odoo_playwright.ai_testgen serve                                    # 
 - `pytest.ini` overrides `pyproject.toml`. Declare new markers in `pytest.ini` and keep the two in sync.
 - Keep `testing/launcher.py` standard-library only, and keep imports in `odoo_playwright/__init__.py` lazy. The launcher runs before dependencies are available.
 - `legacy_tests/` is old code replaced by `tests/`. Do not edit it.
-- Outdated: `scripts/test_runner.py`, `scripts/run_odoo17_tests.sh` and parts of `README.md` use old test paths, and README's `[pdf]` extra no longer exists (`pdfplumber` is in `dev`). Use the root `run_odoo17_tests.sh`.
 - Mentioned but missing: `scripts/auth_setup.py`, `scripts/setup.ps1`, `ODOO17_FIXES_NEEDED.md`.
 - `docs/ai-testgen.md` says `ai_runs/` is gitignored, but it is not. Do not commit it.

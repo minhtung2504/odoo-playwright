@@ -44,12 +44,10 @@ odoo-playwright/
 │       ├── support.py                    OdooData, add_order_line, displayed_amounts...
 │       ├── master_data.py                đọc dữ liệu có sẵn qua XML-RPC (chỉ đọc)
 │       ├── po_completion.py              xác nhận PO, nhập kho, tạo hóa đơn, thanh toán
-│       ├── vendor_invoice_parser.py      đọc PDF hóa đơn (pdfplumber)
 │       └── launcher.py                   cho phép `python tests/<flow>/test_<flow>.py` chạy trực tiếp
 ├── tests/
-│   ├── unit/, mcp_server/            test nhanh, không cần Odoo
-│   └── sale_order/, scm_e2e/, example/...
-│                                     mỗi thư mục = 1 luồng nghiệp vụ, file test_<flow>.py + results/
+│   ├── unit/                         test nhanh, không cần Odoo
+│   └── scm_e2e/                      luồng nghiệp vụ SCM e2e, file test_scm_e2e.py + results/
 ├── menus/                            một file <app>.json cho mỗi app Odoo (đường dẫn menu)
 ├── docs/
 │   ├── odoo17-testing/                hướng dẫn và checklist bộ test Odoo 17
@@ -80,7 +78,7 @@ python -m venv .venv
 # Windows:        .venv\Scripts\activate
 # Linux/macOS:    source .venv/bin/activate
 
-pip install -e ".[dev]"      # thư viện + pytest, ruff, mypy, pdfplumber, python-docx, openpyxl
+pip install -e ".[dev]"      # thư viện + pytest, ruff, mypy, python-docx, openpyxl
 playwright install chromium
 ```
 
@@ -108,11 +106,11 @@ PowerShell báo `The term 'pytest' is not recognized...` khi `.venv` chưa đư�
 
 ```powershell
 # Cách 1: gọi thẳng Python của .venv, không cần kích hoạt
-.\.venv\Scripts\python.exe -m pytest tests/sale_order --odoo-live -vs
+.\.venv\Scripts\python.exe -m pytest tests/scm_e2e --odoo-live -vs
 
 # Cách 2: kích hoạt .venv (làm lại mỗi khi mở cửa sổ PowerShell mới)
 .\.venv\Scripts\Activate.ps1
-pytest tests/sale_order --odoo-live -vs
+pytest tests/scm_e2e --odoo-live -vs
 ```
 
 Nếu `Activate.ps1` báo *"running scripts is disabled on this system"*, chạy 1 lần rồi kích hoạt lại:
@@ -180,10 +178,9 @@ Thư viện có cơ chế kết nối qua CDP vào một trình duyệt đang ch
 ## Chạy test
 
 ```bash
-pytest                                   # toàn bộ test KHÔNG cần Odoo (test cần Odoo tự bị loại, không báo lỗi)
-pytest tests/unit tests/mcp_server       # test nhanh nhất, không cần Odoo
-pytest tests/sale_order --odoo-live      # 1 luồng nghiệp vụ, cần Odoo thật
-pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live -vvs -x   # 1 test, dừng ở lỗi đầu
+pytest                                   # không có --odoo-live: test cần Odoo tự bị loại, không báo lỗi
+pytest tests/scm_e2e --odoo-live         # luồng nghiệp vụ duy nhất, cần Odoo thật
+pytest tests/scm_e2e/test_scm_e2e.py::test_bo_01_tao_va_xac_nhan_bo --odoo-live -vvs -x   # 1 test, dừng ở lỗi đầu
 ```
 
 Điểm quan trọng: **test cần Odoo chỉ chạy khi có cờ `--odoo-live`**; không truyền cờ này, `pytest` chạy xong vẫn báo "passed", các test đó chỉ bị loại ra êm chứ không fail — đây là hành vi cố ý (`pytest_collection_modifyitems` trong `plugin.py`), không phải lỗi.
@@ -191,16 +188,16 @@ pytest tests/sale_order/test_sale_order.py::test_zero_tax_sale_order --odoo-live
 Chạy theo nhóm bằng script (bash; ghi kết quả vào `tests/<flow>/results/`):
 
 ```bash
-./run_odoo17_tests.sh unit | sale | scm | live | all
+./run_odoo17_tests.sh scm | live | all
 ```
 
 Xem một test chạy có giao diện, trực tiếp (không qua `pytest`):
 
 ```bash
-python tests/sale_order/test_sale_order.py
+python tests/scm_e2e/test_scm_e2e.py
 ```
 
-Cách này tự tìm venv test (biến `ODOO_TEST_VENV` trong `.env`, xem `scripts/setup.sh`) và hiện bảng tiến trình từng bước trên trình duyệt, cùng ảnh chụp + file Word hướng dẫn ghi vào `tests/sale_order/results/`.
+Cách này tự tìm venv test (biến `ODOO_TEST_VENV` trong `.env`, xem `scripts/setup.sh`) và hiện bảng tiến trình từng bước trên trình duyệt, cùng ảnh chụp + file Word hướng dẫn ghi vào `tests/scm_e2e/results/`.
 
 Trên Windows, nếu gặp `UnicodeEncodeError` khi script in ký tự có dấu, đặt `PYTHONIOENCODING=utf-8` trước khi chạy.
 
@@ -210,7 +207,7 @@ Chi tiết về bộ test giao diện Odoo 17 chung nằm trong [`docs/odoo17-te
 
 ## Viết test mới cho một luồng nghiệp vụ
 
-Mỗi luồng nghiệp vụ là một file `tests/<flow>/test_<flow>.py`, theo khuôn của `tests/sale_order/test_sale_order.py` (file mẫu tốt nhất để đọc trước):
+Mỗi luồng nghiệp vụ là một file `tests/<flow>/test_<flow>.py`, theo khuôn của `tests/scm_e2e/test_scm_e2e.py` (file mẫu tốt nhất để đọc trước):
 
 - Khối **`KHAI BÁO DỮ LIỆU TEST`** ở đầu file là phần duy nhất một tester (không rành Python) cần sửa: master data, số liệu từng trường hợp, tiêu đề các bước.
 - `GuideSpec`/`GuideBook` (`odoo_playwright.testing.guide`) hiện bảng tiến trình khi chạy có giao diện và ghi ra file Word hướng dẫn nghiệp vụ — tiêu đề trong `FLOWS` phải khớp từng chữ với các lệnh gọi `guide.step(...)`.
@@ -334,7 +331,6 @@ python -m odoo_playwright.ai_testgen build testcases/<name>.md                # 
 ```bash
 ruff check .        # lint (line-length 100, rules E,F,I,N,W,UP; bỏ qua E501)
 mypy src            # kiểm tra kiểu (Python 3.9)
-pytest tests/unit tests/mcp_server   # test nhanh, không cần Odoo
 ```
 
 - **Sync và async là hai bản viết tay song song** (`ui.py` ↔ `ui_async.py`, `views.py` ↔ `views_async.py`, `page.py` ↔ `page_async.py`, `wait.py` chứa cả `WaitHelper` và `AsyncWaitHelper`). Sửa hành vi hay selector ở một bản thì phải sửa cả bản còn lại.
