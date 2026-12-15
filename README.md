@@ -46,8 +46,8 @@ odoo-playwright/
 │       ├── po_completion.py              xác nhận PO, nhập kho, tạo hóa đơn, thanh toán
 │       └── launcher.py                   cho phép `python tests/<flow>/test_<flow>.py` chạy trực tiếp
 ├── tests/
-│   ├── unit/                         test nhanh, không cần Odoo
-│   └── scm_e2e/                      luồng nghiệp vụ SCM e2e, file test_scm_e2e.py + results/
+│   ├── scm_e2e/                      luồng nghiệp vụ SCM e2e, file test_scm_e2e.py + results/
+│   └── bao_cao_hieu_qua_xay_lap/     đối chiếu Báo cáo hiệu quả xây lắp, file test_... + results/
 ├── menus/                            một file <app>.json cho mỗi app Odoo (đường dẫn menu)
 ├── docs/
 │   ├── odoo17-testing/                hướng dẫn và checklist bộ test Odoo 17
@@ -179,7 +179,7 @@ Thư viện có cơ chế kết nối qua CDP vào một trình duyệt đang ch
 
 ```bash
 pytest                                   # không có --odoo-live: test cần Odoo tự bị loại, không báo lỗi
-pytest tests/scm_e2e --odoo-live         # luồng nghiệp vụ duy nhất, cần Odoo thật
+pytest tests/scm_e2e --odoo-live         # một luồng nghiệp vụ, cần Odoo thật
 pytest tests/scm_e2e/test_scm_e2e.py::test_bo_01_tao_va_xac_nhan_bo --odoo-live -vvs -x   # 1 test, dừng ở lỗi đầu
 ```
 
