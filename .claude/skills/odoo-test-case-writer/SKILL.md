@@ -1,6 +1,6 @@
 ---
 name: odoo-test-case-writer
-description: "Viết scenario và test case Playwright cho một chứng từ Odoo 17 Xboss (job.costing, sale.order, purchase.order...) từ tài liệu hướng dẫn sử dụng trong XB-KNOWLEDGE/docs, kiểm chứng trên màn hình thật bằng Claude in Chrome, rồi sinh file tests/<flow>/test_<flow>.py có phần KHAI BÁO DỮ LIỆU TEST ở đầu file giống hệt tests/sale_order/test_sale_order.py. Dùng khi người dùng nói: viết test case, viết scenario, viết kịch bản kiểm thử, chuẩn bị test cho <chứng từ>, đọc tài liệu để ra test, tạo file test mới, test Job Costing / Dự toán chi phí - PAKD."
+description: "Viết scenario và test case Playwright cho một chứng từ Odoo 17 Xboss (job.costing, sale.order, purchase.order...) từ tài liệu hướng dẫn sử dụng trong XB-KNOWLEDGE/docs, kiểm chứng trên màn hình thật bằng Claude in Chrome, rồi sinh file tests/<flow>/test_<flow>.py có phần KHAI BÁO DỮ LIỆU TEST ở đầu file giống hệt tests/scm_e2e/test_scm_e2e.py. Dùng khi người dùng nói: viết test case, viết scenario, viết kịch bản kiểm thử, chuẩn bị test cho <chứng từ>, đọc tài liệu để ra test, tạo file test mới, test Job Costing / Dự toán chi phí - PAKD."
 ---
 
 # odoo-test-case-writer: Từ tài liệu hướng dẫn đến test case Playwright
@@ -56,7 +56,7 @@ test case.
    khối KHAI BÁO DỮ LIỆU TEST với 3 mục, banner HẾT PHẦN KHAI BÁO).
 4. Code bên dưới tái dùng helper của `odoo_playwright.testing.support` (`open_menu`, `OdooData`,
    `unambiguous_record`, `displayed_amounts`...) và `GuideBook/GuideSpec`; tham khảo
-   `tests/sale_order/test_sale_order.py`.
+   `tests/scm_e2e/test_scm_e2e.py`.
 5. Kiểm tra trước khi giao:
    ```bash
    ruff check tests/<flow>
@@ -80,20 +80,22 @@ test case.
   bằng biến `ODOO_TEST_*` trong `common.env`; bản ghi ghim vẫn được kiểm tra đủ điều kiện.
   Điều kiện chọn: active, đúng loại/cấu hình case cần, ưu tiên bản ghi đã dùng trong chứng từ thật,
   tên duy nhất và `ilike` không quá 7 kết quả (để chọn được trong dropdown). Không tìm được thì
-  raise `MasterDataError` nêu điều kiện đã lọc, không tự tạo bù. Mẫu đầy đủ:
-  `tests/mua_hang_rfq_den_thanh_toan/test_mua_hang_rfq_den_thanh_toan.py` (fixture `master`).
+  raise `MasterDataError` nêu điều kiện đã lọc, không tự tạo bù. Không còn file mẫu nào trong repo
+  minh hoạ fixture `master` này (file trước đây đã bị xoá); đọc thẳng `find_*`/`resolve_*` và
+  `PurchaseMasterData` trong `src/odoo_playwright/testing/master_data.py` để viết fixture tương tự.
 - **Chỉ tạo mới khi case cần**: case kiểm tra chính việc tạo/sửa master data đó, hoặc cần một cấu
   hình không có sẵn và không được làm bẩn bản ghi dùng chung (ví dụ sản phẩm không thuế, user chỉ
   đọc). Khi đó tạo bằng `OdooData.create` (tiền tố `PWTEST-` qua `data.token`, tự dọn sau khi chạy)
-  như `tests/sale_order/test_sale_order.py`, và ghi lý do trong chú thích mục MASTER DATA.
+  — không còn file mẫu nào trong repo cho biến thể này (file trước đây minh hoạ đã bị xoá); xem
+  `OdooData.create`/`OdooData.register` trong `src/odoo_playwright/testing/support.py`, và ghi lý
+  do trong chú thích mục MASTER DATA.
 - Kênh XML-RPC chỉ đọc (`search_read`, `search_count`, `read`); thao tác nghiệp vụ đi qua giao diện.
 - **Đăng nhập một lần cho cả file.** Không dùng `async_odoo_ui` của plugin (mỗi test mở trình
   duyệt mới và đăng nhập lại). Khai báo `session_ui` (`@pytest_asyncio.fixture(scope="module",
   loop_scope="module")`: mở trình duyệt, đăng nhập một lần) và `ui` cấp hàm dùng lại phiên đó (gán
   `results_dir`, chụp `page-0.png` khi lỗi, đóng hộp thoại và Discard form dở sau mỗi test); thêm
   `pytest.mark.asyncio(loop_scope="module")` vào `pytestmark` và `loop_scope="module"` cho fixture
-  async `guide`. Chép nguyên mẫu từ
-  `tests/mua_hang_rfq_den_thanh_toan/test_mua_hang_rfq_den_thanh_toan.py`. Chỉ case cần **user
+  async `guide`. Chép nguyên mẫu từ `tests/scm_e2e/test_scm_e2e.py`. Chỉ case cần **user
   khác** (phân quyền, người duyệt) mới mở context riêng và đăng nhập user đó, rồi đóng context
   ngay trong case.
 - Một test case trong `scenarios.md` = một hàm test = một khóa trong `CASE_DATA`, `CASES`, `FLOWS`.

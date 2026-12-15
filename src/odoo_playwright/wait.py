@@ -46,7 +46,7 @@ def wait_for_no_ajax(page: SyncPage, timeout: int = 30000) -> None:
 
 async def wait_for_not_loading_async(page: Page, timeout: int = 30000) -> None:
     await page.wait_for_function(
-        "() => !document.body.classList.contains('oe_wait') && "
+        "() => !!document.body && !document.body.classList.contains('oe_wait') && "
         "![...document.querySelectorAll('.o_loading, .o_blockUI, .o_loading_indicator')].some(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')",
         timeout=timeout,
     )
@@ -54,7 +54,7 @@ async def wait_for_not_loading_async(page: Page, timeout: int = 30000) -> None:
 
 def wait_for_not_loading(page: SyncPage, timeout: int = 30000) -> None:
     page.wait_for_function(
-        "() => !document.body.classList.contains('oe_wait') && "
+        "() => !!document.body && !document.body.classList.contains('oe_wait') && "
         "![...document.querySelectorAll('.o_loading, .o_blockUI, .o_loading_indicator')].some(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')",
         timeout=timeout,
     )

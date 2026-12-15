@@ -1,6 +1,6 @@
 # Quy định phần khai báo đầu file test
 
-File mẫu chuẩn: `tests/sale_order/test_sale_order.py`. Mọi file test mới dưới `tests/<flow>/`
+File mẫu chuẩn: `tests/scm_e2e/test_scm_e2e.py`. Mọi file test mới dưới `tests/<flow>/`
 phải có phần đầu theo đúng thứ tự dưới đây. Tester chỉ sửa trong khối KHAI BÁO; code bên dưới
 banner HẾT PHẦN KHAI BÁO không chứa dữ liệu nghiệp vụ ghi cứng.
 
@@ -88,8 +88,11 @@ bản ghi và không ghi tên. Thay 3 dòng chú thích `PWTEST-` bằng đoạn
 XML-RPC (`src/odoo_playwright/testing/master_data.py`), biến `ODOO_TEST_*` nào ghim bản ghi, điều
 kiện từng loại phải thỏa (loại sản phẩm, thuế, nhóm...), và rằng thiếu thì test đỏ có lý do. Các
 giá trị phụ thuộc bản ghi (thuế suất, đơn vị tính) lấy từ bản ghi đó, không ghi literal. Tham số
-chứng từ do test sinh (số hóa đơn, ngày) vẫn đặt ở mục này. Ví dụ:
-`tests/mua_hang_rfq_den_thanh_toan/test_mua_hang_rfq_den_thanh_toan.py`.
+chứng từ do test sinh (số hóa đơn, ngày) vẫn đặt ở mục này. Không còn file mẫu nào trong repo cho
+biến thể tra cứu động qua `master_data.py` (file trước đây minh hoạ đã bị xoá); `tests/scm_e2e/
+test_scm_e2e.py` dùng một biến thể đơn giản hơn của "dữ liệu có sẵn" — ghi thẳng tên hiển thị đã
+xác minh bằng RPC lúc thăm dò làm hằng số literal (`CUSTOMER`, `PRODUCT`...), không tra cứu lại
+lúc chạy — tham khảo mục 1 MASTER DATA của file đó cho biến thể này.
 
 ## R5. Mục 2 — CASE_DATA
 

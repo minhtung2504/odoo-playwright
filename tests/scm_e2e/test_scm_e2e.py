@@ -1,4 +1,4 @@
-"""SCM e2e (Thương Mại, công ty 1, hotfix.cc1.vn): BO -> SO -> PAKD -> YCMH -> PO -> nhập kho ->
+"""SCM e2e (Thương Mại, công ty 1, môi trường theo ODOO_URL/ODOO_DB trong .env): BO -> SO -> PAKD -> YCMH -> PO -> nhập kho ->
 hóa đơn mua -> duyệt PAKD/SO -> xuất kho -> hóa đơn bán.
 
 Run it directly to watch it in Edge:  python tests/scm_e2e/test_scm_e2e.py
@@ -37,7 +37,7 @@ này là lần đầu VIẾT LẠI thành code Playwright, CHƯA chạy qua ``py
 Mỗi lần chạy để lại trong database một Blanket Order, một Sale Order, một Job Cost Sheet
 (PAKD), một Material Purchase Requisition (YCMH), một Purchase Order, một phiếu nhập kho, một
 hóa đơn mua nháp, một phiếu xuất kho và một hóa đơn bán nháp, gắn với khách hàng CC1-Holdings
-có sẵn. Chỉ chạy trên database test (hotfix.cc1.vn), không chạy trên production.
+có sẵn. Chỉ chạy trên database test, không chạy trên production.
 """
 # ruff: noqa: E402  (the script launcher below must run before the test-only imports)
 import sys
@@ -81,9 +81,13 @@ from odoo_playwright.ui_async import AsyncOdooUI
 # một khách hàng cũ.
 #
 # --- 1. MASTER DATA --------------------------------------------------------------------
-# Dùng bản ghi có sẵn trên hotfix.cc1.vn, công ty 1 (đã xác minh tên hiển thị đúng 1 bản ghi
-# bằng RPC search_read/fields_get khi thăm dò trên Chrome ngày 2026-12-01 và 2026-12-08),
-# không tự tạo mới, không tự xoá master data.
+# Dùng bản ghi có sẵn, công ty 1 (đã xác minh tên hiển thị đúng 1 bản ghi bằng RPC
+# search_read/fields_get khi thăm dò trên Chrome ngày 2026-12-01 và 2026-12-08, trên
+# hotfix.cc1.vn), không tự tạo mới, không tự xoá master data.
+# 2026-12-10: .env đổi sang integration.cc1.vn/integration_cc1_261207 — người dùng báo suite
+# chạy đạt trên môi trường này, nhưng các tên hiển thị trên CHƯA được tôi tự xác minh lại bằng
+# RPC trên integration.cc1.vn; nếu case nào báo "No existing ... matches" hoặc tương tự, xác
+# minh lại tên hiển thị đúng 1 bản ghi trên môi trường hiện tại trước khi coi là lỗi test.
 
 CUSTOMER = "CÔNG TY CỔ PHẦN CC1 - HOLDINGS"  # res.partner
 PRODUCT = "Thép thanh vằn D10 CB300-V"  # product.product [THEP000340]
