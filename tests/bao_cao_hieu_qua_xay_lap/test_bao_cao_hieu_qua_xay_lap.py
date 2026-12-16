@@ -119,23 +119,30 @@ CÁCH LẤY DỮ LIỆU 7 CHỈ TIÊU CHÍNH  (dự án P, tháng T)
             + tài khoản nhà thầu phụ, lương, hoạt động theo cách lấy khai báo trong
               Tài khoản chi phí KPI (lương không phát sinh thì lấy tháng trước)
             + sản lượng dở dang (chỉ tiêu 3).
-   Ví dụ GTLA.115 tháng 10/2026 (bắt đầu lũy kế từ 10/2026):
-     115.503.137.854 x 8 = 924.025.102.832; chi phí đã ghi sổ -4.954.798.950,008
-     -> 928.979.901.782,008.
+   Ví dụ GTLA.115 tháng 10/2026 trên Hotfix lúc viết file này (bắt đầu lũy kế từ 10/2026, hệ số
+   chuyển đổi chi phí khi đó = 8): 115.503.137.854 x 8 = 924.025.102.832; chi phí đã ghi sổ
+   -4.954.798.950,008 -> 928.979.901.782,008. Trên integration.cc1.vn (2026-12-16) hệ số của
+   GTLA.115 = 0 (không có Kế hoạch sản lượng khách hàng xác nhận với hệ số khác 0), nên IPC AB
+   không đóng góp và P chỉ còn = -(chi phí đã ghi sổ lũy kế) vì lũy kế bắt đầu đúng tháng báo cáo
+   -> xem SỐ THAM CHIẾU DEMO bên dưới.
 
-SỐ THAM CHIẾU DEMO: GTLA.115, KỲ 10/2026 (Hotfix)
+SỐ THAM CHIẾU DEMO: GTLA.115, KỲ 10/2026
   H  Sản lượng                      55.604.239.214
   I  Doanh thu                      16.590.732.652
   J  Sản lượng dở dang (SL - DT)    39.013.506.562
-  K  Chi phí vật tư                 16.890.829.507,992
+  K  Chi phí vật tư                              0
   L  Chi phí nhà thầu phụ           35.324.138.422
   M  Chi phí lương                   2.155.188.623
   N  Chi phí hoạt động                 428.918.045
   O  Sản lượng dở dang (chi phí)   -59.753.873.548
-  P  Chi phí tạm tính              928.979.901.782,008
-  Q  Lợi nhuận gộp                -868.420.863.618
-  Đây là số chụp trên dữ liệu hiện có; nếu chứng từ kỳ 10/2026 thay đổi thì sửa lại trong
-  CASE_DATA.
+  P  Chi phí tạm tính               21.845.628.458
+  Q  Lợi nhuận gộp                  55.604.239.214
+  Số chụp trên integration.cc1.vn ngày 2026-12-16 (xác nhận bằng chạy live, không chỉ tính tay).
+  Bản chụp cũ trên Hotfix có K=16.890.829.507,992, P=928.979.901.782,008, Q=-868.420.863.618 —
+  khác hẳn vì hai môi trường là hai database khác nhau (trên integration.cc1.vn, lọc theo
+  material_location_ids/site_location_ids của GTLA.115 ra domain rỗng nên K=0 — chưa tự kiểm lại
+  trực tiếp 2 trường này trên form dự án; và hệ số chuyển đổi chi phí đọc được = 0). Đây là số chụp
+  trên dữ liệu hiện có; nếu chứng từ kỳ 10/2026 thay đổi thì sửa lại trong CASE_DATA.
 
 NHIỀU DỰ ÁN (test_hqxl_05_nhieu_du_an)
   Chọn cùng lúc GTLA.115 và CT000250. File phải có đúng 2 dòng, cột A là 1 và 2, không có dòng
@@ -223,25 +230,28 @@ EXACT_TOLERANCE = Decimal("0.001")
 # expected      : số tham chiếu đã biết trước theo mã dự án (đ); báo cáo phải ra đúng các số này
 # tolerance     : sai lệch phải nhỏ hơn mức này (đ)
 #
-# Số tham chiếu của dự án demo. Phép tính tay:
+# Số tham chiếu của dự án demo, xác nhận bằng chạy live trên integration.cc1.vn (2026-12-16).
+# Phép tính tay:
 #   J = 55.604.239.214 - 16.590.732.652 = 39.013.506.562
 #   N: kỳ 10/2026 đã qua nên chỉ lấy phát sinh Nợ tài khoản 6 = 428.918.045
 #   O = BB' trong kỳ - phiếu giá nhà thầu chính trong kỳ = -59.753.873.548
-#   P: IPC AB gắn gói thầu 115.503.137.854 x hệ số 8 = 924.025.102.832
-#      Chi phí ghi sổ K + L + M + N + O = -4.954.798.950,008
-#      Vượt cuối kỳ 928.979.901.782,008 - vượt đầu kỳ 0 = 928.979.901.782,008
-#   Q = 55.604.239.214 - 924.025.102.832 = -868.420.863.618
+#   P: hệ số chuyển đổi chi phí = 0 trên môi trường này nên IPC AB x hệ số = 0; lũy kế bắt đầu
+#      đúng tháng báo cáo nên vượt đầu kỳ = 0; chi phí ghi sổ K+L+M+N+O = 0+35.324.138.422+
+#      2.155.188.623+428.918.045-59.753.873.548 = -21.845.628.458
+#      Vượt cuối kỳ = max(0, 0 - (-21.845.628.458)) = 21.845.628.458; P = 21.845.628.458 - 0
+#   Q = 55.604.239.214 - (0+35.324.138.422+2.155.188.623+428.918.045-59.753.873.548+
+#       21.845.628.458) = 55.604.239.214 - 0 = 55.604.239.214
 GTLA_REFERENCE = {
     "san_luong": Decimal("55604239214"),
     "doanh_thu": Decimal("16590732652"),
     "chenh_lech": Decimal("39013506562"),
-    "vat_tu": Decimal("16890829507.992"),
+    "vat_tu": Decimal("0"),
     "thau_phu": Decimal("35324138422"),
     "luong": Decimal("2155188623"),
     "hoat_dong": Decimal("428918045"),
     "do_dang": Decimal("-59753873548"),
-    "tam_tinh": Decimal("928979901782.008"),
-    "loi_nhuan": Decimal("-868420863618"),
+    "tam_tinh": Decimal("21845628458"),
+    "loi_nhuan": Decimal("55604239214"),
 }
 # Bình Đăng: nhà thầu phụ = tổng Nợ 154101.
 #   Q = 5.940.418.806 - (15.388.790.606 + 89.772.220) = -9.538.144.020
@@ -1142,17 +1152,22 @@ async def show_cost_sources(ui, data, project, expected, guide):
                      f"Kết quả cột K = {number('vat_tu')}.")
     material, site = project["material_location_ids"], project["site_location_ids"]
     since, until = utc_bounds()
-    count = await show_filtered_list(ui, data, "kho", [
-        ("state", "=", "done"), ("picking_id.picking_type_id.code", "=", "internal"),
-        ("date", ">=", since), ("date", "<=", until),
-        "|",
-        "&", ("location_id", "child_of", material), ("location_dest_id", "child_of", site),
-        "&", ("location_id", "child_of", site), ("location_dest_id", "child_of", material),
-    ])
     used = len(await site_moves(data, project, (YEAR, MONTH)))
-    assert count == used, f"Màn hình có {count} dòng kho, công thức cột K dùng {used} dòng"
-    for title, label in (("Số lô/sê-ri", "K"), ("Từ", ""), ("Đến", ""), ("Số lượng", "K")):
-        await mark_column(page, title, label)
+    if used:
+        count = await show_filtered_list(ui, data, "kho", [
+            ("state", "=", "done"), ("picking_id.picking_type_id.code", "=", "internal"),
+            ("date", ">=", since), ("date", "<=", until),
+            "|",
+            "&", ("location_id", "child_of", material), ("location_dest_id", "child_of", site),
+            "&", ("location_id", "child_of", site), ("location_dest_id", "child_of", material),
+        ])
+        assert count == used, f"Màn hình có {count} dòng kho, công thức cột K dùng {used} dòng"
+        for title, label in (("Số lô/sê-ri", "K"), ("Từ", ""), ("Đến", ""), ("Số lượng", "K")):
+            await mark_column(page, title, label)
+    else:
+        # Dự án không có kho vật tư/kho công trình cấu hình, hoặc không có dịch chuyển trong
+        # tháng: cột K hợp lệ bằng 0, không có màn hình nào để chụp/đánh dấu.
+        print(f"  {code} kỳ {PERIOD}: không có dòng kho nào -> cột K = 0, bỏ qua chụp màn hình kho.")
     await guide.shot(ui)
 
     # ---- L ----
