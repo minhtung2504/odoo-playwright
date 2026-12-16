@@ -98,6 +98,20 @@ class Settings:
     allow_temp_user: bool = False
     decimal_point: str = ""
     vendor_invoice_path: str = ""
+    # AR - AP reconciliation (tests/ar_ap_reconciliation): account opened in Receivable/Payable mode
+    test_ar_account: str = "131101001"
+    test_ap_account: str = "331101001"
+    # Nhóm test ghi của màn hình đối soát: chỉ chạy khi tên DB khớp ODOO_TEST_AR_AP_WRITE_DB (DB QA đã duyệt)
+    test_ar_ap_write_db: str = ""
+    test_ar_ap_qa_partner: str = ""
+    test_ar_ap_qa_journal: str = ""
+    test_ar_ap_qa_counter_account: str = ""
+    # Payment dossier dashboard (tests/payment_dossier_dashboard): pinned records, empty = auto
+    test_dossier_department: str = ""
+    test_dossier_partner: str = ""
+    test_dossier_hold: str = ""
+    test_dossier_closed: str = ""
+    test_dossier_foreign: str = ""
     # Runner
     test_venv: str = ""
     step_panel: str = "on"
@@ -139,6 +153,18 @@ class Settings:
             allow_temp_user=_flag("ODOO_ALLOW_TEMP_USER", default.allow_temp_user),
             decimal_point=_text("ODOO_DECIMAL_POINT"),
             vendor_invoice_path=_text("VENDOR_INVOICE_PATH"),
+            test_ar_account=_text("ODOO_TEST_AR_ACCOUNT", default.test_ar_account),
+            test_ap_account=_text("ODOO_TEST_AP_ACCOUNT", default.test_ap_account),
+            test_ar_ap_write_db=_text("ODOO_TEST_AR_AP_WRITE_DB", default.test_ar_ap_write_db),
+            test_ar_ap_qa_partner=_text("ODOO_TEST_AR_AP_QA_PARTNER", default.test_ar_ap_qa_partner),
+            test_ar_ap_qa_journal=_text("ODOO_TEST_AR_AP_QA_JOURNAL", default.test_ar_ap_qa_journal),
+            test_ar_ap_qa_counter_account=_text("ODOO_TEST_AR_AP_QA_COUNTER_ACCOUNT",
+                                                default.test_ar_ap_qa_counter_account),
+            test_dossier_department=_text("ODOO_TEST_DOSSIER_DEPARTMENT"),
+            test_dossier_partner=_text("ODOO_TEST_DOSSIER_PARTNER"),
+            test_dossier_hold=_text("ODOO_TEST_DOSSIER_HOLD"),
+            test_dossier_closed=_text("ODOO_TEST_DOSSIER_CLOSED"),
+            test_dossier_foreign=_text("ODOO_TEST_DOSSIER_USD"),
             test_venv=_text("ODOO_TEST_VENV"),
             step_panel=_text("TEST_STEP_PANEL", default.step_panel).lower(),
             step_pause_ms=_number("TEST_STEP_PAUSE_MS", default.step_pause_ms),

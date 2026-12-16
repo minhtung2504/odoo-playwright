@@ -1,0 +1,7 @@
+{
+  "app": "Kế Toán",
+  "path": "/web#action=ar_ap_reconciliation",
+  "submenus": {
+    "ar_ap_reconciliation": "Đối Soát Công Nợ"
+  }
+}

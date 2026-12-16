@@ -47,7 +47,9 @@ odoo-playwright/
 │       └── launcher.py                   cho phép `python tests/<flow>/test_<flow>.py` chạy trực tiếp
 ├── tests/
 │   ├── scm_e2e/                      luồng nghiệp vụ SCM e2e, file test_scm_e2e.py + results/
-│   └── bao_cao_hieu_qua_xay_lap/     đối chiếu Báo cáo hiệu quả xây lắp, file test_... + results/
+│   ├── bao_cao_hieu_qua_xay_lap/     đối chiếu Báo cáo hiệu quả xây lắp, file test_... + results/
+│   ├── ar_ap_reconciliation/         đối soát công nợ phải thu/phải trả, file test_... + scenarios.md
+│   └── payment_dossier_dashboard/    dashboard hồ sơ thanh toán, file test_... + scenarios.md + dac_ta_logic.md
 ├── menus/                            một file <app>.json cho mỗi app Odoo (đường dẫn menu)
 ├── docs/
 │   ├── odoo17-testing/                hướng dẫn và checklist bộ test Odoo 17
@@ -57,7 +59,7 @@ odoo-playwright/
 ├── scripts/
 │   ├── check_test.py                  kiểm 1 file test so với API thật của thư viện, KHÔNG cần Odoo
 │   ├── setup.sh                       tạo venv riêng cho test + cài đặt (macOS/Linux)
-│   └── run_odoo17_tests.sh            chạy theo nhóm: unit|sale|scm|live|all
+│   └── run_odoo17_tests.sh            chạy theo nhóm: scm|live|all
 ├── .env.example                      mẫu cấu hình kết nối Odoo (chép thành .env)
 ├── common.env                        giá trị mặc định dùng chung, commit được (không chứa mật khẩu)
 └── pyproject.toml, pytest.ini, CLAUDE.md, LICENSE

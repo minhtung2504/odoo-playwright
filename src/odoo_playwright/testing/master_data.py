@@ -22,7 +22,7 @@ import xmlrpc.client
 from collections import Counter
 from dataclasses import dataclass
 from functools import lru_cache
-from typing import Any
+from typing import Any, cast
 
 from odoo_playwright.configuration import OdooConfig, Settings
 
@@ -199,5 +199,243 @@ def resolve_purchase_master_data() -> PurchaseMasterData:
     )
 
 
+# --------------------------------------------------------------------------
+# Đối soát công nợ phải thu / phải trả (task 14715)
+# --------------------------------------------------------------------------
+@dataclass(frozen=True)
+class ReconLine:
+    """Một dòng bút toán còn mở: khóa nhận diện trên màn hình là (entry, residual)."""
+    id: int
+    entry: str
+    residual: int   # có dấu; bên Nợ > 0, bên Có < 0 (VND, không có phần lẻ)
+
+
+@dataclass(frozen=True)
+class ReconPartner:
+    name: str
+    debits: tuple[ReconLine, ...]
+    credits: tuple[ReconLine, ...]
+
+
+@dataclass(frozen=True)
+class ReconMode:
+    """Dữ liệu một chế độ (Phải thu hoặc Phải trả): tài khoản và các đối tượng theo hình dạng."""
+    code: str
+    account_id: int
+    company_id: int
+    one_one: tuple[ReconPartner, ...]
+    one_many: tuple[ReconPartner, ...]
+    many_one: tuple[ReconPartner, ...]
+    many_many: tuple[ReconPartner, ...]
+
+
+@dataclass(frozen=True)
+class ReconciliationData:
+    receivable: ReconMode
+    payable: ReconMode
+
+
+def reconciliation_lines(rpc: OdooRPC, account_id: int, company_id: int) -> list[dict]:
+    """Dòng bút toán đã vào sổ, chưa đối soát hết của một tài khoản (nguồn kỳ vọng độc lập)."""
+    return rpc.search_read(
+        "account.move.line",
+        [["account_id", "=", account_id], ["parent_state", "=", "posted"],
+         ["reconciled", "=", False], ["company_id", "=", company_id]],
+        ["partner_id", "move_name", "amount_residual", "debit", "credit", "currency_id"])
+
+
+def reconciliation_side(line: dict) -> str:
+    """Bên của dòng theo màn hình: có số Nợ thì bên Nợ, ngược lại bên Có (đã đối chiếu với KPI)."""
+    return "debit" if line["debit"] != 0 else "credit"
+
+
+def find_reconciliation_mode(rpc: OdooRPC, code: str, per_shape: int = 12) -> ReconMode:
+    company_id = rpc.read("res.users", [cast(int, rpc.uid)], ["company_id"])[0]["company_id"][0]
+    accounts = rpc.search_read("account.account", [["code", "=", code], ["company_id", "=", company_id]],
+                               ["id"])
+    if len(accounts) != 1:
+        raise MasterDataError(f"Không có đúng 1 tài khoản {code} ở công ty {company_id}")
+    lines = reconciliation_lines(rpc, accounts[0]["id"], company_id)
+    by_partner: dict[str, dict[str, list[dict]]] = {}
+    for line in lines:
+        if not line["partner_id"] or line["currency_id"][1] != "VND":
+            continue
+        side = reconciliation_side(line)
+        by_partner.setdefault(line["partner_id"][1], {"debit": [], "credit": []})[side].append(line)
+
+    def usable(name: str, sides: dict) -> bool:
+        # Dòng "thường": Nợ có residual > 0, Có có residual < 0, số nguyên; khóa (entry, số) không trùng.
+        debits, credits = sides["debit"], sides["credit"]
+        if any(x["amount_residual"] <= 0 for x in debits) or any(x["amount_residual"] >= 0 for x in credits):
+            return False
+        if any(x["amount_residual"] != int(x["amount_residual"]) or abs(x["amount_residual"]) < 1000
+               for x in debits + credits):
+            return False   # số lẻ hoặc quá nhỏ: dễ trùng khi tìm dòng theo số tiền trên màn hình
+        keys = [(x["move_name"], int(abs(x["amount_residual"]))) for x in debits]
+        keys2 = [(x["move_name"], int(abs(x["amount_residual"]))) for x in credits]
+        return len(set(keys)) == len(keys) and len(set(keys2)) == len(keys2)
+
+    def partner(name: str, sides: dict) -> ReconPartner:
+        make = lambda xs: tuple(ReconLine(x["id"], x["move_name"], int(x["amount_residual"])) for x in xs)  # noqa: E731
+        return ReconPartner(name, make(sides["debit"]), make(sides["credit"]))
+
+    shapes = {"one_one": (1, 1), "one_many": (1, 6), "many_one": (6, 1), "many_many": (2, 2)}
+    picked: dict[str, list[ReconPartner]] = {key: [] for key in shapes}
+    # Tên xếp theo bảng chữ cái: bộ lọc Đối tác của màn hình chỉ liệt kê 200 tên đầu (lỗi L01).
+    for name in sorted(by_partner, key=str.casefold):
+        sides = by_partner[name]
+        nd, nc = len(sides["debit"]), len(sides["credit"])
+        if not usable(name, sides) or rpc.search_count("res.partner", [["name", "ilike", name]]) > DROPDOWN_LIMIT:
+            continue
+        for key, (md, mc) in shapes.items():
+            ok = ((nd == 1 and nc == 1) if key == "one_one" else
+                  (nd == 1 and 2 <= nc <= mc) if key == "one_many" else
+                  (2 <= nd <= md and nc == 1) if key == "many_one" else
+                  (nd >= 2 and nc >= 2 and nd <= 4 and nc <= 4))
+            if ok and len(picked[key]) < per_shape:
+                picked[key].append(partner(name, sides))
+    missing = [key for key, found in picked.items() if not found]
+    if missing:
+        raise MasterDataError(f"Tài khoản {code}: không có đối tượng cho dạng {', '.join(missing)} "
+                              "(cần dòng VND, đã vào sổ, chưa đối soát, tên đủ duy nhất)")
+    return ReconMode(code, accounts[0]["id"], company_id, **{k: tuple(v) for k, v in picked.items()})
+
+
+@lru_cache(maxsize=1)
+def resolve_reconciliation_data() -> ReconciliationData:
+    """Dò một lần cho cả phiên pytest: đối tượng thật theo từng dạng cấn trừ ở hai chế độ."""
+    settings = Settings.load()
+    rpc = OdooRPC()
+    return ReconciliationData(
+        receivable=find_reconciliation_mode(rpc, settings.test_ar_account),
+        payable=find_reconciliation_mode(rpc, settings.test_ap_account))
+
+
+# --------------------------------------------------------------------------
+# Dashboard hồ sơ thanh toán (approval.request.union)
+# --------------------------------------------------------------------------
+DOSSIER_MODEL = "approval.request.union"
+STEP_GROUP_MODEL = "payment.dossier.step.group"
+# Số hồ sơ đọc tối đa khi dò hồ sơ đã đóng (nhóm này có hàng nghìn hồ sơ).
+CLOSED_SCAN = 500
+
+
+@dataclass(frozen=True)
+class DossierDashboardData:
+    """Giá trị lọc có thật cho dashboard. Loại nào không dò được thì ``missing`` (tự dò không
+    ra) hoặc ``invalid`` (bản ghi ghim không đủ điều kiện) nêu lý do; case cần nó tự xử lý."""
+
+    company_id: int
+    code_field: str
+    department: tuple[int, str] | None
+    partner: tuple[int, str] | None
+    hold_code: str | None
+    closed_code: str | None
+    foreign_code: str | None
+    missing: dict[str, str]
+    invalid: dict[str, str]
+
+
+def dossier_code_field(rpc: OdooRPC) -> str:
+    """Trường mã hồ sơ của union: ``code`` nếu có, không thì ``name``."""
+    fields = rpc.call(DOSSIER_MODEL, "fields_get", [], attributes=["type"])
+    return "code" if "code" in fields else "name"
+
+
+def dossier_default_domain(rpc: OdooRPC, company_id: int) -> list:
+    """Tập mặc định của dashboard: hồ sơ active của công ty, ở nhóm bước chọn mặc định hoặc
+    chưa có node (dashboard gửi thêm bước "none" khi dùng mặc định)."""
+    groups = rpc.search_read(STEP_GROUP_MODEL, [], ["is_default_selected", "group_node_ids"])
+    nodes = sorted({n for g in groups if g["is_default_selected"] for n in g["group_node_ids"]})
+    if not nodes:
+        raise MasterDataError(f"Không có nhóm bước nào ({STEP_GROUP_MODEL}) is_default_selected = True")
+    return [["active", "=", True], ["company_id", "=", company_id],
+            "|", ["group_node_id", "in", nodes], ["group_node_id", "=", False]]
+
+
+def distinct_named_values(rows: list[dict], field: str, minimum: int = 2) -> list[tuple[int, str]]:
+    """Giá trị many2one ``field`` có ít nhất ``minimum`` hồ sơ, nhiều hồ sơ nhất đứng trước.
+
+    Bỏ tên là chuỗi con (không phân biệt hoa thường) của tên khác trong cùng dữ liệu: gõ tên đó
+    vào ô tìm của bộ lọc sẽ ra nhiều dòng (ví dụ "PHÒNG CHỌN THẦU" và "PHÒNG CUNG ỨNG VÀ CHỌN THẦU"
+    thì "CHỌN THẦU" không dùng được, còn "PHÒNG CHỌN THẦU" dùng được).
+    """
+    counts = Counter(tuple(r[field]) for r in rows if r.get(field))
+    names = [name for _, name in counts]
+    picked = []
+    for (rid, name), number in counts.most_common():
+        if number < minimum:
+            break
+        folded = name.casefold()
+        if any(folded in other.casefold() for other in names if other != name):
+            continue
+        picked.append((rid, name))
+    return picked
+
+
+@lru_cache(maxsize=1)
+def resolve_dossier_dashboard_data() -> DossierDashboardData:
+    """Dò một lần cho cả phiên pytest. Ghim bằng ODOO_TEST_DOSSIER_* (common.env/.env)."""
+    settings = Settings.load()
+    rpc = OdooRPC()
+    company_id = rpc.read("res.users", [cast(int, rpc.uid)], ["company_id"])[0]["company_id"][0]
+    currency_id = rpc.read("res.company", [company_id], ["currency_id"])[0]["currency_id"][0]
+    code = dossier_code_field(rpc)
+    base = dossier_default_domain(rpc, company_id)
+    rows = rpc.search_read(DOSSIER_MODEL, base, ["department_id", "partner_id"])
+    missing: dict[str, str] = {}
+    invalid: dict[str, str] = {}
+
+    def named(key: str, field: str, pinned: str, label: str) -> tuple[int, str] | None:
+        options = distinct_named_values(rows, field)
+        if pinned:
+            match = [o for o in options if o[1] == pinned]
+            if not match:
+                invalid[key] = (f"{label} ghim {pinned!r} không có ≥ 2 hồ sơ trong tập mặc định, hoặc "
+                                "tên là chuỗi con của tên khác")
+            return match[0] if match else None
+        if not options:
+            missing[key] = f"Không có {label} nào có ≥ 2 hồ sơ trong tập mặc định và tên không lẫn với tên khác"
+        return options[0] if options else None
+
+    def dossier(key: str, domain: list, pinned: str, label: str, keep=None) -> str | None:
+        domain = domain + ([[code, "=", pinned]] if pinned else [])
+        found = rpc.search_read(DOSSIER_MODEL, domain, [code, "approved_amount", "paid_amount"],
+                                limit=CLOSED_SCAN, order="id desc")
+        found = [r for r in found if keep is None or keep(r)]
+        if found:
+            return str(found[0][code])
+        target = invalid if pinned else missing
+        target[key] = (f"Hồ sơ ghim {pinned!r} không phải {label}" if pinned
+                       else f"Không có {label}")
+        return None
+
+    groups = rpc.search_read(STEP_GROUP_MODEL, [], ["scope", "group_node_ids"])
+    closed_nodes = sorted({n for g in groups if g["scope"] == "closed" for n in g["group_node_ids"]})
+    return DossierDashboardData(
+        company_id=company_id,
+        code_field=code,
+        department=named("department", "department_id", settings.test_dossier_department, "phòng ban"),
+        partner=named("partner", "partner_id", settings.test_dossier_partner, "đối tượng thụ hưởng"),
+        hold_code=dossier("hold", base + [["is_payment_hold", "=", True]], settings.test_dossier_hold,
+                          "hồ sơ tạm hoãn (is_payment_hold = True) trong tập mặc định"),
+        closed_code=dossier(
+            "closed",
+            [["active", "=", True], ["company_id", "=", company_id], ["group_node_id", "in", closed_nodes]],
+            settings.test_dossier_closed, "hồ sơ ở nhóm bước scope closed có Đã TT < Duyệt",
+            keep=lambda r: (r["paid_amount"] or 0) < (r["approved_amount"] or 0)),
+        foreign_code=dossier("foreign", base + [["currency_id", "!=", currency_id]],
+                             settings.test_dossier_foreign,
+                             "hồ sơ ngoại tệ (khác tiền công ty) trong tập mặc định"),
+        missing=missing,
+        invalid=invalid,
+    )
+
+
 if __name__ == "__main__":
-    print(resolve_purchase_master_data())
+    import sys
+
+    if sys.argv[1:] == ["dossier"]:
+        print(resolve_dossier_dashboard_data())
+    else:
+        print(resolve_purchase_master_data())
