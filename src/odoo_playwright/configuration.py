@@ -87,12 +87,24 @@ class Settings:
     shared_slow_mo: int = 500
     # Menus (the definitions themselves are JSON files in this folder)
     menus_dir: str = "menus"
+    # Folder holding the Odoo export the live tests pick their master data from
+    # (see odoo_playwright.testing.live_data); relative paths start at the project root.
+    data_export_dir: str = "data-export"
     # Test data
+    # Company the tests work in, as its database id (FRM: tests/01_frm_ke_toan). Empty keeps
+    # whatever company the saved session was last left in.
+    test_company: str = ""
     test_product: str = ""
+    test_customer: str = ""
+    test_sale_product: str = ""
     test_vendor: str = ""
     test_project: str = ""
     test_journal: str = ""
     test_purchase_journal: str = ""
+    # Analytic accounts FRM test documents are booked on, one per plan CC1 makes mandatory.
+    test_analytic_ma_vu_viec: str = ""
+    test_analytic_department: str = ""
+    test_analytic_cost_item: str = ""
     readonly_user: str = ""
     readonly_password: str = ""
     allow_temp_user: bool = False
@@ -143,11 +155,18 @@ class Settings:
             cdp_endpoint=_text("ODOO_CDP_ENDPOINT", default.cdp_endpoint),
             shared_slow_mo=_number("SLOW_MO", default.shared_slow_mo),
             menus_dir=_text("ODOO_MENUS_DIR", default.menus_dir),
+            data_export_dir=_text("ODOO_DATA_EXPORT_DIR", default.data_export_dir),
+            test_company=_text("ODOO_TEST_COMPANY"),
             test_product=_text("ODOO_TEST_PRODUCT"),
+            test_customer=_text("ODOO_TEST_CUSTOMER"),
+            test_sale_product=_text("ODOO_TEST_SALE_PRODUCT"),
             test_vendor=_text("ODOO_TEST_VENDOR"),
             test_project=_text("ODOO_TEST_PROJECT"),
             test_journal=_text("ODOO_TEST_JOURNAL"),
             test_purchase_journal=_text("ODOO_TEST_PURCHASE_JOURNAL"),
+            test_analytic_ma_vu_viec=_text("ODOO_TEST_ANALYTIC_MA_VU_VIEC"),
+            test_analytic_department=_text("ODOO_TEST_ANALYTIC_DEPARTMENT"),
+            test_analytic_cost_item=_text("ODOO_TEST_ANALYTIC_COST_ITEM"),
             readonly_user=_text("ODOO_READONLY_USER"),
             readonly_password=os.getenv("ODOO_READONLY_PASSWORD", ""),
             allow_temp_user=_flag("ODOO_ALLOW_TEMP_USER", default.allow_temp_user),

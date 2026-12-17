@@ -1,0 +1,7 @@
+{
+  "app": "Kế toán",
+  "path": "/web#action=799&model=account.move&view_type=list",
+  "submenus": {
+    "vendor_bills": "Nhà cung cấp/Hoá đơn"
+  }
+}

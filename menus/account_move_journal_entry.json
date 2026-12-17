@@ -1,0 +1,7 @@
+{
+  "app": "Kế toán",
+  "path": "/web#action=796&model=account.move&view_type=list",
+  "submenus": {
+    "list": "Tổng hợp/Sổ nhật ký/Bút toán"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "app": "Kế toán",
+  "path": "/web#action=804&model=account.move&view_type=list",
+  "submenus": {
+    "list": "Nhà cung cấp/Biên lai"
+  }
+}
