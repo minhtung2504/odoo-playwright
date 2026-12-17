@@ -1356,8 +1356,12 @@ async def test_filter_ipc(ui, master, guide) -> None:
             break
     if chosen is None:
         pytest.skip("BLOCKED_DATA: các đợt IPC thử đều không có dòng chưa đối soát")
+    # Nhãn trong dropdown đầy đủ ("CUST/IPC/00012 - Khối lượng ...") nhưng thẻ dòng chỉ hiện mã
+    # ("IPC CUST/IPC/00012", xác minh trên integration.cc1.vn ngày 17/12/2026) — so theo mã, không
+    # theo cả nhãn, để không báo sai lệch khi dòng đúng nhưng hiển thị rút gọn.
+    code = chosen.split()[0]
     rows = await rows_info(ui, "debit") + await rows_info(ui, "credit")
-    checks.equal("Số dòng không mang đợt IPC đã lọc", 0, len([r for r in rows if chosen not in r["text"]]))
+    checks.equal("Số dòng không mang đợt IPC đã lọc", 0, len([r for r in rows if code not in r["text"]]))
     await look(ui, guide)
     assert not checks.errors, checks.report()
 
