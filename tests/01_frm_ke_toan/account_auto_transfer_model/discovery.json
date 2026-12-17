@@ -1,0 +1,443 @@
+{
+ "model": "account.auto.transfer.model",
+ "label": "Account Automatic Transfer Model",
+ "discovered_at": "2026-12-02 14:20",
+ "server": "https://integration.cc1.vn/",
+ "account": {
+  "username": "datduong@xboss.com",
+  "uid": 5166,
+  "current_company": 8,
+  "allowed_companies": {
+   "40": "CÔNG TY CP PHÁT HƯNG",
+   "8": "CÔNG TY CỔ PHẦN CC1 - HOLDINGS",
+   "62": "CÔNG TY TNHH KCN ĐẠI NGÃI",
+   "23": "CÔNG TY TNHH ĐÔ THỊ SING VIỆT",
+   "42": "CÔNG TY TNHH ĐẦU TƯ KINH DOANH BẤT ĐỘNG SẢN KHỞI NGUYÊN",
+   "12": "CÔNG TY CỔ PHẦN ĐẦU TƯ CC1",
+   "1": "TỔNG CÔNG TY XÂY DỰNG SỐ 1 - CTCP"
+  }
+ },
+ "access_rights": {
+  "read": true,
+  "write": true,
+  "create": true,
+  "unlink": true
+ },
+ "records": {
+  "total_visible": 96,
+  "by_state": {
+   "disabled": 96,
+   "activated": 0
+  }
+ },
+ "states": [
+  [
+   "disabled",
+   "Disabled"
+  ],
+  [
+   "activated",
+   "Activated"
+  ]
+ ],
+ "required_on_model": [
+  "date_start",
+  "forward_type",
+  "frequency",
+  "journal_id",
+  "state"
+ ],
+ "required_on_form": [],
+ "notebook_pages": [],
+ "form_fields": [
+  {
+   "name": "state",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "move_ids_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "date_start",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'activated'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "date_end",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "frequency",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'activated'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "forward_type",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'activated'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "journal_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'activated'",
+   "domain": "[('type', '=', 'general')]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "src_line_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'activated'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sequence",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "handle",
+   "options": null
+  },
+  {
+   "name": "account_prefix",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_prefix_type",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_type",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_prefix",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_prefix_type",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "code",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_type",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "dest_line_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'activated'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sequence",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "handle",
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "percentage",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "percentage",
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "fixed_amount",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": null
+  },
+  {
+   "name": "analytic_account_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "partner_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('parent_id', '=', False)]",
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "message_follower_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "message_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  }
+ ],
+ "buttons": [
+  {
+   "name": "action_activate",
+   "string": "Activate",
+   "type": "object",
+   "invisible": "(state == 'activated') or ( not id )"
+  },
+  {
+   "name": "action_perform_transfer",
+   "string": "Perform Transfer",
+   "type": "object",
+   "invisible": "(state != 'activated') or (not id)"
+  },
+  {
+   "name": "action_disable",
+   "string": "Deactivate",
+   "type": "object",
+   "invisible": "(state != 'activated') or (not id)"
+  },
+  {
+   "name": "xb_account_auto_transfer.action_view_generated_transfer",
+   "string": "",
+   "type": "action",
+   "invisible": ""
+  }
+ ],
+ "analytic_business_domains": [],
+ "marker_candidates": [],
+ "child_models": [
+  {
+   "field": "src_line_ids",
+   "model": "account.auto.transfer.model.src.line",
+   "kind": "one2many",
+   "parent_field": "auto_transfer_model_id",
+   "label": "Transfer Model Source Account Lines"
+  },
+  {
+   "field": "dest_line_ids",
+   "model": "account.auto.transfer.model.dest.line",
+   "kind": "one2many",
+   "parent_field": "auto_transfer_model_id",
+   "label": "Transfer Model Lines"
+  }
+ ],
+ "menu_paths": [
+  "Accounting/Accounting Entries/Management/Automatic Transfer Models"
+ ],
+ "problems": [],
+ "mandatory_analytic_plans": {}
+}

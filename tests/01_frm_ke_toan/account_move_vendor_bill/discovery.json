@@ -1,0 +1,6143 @@
+{
+ "model": "account.move",
+ "label": "Journal Entry",
+ "discovered_at": "2026-12-03 12:07",
+ "server": "https://integration.cc1.vn/",
+ "account": {
+  "username": "datduong@xboss.com",
+  "uid": 5166,
+  "current_company": 8,
+  "allowed_companies": {
+   "40": "CÔNG TY CP PHÁT HƯNG",
+   "8": "CÔNG TY CỔ PHẦN CC1 - HOLDINGS",
+   "62": "CÔNG TY TNHH KCN ĐẠI NGÃI",
+   "23": "CÔNG TY TNHH ĐÔ THỊ SING VIỆT",
+   "42": "CÔNG TY TNHH ĐẦU TƯ KINH DOANH BẤT ĐỘNG SẢN KHỞI NGUYÊN",
+   "12": "CÔNG TY CỔ PHẦN ĐẦU TƯ CC1",
+   "1": "TỔNG CÔNG TY XÂY DỰNG SỐ 1 - CTCP"
+  }
+ },
+ "access_rights": {
+  "read": true,
+  "write": true,
+  "create": true,
+  "unlink": true
+ },
+ "records": {
+  "total_visible": 69267,
+  "by_state": {
+   "draft": 38670,
+   "posted": 28072,
+   "cancel": 2525
+  }
+ },
+ "states": [
+  [
+   "draft",
+   "Draft"
+  ],
+  [
+   "posted",
+   "Posted"
+  ],
+  [
+   "cancel",
+   "Cancelled"
+  ]
+ ],
+ "required_on_model": [
+  "auto_post",
+  "currency_id",
+  "date",
+  "journal_id",
+  "move_type",
+  "state"
+ ],
+ "required_on_form": [
+  {
+   "name": "serial_no",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('in_invoice', 'in_receipt', 'in_refund')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "serial_no",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('out_invoice','out_refund') or account_einvoice_serial_id",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('out_invoice','out_refund') or account_einvoice_serial_id",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('in_invoice', 'in_receipt', 'in_refund')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_date",
+   "tab": null,
+   "required": "move_type in ('out_invoice', 'out_refund') and state == 'draft'",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": "{'warn_future': true}"
+  },
+  {
+   "name": "manual_currency_rate",
+   "tab": null,
+   "required": "manual_currency_rate_active",
+   "invisible": "not manual_currency_rate_active or move_type == 'entry' or not is_display_manual_currency",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_date_due",
+   "tab": null,
+   "required": "move_type == 'in_invoice' and not invoice_payment_term_id and state == 'draft'",
+   "invisible": "invoice_payment_term_id",
+   "readonly": "payment_state != 'not_paid'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_currency_rate",
+   "tab": null,
+   "required": "manual_currency_rate_active and manual_currency_rate_active",
+   "invisible": "move_type != 'entry' or not manual_entry or not is_display_manual_currency or not manual_currency_rate_active",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_description",
+   "tab": null,
+   "required": "is_required_tax_description",
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "char",
+   "options": null
+  },
+  {
+   "name": "description",
+   "tab": null,
+   "required": "state == 'draft' and move_type in ('in_invoice', 'in_refund', 'in_receipt')",
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "char",
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": "Invoice Lines",
+   "required": "display_type not in ('line_note', 'line_section')",
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('deprecated', '=', False), ('account_type', 'not in', ('asset_receivable', 'liability_payable', 'off_balance')), ('company_id', 'parent_of', parent.company_id)]",
+   "widget": null,
+   "options": "{'no_quick_create': True}"
+  },
+  {
+   "name": "vehicle_id",
+   "tab": "Invoice Lines",
+   "required": "need_vehicle and parent.move_type in ('in_invoice', 'in_refund')",
+   "invisible": "parent.move_type not in ('in_invoice', 'in_refund')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": "Journal Items",
+   "required": "display_type not in ('line_section', 'line_note')",
+   "invisible": "display_type in ('line_section', 'line_note')",
+   "readonly": null,
+   "domain": "[('company_id', 'parent_of', parent.company_id), ('deprecated', '=', False)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "vehicle_id",
+   "tab": "Journal Items",
+   "required": "need_vehicle and parent.move_type in ('in_invoice', 'in_refund')",
+   "invisible": "parent.move_type not in ('in_invoice', 'in_refund')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_description",
+   "tab": "Journal Items",
+   "required": "(tax_ids or tax_line_id) and parent.state == 'draft' and parent.move_type in ('in_invoice', 'in_refund', 'in_receipt')",
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "char",
+   "options": null
+  },
+  {
+   "name": "serial_no",
+   "tab": "Journal Items",
+   "required": "parent.move_type == 'entry' and parent.state == 'draft' and tax_ids",
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": "Journal Items",
+   "required": "parent.move_type == 'entry' and parent.state == 'draft' and tax_ids",
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_payment_method_name",
+   "tab": "VN E-Invoice",
+   "required": "sinvoice_payment_method == '5'",
+   "invisible": "sinvoice_payment_method != '5'",
+   "readonly": "edi_state in ('sent', 'cancelled') or sinvoice_payment_method != '5'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Other Info",
+   "required": "1",
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  }
+ ],
+ "notebook_pages": [
+  {
+   "string": "Credit Note Information",
+   "name": "credit_note_information",
+   "invisible": "sinvoice_adjustment_invoice_type != '2'"
+  },
+  {
+   "string": "Invoice Lines",
+   "name": "invoice_tab",
+   "invisible": "move_type == 'entry' or sinvoice_adjustment_invoice_type == '2'"
+  },
+  {
+   "string": "Journal Items",
+   "name": "aml_tab",
+   "invisible": null
+  },
+  {
+   "string": "Other Info",
+   "name": "other_info",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund')"
+  },
+  {
+   "string": "VN E-Invoice",
+   "name": "vn_einvoice",
+   "invisible": "country_code != 'VN' or move_type not in ('out_invoice', 'out_refund', 'out_receipt')"
+  },
+  {
+   "string": "Other Info",
+   "name": "other_info",
+   "invisible": "move_type != 'entry'"
+  },
+  {
+   "string": "HR Expenses",
+   "name": null,
+   "invisible": "1"
+  },
+  {
+   "string": "Counterparts Mapping",
+   "name": null,
+   "invisible": "1"
+  }
+ ],
+ "form_fields": [
+  {
+   "name": "authorized_transaction_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_show_cancel_button",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_show_abandon_cancel_button",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_show_force_cancel_button",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_assets_count",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "landed_costs_visible",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "state",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_wf_role_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_state",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "1",
+   "domain": null,
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_vstate",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_stage_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": "[('workflow_id', '=', x_workflow_id), ('show_state', '=', True), ('id', 'in', x_workflow_visible_node_ids)]",
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_visible_node_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_wf_role_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_state",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "1",
+   "domain": null,
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_vstate",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_stage_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": "[('workflow_id', '=', x_workflow_id), ('show_state', '=', True), ('id', 'in', x_workflow_visible_node_ids)]",
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_visible_node_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_wf_role_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_state",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "1",
+   "domain": null,
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_vstate",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_workflow_stage_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": "[('workflow_id', '=', x_workflow_id), ('show_state', '=', True), ('id', 'in', x_workflow_visible_node_ids)]",
+   "widget": "statusbar",
+   "options": null
+  },
+  {
+   "name": "x_workflow_visible_node_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_blocking_level",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_error_count",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_web_services_to_process",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_error_message",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_error_message",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_error_message",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_warning_duplicate_ref",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "duplicated_payment_ref_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "duplicated_expense_ref_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_required_ref",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_lock_date_message",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "date",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "schedule_date",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "source",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "auto_post",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "date",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "auto_post_until",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_credit_warning",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "transfer_moves_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "transaction_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "expense_sheet_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "purchase_order_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "sale_order_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "timesheet_count",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "timesheet_total_duration",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "timesheet_encode_uom_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": "{'no_open': True}"
+  },
+  {
+   "name": "workflow_request_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "landed_costs_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_replace_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "requisition_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "debit_note_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reimbursement_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "related_ipc_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "job_cost_line_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "price_diff_line_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "picking_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "enviro_emission_record_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "statinfo",
+   "options": null
+  },
+  {
+   "name": "credit_note_count",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "origin_move_count",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_replace_count",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "state",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "journal_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "(False) or (x_workflow_vstate == '479') or (x_workflow_vstate == '510') or (x_workflow_vstate == '480') or (x_workflow_vstate == '482'))",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "show_name_warning",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "posted_before",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "move_type",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_advance",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "payment_state",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_filter_type_domain",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "suitable_journal_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "state in ['cancel', 'posted']",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "commercial_partner_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "bank_partner_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_qr_code",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "show_reset_to_draft_button",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_has_outstanding",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_move_sent",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_pdf_report_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "need_cancel_request",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "has_reconciled_entries",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "restrict_mode_hash_table",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "inalterable_hash",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "country_code",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_inactive_currency_warning",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "statement_line_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "statement_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "payment_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_country_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_calculation_rounding_method",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_cash_basis_created_move_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "quick_edit_mode",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "hide_post_button",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "duplicated_ref_ids",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "quick_encoding_vals",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "show_delivery_date",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_being_sent",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "move_type",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "move_label",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type == 'entry' or is_advance == True",
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "highest_name",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": null,
+   "required": null,
+   "invisible": "name == '/'",
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "legal_number",
+   "tab": null,
+   "required": null,
+   "invisible": "not account_einvoice_serial_id",
+   "readonly": "account_einvoice_serial_id or lock_legal_number",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')",
+   "readonly": "state != 'draft'",
+   "domain": "[('company_id', 'in', (False, company_id))]",
+   "widget": "res_partner_many2one",
+   "options": "{\"no_quick_create\": True}"
+  },
+  {
+   "name": "partner_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type != 'entry'",
+   "readonly": "state != 'draft'",
+   "domain": "[('company_id', 'in', (False, company_id))]",
+   "widget": "res_partner_many2one",
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "partner_shipping_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'out_receipt')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "quick_edit_total_amount",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type == 'entry' or not quick_edit_mode",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "serial_no",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('in_invoice', 'in_receipt', 'in_refund')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "serial_no",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('out_invoice','out_refund') or account_einvoice_serial_id",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('out_invoice','out_refund') or account_einvoice_serial_id",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "stock_picking_id",
+   "tab": null,
+   "required": null,
+   "invisible": "not stock_picking_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": null,
+   "required": "is_required_ref",
+   "invisible": "move_type not in ('in_invoice', 'in_receipt', 'in_refund')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type in ('in_invoice', 'in_receipt', 'in_refund', 'out_invoice', 'out_refund')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "custom_construction_ipc_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_cash_basis_origin_move_id",
+   "tab": null,
+   "required": null,
+   "invisible": "not tax_cash_basis_origin_move_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "fiscal_position_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund')",
+   "readonly": "state in ['cancel', 'posted']",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "purchase_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "purchase_vendor_bill_id",
+   "tab": null,
+   "required": null,
+   "invisible": "state != 'draft' or move_type != 'in_invoice'",
+   "readonly": "state != 'draft'",
+   "domain": "partner_id and [('partner_id.commercial_partner_id', '=', commercial_partner_id)] or []",
+   "widget": null,
+   "options": "{'no_create': True, 'no_open': True}"
+  },
+  {
+   "name": "invoice_date",
+   "tab": null,
+   "required": "move_type in ('out_invoice', 'out_refund') and state == 'draft'",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": "{'warn_future': true}"
+  },
+  {
+   "name": "reporting_period_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in ('in_invoice', 'in_refund')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_display_manual_currency",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_currency_rate_active",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type == 'entry' or not is_display_manual_currency",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_currency_rate",
+   "tab": null,
+   "required": "manual_currency_rate_active",
+   "invisible": "not manual_currency_rate_active or move_type == 'entry' or not is_display_manual_currency",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "date",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type in ('out_invoice', 'out_refund', 'out_receipt') and not quick_edit_mode and not (state == 'posted' and date != invoice_date)",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "post_date",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "payment_reference",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt') and not payment_id",
+   "readonly": "state != 'draft' or payment_state != 'not_paid' or payment_id",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "inspection_job_card_id",
+   "tab": null,
+   "required": null,
+   "invisible": "inspection_job_card_id == False",
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "repair_job_card_id",
+   "tab": null,
+   "required": null,
+   "invisible": "repair_job_card_id == False",
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "analytic_distribution",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "analytic_distribution",
+   "options": null
+  },
+  {
+   "name": "partner_bank_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in ('in_invoice', 'in_refund', 'in_receipt')",
+   "readonly": "state != 'draft'",
+   "domain": "[('partner_id', '=', bank_partner_id)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_date_due",
+   "tab": null,
+   "required": "move_type == 'in_invoice' and not invoice_payment_term_id and state == 'draft'",
+   "invisible": "invoice_payment_term_id",
+   "readonly": "payment_state != 'not_paid'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "lock_legal_number",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_einvoice_serial_id",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_payment_term_id",
+   "tab": null,
+   "required": null,
+   "invisible": "is_advance == True",
+   "readonly": "state in ['cancel', 'posted']",
+   "domain": null,
+   "widget": null,
+   "options": "{'no_quick_create':True}"
+  },
+  {
+   "name": "progress_bill_title",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in 'out_invoice'",
+   "readonly": "state not in 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "project_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type not in 'out_invoice'",
+   "readonly": "state not in 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "delivery_date",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "amount_invoice_deduct",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "amount_invoice_deduct_currency",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "journal_id",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "(posted_before) or (x_workflow_vstate == '479') or (x_workflow_vstate == '510') or (x_workflow_vstate == '480') or (x_workflow_vstate == '482'))",
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True, 'no_open': True}"
+  },
+  {
+   "name": "currency_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type == 'entry'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "is_display_manual_currency",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_entry",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type != 'entry' or not manual_entry",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "manual_currency_rate_active",
+   "tab": null,
+   "required": null,
+   "invisible": "move_type != 'entry' or not manual_entry or not is_display_manual_currency",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_currency_rate",
+   "tab": null,
+   "required": "manual_currency_rate_active and manual_currency_rate_active",
+   "invisible": "move_type != 'entry' or not manual_entry or not is_display_manual_currency or not manual_currency_rate_active",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_not_issue",
+   "tab": null,
+   "required": null,
+   "invisible": "not sinvoice_not_issue",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "edi_state",
+   "tab": null,
+   "required": null,
+   "invisible": "not edi_state or state == 'draft'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_state",
+   "tab": null,
+   "required": null,
+   "invisible": "einvoice_provider != 'sinvoice' or edi_state not in ('sent', 'to_cancel')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "comment",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": "state == 'cancel'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_required_tax_description",
+   "tab": null,
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_description",
+   "tab": null,
+   "required": "is_required_tax_description",
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "char",
+   "options": null
+  },
+  {
+   "name": "description",
+   "tab": null,
+   "required": "state == 'draft' and move_type in ('in_invoice', 'in_refund', 'in_receipt')",
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "char",
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_buyer_name",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_buyer_address",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_buyer_tax_code",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_buyer_phone",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_buyer_email",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_buyer_name",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_buyer_address",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_buyer_tax_code",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_buyer_phone",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_buyer_email",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reversed_product_line_ids",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "section_and_note_text",
+   "options": null
+  },
+  {
+   "name": "invoice_line_ids",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "section_and_note_one2many",
+   "options": null
+  },
+  {
+   "name": "sequence",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "handle",
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "section_and_note_text",
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_adjustment_note",
+   "tab": "Credit Note Information",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "text",
+   "options": null
+  },
+  {
+   "name": "display_manufacturer",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_secondary_uom",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_line_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": "section_and_note_one2many",
+   "options": null
+  },
+  {
+   "name": "sequence",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "handle",
+   "options": null
+  },
+  {
+   "name": "field_readonly",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "'product' in field_readonly",
+   "domain": "                                                     context.get('default_move_type') in ('out_invoice', 'out_refund', 'out_receipt')                                                     and [('sale_ok', '=', True)]                                                     or [('purchase_ok', '=', True)]                                                ",
+   "widget": "many2one_barcode",
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "section_and_note_text",
+   "options": null
+  },
+  {
+   "name": "product_manufacturer_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manufacturere_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not product_manufacturer_ids",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create':True,'no_edit':True}"
+  },
+  {
+   "name": "print_label",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not parent.property_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_type",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_landed_costs_line",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.move_type != 'in_invoice'",
+   "readonly": "product_type != 'service'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "asset_category_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.move_type not in ['in_invoice', 'in_refund']",
+   "readonly": null,
+   "domain": "[('type', 'in', ['purchase', 'expense'])]",
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "period_value_from",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.is_property_rent or (not parent.property_id and not parent.new_tenancy_id and not parent.manual_spread_template_id)",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "period_value_to",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.is_property_rent or (not parent.property_id and not parent.new_tenancy_id and not parent.manual_spread_template_id)",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "start_date",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.is_property_rent or (not parent.property_id and not parent.new_tenancy_id and not parent.manual_spread_template_id)",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "end_date",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.is_property_rent or (not parent.property_id and not parent.new_tenancy_id and not parent.manual_spread_template_id)",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": "Invoice Lines",
+   "required": "display_type not in ('line_note', 'line_section')",
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('deprecated', '=', False), ('account_type', 'not in', ('asset_receivable', 'liability_payable', 'off_balance')), ('company_id', 'parent_of', parent.company_id)]",
+   "widget": null,
+   "options": "{'no_quick_create': True}"
+  },
+  {
+   "name": "account_name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_account_name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "need_vehicle",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "vehicle_id",
+   "tab": "Invoice Lines",
+   "required": "need_vehicle and parent.move_type in ('in_invoice', 'in_refund')",
+   "invisible": "parent.move_type not in ('in_invoice', 'in_refund')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "analytic_distribution",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "analytic_distribution",
+   "options": "{'product_field': 'product_id', 'account_field': 'account_id', 'amount_field': 'price_subtotal'}"
+  },
+  {
+   "name": "einvoice_credit_note_option",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.country_code != 'VN' or parent.move_type != 'out_refund'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "spread_check",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "quantity",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "'quantity' in field_readonly",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_uom_category_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_uom_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "'unitofmeasure' in field_readonly",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "use_secondary_unit",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "secondary_qty",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not use_secondary_unit or not parent.display_secondary_uom",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "secondary_uom",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not use_secondary_unit",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "product_uom_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_unit",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_unit_def",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not parent.property_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "discount",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.is_advance == True",
+   "readonly": "'discount' in field_readonly",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_subtotal",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_payment",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not parent.property_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_rent",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "'taxes' in field_readonly",
+   "domain": "[('type_tax_use', '=?', parent.invoice_filter_type_domain), ('company_id', 'parent_of', parent.company_id), ('country_id', '=', parent.tax_country_id)]",
+   "widget": "many2many_tags",
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "is_storno",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_base_amount",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_total",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reversed_move_line_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reversed_move_line_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": "parent.move_type not in ['out_refund', 'in_refund'] or not parent.reversed_entry_id",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "purchase_line_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "purchase_order_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.move_type != 'in_invoice'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_type",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "job_cost_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.move_type not in ('in_invoice', 'in_refund','in_receipt')",
+   "readonly": null,
+   "domain": "[('state','=','approve')]",
+   "widget": null,
+   "options": "{'no_create': True, 'no_open': True}"
+  },
+  {
+   "name": "job_cost_line_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "parent.move_type not in ('in_invoice', 'in_refund','in_receipt')",
+   "readonly": null,
+   "domain": "[('direct_id', '=', job_cost_id), ('display_type', '=', False)]",
+   "widget": null,
+   "options": "{'no_create': True, 'no_open': True}"
+  },
+  {
+   "name": "name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_subtotal",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_total",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "quantity",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_uom_category_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_uom_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_unit",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_calculation_rounding_method",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_type",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_calculation_rounding_method",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_type",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "many2one_barcode",
+   "options": null
+  },
+  {
+   "name": "quantity",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_uom_category_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_uom_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_unit",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "discount",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reversed_move_line_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reversed_move_line_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('company_id', 'parent_of', company_id), ('deprecated', '=', False)]",
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "tax_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "analytic_distribution",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "analytic_distribution",
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "text",
+   "options": null
+  },
+  {
+   "name": "price_subtotal",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_total",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "tax_calculation_rounding_method == 'round_globally'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "narration",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "all_sheet_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "tax_totals",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft' or (move_type not in ('in_invoice', 'in_refund', 'in_receipt') and not quick_edit_mode) and (state != 'draft' or (move_type not in ('out_invoice', 'out_refund', 'out_receipt') and not quick_edit_mode))",
+   "domain": null,
+   "widget": "account-tax-totals-field",
+   "options": null
+  },
+  {
+   "name": "invoice_payments_widget",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "payment",
+   "options": null
+  },
+  {
+   "name": "amount_residual",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "state == 'draft'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_outstanding_credits_debits_widget",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "state != 'posted'",
+   "readonly": null,
+   "domain": null,
+   "widget": "payment",
+   "options": null
+  },
+  {
+   "name": "total_progress_billing",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "invoice_to_date",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "remaining_progress_billing",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "previously_invoice",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "previously_invoice_due",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "current_invoice",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "less_paid_amount",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "total_due",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "monetary",
+   "options": "{'currency_field': 'currency_id'}"
+  },
+  {
+   "name": "x_requirement_document_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "to_do",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_required",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_responsible_upload",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "required_workflow_note_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "allow_upload_file",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "decoration_color",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_model_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_model",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "action_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not reference_model_id",
+   "readonly": "1",
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "reference_attachment_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "can_upload_file",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_signature",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "workflow_template_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_created_file_signature",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "attachment_count",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "not_reload_document",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "additional_info",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "not additional_info",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "all_attachment_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_attachment_preview",
+   "options": "{'quick_preview': true}"
+  },
+  {
+   "name": "is_locked",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "is_signature",
+   "readonly": "1",
+   "domain": null,
+   "widget": "boolean_toggle",
+   "options": null
+  },
+  {
+   "name": "reference_model_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_account_business_offset_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_account_move_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_account_payment_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_construction_ipc_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_hr_expense_sheet_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_hr_payslip_run_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_hr_work_entry_log_batch_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_job_costing_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_loan_lending_order_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_material_purchase_requisition_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_purchase_order_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_purchase_requisition_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_sale_blanket_order_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_sale_order_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_stock_picking_reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "to_do",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_required",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_responsible_upload",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "required_workflow_note_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "allow_upload_file",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "decoration_color",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_model_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_model",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_attachment_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "can_upload_file",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_signature",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "workflow_template_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_created_file_signature",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "attachment_count",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "not_reload_document",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "additional_info",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "all_attachment_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_locked",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_model_id",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "all_attachment_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_attachment_preview",
+   "options": "{'quick_preview': true}"
+  },
+  {
+   "name": "additional_info",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reference_ids",
+   "tab": "Invoice Lines",
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "line_ids",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "payment_state == 'invoicing_legacy' and move_type != 'entry'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_date",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "display_type in ('line_section', 'line_note')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "move_type",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "stock_lot_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": "move_type != 'entry'",
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': 1}"
+  },
+  {
+   "name": "period_value_from",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "period_value_to",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": "Journal Items",
+   "required": "display_type not in ('line_section', 'line_note')",
+   "invisible": "display_type in ('line_section', 'line_note')",
+   "readonly": null,
+   "domain": "[('company_id', 'parent_of', parent.company_id), ('deprecated', '=', False)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_name",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_account_name",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "asset_category_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "job_cost_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "job_cost_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": "[('direct_id', '=', job_cost_id), ('display_type', '=', False)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "need_vehicle",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "vehicle_id",
+   "tab": "Journal Items",
+   "required": "need_vehicle and parent.move_type in ('in_invoice', 'in_refund')",
+   "invisible": "parent.move_type not in ('in_invoice', 'in_refund')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": "['|', ('parent_id', '=', False), ('is_company', '=', True)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "section_and_note_text",
+   "options": null
+  },
+  {
+   "name": "disbursement_code",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_description",
+   "tab": "Journal Items",
+   "required": "(tax_ids or tax_line_id) and parent.state == 'draft' and parent.move_type in ('in_invoice', 'in_refund', 'in_receipt')",
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "char",
+   "options": null
+  },
+  {
+   "name": "invoice_date",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "serial_no",
+   "tab": "Journal Items",
+   "required": "parent.move_type == 'entry' and parent.state == 'draft' and tax_ids",
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": "Journal Items",
+   "required": "parent.move_type == 'entry' and parent.state == 'draft' and tax_ids",
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "product_type",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_landed_costs_line",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "job_cost_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('state','=','approve')]",
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "job_cost_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('direct_id', '=', job_cost_id), ('display_type', '=', False)]",
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "analytic_distribution",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "analytic_distribution",
+   "options": "{'account_field': 'account_id'}"
+  },
+  {
+   "name": "analytic_account_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 1)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan6_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 6)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan3_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 3)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan4_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "context.get('default_move_type') in ('in_invoice', 'in_refund', 'in_receipt')",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 4)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan5_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "context.get('default_move_type') in ('out_invoice', 'out_refund', 'out_receipt')",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 5)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan16_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 16)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan13_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 13)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan7_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 7)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "x_plan2_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "",
+   "readonly": null,
+   "domain": "[('plan_id', 'child_of', 2)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "date_maturity",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "display_type in ('line_section', 'line_note')",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "amount_currency",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "tax_ids",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": "display_type in ('line_section', 'line_note') or tax_line_id or (parent.move_type in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt') and account_type in ('asset_receivable', 'liability_payable'))",
+   "domain": "[('type_tax_use', '=?', parent.invoice_filter_type_domain)]",
+   "widget": "autosave_many2many_tags",
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "debit",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "display_type in ('line_section', 'line_note')",
+   "readonly": "parent.move_type in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt') and display_type in ('line_section', 'line_note', 'product')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "credit",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "display_type in ('line_section', 'line_note')",
+   "readonly": "parent.move_type in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt') and display_type in ('line_section', 'line_note', 'product')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "asset_category_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "balance",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "discount_date",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "discount_amount_currency",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_tag_ids",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[                                                     ('applicability', '=', 'taxes'),                                                     '|', ('country_id', '=', parent.tax_country_id),                                                     ('country_id', '=', False),                                                 ]",
+   "widget": "many2many_tags",
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "is_payment",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "start_date",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "end_date",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_rent",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "price_unit_def",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "print_label",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "spread_check",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": "0",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "transfer_to_allocation_ids",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "transfer_from_allocation_ids",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "tax_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "display_type",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "purchase_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sequence",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_internal_group",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_type",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "line_group",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type != 'entry' and parent.state != 'posted'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_tax_deduct",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_invoice_deduct",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_term_deduct",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "loan_borrow_interest_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type not in ['in_invoice', 'in_refund', 'in_receipt']",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "loan_lend_interest_line_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type not in ['out_invoice', 'out_refund', 'out_receipt']",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "salary_rule_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_storno",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "account_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('company_id', 'parent_of', parent.company_id), ('deprecated', '=', False)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "['|', ('parent_id', '=', False), ('is_company', '=', True)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "name",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "analytic_distribution",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "analytic_distribution",
+   "options": null
+  },
+  {
+   "name": "analytic_account_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "amount_currency",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "debit",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "credit",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "balance",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "tax_ids",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": "autosave_many2many_tags",
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "date_maturity",
+   "tab": "Journal Items",
+   "required": "0",
+   "invisible": "context.get('view_no_maturity', False)",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_tax_deduct",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "parent.move_type != 'entry' and parent.state != 'posted'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_term_deduct",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_invoice_deduct",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "line_group",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_line_debit",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "stock_move_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "stock_picking_id",
+   "tab": "Journal Items",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ref",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "user_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "property_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "0",
+   "readonly": "state not in ('draft', 'cancel')",
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "new_tenancy_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "0",
+   "readonly": "state not in ('draft', 'cancel')",
+   "domain": "[('is_property','=',True)]",
+   "widget": null,
+   "options": "{'no_create': True}"
+  },
+  {
+   "name": "x_pms_send_email_bill_on_approve",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_property_rent",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_spread_template_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": "{'no_create': True, 'no_open': True}"
+  },
+  {
+   "name": "invoice_user_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": "[('share', '=', False)]",
+   "widget": "many2one_avatar_user",
+   "options": null
+  },
+  {
+   "name": "job_cost_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "team_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_origin",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "0",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "debit_origin_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "not debit_origin_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "partner_bank_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": "[('partner_id', '=', bank_partner_id)]",
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "qr_code_method",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "not display_qr_code",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "delivery_date",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_incoterm_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "is_advance == True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "incoterm_location",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "is_advance == True",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_cash_rounding_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "invoice_source_email",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type not in ('in_invoice', 'in_refund') or not invoice_source_email",
+   "readonly": null,
+   "domain": null,
+   "widget": "email",
+   "options": null
+  },
+  {
+   "name": "auto_post",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "auto_post_until",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "auto_post in ('no', 'at_date')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "to_check",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "allow_sync_zero_line",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'in_refund'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "countered",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_initial_balance",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'entry'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_entry",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "pos_order_ids",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": "many2many_tags",
+   "options": null
+  },
+  {
+   "name": "einvoice_provider",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "einvoice_issue_user_id",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "einvoice_transactionid",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "einvoice_invoice_date",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "debit_origin_id",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_adjustment_type",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_adjustment_invoice_type",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_adjustment_type != '5' or (move_type != 'out_refund' and not debit_origin_id)",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_sinvoice_tax_adjustment",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_adjustment_invoice_type != '1'",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_move_id",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "not sinvoice_origin_move_id",
+   "readonly": "1",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_adjust_desc",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_replace_note",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_adjustment_type != '3' or move_type != 'out_invoice'",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_legal_number",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_origin_move_id",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_origin_issue_date",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_origin_move_id",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_adjustment_note",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_adjustment_type != '5' or (move_type != 'out_refund' and not debit_origin_id)",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_is_construction",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_discount_only_display_total",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "sinvoice_is_construction",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_cancel_desc",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_cancel_date",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_show_cancel",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_state",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_show_paid_button",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_payment_method",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_payment_method_name",
+   "tab": "VN E-Invoice",
+   "required": "sinvoice_payment_method == '5'",
+   "invisible": "sinvoice_payment_method != '5'",
+   "readonly": "edi_state in ('sent', 'cancelled') or sinvoice_payment_method != '5'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_replacement_email",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_partner_is_company",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_show_buyer_tax_code",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "not partner_id or sinvoice_partner_is_company",
+   "readonly": "edi_state in ('sent', 'cancelled')",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_tax_status",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "sinvoice_tax_status_description",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "not sinvoice_tax_status_description",
+   "readonly": null,
+   "domain": null,
+   "widget": "text",
+   "options": null
+  },
+  {
+   "name": "sinvoice_tax_status_date",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "not sinvoice_tax_status_date",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_converted_filename",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_converted_file",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "not l10n_vn_edi_converted_file",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_representation_pdf_filename",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_representation_pdf",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "not l10n_vn_edi_representation_pdf",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_official_representation_filename",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "l10n_vn_edi_official_representation",
+   "tab": "VN E-Invoice",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "auto_post",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'entry'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "reversed_entry_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'entry' or not reversed_entry_id",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "auto_post_until",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "auto_post in ('no', 'at_date')",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "to_check",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'entry'",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "allow_sync_zero_line",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'in_refund'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "countered",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "is_initial_balance",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "move_type != 'entry'",
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "manual_entry",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "fiscal_position_id",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "is_advance == True",
+   "readonly": "state in ['cancel', 'posted']",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_id",
+   "tab": "Other Info",
+   "required": "1",
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "narration",
+   "tab": "Other Info",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "expense_sheet_id",
+   "tab": "HR Expenses",
+   "required": null,
+   "invisible": null,
+   "readonly": "state != 'draft'",
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "countered_status",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "ctp_ids",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "dr_aml_id",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "dr_account_id",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "dr_aml_debit",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "cr_aml_id",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "cr_account_id",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "cr_aml_credit",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "countered_amt",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "countered_amt_currency",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "currency_id",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "company_currency_id",
+   "tab": "Counterparts Mapping",
+   "required": null,
+   "invisible": "1",
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "message_follower_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "activity_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  },
+  {
+   "name": "message_ids",
+   "tab": null,
+   "required": null,
+   "invisible": null,
+   "readonly": null,
+   "domain": null,
+   "widget": null,
+   "options": null
+  }
+ ],
+ "buttons": [
+  {
+   "name": "action_post",
+   "string": "Post",
+   "type": "object",
+   "invisible": "hide_post_button or move_type != 'entry'"
+  },
+  {
+   "name": "action_unlink_ctp",
+   "string": "Remove Counterparts",
+   "type": "object",
+   "invisible": "countered == 'no' or move_type != 'entry'"
+  },
+  {
+   "name": "action_create_ctp",
+   "string": "Determine Counterpart Accounts",
+   "type": "object",
+   "invisible": "countered == 'yes' and state != 'draft' or move_type != 'entry'"
+  },
+  {
+   "name": "action_invoice_sent",
+   "string": "Send &amp; Print",
+   "type": "object",
+   "invisible": "state != 'posted' or is_being_sent or invoice_pdf_report_id or move_type not in ('out_invoice', 'out_refund')"
+  },
+  {
+   "name": "action_create_move_payment_request",
+   "string": "Request Payments",
+   "type": "object",
+   "invisible": "move_type not in ['in_invoice', 'out_refund', 'in_receipt'] or state == 'cancel' or expense_sheet_id or amount_residual == 0"
+  },
+  {
+   "name": "action_register_payment",
+   "string": "Register Payment",
+   "type": "object",
+   "invisible": "state != 'posted' or payment_state not in ('partial', 'not_paid') or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt') or authorized_transaction_ids"
+  },
+  {
+   "name": "payment_action_capture",
+   "string": "Capture Transaction",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or state != 'posted' or not authorized_transaction_ids"
+  },
+  {
+   "name": "payment_action_void",
+   "string": "Void Transaction",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or state != 'posted' or not authorized_transaction_ids"
+  },
+  {
+   "name": "action_l10n_vn_edi_prepend_vietnamese_description_to_invoice_lines",
+   "string": "Add Vietnamese Invoice Line Description",
+   "type": "object",
+   "invisible": "edi_state not in (False, 'to_send') or not einvoice_provider or state != 'draft' or move_type not in ('out_invoice', 'out_refund', 'out_receipt')"
+  },
+  {
+   "name": "action_sinvoice_cancel",
+   "string": "Cancel",
+   "type": "object",
+   "invisible": "not id or state != 'posted' or einvoice_provider != 'sinvoice' or sinvoice_tax_status not in ['invoice_no_code_dis_approved', 'invoice_has_code_dis_approved', 'invoice_need_check', 'invoice_no_code_need_check', 'invoice_has_code_need_check', 'reason']"
+  },
+  {
+   "name": "preview_invoice",
+   "string": "Preview",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'out_refund')"
+  },
+  {
+   "name": "action_debit_note",
+   "string": "Debit Note",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'in_invoice') or state != 'posted' or debit_origin_id"
+  },
+  {
+   "name": "action_reverse",
+   "string": "Credit Note",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'in_invoice') or state != 'posted'"
+  },
+  {
+   "name": "action_sinvoice_credit_note_information",
+   "string": "Credit Note Information",
+   "type": "object",
+   "invisible": "move_type != 'out_invoice' or state != 'posted' or edi_state != 'sent'"
+  },
+  {
+   "name": "action_edi_replace_invoice",
+   "string": "Replace Invoice",
+   "type": "object",
+   "invisible": "move_type != 'out_invoice' or state != 'posted' or edi_state != 'sent'"
+  },
+  {
+   "name": "button_cancel",
+   "string": "Cancel Entry",
+   "type": "object",
+   "invisible": "not id or state != 'draft' or move_type != 'entry'"
+  },
+  {
+   "name": "button_preview_draft_sinvoice",
+   "string": "Preview Draft S-invoice",
+   "type": "object",
+   "invisible": "einvoice_provider != 'sinvoice' or edi_state not in (False, 'to_send')"
+  },
+  {
+   "name": "action_l10n_vn_edi_sinvoice_set_paid",
+   "string": "Set S-Invoice as Paid",
+   "type": "object",
+   "invisible": "not sinvoice_show_paid_button or sinvoice_state != 'not_paid'"
+  },
+  {
+   "name": "action_l10n_vn_edi_sinvoice_set_unpaid",
+   "string": "Set S-Invoice as Unpaid",
+   "type": "object",
+   "invisible": "not sinvoice_show_paid_button or sinvoice_state != 'paid'"
+  },
+  {
+   "name": "button_cancel_posted_moves",
+   "string": "Request EDI Cancellation",
+   "type": "object",
+   "invisible": "1"
+  },
+  {
+   "name": "button_abandon_cancel_posted_posted_moves",
+   "string": "Call off EDI Cancellation",
+   "type": "object",
+   "invisible": "1"
+  },
+  {
+   "name": "button_draft",
+   "string": "Reset to Draft",
+   "type": "object",
+   "invisible": "not show_reset_to_draft_button or (einvoice_provider == 'sinvoice' and state == 'cancel')"
+  },
+  {
+   "name": "button_request_cancel",
+   "string": "Request Cancel",
+   "type": "object",
+   "invisible": "state != 'posted' or show_reset_to_draft_button or not need_cancel_request"
+  },
+  {
+   "name": "action_delete_counterpart",
+   "string": "Remove Counterparts",
+   "type": "object",
+   "invisible": "countered_status == 'none' or move_type != 'entry'"
+  },
+  {
+   "name": "action_smart_create_counterpart",
+   "string": "Create Counterparts",
+   "type": "object",
+   "invisible": "countered_status == 'fully' or move_type != 'entry'"
+  },
+  {
+   "name": "button_set_checked",
+   "string": "Set as Checked",
+   "type": "object",
+   "invisible": "not to_check"
+  },
+  {
+   "name": "action_view_account_assets",
+   "string": "View Assets",
+   "type": "object",
+   "invisible": "not account_assets_count"
+  },
+  {
+   "name": "button_create_landed_costs",
+   "string": "Create Landed Costs",
+   "type": "object",
+   "invisible": "not landed_costs_visible"
+  },
+  {
+   "name": "workflow_button_action",
+   "string": "B&#7855;t &#273;&#7847;u",
+   "type": "object",
+   "invisible": "(x_workflow_vstate != '541')"
+  },
+  {
+   "name": "workflow_buttons_action",
+   "string": "Debit Note",
+   "type": "object",
+   "invisible": "(x_workflow_vstate not in ['544']) or (340 not in x_wf_role_ids and 342 not in x_wf_role_ids)"
+  },
+  {
+   "name": "button_process_edi_web_services",
+   "string": "Process now",
+   "type": "object",
+   "invisible": ""
+  },
+  {
+   "name": "button_force_cancel",
+   "string": "Force Cancel",
+   "type": "object",
+   "invisible": "not edi_show_force_cancel_button"
+  },
+  {
+   "name": "action_retry_edi_documents_error",
+   "string": "Retry",
+   "type": "object",
+   "invisible": ""
+  },
+  {
+   "name": "open_duplicated_ref_bill_view",
+   "string": "one of those bills",
+   "type": "object",
+   "invisible": "not duplicated_ref_ids"
+  },
+  {
+   "name": "action_activate_currency",
+   "string": "",
+   "type": "object",
+   "invisible": ""
+  },
+  {
+   "name": "action_open_business_doc",
+   "string": "",
+   "type": "object",
+   "invisible": "move_type != 'entry' or not id or not payment_id"
+  },
+  {
+   "name": "action_view_transfer_moves",
+   "string": "Transfers",
+   "type": "object",
+   "invisible": "transfer_moves_count &lt;= 0"
+  },
+  {
+   "name": "action_open_move_line",
+   "string": "Journal Items",
+   "type": "object",
+   "invisible": "move_type != 'entry' or not id"
+  },
+  {
+   "name": "open_reconcile_view",
+   "string": "",
+   "type": "object",
+   "invisible": "move_type != 'entry' or not id or not has_reconciled_entries"
+  },
+  {
+   "name": "open_created_caba_entries",
+   "string": "",
+   "type": "object",
+   "invisible": "not tax_cash_basis_created_move_ids"
+  },
+  {
+   "name": "action_view_payment_transactions",
+   "string": "",
+   "type": "object",
+   "invisible": "not transaction_ids"
+  },
+  {
+   "name": "action_open_expense_report",
+   "string": "",
+   "type": "object",
+   "invisible": "not expense_sheet_id"
+  },
+  {
+   "name": "action_view_source_purchase_orders",
+   "string": "",
+   "type": "object",
+   "invisible": "purchase_order_count == 0 or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')"
+  },
+  {
+   "name": "action_view_source_sale_orders",
+   "string": "",
+   "type": "object",
+   "invisible": "sale_order_count == 0 or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')"
+  },
+  {
+   "name": "action_view_workflow_request",
+   "string": "",
+   "type": "object",
+   "invisible": "workflow_request_count == 0"
+  },
+  {
+   "name": "action_view_landed_costs",
+   "string": "Landed Costs",
+   "type": "object",
+   "invisible": "not landed_costs_ids"
+  },
+  {
+   "name": "action_open_sinvoice_replace_invoices",
+   "string": "",
+   "type": "object",
+   "invisible": "sinvoice_replace_count == 0"
+  },
+  {
+   "name": "action_open_requisition",
+   "string": "",
+   "type": "object",
+   "invisible": "not requisition_id"
+  },
+  {
+   "name": "action_view_debit_notes",
+   "string": "",
+   "type": "object",
+   "invisible": "debit_note_count == 0"
+  },
+  {
+   "name": "action_view_reimbursements",
+   "string": "",
+   "type": "object",
+   "invisible": "reimbursement_count == 0"
+  },
+  {
+   "name": "action_view_related_ipc",
+   "string": "",
+   "type": "object",
+   "invisible": "move_type != 'in_invoice' or related_ipc_count == 0"
+  },
+  {
+   "name": "action_view_job_cost_lines",
+   "string": "",
+   "type": "object",
+   "invisible": ""
+  },
+  {
+   "name": "action_view_purchase_bill_price_diff_report",
+   "string": "",
+   "type": "object",
+   "invisible": "move_type not in ['in_invoice', 'in_refund', 'in_receipt'] or not price_diff_line_count"
+  },
+  {
+   "name": "action_view_pickings",
+   "string": "",
+   "type": "object",
+   "invisible": "picking_count == 0"
+  },
+  {
+   "name": "action_view_enviro_emission_records",
+   "string": "",
+   "type": "object",
+   "invisible": "enviro_emission_record_count == 0"
+  },
+  {
+   "name": "action_open_credit_note",
+   "string": "",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or not id or credit_note_count &lt;= 0"
+  },
+  {
+   "name": "action_open_origin_move",
+   "string": "",
+   "type": "object",
+   "invisible": "move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or not id or origin_move_count &lt;= 0"
+  },
+  {
+   "name": "update_analytic_distribution",
+   "string": "",
+   "type": "object",
+   "invisible": "state != 'draft'"
+  },
+  {
+   "name": "action_sync_lines_for_credit_note_information",
+   "string": "Sync Lines",
+   "type": "object",
+   "invisible": ""
+  },
+  {
+   "name": "spread_details",
+   "string": "",
+   "type": "object",
+   "invisible": "spread_check != 'unlinked'"
+  },
+  {
+   "name": "action_open_reference",
+   "string": "",
+   "type": "object",
+   "invisible": "not action_id or not reference_ids"
+  },
+  {
+   "name": "action_select_reference_model",
+   "string": "Attach",
+   "type": "object",
+   "invisible": "not reference_model_id and not allow_upload_file"
+  },
+  {
+   "name": "action_create_document_sign",
+   "string": "Create File",
+   "type": "object",
+   "invisible": "not is_signature or is_created_file_signature"
+  },
+  {
+   "name": "action_automatic_entry",
+   "string": "Cut-Off",
+   "type": "object",
+   "invisible": "parent.move_type == 'entry' or parent.state != 'posted'"
+  },
+  {
+   "name": "action_view_account_transfer_allocation",
+   "string": "View Transfers",
+   "type": "object",
+   "invisible": "not transfer_to_allocation_ids and not transfer_from_allocation_ids"
+  },
+  {
+   "name": "unlink",
+   "string": "",
+   "type": "object",
+   "invisible": "display_type != 'tax' or balance != 0"
+  },
+  {
+   "name": "action_sync_sinvoice_tax_status",
+   "string": "Sync Status",
+   "type": "object",
+   "invisible": "state != 'posted' or edi_state != 'sent'"
+  },
+  {
+   "name": "action_get_l10n_vn_edi_converted_files",
+   "string": "Download",
+   "type": "object",
+   "invisible": "l10n_vn_edi_converted_file or edi_state == 'cancelled'"
+  },
+  {
+   "name": "action_get_l10n_vn_edi_representation_files",
+   "string": "Download",
+   "type": "object",
+   "invisible": "l10n_vn_edi_representation_pdf"
+  }
+ ],
+ "analytic_business_domains": [],
+ "marker_candidates": [
+  {
+   "name": "comment",
+   "label": "Internal Notes",
+   "type": "text",
+   "tab": null,
+   "hint": true
+  },
+  {
+   "name": "description",
+   "label": "Description",
+   "type": "text",
+   "tab": null,
+   "hint": true
+  },
+  {
+   "name": "ref",
+   "label": "Reference",
+   "type": "char",
+   "tab": null,
+   "hint": true
+  },
+  {
+   "name": "tax_description",
+   "label": "Tax Description",
+   "type": "text",
+   "tab": null,
+   "hint": true
+  },
+  {
+   "name": "sinvoice_adjustment_note",
+   "label": "S-Invoice Adjustment Note",
+   "type": "char",
+   "tab": "Credit Note Information",
+   "hint": true
+  },
+  {
+   "name": "highest_name",
+   "label": "Highest Name",
+   "type": "char",
+   "tab": null,
+   "hint": false
+  },
+  {
+   "name": "source",
+   "label": "Account Source",
+   "type": "char",
+   "tab": null,
+   "hint": false
+  },
+  {
+   "name": "l10n_vn_edi_adjust_desc",
+   "label": "E-invoice Adjust Description",
+   "type": "char",
+   "tab": "VN E-Invoice",
+   "hint": false
+  },
+  {
+   "name": "sinvoice_buyer_address",
+   "label": "Sinvoice Buyer Address",
+   "type": "char",
+   "tab": "Credit Note Information",
+   "hint": false
+  },
+  {
+   "name": "sinvoice_buyer_email",
+   "label": "Sinvoice Buyer Email",
+   "type": "char",
+   "tab": "Credit Note Information",
+   "hint": false
+  },
+  {
+   "name": "sinvoice_buyer_name",
+   "label": "Sinvoice Buyer Name",
+   "type": "char",
+   "tab": "Credit Note Information",
+   "hint": false
+  },
+  {
+   "name": "sinvoice_buyer_phone",
+   "label": "Sinvoice Buyer Phone",
+   "type": "char",
+   "tab": "Credit Note Information",
+   "hint": false
+  },
+  {
+   "name": "sinvoice_buyer_tax_code",
+   "label": "Sinvoice Buyer Tax Code",
+   "type": "char",
+   "tab": "Credit Note Information",
+   "hint": false
+  },
+  {
+   "name": "sinvoice_replacement_email",
+   "label": "E-Invoice Replacement Email",
+   "type": "char",
+   "tab": "VN E-Invoice",
+   "hint": false
+  }
+ ],
+ "child_models": [
+  {
+   "field": "authorized_transaction_ids",
+   "model": "payment.transaction",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Authorized Transactions"
+  },
+  {
+   "field": "duplicated_payment_ref_ids",
+   "model": "account.payment",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Duplicated Payment Ref"
+  },
+  {
+   "field": "duplicated_expense_ref_ids",
+   "model": "hr.expense.sheet",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Duplicated Expense Ref"
+  },
+  {
+   "field": "transaction_ids",
+   "model": "payment.transaction",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Transactions"
+  },
+  {
+   "field": "landed_costs_ids",
+   "model": "stock.landed.cost",
+   "kind": "one2many",
+   "parent_field": "account_move_id",
+   "label": "Landed Costs"
+  },
+  {
+   "field": "suitable_journal_ids",
+   "model": "account.journal",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Suitable Journal"
+  },
+  {
+   "field": "tax_cash_basis_created_move_ids",
+   "model": "account.move",
+   "kind": "one2many",
+   "parent_field": "tax_cash_basis_origin_move_id",
+   "label": "Cash Basis Entries"
+  },
+  {
+   "field": "duplicated_ref_ids",
+   "model": "account.move",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Duplicated Ref"
+  },
+  {
+   "field": "reversed_product_line_ids",
+   "model": "account.move.line",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Reversed Product Lines"
+  },
+  {
+   "field": "invoice_line_ids",
+   "model": "account.move.line",
+   "kind": "one2many",
+   "parent_field": "manual_move_id",
+   "label": "Invoice lines"
+  },
+  {
+   "field": "all_sheet_ids",
+   "model": "hr.expense.sheet",
+   "kind": "many2many",
+   "parent_field": null,
+   "label": "Payment Requests"
+  },
+  {
+   "field": "line_ids",
+   "model": "account.move.line",
+   "kind": "one2many",
+   "parent_field": "manual_move_id",
+   "label": "Journal Items"
+  },
+  {
+   "field": "pos_order_ids",
+   "model": "pos.order",
+   "kind": "one2many",
+   "parent_field": "account_move",
+   "label": "Pos Order"
+  },
+  {
+   "field": "ctp_ids",
+   "model": "account.move.line.ctp",
+   "kind": "one2many",
+   "parent_field": "move_id",
+   "label": "Counterparts Mapping"
+  }
+ ],
+ "menu_paths": [
+  "Accounting/Accounting Entries/Journals/Journal Entries",
+  "Accounting/Purchases - AP/All Vendor Bills",
+  "Accounting/Purchases - AP/Credit Notes",
+  "Accounting/Purchases - AP/Down Payment Bills",
+  "Accounting/Purchases - AP/Receipts",
+  "Accounting/Sales - AR/All Customer Invoices",
+  "Accounting/Sales - AR/Credit Notes",
+  "Accounting/Sales - AR/Down Payment Invoices",
+  "Construction/Customers/Customer Invoices",
+  "Construction/Finance/Customer Credit Note",
+  "Construction/Finance/Customer Invoice",
+  "Construction/Finance/Journal Entry",
+  "Construction/Finance/Vendor Bill",
+  "Construction/Finance/Vendor Credit Note",
+  "Loan Management/Reports/Document list by promissory note",
+  "Property Management/Payments/Deposit Return",
+  "Property Management/Payments/PMS Invoices",
+  "Purchase/Control/Refunds",
+  "Purchase/Control/Vendor Bills",
+  "Sales/To Invoice/Customer Invoices"
+ ],
+ "problems": [],
+ "mandatory_analytic_plans": {}
+}
