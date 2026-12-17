@@ -1961,6 +1961,10 @@ async def test_closed_period_observation(ui, rpc, guide) -> None:
 # AR-46 .. AR-47: đối chiếu dữ liệu với sổ cái và menu Journal Items
 # --------------------------------------------------------------------------
 @pytest.mark.case("AR-46")
+# Lặp qua mọi tài khoản Phải thu/Phải trả (~56 tài khoản trên integration.cc1.vn, xác minh ngày
+# 17/12/2026): mỗi tài khoản một vòng chọn UI + chờ tải + so KPI qua RPC, vượt quá 900s mặc định
+# của cả file dù không có lỗi — tăng riêng timeout cho case này thay vì cho cả file.
+@pytest.mark.timeout(1800)
 async def test_every_account_kpi(ui, master, rpc, guide) -> None:
     data = CASE_DATA["test_every_account_kpi"]
     checks = Checks("AR-46")
@@ -1988,10 +1992,13 @@ async def test_every_account_kpi(ui, master, rpc, guide) -> None:
                 continue
             zero = Decimal(0)
             try:
+                # Tài khoản khối lượng lớn (vd. 331102001: 943 Nợ/3468 Có) đổi chậm hơn 30s quan sát
+                # ban đầu — dùng timeout mặc định LOAD_TIMEOUT_S (90s, xác minh 17/12/2026: đổi chế
+                # độ Phải trả từng mất 37.1s trên cùng môi trường) thay vì giới hạn riêng quá chặt.
                 shown = await wait_until(
                     ui, partial(kpis, ui),
                     lambda k: all(k.get(f, zero) == expected[f] for f in ("debit_count", "credit_count")),
-                    f"KPI tài khoản {code}", timeout_s=30)
+                    f"KPI tài khoản {code}")
             except AssertionError:
                 shown = await kpis(ui)
             note(f"{label} {code}: sổ cái {int(expected['debit_count'])} Nợ / {int(expected['credit_count'])} Có")
@@ -2034,12 +2041,20 @@ async def journal_items_open(ui: AsyncOdooUI, code: str, partner: str | None = N
     page = ui.page
     await ui.navigate(JI_URL)
     await page.locator(".o_list_view").first.wait_for(state="visible")
+    facet_count = page.locator(".o_searchview_facet").count
     for _ in range(10):  # bỏ các bộ lọc mặc định
-        remove = page.locator(".o_searchview_facet .o_facet_remove").first
-        if not await remove.count():
+        before = await facet_count()
+        if not before:
             break
-        await remove.click()
-        await page.wait_for_timeout(300)
+        # Gỡ 1 bộ lọc làm search view render lại ngay: phần tử có thể "detached" giữa chừng click
+        # (xác minh trên integration.cc1.vn ngày 17/12/2026) — thử lại thay vì để Playwright hết
+        # 30s chờ trên một phần tử đã biến mất, rồi chờ số bộ lọc thực sự giảm trước khi gỡ tiếp.
+        try:
+            await page.locator(".o_searchview_facet .o_facet_remove").first.click(timeout=5000)
+        except PlaywrightError:
+            continue
+        await wait_until(ui, facet_count, lambda n, before=before: n < before,
+                          "Số bộ lọc mặc định đã gỡ", timeout_s=10)
     await journal_items_search(ui, code, JI_ACCOUNT)
     if partner:
         await journal_items_search(ui, partner, JI_PARTNER)
