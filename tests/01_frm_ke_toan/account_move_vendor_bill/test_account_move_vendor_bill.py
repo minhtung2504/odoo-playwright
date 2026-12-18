@@ -204,8 +204,25 @@ def guide_book():
 
 
 @pytest_asyncio.fixture(scope="module", loop_scope="module")
-async def session_ui(browser_type_launch_args, browser_context_args, odoo_settings):
-    """Một trình duyệt, một lần đăng nhập cho cả file, ở đúng công ty ODOO_TEST_COMPANY."""
+async def session_ui(odoo_settings):
+    """Một trình duyệt, một lần đăng nhập cho cả file, ở đúng công ty ODOO_TEST_COMPANY.
+
+    Tự dựng tham số trình duyệt từ ``odoo_settings`` thay vì dùng ``browser_type_launch_args`` /
+    ``browser_context_args``: pytest-playwright ghi đè hai fixture đó và kéo theo ``playwright``
+    đồng bộ, làm event loop module không khởi động được (RuntimeError "Runner.run() cannot be
+    called from a running event loop" ở setup, như tests/ar_ap_reconciliation và
+    tests/payment_dossier_dashboard đã né trước đó).
+    """
+    browser_type_launch_args: dict = {"headless": odoo_settings.headless, "slow_mo": odoo_settings.slow_mo}
+    browser_context_args: dict = {"locale": odoo_settings.locale, "timezone_id": odoo_settings.timezone}
+    viewport = odoo_settings.browser_viewport()
+    if viewport is None:
+        browser_type_launch_args["args"] = ["--start-maximized"]
+        browser_context_args["no_viewport"] = True
+    else:
+        browser_context_args["viewport"] = viewport
+    if odoo_settings.playwright_channel:
+        browser_type_launch_args["channel"] = odoo_settings.playwright_channel
     config = OdooConfig.require_live()
     endpoint = active_browser_endpoint(config)
     async with async_playwright() as playwright:
